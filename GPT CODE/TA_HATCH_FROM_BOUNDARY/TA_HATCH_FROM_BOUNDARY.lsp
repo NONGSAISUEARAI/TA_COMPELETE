@@ -7,6 +7,12 @@
 
 (vl-load-com)
 
+;;; DLL search starting folders. Edit/add paths for this machine.
+;;; Subfolders of each listed root are searched when direct lookup fails.
+(setq *TA-HB-SEARCH-ROOTS*
+  '("C:/TA/TA_COMPELETE")
+)
+
 ;;; ================================================================
 ;;; PRESET MEMORY SETTINGS
 ;;;
@@ -56,7 +62,8 @@
       ("1:100" 1.0 100.0)
     )
     (PATTERN-PRESETS
-      ("DOTS" "PreDefined" "DOTS" 0.10 0.0)
+      ("DOTS" "PreDefined" "DOTS" 0.5 0.0)
+      ("DOTS" "PreDefined" "DOTS" 1 0.0)
       ("ANSI31 x10" "PreDefined" "ANSI31" 0.10 0.0)
       ("ANSI32 x10" "PreDefined" "ANSI31" 0.10 0.0)
       ("C06 CUSTOM x1" "CustomDefined" "000_C06" 1.0 0.0)
@@ -396,73 +403,70 @@
 
 (defun TA-HB:root (/ here)
   (cond
-    ((and (boundp '*TA-HB-ROOT*) *TA-HB-ROOT*) *TA-HB-ROOT*)
+    ((and (boundp '*TA-HB-ROOT*)
+          (eq (type *TA-HB-ROOT*) 'STR)
+          (vl-file-directory-p *TA-HB-ROOT*))
+      *TA-HB-ROOT*)
     ((setq here (findfile "TA_HATCH_FROM_BOUNDARY.lsp"))
       (vl-filename-directory here))
-    ((findfile "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/GPT CODE/TA_HATCH_FROM_BOUNDARY/TA_HATCH_FROM_BOUNDARY.lsp")
-      "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/GPT CODE/TA_HATCH_FROM_BOUNDARY")
+    ((and (setq here (getenv "TA_HB_ROOT"))
+          (vl-file-directory-p here))
+      here)
     (T nil)
   )
 )
 
-(defun TA-HB:dll-path (/ root candidate)
-  (setq root (TA-HB:root))
-  (cond
-    ((and root
-          (setq candidate (strcat root "\\bin\\TA_HATCH_FROM_BOUNDARY_v6.dll"))
-          (findfile candidate))
-      candidate)
-    ((and root
-          (setq candidate (strcat root "\\bin\\TA_HATCH_FROM_BOUNDARY_v5.dll"))
-          (findfile candidate))
-      candidate)
-    ((and root
-          (setq candidate (strcat root "\\bin\\TA_HATCH_FROM_BOUNDARY_v4.dll"))
-          (findfile candidate))
-      candidate)
-    ((and root
-          (setq candidate (strcat root "\\bin\\TA_HATCH_FROM_BOUNDARY_v3.dll"))
-          (findfile candidate))
-      candidate)
-    ((and root
-          (setq candidate (strcat root "\\bin\\TA_HATCH_FROM_BOUNDARY_v2.dll"))
-          (findfile candidate))
-      candidate)
-    ((and root
-          (setq candidate (strcat root "\\bin\\TA_HATCH_FROM_BOUNDARY.dll"))
-          (findfile candidate))
-      candidate)
-    ((and root
-          (setq candidate (strcat root "\\TA_HATCH_FROM_BOUNDARY_v6.dll"))
-          (findfile candidate))
-      candidate)
-    ((and root
-          (setq candidate (strcat root "\\TA_HATCH_FROM_BOUNDARY_v5.dll"))
-          (findfile candidate))
-      candidate)
-    ((and root
-          (setq candidate (strcat root "\\TA_HATCH_FROM_BOUNDARY_v4.dll"))
-          (findfile candidate))
-      candidate)
-    ((and root
-          (setq candidate (strcat root "\\TA_HATCH_FROM_BOUNDARY_v3.dll"))
-          (findfile candidate))
-      candidate)
-    ((and root
-          (setq candidate (strcat root "\\TA_HATCH_FROM_BOUNDARY_v2.dll"))
-          (findfile candidate))
-      candidate)
-    ((and root
-          (setq candidate (strcat root "\\TA_HATCH_FROM_BOUNDARY.dll"))
-          (findfile candidate))
-      candidate)
-    ((findfile "TA_HATCH_FROM_BOUNDARY_v6.dll"))
-    ((findfile "TA_HATCH_FROM_BOUNDARY_v5.dll"))
-    ((findfile "TA_HATCH_FROM_BOUNDARY_v4.dll"))
-    ((findfile "TA_HATCH_FROM_BOUNDARY_v3.dll"))
-    ((findfile "TA_HATCH_FROM_BOUNDARY_v2.dll"))
-    ((findfile "TA_HATCH_FROM_BOUNDARY.dll"))
-  )
+;;; Return the first matching file below root, or nil when not found.
+(defun TA:find-in-tree (root filename / found sub)
+  (if (and (eq (type root) 'STR) (vl-file-directory-p root))
+    (progn
+      (setq root (strcat (vl-string-right-trim "\\/" root) "/")
+            found (findfile (strcat root filename)))
+      (if (not found)
+        (foreach sub (vl-directory-files root nil -1)
+          (if (and (not found) (not (member sub '("." ".."))))
+            (setq found
+              (TA:find-in-tree (strcat root sub) filename)))))))
+  found
+)
+
+(defun TA-HB:dll-path (/ roots root here saved name found searched)
+  ;; Search every known location for v6 before considering an older DLL.
+  ;; Include the discoverable LISP folder even when a cached root exists.
+  (setq here (findfile "TA_HATCH_FROM_BOUNDARY.lsp")
+        saved (getenv "TA_HB_DLL_PATH")
+        roots (append *TA-HB-SEARCH-ROOTS*
+                (list (TA-HB:root)
+                      (if here (vl-filename-directory here))
+                      (getenv "TA_HB_ROOT"))))
+  (foreach name '("TA_HATCH_FROM_BOUNDARY_v6.dll"
+                 "TA_HATCH_FROM_BOUNDARY_v5.dll"
+                 "TA_HATCH_FROM_BOUNDARY_v4.dll"
+                 "TA_HATCH_FROM_BOUNDARY_v3.dll"
+                 "TA_HATCH_FROM_BOUNDARY_v2.dll"
+                 "TA_HATCH_FROM_BOUNDARY.dll")
+    (foreach root roots
+      (if (and (not found) (eq (type root) 'STR)
+               (vl-file-directory-p root))
+        (setq found
+          (or (findfile (strcat root "\\bin\\" name))
+              (findfile (strcat root "\\" name))))))
+    (if (and (not found) saved
+             (= (strcase (vl-filename-base saved))
+                (strcase (vl-filename-base name))))
+      (setq found (findfile saved)))
+    (if (not found)
+      (setq found (findfile name)))
+    ;; Only walk subfolders after the direct and remembered paths fail.
+    ;; Complete the v6 search before falling back to an earlier version.
+    (setq searched nil)
+    (foreach root roots
+      (if (and (not found) (eq (type root) 'STR)
+               (not (member (strcase root) searched)))
+        (progn
+          (setq searched (cons (strcase root) searched)
+                found (TA:find-in-tree root name))))))
+  found
 )
 
 (defun TA-HB:net-api-ready-p (/ result)
@@ -478,7 +482,7 @@
   )
 )
 
-(defun TA-HB:ensure-net (/ path result old-dll-loaded)
+(defun TA-HB:ensure-net (/ path result old-dll-loaded folder)
   (cond
     ((TA-HB:net-api-ready-p) T)
     (T
@@ -489,15 +493,32 @@
             (getcname "TAHATCHBOUNDARYNET2")
             (getcname "TAHATCHBOUNDARYNET")))
       (setq path (TA-HB:dll-path))
-      (if (not path)
-        (setq path
-          (getfiled "Select TA_HATCH_FROM_BOUNDARY_v6.dll"
-                    "TA_HATCH_FROM_BOUNDARY_v6.dll" "dll" 0)))
       (if path
         (setq result
           (vl-catch-all-apply 'vl-cmdf (list "_.NETLOAD" path))))
+      ;; Finding a file is not enough: an older/incompatible DLL may not
+      ;; provide the v6 API. Allow one manual selection when loading fails.
+      (if (not (TA-HB:net-api-ready-p))
+        (progn
+          (setq path
+            (getfiled "Select TA_HATCH_FROM_BOUNDARY_v6.dll"
+                      "TA_HATCH_FROM_BOUNDARY_v6.dll" "dll" 0))
+          (if path
+            (setq result
+              (vl-catch-all-apply 'vl-cmdf (list "_.NETLOAD" path))))))
       (cond
-        ((TA-HB:net-api-ready-p) T)
+        ((TA-HB:net-api-ready-p)
+          ;; Save only a location whose DLL loaded successfully. Keep the
+          ;; package root separate from its optional bin subdirectory.
+          (if path
+            (progn
+              (setq folder (vl-filename-directory path))
+              (setenv "TA_HB_DLL_PATH" path)
+              (if (= (strcase (vl-filename-base folder)) "BIN")
+                (setq folder (vl-filename-directory folder)))
+              (setq *TA-HB-ROOT* folder)
+              (setenv "TA_HB_ROOT" folder)))
+          T)
         (old-dll-loaded
           (princ
             "\nTAHB: AutoCAD is still using the old DLL. Close and restart AutoCAD, APPLOAD this LISP again, then run TAHB." )

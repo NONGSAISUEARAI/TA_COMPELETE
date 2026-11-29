@@ -1,0 +1,53 @@
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const {pathToFileURL}=require('node:url');
+const {chromium}=require('C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt/dependencies/node/node_modules/playwright');
+(async()=>{
+ const browser=await chromium.launch({channel:'msedge',headless:true});
+ const page=await browser.newPage({viewport:{width:1600,height:1600}});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ const dir=path.resolve('outputs/pp17_pp18_pp19_header_20261130');
+ const station=process.argv[2]||'PP17';
+ const config=station==='PP18'?{total:133,pages:8,start:140,count:20,first:114,sum:'32,259'}:{total:113,pages:7,start:100,count:23,first:91,sum:'17,021.93'};
+ const file=path.join(dir,'BU2-DE-26xxx_PP17-PP18-PP19 ALL BORDER + AC.html');
+ await page.goto(pathToFileURL(file).href);await page.evaluate(()=>document.fonts.ready);
+ const rows=async()=>page.locator('[data-section="primary"] [role="row"]').evaluateAll(rows=>rows.map(row=>Object.fromEntries([...row.querySelectorAll('[data-column]')].map(el=>[el.dataset.column,el.textContent]))));
+ let data=await rows();assert.equal(await page.locator('.paper').count(),config.pages);
+ assert.deepEqual(data.filter(r=>r.no).map(r=>r.no),Array.from({length:config.total},(_,i)=>String(i+1)));
+ assert.ok(data.slice(90,100).every(r=>!r.no&&!r.description));
+ assert.equal(data[config.start].description,'BK-07');assert.equal(data[config.start].no,String(config.first));
+ assert.ok(data.slice(config.start,config.start+config.count).every(r=>r.remark==='Acessories '+station&&r.unit==='ชิ้น'));
+ if(station==='PP18'){
+   assert.equal(data[143].length,'350');assert.equal(data[147].length,'300');
+   assert.equal(data[151].length,'6000');assert.equal(data[152].length,'3000');assert.equal(data[158].length,'6000');
+ }else{
+   assert.equal(data[106].qty,'24.965');assert.equal(data[107].qty,'24.965');
+   assert.equal(data[113].length,'3000');assert.equal(data[116].length,'6000');
+ }
+ assert.ok((await page.locator('#summary').innerText()).startsWith(`${config.pages} หน้า · ${config.total} รายการ`));
+ assert.equal(await page.locator('#dataset').innerText(),`ใบขอราคา ${config.total} รายการ`);
+ const cell=(p,r,key)=>page.locator(`.paper[data-page="${p}"] [data-section="primary"] [data-row="${r}"][data-column="${key}"]`);
+ const startPage=config.start/20,lastPage=Math.floor((config.start+config.count-1)/20),lastRow=(config.count-1)%20;
+ const originalQty=data[config.start].qty.replaceAll(',','');
+ await page.locator('#edit').click();await cell(startPage,0,'qty').fill('127');
+ assert.equal(await cell(startPage,0,'no').innerText(),String(config.first));
+ await cell(startPage,0,'qty').fill(originalQty);await page.locator('#edit').click();
+ await page.locator('#select-cells').click();
+ await cell(startPage,0,'qty').locator('..').click();await cell(lastPage,lastRow,'qty').locator('..').click({modifiers:['Shift']});
+ assert.equal(await page.locator('#selection-sum').innerText(),config.sum);
+ assert.equal(await page.locator('#selection-count').innerText(),String(config.count));
+ await page.keyboard.press('Escape');await page.locator('#select-cells').click();
+ const screenOnly=await page.addStyleTag({content:'#rfq-tools{visibility:hidden!important}'});
+ for(let i=startPage;i<=lastPage;i++)await page.locator('.paper').nth(i).screenshot({path:path.join(dir,`preview-${i+1}.png`)});
+ await screenOnly.evaluate(el=>el.remove());
+ await page.evaluate(()=>window.showSaveFilePicker=undefined);
+ const pending=page.waitForEvent('download');await page.locator('#save').click();
+ const saved=path.resolve(`tmp/${station.toLowerCase()}-accessories-saved.html`);await(await pending).saveAs(saved);
+ await page.goto(pathToFileURL(saved).href);
+ data=await rows();assert.equal(data[config.start].no,String(config.first));assert.equal(data[config.start+config.count-1].no,String(config.total));
+ assert.equal(data[config.start].qty.replaceAll(',',''),originalQty);assert.equal(await page.locator('.paper').count(),config.pages);
+ assert.deepEqual(errors,[]);
+ console.log(JSON.stringify({passed:true,totalItems:config.total,pages:config.pages,accessoryRange:[config.first,config.total],accessorySum:config.sum,pageBreakAndSaveVerified:true,errors}));
+ await browser.close();
+})().catch(e=>{console.error(e);process.exit(1)});

@@ -1,0 +1,9 @@
+(setvar "SECURELOAD" 0)
+(load "C:/TA/TA_COMPELETE/tmp/es2arc-test.lsp")
+ES2ARC
+_L
+
+0.1
+_.QUIT
+_Y
+

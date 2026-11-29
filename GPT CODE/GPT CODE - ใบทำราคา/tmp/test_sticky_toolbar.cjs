@@ -1,0 +1,57 @@
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const path=require('node:path');
+const {pathToFileURL}=require('node:url');
+const {chromium}=require('C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt/dependencies/node/node_modules/playwright');
+(async()=>{
+ const browser=await chromium.launch({channel:'msedge',headless:true});
+ const page=await browser.newPage({viewport:{width:1600,height:1000}});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ const dir=path.resolve('tmp/sticky-toolbar-qa');fs.mkdirSync(dir,{recursive:true});
+ const file=path.resolve('outputs/pp17_all_border_ac_updated_20261129/BU2-DE-26xxx_PP17 ALL BORDER + AC.html');
+ await page.goto(pathToFileURL(file).href);await page.evaluate(()=>document.fonts.ready);
+ const shell=page.locator('#rfq-tools');
+ const collapsed=()=>shell.evaluate(el=>el.classList.contains('tools-collapsed'));
+ const waitScroll=()=>page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+ async function scroll(y){await page.evaluate(y=>window.scrollTo(0,y),y);await waitScroll();}
+ await page.mouse.move(800,750);
+ await scroll(600);assert.equal(Math.round((await shell.boundingBox()).y),0);
+ assert.equal(await collapsed(),false);assert.equal(await page.locator('#file-name').isVisible(),true);
+ await page.screenshot({path:path.join(dir,'pinned.png')});
+ await page.locator('#toolbar-auto-hide').check();await page.mouse.move(800,750);
+ await scroll(950);assert.equal(await collapsed(),true);
+ await page.waitForTimeout(250);
+ assert.ok((await shell.boundingBox()).y<0);
+ assert.equal(await page.locator('#show-toolbar').isVisible(),true);
+ await page.screenshot({path:path.join(dir,'auto-hidden.png')});
+ await scroll(850);assert.equal(await collapsed(),false);
+ await scroll(1100);assert.equal(await collapsed(),true);await page.waitForTimeout(250);
+ const handleBox=await page.locator('#show-toolbar').boundingBox();
+ await page.mouse.move(handleBox.x+handleBox.width/2,handleBox.y+handleBox.height/2);
+ await waitScroll();assert.equal(await collapsed(),false);
+ await page.waitForTimeout(250);
+ // Do not hide a name field while the user is editing it.
+ await page.locator('#file-name').focus();await page.mouse.move(800,750);
+ await scroll(1400);assert.equal(await collapsed(),false);
+ await page.locator('#file-name').blur();await scroll(1600);assert.equal(await collapsed(),true);
+ await scroll(0);assert.equal(await collapsed(),false);
+ // Preference survives Save HTML and reopen, with toolbar initially visible.
+ const download=page.waitForEvent('download');await page.locator('#save').click();
+ const saved=path.join(dir,'saved.html');await(await download).saveAs(saved);
+ await page.goto(pathToFileURL(saved).href);
+ assert.equal(await page.locator('#toolbar-auto-hide').isChecked(),true);
+ assert.equal(await collapsed(),false);
+ await page.locator('#toolbar-auto-hide').uncheck();await page.mouse.move(800,750);
+ await scroll(1000);assert.equal(await collapsed(),false);
+ assert.equal(Math.round((await shell.boundingBox()).y),0);
+ await page.emulateMedia({media:'print'});assert.equal(await shell.isVisible(),false);
+ await page.emulateMedia({media:'screen'});
+ await page.setViewportSize({width:600,height:800});await scroll(0);
+ assert.ok((await shell.boundingBox()).height<800);
+ assert.equal(await page.locator('#toolbar-auto-hide').isVisible(),true);
+ await page.screenshot({path:path.join(dir,'narrow.png')});
+ assert.match(await page.locator('#summary').innerText(),/34 รายการ · 215 ชิ้น/);
+ assert.deepEqual(errors,[]);
+ console.log(JSON.stringify({passed:true,checks:['pinned toolbar and filename','auto-hide down','show up','hover reveal','keep editing visible','top reset','save/reopen setting','disable auto-hide','print hidden','narrow viewport','document totals preserved'],errors}));
+ await browser.close();
+})().catch(e=>{console.error(e);process.exit(1)});

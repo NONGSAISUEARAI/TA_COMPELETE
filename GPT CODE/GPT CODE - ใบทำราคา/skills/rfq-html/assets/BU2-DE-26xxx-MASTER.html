@@ -28,6 +28,18 @@
 
 .toolbar button{cursor:pointer}.toolbar button[aria-pressed=true]{background:#dceaf7;border-color:#6087a9}
 
+.pattern-overlay[hidden]{display:none}.pattern-overlay{position:fixed;inset:0;z-index:1000;background:#10283bb8;display:grid;place-items:center;padding:16px}
+.pattern-card{width:min(100%,340px);background:#fff;border:1px solid #a3b1be;border-radius:10px;box-shadow:0 16px 48px #0005;padding:20px;color:#172b3a;font:13px Tahoma,Arial,sans-serif}
+.pattern-card-head{display:flex;justify-content:space-between;align-items:center;gap:12px}.pattern-card h2{font-size:17px;margin:0}.pattern-close{border:0;background:transparent;font-size:24px;line-height:1;cursor:pointer;color:#3c5264}
+.pattern-help{margin:10px 0 16px;color:#3c5264}.pattern-pad{position:relative;display:grid;grid-template-columns:repeat(3,56px);grid-template-rows:repeat(4,56px);gap:14px;width:196px;margin:0 auto;touch-action:none;user-select:none}
+.pattern-lines{position:absolute;inset:0;width:196px;height:266px;pointer-events:none;overflow:visible}.pattern-dot{position:relative;z-index:1;display:grid;place-items:center;width:40px;height:40px;margin:8px;border:2px solid #66839b;border-radius:50%;background:#f6f9fc;color:#172b3a;font:700 17px Tahoma,Arial,sans-serif;cursor:crosshair;touch-action:none}
+.pattern-dot[data-dot="0"]{grid-column:2;grid-row:4}.pattern-dot.active{background:#dceaf7;border-color:#1768a5}.pattern-dot:focus-visible,.pattern-close:focus-visible{outline:2px solid #1768a5;outline-offset:3px}
+.pattern-status{min-height:20px;margin:16px 0 0;text-align:center;color:#3c5264}.pattern-status.error{color:#a12626}
+
+.stamp-rail[hidden]{display:none}.stamp-rail{position:fixed;z-index:900;left:0;top:50%;width:308px;height:min(72vh,520px);display:grid;grid-template-columns:284px 24px;transform:translate(calc(-100% + 24px),-50%);transition:transform .22s ease;filter:drop-shadow(2px 2px 8px #0003)}
+.stamp-rail:hover,.stamp-rail:focus-within{transform:translate(0,-50%)}.stamp-panel{background:#fff;border:1px solid #a3b1be;border-left:0;border-radius:0 8px 8px 0;padding:18px;overflow:auto;font:13px Tahoma,Arial,sans-serif;color:#172b3a}
+.stamp-panel h2{font-size:16px;margin:0 0 12px}.stamp-panel p{color:#52697a;line-height:1.5}.stamp-handle{align-self:center;height:114px;border:1px solid #6087a9;border-left:0;border-radius:0 7px 7px 0;background:#dceaf7;color:#244c6b;font:700 13px Tahoma,Arial,sans-serif;writing-mode:vertical-rl;cursor:pointer;padding:8px 2px}.stamp-handle:focus-visible{outline:2px solid #1768a5;outline-offset:2px}
+
 .summary{font-size:12px;margin-left:auto;color:#263e52}.workspace{padding:20px;overflow:auto}
 
 .pages{display:grid;gap:24px}.page-slot{position:relative;margin:0 auto}.paper{position:absolute;width:792px;height:612px;left:0;top:0;transform-origin:0 0;background:#fff;color:#000;overflow:hidden;box-shadow:0 1px 8px #0003}
@@ -78,10 +90,30 @@
 
 @media(max-width:600px){.file-settings label{flex:1 1 100%;min-width:0}}
 
-@media print{.file-settings{display:none!important}html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@media print{.file-settings,.pattern-overlay,.stamp-rail{display:none!important}html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 
+
+/* Cell selection: screen-only highlighting and totals. */
+.cell-selection-mode .data-cell{cursor:cell;user-select:none;touch-action:none}
+.cell-selection-mode .data-cell .ink{pointer-events:none}
+.cell-selection-mode .data-cell:hover{outline:.6px solid #4d87bd;outline-offset:-.6px}
+.data-cell.cell-selected{background:#4b9fe34d;outline:.7px solid #2878bd;outline-offset:-.7px;z-index:4}
+.cell-selection-status[hidden]{display:none}.cell-selection-status{position:fixed;z-index:950;right:18px;bottom:18px;max-width:calc(100vw - 36px);padding:12px 16px;border:1px solid #8daac3;border-radius:8px;background:#f5faff;box-shadow:0 3px 14px #0002;font:13px Tahoma,Arial,sans-serif;color:#193d5a}
+.cell-selection-status .selection-values{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.cell-selection-status strong{font-size:16px}.cell-selection-status p{margin:8px 0 0;font-size:12px;line-height:1.6}.cell-selection-status button{font:12px Tahoma,sans-serif;background:white;border:1px solid #a3b1be;border-radius:4px;padding:5px 9px;cursor:pointer}
+@media print{.cell-selection-status{display:none!important}.cell-selection-mode .data-cell,.cell-selection-mode .data-cell:hover,.data-cell.cell-selected{background:transparent!important;outline:none!important}}
+
+/* Keep document controls in view; the complete strip can auto-hide. */
+.rfq-tools{position:sticky;top:0;z-index:800;transform:translateY(0);transition:transform .2s ease;background:#fff;box-shadow:0 2px 7px #0001}
+.rfq-tools-content{max-height:85vh;max-height:85dvh;overflow:auto}
+.rfq-tools.tools-auto-hide.tools-collapsed{transform:translateY(-100%)}
+.toolbar .toolbar-auto-hide{white-space:nowrap;cursor:pointer}
+.show-toolbar{display:none;position:absolute;top:100%;right:18px;padding:5px 12px;border:1px solid #8daac3;border-top:0;border-radius:0 0 6px 6px;background:#f5faff;color:#193d5a;font:12px Tahoma,Arial,sans-serif;cursor:pointer;box-shadow:0 2px 5px #0002}
+.tools-auto-hide.tools-collapsed .show-toolbar{display:block}
+@media(prefers-reduced-motion:reduce){.rfq-tools{transition:none}}
+@media print{.rfq-tools{display:none!important}}
 </style></head><body>
 
+<div id="rfq-tools" class="rfq-tools"><div id="rfq-tools-content" class="rfq-tools-content">
 <header class="toolbar"><h1>BU2-DE-26xxx</h1>
 
 <label>ข้อมูล<select id="dataset"><option value="document">ใบขอราคา 0 รายการ</option></select></label>
@@ -90,12 +122,15 @@
 
 <button type="button" id="edit" aria-pressed="false">แก้ไขข้อมูล</button>
 
+<button type="button" id="select-cells" aria-pressed="false" aria-controls="cell-selection-status">เลือกเซลล์ / รวมตัวเลข</button>
+
+<button type="button" id="unlock-button" aria-haspopup="dialog" aria-expanded="false" aria-pressed="false">ปลดล็อก</button>
+
 <label><input type="checkbox" id="strong-text" checked="">ตัวอักษรเข้ม</label>
 
-<button type="button" id="save">บันทึก HTML</button><button type="button" id="save-excel">ดาวน์โหลด Excel</button><button type="button" id="save-pdf">ดาวน์โหลด PDF</button><button type="button" id="print">พิมพ์</button><span class="summary" id="summary" aria-live="polite"></span>
+<button type="button" id="save" title="บันทึกทับไฟล์ที่เลือกไว้; ครั้งแรกหลังเปิดต้องเลือกไฟล์ (Ctrl+S)">Save</button><button type="button" id="save-as" title="เลือกชื่อและตำแหน่งบันทึกใหม่ (Ctrl+Shift+S)">Save As</button><button type="button" id="save-excel">ดาวน์โหลด Excel</button><button type="button" id="save-pdf">ดาวน์โหลด PDF</button><button type="button" id="print">พิมพ์</button><label class="toolbar-auto-hide" title="ซ่อนแถบเมื่อเลื่อนลง แสดงเมื่อเลื่อนขึ้นหรือชี้ที่ขอบบน"><input type="checkbox" id="toolbar-auto-hide">ซ่อนอัตโนมัติ</label><span class="summary" id="summary" aria-live="polite"></span>
 
 </header>
-
 <section class="file-settings" aria-label="ตั้งชื่อไฟล์">
 
 <label class="material-field" for="file-material">ชื่อวัสดุ<input id="file-material" type="text" placeholder="เช่น แผ่นอลูมิเนียม" autocomplete="off"></label>
@@ -107,8 +142,36 @@
 <span id="file-save-status" class="save-status" role="status" aria-live="polite"></span>
 
 </section>
+</div><button type="button" id="show-toolbar" class="show-toolbar" aria-controls="rfq-tools-content" aria-expanded="true">แสดงแถบเครื่องมือ ▾</button></div>
+
+<div id="pattern-overlay" class="pattern-overlay" hidden>
+  <section class="pattern-card" role="dialog" aria-modal="true" aria-labelledby="pattern-title">
+    <div class="pattern-card-head"><h2 id="pattern-title">ปลดล็อกด้วยลายลาก</h2><button type="button" id="pattern-close" class="pattern-close" aria-label="ปิด">×</button></div>
+    <p class="pattern-help">ลากเมาส์ต่อเนื่องผ่านตัวเลขตามลำดับที่ตั้งไว้</p>
+    <div id="pattern-pad" class="pattern-pad" aria-label="แป้นลายลาก 10 จุด">
+      <svg id="pattern-lines" class="pattern-lines" viewBox="0 0 196 266" aria-hidden="true"></svg>
+      <button type="button" class="pattern-dot" data-dot="1">1</button><button type="button" class="pattern-dot" data-dot="2">2</button><button type="button" class="pattern-dot" data-dot="3">3</button>
+      <button type="button" class="pattern-dot" data-dot="4">4</button><button type="button" class="pattern-dot" data-dot="5">5</button><button type="button" class="pattern-dot" data-dot="6">6</button>
+      <button type="button" class="pattern-dot" data-dot="7">7</button><button type="button" class="pattern-dot" data-dot="8">8</button><button type="button" class="pattern-dot" data-dot="9">9</button>
+      <button type="button" class="pattern-dot" data-dot="0">0</button>
+    </div>
+    <p id="pattern-status" class="pattern-status" role="status" aria-live="polite">เริ่มลากจากจุดแรก</p>
+  </section>
+</div>
+
+<aside id="stamp-rail" class="stamp-rail" aria-label="คลังตรา" hidden>
+  <div class="stamp-panel"><h2>คลังตรา</h2><p>ยังไม่มีตราในคลัง</p></div>
+  <button type="button" class="stamp-handle" aria-label="เปิดคลังตรา">คลังตรา</button>
+</aside>
 
 
+
+
+
+<aside id="cell-selection-status" class="cell-selection-status" aria-label="ผลรวมเซลล์ที่เลือก" hidden>
+  <div class="selection-values" role="status" aria-live="polite" aria-atomic="true"><span>เลือก <b id="selection-count">0</b> ช่อง</span><span>ตัวเลข <b id="selection-numeric-count">0</b> ช่อง</span><strong>ผลรวม <output id="selection-sum">0</output></strong><button type="button" id="clear-cell-selection">ล้างที่เลือก</button></div>
+  <p>คลิกหรือลากเพื่อเลือก · Ctrl + คลิก เพิ่ม/ยกเลิกช่อง · Shift + คลิก เลือกช่วง · Esc ล้าง<br>รวมเฉพาะค่าตัวเลขเต็มช่อง ข้ามข้อความและช่องว่าง</p>
+</aside>
 
 <main class="workspace"><div class="pages" id="pages"></div><div class="add-page-wrap"><button class="add-page" id="add-page" type="button" aria-label="เพิ่มหน้า">+</button></div></main>
 
@@ -1197,26 +1260,26 @@ document.getElementById('strong-text').addEventListener('change',event=>{for(con
 
 document.getElementById('print').addEventListener('click',()=>{exportFileBase();window.print();});
 
-document.getElementById('save').addEventListener('click',()=>{
+function rfqSerializeHtml(){
+  exportFileBase();
 
-  const saveBase=exportFileBase();
 
   for(const control of document.querySelectorAll('input[type=checkbox]'))control.toggleAttribute('checked',control.checked);
 
   document.getElementById('template-model').textContent=JSON.stringify(model).replaceAll('<','\\u003c');
 
   const saved=document.documentElement.cloneNode(true);
+  saved.querySelector('#rfq-tools').classList.remove('tools-collapsed');saved.querySelector('#show-toolbar').setAttribute('aria-expanded','true');
 
   saved.querySelectorAll('[contenteditable]').forEach(el=>el.setAttribute('contenteditable','false'));
 
-  saved.querySelectorAll('#save-pdf,#save-excel').forEach(button=>{button.disabled=false;button.removeAttribute('aria-busy');});saved.querySelector('#file-save-status').textContent='';
+  saved.querySelectorAll('#save,#save-as,#save-pdf,#save-excel').forEach(button=>{button.disabled=false;button.removeAttribute('aria-busy');});saved.querySelector('#file-save-status').textContent='';saved.querySelector('#save').title='บันทึกทับไฟล์ที่เลือกไว้; ครั้งแรกหลังเปิดต้องเลือกไฟล์ (Ctrl+S)';
   saved.querySelector('#pages').replaceChildren();saved.querySelector('#edit').setAttribute('aria-pressed','false');
+  saved.querySelector('#select-cells').setAttribute('aria-pressed','false');saved.querySelector('#cell-selection-status').hidden=true;saved.querySelector('#pages').classList.remove('cell-selection-mode');for(const id of ['selection-count','selection-numeric-count','selection-sum'])saved.querySelector('#'+id).textContent='0';
+  saved.querySelector('#pattern-overlay').hidden=true;saved.querySelector('#stamp-rail').hidden=true;const savedUnlock=saved.querySelector('#unlock-button');savedUnlock.textContent='ปลดล็อก';savedUnlock.setAttribute('aria-expanded','false');savedUnlock.setAttribute('aria-pressed','false');
 
-  const blob=new Blob(['<!doctype html>\n'+saved.outerHTML],{type:'text/html;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');
-
-  a.href=url;a.download=saveBase+'.html';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
-
-});
+  return '<!doctype html>\n'+saved.outerHTML;
+}
 
 const fileNameInput=document.getElementById('file-name');
 
@@ -1863,6 +1926,280 @@ document.getElementById('save-excel').addEventListener('click',async event=>{
   }catch(error){console.error('RFQ Excel export:',error);fileSaveStatus.textContent='สร้าง Excel ไม่สำเร็จ: '+error.message;}
   finally{button.disabled=false;button.removeAttribute('aria-busy');}
 });
+
+</script>
+<script>
+// Local UI gesture gate only. It does not authenticate a document or protect its source code.
+(() => {
+  const expected='089365';
+  const button=document.getElementById('unlock-button');
+  const overlay=document.getElementById('pattern-overlay');
+  const pad=document.getElementById('pattern-pad');
+  const lines=document.getElementById('pattern-lines');
+  const status=document.getElementById('pattern-status');
+  const stampRail=document.getElementById('stamp-rail');
+  const dots=[...pad.querySelectorAll('[data-dot]')];
+  let sequence=[],drawing=false,pointerId=null,unlocked=false;
+
+  function reset(message='เริ่มลากจากจุดแรก',error=false){
+    sequence=[];drawing=false;pointerId=null;
+    dots.forEach(dot=>dot.classList.remove('active'));
+    lines.replaceChildren();status.textContent=message;status.classList.toggle('error',error);
+  }
+  function close(){overlay.hidden=true;button.setAttribute('aria-expanded','false');reset();button.focus();}
+  function center(dot){const box=dot.getBoundingClientRect(),base=pad.getBoundingClientRect();return [box.left+box.width/2-base.left,box.top+box.height/2-base.top];}
+  function redraw(pointer){
+    lines.replaceChildren();if(!sequence.length)return;
+    const points=sequence.map(value=>center(dots.find(dot=>dot.dataset.dot===value)));
+    if(pointer)points.push(pointer);
+    const polyline=document.createElementNS('http://www.w3.org/2000/svg','polyline');
+    polyline.setAttribute('points',points.map(point=>point.join(',')).join(' '));
+    polyline.setAttribute('fill','none');polyline.setAttribute('stroke','#1768a5');polyline.setAttribute('stroke-width','4');polyline.setAttribute('stroke-linecap','round');polyline.setAttribute('stroke-linejoin','round');
+    lines.append(polyline);
+  }
+  function add(dot){if(!dot||sequence.includes(dot.dataset.dot))return;sequence.push(dot.dataset.dot);dot.classList.add('active');redraw();}
+  function atPointer(event){const hit=document.elementFromPoint(event.clientX,event.clientY);return hit?.closest('#pattern-pad [data-dot]')||null;}
+
+  button.addEventListener('click',()=>{
+    if(unlocked){unlocked=false;stampRail.hidden=true;button.textContent='ปลดล็อก';button.setAttribute('aria-pressed','false');return;}
+    overlay.hidden=false;button.setAttribute('aria-expanded','true');reset();document.getElementById('pattern-close').focus();
+  });
+  document.getElementById('pattern-close').addEventListener('click',close);
+  overlay.addEventListener('pointerdown',event=>{if(event.target===overlay)close();});
+  document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!overlay.hidden)close();});
+  pad.addEventListener('pointerdown',event=>{
+    const dot=event.target.closest('[data-dot]');if(!dot)return;
+    event.preventDefault();reset('ลากต่อเนื่องจนถึงจุดสุดท้าย');drawing=true;pointerId=event.pointerId;
+    pad.setPointerCapture(pointerId);add(dot);
+  });
+  pad.addEventListener('pointermove',event=>{
+    if(!drawing||event.pointerId!==pointerId)return;
+    add(atPointer(event));
+    const box=pad.getBoundingClientRect();redraw([event.clientX-box.left,event.clientY-box.top]);
+  });
+  pad.addEventListener('pointerup',event=>{
+    if(!drawing||event.pointerId!==pointerId)return;
+    add(atPointer(event));drawing=false;
+    if(pad.hasPointerCapture(pointerId))pad.releasePointerCapture(pointerId);
+    if(sequence.join('')===expected){unlocked=true;stampRail.hidden=false;button.textContent='ล็อกอีกครั้ง';button.setAttribute('aria-pressed','true');close();}
+    else reset('ลายลากไม่ถูกต้อง ลองอีกครั้ง',true);
+  });
+  pad.addEventListener('pointercancel',()=>reset('ยกเลิกการลาก ลองอีกครั้ง'));
+})();
+</script>
+<script id="rfq-cell-selection">
+// Selection is a viewing tool; document data is never changed here.
+(() => {
+  const pages = document.getElementById('pages');
+  const toggle = document.getElementById('select-cells');
+  const panel = document.getElementById('cell-selection-status');
+  const selected = new Set();
+  let active = false, anchor = null, drag = null;
+  const format = new Intl.NumberFormat('en-US', {maximumFractionDigits: 12});
+
+  function info(box) {
+    const ink = box?.querySelector('[data-column]');
+    if (!ink) return null;
+    const {page, section, row, column} = ink.dataset;
+    const capacity = section === 'primary' ? model.rowTops.length - 1 : model.secondaryRowTops.length - 1;
+    return {box, ink, section, row: Number(page) * capacity + Number(row),
+      column: model.columns.indexOf(column), id: [page, section, row, column].join(':')};
+  }
+  function cells() { return [...pages.querySelectorAll('.data-cell')].map(info).filter(Boolean); }
+  function number(text) {
+    const value = text.trim().replace(/[๐-๙]/g, digit => String(digit.charCodeAt(0) - 0x0e50));
+    if (!/^[+-]?(?:(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d*)?|\.\d+)$/.test(value)) return null;
+    const parsed = Number(value.replaceAll(',', ''));
+    return Number.isFinite(parsed) ? parsed : null;
+  }
+  function refresh() {
+    let sum = 0, numeric = 0;
+    for (const cell of cells()) {
+      const picked = selected.has(cell.id);
+      cell.box.classList.toggle('cell-selected', picked);
+      if (picked) cell.box.setAttribute('aria-selected', 'true');
+      else cell.box.removeAttribute('aria-selected');
+      if (picked) {
+        const value = number(cell.ink.textContent);
+        if (value !== null) { sum += value; numeric++; }
+      }
+    }
+    document.getElementById('selection-count').textContent = selected.size;
+    document.getElementById('selection-numeric-count').textContent = numeric;
+    document.getElementById('selection-sum').textContent = format.format(Object.is(sum, -0) ? 0 : sum);
+  }
+  function clear() { selected.clear(); anchor = null; drag = null; refresh(); }
+  function mode(enabled) {
+    if (enabled && document.getElementById('edit').getAttribute('aria-pressed') === 'true') {
+      document.getElementById('edit').click();
+    }
+    active = enabled;
+    toggle.setAttribute('aria-pressed', String(active));
+    pages.classList.toggle('cell-selection-mode', active);
+    panel.hidden = !active;
+    if (!active) clear();
+  }
+  function range(start, end, base) {
+    selected.clear();
+    for (const id of base) selected.add(id);
+    if (start.section !== end.section) { selected.add(end.id); return; }
+    const firstRow = Math.min(start.row, end.row), lastRow = Math.max(start.row, end.row);
+    const firstCol = Math.min(start.column, end.column), lastCol = Math.max(start.column, end.column);
+    for (const cell of cells()) {
+      if (cell.section === start.section && cell.row >= firstRow && cell.row <= lastRow &&
+          cell.column >= firstCol && cell.column <= lastCol) selected.add(cell.id);
+    }
+  }
+  toggle.addEventListener('click', () => mode(!active));
+  document.getElementById('clear-cell-selection').addEventListener('click', clear);
+  document.getElementById('edit').addEventListener('click', () => { if (active) mode(false); });
+  pages.addEventListener('pointerdown', event => {
+    if (!active || event.button !== 0) return;
+    const cell = info(event.target.closest('.data-cell'));
+    if (!cell) return;
+    event.preventDefault();
+    window.getSelection()?.removeAllRanges();
+    const additive = event.ctrlKey || event.metaKey;
+    const base = additive ? new Set(selected) : new Set();
+    const start = event.shiftKey && anchor?.section === cell.section ? anchor : cell;
+    if (event.shiftKey) range(start, cell, base);
+    else if (additive) {
+      if (selected.has(cell.id)) selected.delete(cell.id); else selected.add(cell.id);
+    } else { selected.clear(); selected.add(cell.id); }
+    if (!event.shiftKey || !anchor) anchor = cell;
+    drag = {start, base, pointerId: event.pointerId, end: cell.id};
+    refresh();
+  });
+  document.addEventListener('pointermove', event => {
+    if (!active || !drag || event.pointerId !== drag.pointerId) return;
+    if (!(event.buttons & 1)) { drag = null; return; }
+    const cell = info(document.elementFromPoint(event.clientX, event.clientY)?.closest('.data-cell'));
+    if (!cell || cell.section !== drag.start.section || cell.id === drag.end) return;
+    event.preventDefault();
+    range(drag.start, cell, drag.base); drag.end = cell.id; refresh();
+  });
+  document.addEventListener('pointerup', () => { drag = null; });
+  document.addEventListener('pointercancel', () => { drag = null; });
+  window.addEventListener('blur', () => { drag = null; });
+  document.addEventListener('keydown', event => {
+    if (active && event.key === 'Escape') { clear(); event.preventDefault(); }
+  });
+  pages.addEventListener('input', () => { if (active) refresh(); });
+  new MutationObserver(clear).observe(pages, {childList: true});
+  // A saved document always opens in its normal viewing mode.
+  mode(false);
+})();
+
+</script>
+<script id="rfq-sticky-toolbar">
+(() => {
+  const shell = document.getElementById('rfq-tools');
+  const setting = document.getElementById('toolbar-auto-hide');
+  const handle = document.getElementById('show-toolbar');
+  let previous = window.scrollY, distance = 0, direction = 0, frame = 0;
+  function show() {
+    shell.classList.remove('tools-collapsed');
+    handle.setAttribute('aria-expanded', 'true');
+  }
+  function interacting() {
+    const focused = document.activeElement;
+    return shell.matches(':hover') || (shell.contains(focused) &&
+      focused.matches('input[type=text],select,[contenteditable=true]'));
+  }
+  function sync() {
+    shell.classList.toggle('tools-auto-hide', setting.checked);
+    distance = 0; direction = 0; previous = window.scrollY; show();
+  }
+  setting.addEventListener('change', sync);
+  shell.addEventListener('pointerenter', show);
+  shell.addEventListener('focusin', show);
+  handle.addEventListener('click', show);
+  window.addEventListener('scroll', () => {
+    if (frame) return;
+    frame = requestAnimationFrame(() => {
+      frame = 0;
+      const current = Math.max(0, window.scrollY), delta = current - previous;
+      previous = current;
+      if (!setting.checked || current < 24 || interacting()) { show(); distance = 0; return; }
+      const nextDirection = Math.sign(delta);
+      if (nextDirection && nextDirection !== direction) { distance = 0; direction = nextDirection; }
+      distance += Math.abs(delta);
+      if (delta < 0 && distance >= 8) show();
+      else if (delta > 0 && distance >= 24) {
+        shell.classList.add('tools-collapsed');
+        handle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }, {passive: true});
+  window.addEventListener('resize', show);
+  sync();
+})();
+
+</script>
+<script id="rfq-html-save">
+(() => {
+  const save = document.getElementById('save');
+  const saveAs = document.getElementById('save-as');
+  let currentHandle = null, busy = false;
+
+  function download(reason) {
+    const name = exportFileBase() + '.html';
+    const blob = new Blob([rfqSerializeHtml()], {type: 'text/html;charset=utf-8'});
+    const url = URL.createObjectURL(blob), link = document.createElement('a');
+    link.href = url; link.download = name; link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    fileSaveStatus.textContent = `${reason} ดาวน์โหลด HTML: ${name} (ยังไม่ได้เขียนทับไฟล์เดิม)`;
+  }
+  async function write(asNew) {
+    if (busy) return;
+    if (!window.isSecureContext || typeof window.showSaveFilePicker !== 'function') {
+      download('เบราว์เซอร์นี้ไม่รองรับการบันทึกตรงลงไฟล์'); return;
+    }
+    busy = true; save.disabled = saveAs.disabled = true;
+    const previousNaming = {...model.fileNaming};
+    let writable = null, renamed = false;
+    try {
+      let target = currentHandle;
+      if (asNew || !target) {
+        // Invoke the picker directly from the button gesture, before any await.
+        target = await window.showSaveFilePicker({
+          suggestedName: exportFileBase() + '.html',
+          types: [{description: 'ใบขอราคา HTML', accept: {'text/html': ['.html']}}],
+          excludeAcceptAllOption: true
+        });
+      }
+      fileSaveStatus.textContent = `กำลังบันทึก: ${target.name}…`;
+      writable = await target.createWritable();
+      model.fileNaming.baseName = safeFileBase(target.name);
+      model.fileNaming.manual = true; syncFileName(); renamed = true;
+      await writable.write(rfqSerializeHtml());
+      await writable.close(); writable = null;
+      currentHandle = target;
+      save.title = `บันทึกทับ ${target.name} (Ctrl+S)`;
+      fileSaveStatus.textContent = `บันทึกแล้ว: ${target.name}`;
+    } catch (error) {
+      if (writable) { try { await writable.abort(); } catch (_) {} }
+      if (renamed) { model.fileNaming = previousNaming; syncFileName(); }
+      if (error.name === 'AbortError') fileSaveStatus.textContent = 'ยกเลิกการบันทึก';
+      else if (error.name === 'SecurityError' || error.name === 'NotSupportedError') {
+        download('เบราว์เซอร์นี้ไม่อนุญาตให้เลือกไฟล์บันทึก');
+      } else {
+        fileSaveStatus.textContent = 'บันทึกไม่สำเร็จ: ' + (error.name === 'NotAllowedError'
+          ? 'ไม่ได้รับสิทธิ์เขียนไฟล์ กรุณากด Save As เพื่อเลือกไฟล์อีกครั้ง'
+          : error.message);
+      }
+    } finally {
+      busy = false; save.disabled = saveAs.disabled = false;
+    }
+  }
+  save.addEventListener('click', () => write(false));
+  saveAs.addEventListener('click', () => write(true));
+  document.addEventListener('keydown', event => {
+    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 's' && !event.altKey) {
+      event.preventDefault(); write(event.shiftKey);
+    }
+  });
+})();
 
 </script>
 </body></html>

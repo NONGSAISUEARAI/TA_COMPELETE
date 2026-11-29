@@ -16,7 +16,7 @@
 ; nil = auto-fit (size follows table-scale). A number must be greater than zero.
 ; Applied AFTER table-scale, so the requested Preview size is not multiplied again.
 ; A representative source reference is copied, preserving its actual Scale/state.
-(setq count:preview_scale 1.0)
+(setq count:preview_scale nil)
 
 ; 4. Preview rotation: T = keep the representative source block's actual angle.
 ; A number = absolute angle in degrees, counterclockwise from drawing +X.

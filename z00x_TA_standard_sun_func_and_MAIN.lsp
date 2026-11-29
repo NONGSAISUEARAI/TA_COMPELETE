@@ -6165,8 +6165,10 @@
                            "only number 00"
                            "only number 000"
                            "MRT PURPLE LINE  4\\PSTATION (PP17 - PP20)"
-                           "FL-PJ26-008-PL1065V-\\PLOT-2-PART-"
-                           "FL-PJ26-008-PL2065V-\\PLOT-1-PART-"
+                           "FL-PJ26-008-PL1065V-\\PLOT-2-PART-(xxx)"
+                           "FL-PJ26-008-PL2065V-\\PLOT-1-PART-(xxx)"
+                           "PJ25-031-Al-plate-(xx)"
+                           "PJ25-031-PART-C10-(xxx)"
 
                          )
       )
@@ -6185,30 +6187,92 @@
         (while (< ss_pre_filter_set_xx_sorted_i (length ss_pre_filter_set_xx_sorted_))
           (setq ss_pre_filter_set_xx_sorted_ename_ (car (nth ss_pre_filter_set_xx_sorted_i ss_pre_filter_set_xx_sorted_ )))
           (setq ss_pre_filter_set_xx_sorted_obj_ (vlax-ename->vla-object  ss_pre_filter_set_xx_sorted_ename_))
-          (if (= (wcmatch prefix-str_sort_mode "*number*") T)
-            (progn
-              (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ BLKATTsort_start_num)
-            )
-            
-          )
-          (if (and 
-                (= (wcmatch prefix-str_sort_mode "*user*") T)
+          (cond
+            ( (= (wcmatch prefix-str_sort_mode "*only number*") T)
+              (progn
+                (cond
+                  (;_case_1
+                     (and
+                        (= (wcmatch prefix-str_sort_mode "*only number 0*") T)
+                     )
+                     (progn
+                       (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ BLKATTsort_start_num_i)
+                     )
+                  )
+                  (;_case_2
+                     (and
+                        (= (wcmatch prefix-str_sort_mode "*only number 00*") T)
+                     )
+                     (progn
+                       (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ (setq BLKATTsort_start_num_i (TA:prefix_value_00 BLKATTsort_start_num)))
+                     )
+                  )
+                  (;_case_2
+                     (and
+                        (= (wcmatch prefix-str_sort_mode "*only number 000*") T)
+                     )
+                     (progn
+                       (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ (setq BLKATTsort_start_num_i (TA:prefix_value_000 BLKATTsort_start_num)))
+                     )
+                  )
+                )
               )
-            (progn
-              (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ BLKATTsort_start_num_i)
             )
-            
-          )
-          (if (and 
-                (/= (wcmatch prefix-str_sort_mode "*user*") T)
-                (/= (wcmatch prefix-str_sort_mode "*number*") T)
+            ( (and 
+                  (= (wcmatch prefix-str_sort_mode "*user*") T)
+                )
+              (progn
+                (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ BLKATTsort_start_num_i)
               )
-            (progn
-              (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ BLKATTsort_start_num_i)
+              
             )
-            
+            ( (and 
+                  (/= (wcmatch prefix-str_sort_mode "*user*") T)
+                  (/= (wcmatch prefix-str_sort_mode "*number*") T)
+              )
+              (progn
+                (cond
+                  (;_case_1
+                     (and
+                        (= (wcmatch prefix-str_sort_mode "*(x)*") T)
+                     )
+                     (progn
+                       (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ (strcat
+                                                                                                                (LM:StringSubst "" "(x)" prefix-str_sort_mode) 
+                                                                                                                BLKATTsort_start_num
+                                                                                                              ) 
+                       )
+                     )
+                  )
+                  (;_case_2
+                     (and
+                        (= (wcmatch prefix-str_sort_mode "*(xx)*") T)
+                     )
+                     (progn
+                       (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ (strcat
+                                                                                                                (LM:StringSubst "" "(xx)" prefix-str_sort_mode) 
+                                                                                                                (TA:prefix_value_00 BLKATTsort_start_num)
+                                                                                                              ) 
+                       )
+                     )
+                  )
+                  (;_case_3
+                     (and
+                        (= (wcmatch prefix-str_sort_mode "*(xxx)") T)
+                     )
+                     (progn
+                       (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ (strcat
+                                                                                                                (LM:StringSubst "" "(xxx)" prefix-str_sort_mode) 
+                                                                                                                (TA:prefix_value_000 BLKATTsort_start_num)
+                                                                                                              ) 
+                       )
+                     )
+                  )
+                )
+              )
+              
+            )
           )
-          
           ; (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ (strcat prefix-str_sort_mode BLKATTsort_start_num_i)) ;มีไว้ใช้ Fameline TTB
           ; (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ "TTL_PJ_SHEET_NO" BLKATTsort_start_num_i) ;มีไว้ใช้ Fameline TTB
           ; (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ "TTL_PJ_TOTAL_NO" (TA:prefix_value_000 (length ss_pre_filter_set_xx_sorted_))) ;มีไว้ใช้ Fameline TTB
@@ -15520,7 +15584,7 @@
     )
     
   ;
-  ;TITLE DRAWING FUNC
+  ;TITLE BLOCK DRAWING FUNC
     (defun c:sort_heading_number_sorH ()
       ;selection_set_for_fillter_blk_name
         (if  ;pre_select_ssget_or_post_select_ssget
@@ -15957,6 +16021,50 @@
           (setq ss_pre_filter_set_xx_i (+ ss_pre_filter_set_xx_i 1))
         )
       ;
+    )
+    (defun c:partname ()
+      (setq dim1_ename_ (car (entsel "specify Object")))
+      (setq dim1_obj_ (vlax-ename->vla-object dim1_ename_))
+      (setq dim1_obj_dist (vla-get-measurement dim1_obj_ ))
+      (if (= (vla-get-textoverride dim1_obj_) "") 
+        (progn 
+          (setq dim1_obj_dist (vla-get-measurement dim1_obj_ ))
+        )
+        (setq dim1_obj_dist (vla-get-textoverride dim1_obj_))
+      )
+      (setq dim2_ename_ (car (entsel "specify Object")))
+      (setq dim2_obj_ (vlax-ename->vla-object dim2_ename_))
+      (setq dim2_obj_dist (vla-get-measurement dim2_obj_ ))
+      (if (= (vla-get-textoverride dim2_obj_) "") 
+        (progn 
+          (setq dim2_obj_dist (vla-get-measurement dim2_obj_ ))
+        )
+        (setq dim2_obj_dist (vla-get-textoverride dim2_obj_))
+      )
+      (setq atttar_ename_ (car (entsel "specify Object")))
+      (setq atttar_obj_ (vlax-ename->vla-object atttar_ename_))
+      
+      (LM:vl-setattributevalue atttar_obj_ "TTL_PJ_PART-NAME" (strcat 
+                                                                "AL." 
+                                                                ; (rtos (atof (LM:StringSubst "" "mm." (LM:vl-getattributevalue atttar_obj_ "TTL_PJ_THK" ))) 2 1 )
+                                                                "2.0"
+                                                                "mm.thk.Sheet "  
+                                                                (if (= (type dim1_obj_dist) 'STR)
+                                                                  (progn
+                                                                    dim1_obj_dist
+                                                                  )
+                                                                  (rtos dim1_obj_dist 2 0)
+                                                                )
+                                                                "x"
+                                                                (if (= (type dim2_obj_dist) 'STR)
+                                                                  (progn
+                                                                    dim2_obj_dist
+                                                                  )
+                                                                  (rtos dim2_obj_dist 2 0)
+                                                                )
+                                                                "mm."
+                                                              )
+      )
     )
   ;
   ;UNDO FUNC
@@ -51407,7 +51515,6 @@
 
 
 
-
 ;PPLINE CKST - Layer Func
   (defun c:PPLINE_CKST_viewport_layer_CKST-VPpanel()
     ;detect_mode_
@@ -68666,52 +68773,6 @@
   )
 ;
 
-
-; ;selection_set_for_fillter_blk_name
-;   (if  ;pre_select_ssget_or_post_select_ssget
-;     (=
-;       (setq ss_pre_filter_set_xx_ (ssget "i"
-;                                         (list
-;                                           (cons 0 "INSERT") ;type of object
-;                                           ; (cons 8 "000 - GRID")   ;kind of layer
-;                                           ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
-;                                           ; (cons 62 1)           ;kind of color call sign with color code index
-;                                         )
-;                                   )
-;       )
-;       nil
-;     )
-;     (progn
-;       (setq ss_pre_filter_set_xx_ (ssget
-;                                         (list
-;                                           (cons 0 "INSERT") ;type of object
-;                                           ; (cons 8 "000 - GRID")   ;kind of layer
-;                                           ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
-;                                           ; (cons 62 1)           ;kind of color call sign with color code index
-;                                         )
-;                                   )
-;       )
-;     )
-;     (sslength ss_pre_filter_set_xx_)
-;   ) ;asdasdasd
-;   (setq ss_pre_filter_set_xx_ (TA:EF_Filter_ss_set_ ss_pre_filter_set_xx_ "facade_1_MAXLEN"))
-; ;
-
-; ;preloop_and_while
-;   (setq ss_pre_filter_set_xx_i 0)
-;   (while (< ss_pre_filter_set_xx_i (sslength ss_pre_filter_set_xx_))
-;     (setq ss_pre_filter_set_xx_ename_ (ssname ss_pre_filter_set_xx_ ss_pre_filter_set_xx_i))
-;     (setq ss_pre_filter_set_xx_obj_ (vlax-ename->vla-object  ss_pre_filter_set_xx_ename_))
-;     (LM:vl-setattributevalue
-;       ss_pre_filter_set_xx_obj_ 
-;       "length"
-;       (strcat 
-;         (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "length")
-;         ",1"
-;       )
-;     )
-;     (setq ss_pre_filter_set_xx_i (+ ss_pre_filter_set_xx_i 1))
-;   )
 ; ;
           
                                                       ;asdadasd
@@ -68990,10 +69051,45 @@
   (princ)
 )
 
-
-;asd
-
-
-
-
-;
+(defun c:temp1 ()
+  ;selection_set_for_fillter_blk_name
+    (if  ;pre_select_ssget_or_post_select_ssget
+      (=
+        (setq ss_pre_filter_set_xx_ (ssget "i"
+                                          (list
+                                            (cons 0 "INSERT") ;type of object
+                                            ; (cons 8 "000 - GRID")   ;kind of layer
+                                            ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                            ; (cons 62 1)           ;kind of color call sign with color code index
+                                          )
+                                    )
+        )
+        nil
+      )
+      (progn
+        (setq ss_pre_filter_set_xx_ (ssget
+                                          (list
+                                            (cons 0 "INSERT") ;type of object
+                                            ; (cons 8 "000 - GRID")   ;kind of layer
+                                            ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                            ; (cons 62 1)           ;kind of color call sign with color code index
+                                          )
+                                    )
+        )
+      )
+      (sslength ss_pre_filter_set_xx_)
+    )
+    
+  ;
+  ;preloop_and_while
+    (setq ss_pre_filter_set_xx_i 0)
+    (while (< ss_pre_filter_set_xx_i (sslength ss_pre_filter_set_xx_))
+      (setq ss_pre_filter_set_xx_ename_ (ssname ss_pre_filter_set_xx_ ss_pre_filter_set_xx_i))
+      (setq ss_pre_filter_set_xx_obj_ (vlax-ename->vla-object  ss_pre_filter_set_xx_ename_))
+      (setq TTL_PJ_PART-NAME (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "TTL_PJ_PART-NAME" ))
+      (setq TTL_PJ_PART-NAME_subfix (substr TTL_PJ_PART-NAME (+ (vl-string-search "x" TTL_PJ_PART-NAME) 2)))
+      (LM:vl-setattributevalue ss_pre_filter_set_xx_obj_ "TTL_PJ_PART-LENGTH" TTL_PJ_PART-NAME_subfix )
+      (setq ss_pre_filter_set_xx_i (+ ss_pre_filter_set_xx_i 1))
+    )
+  ;
+)

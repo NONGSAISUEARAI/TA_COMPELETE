@@ -1,0 +1,542 @@
+{
+  "source": "C:\\TA\\PPLINE CKST\\C1-C2_Finishes-Reflected Ceiling Plan\\Generic\\NEW SUM C1\\C1 C10\\CAD\\C10 ทำราคา\\FOR GP.xlsm",
+  "sourceSha256": "36792922795fd3ff1c98a8337d54ee4a7d7595313354317c5b1e6d5a21c74f3e",
+  "rows": [
+    {
+      "item": 1,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 3,
+      "handle": "9377A1",
+      "code": "PJ25-031-PP17-al.Upper-Border-LC-01"
+    },
+    {
+      "item": 2,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 4,
+      "handle": "9377B5",
+      "code": "PJ25-031-PP17-al.Upper-Border-LC-02"
+    },
+    {
+      "item": 3,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 5,
+      "handle": "9377C9",
+      "code": "PJ25-031-PP17-al.Upper-Border-LC-03"
+    },
+    {
+      "item": 4,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 6,
+      "handle": "9377DD",
+      "code": "PJ25-031-PP17-al.Upper-Border-LC-04"
+    },
+    {
+      "item": 5,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 7,
+      "handle": "9377F1",
+      "code": "PJ25-031-PP17-al.Upper-Border-LC-05"
+    },
+    {
+      "item": 6,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 8,
+      "handle": "937805",
+      "code": "PJ25-031-PP17-Al.Upper-Border-C-01"
+    },
+    {
+      "item": 7,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 9,
+      "handle": "937819",
+      "code": "PJ25-031-PP17-Al.Upper-Border-C-02"
+    },
+    {
+      "item": 8,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 10,
+      "handle": "93782D",
+      "code": "PJ25-031-PP17-Al.Upper-Border-C-03"
+    },
+    {
+      "item": 9,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 11,
+      "handle": "937841",
+      "code": "PJ25-031-PP17-Al.Upper-Border-C-04"
+    },
+    {
+      "item": 10,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 12,
+      "handle": "937855",
+      "code": "PJ25-031-PP17-Al.Upper-Border-C-05"
+    },
+    {
+      "item": 11,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 13,
+      "handle": "937A49",
+      "code": "PJ25-031-PP17-al.Upper-Border-RC-01"
+    },
+    {
+      "item": 12,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 14,
+      "handle": "937A5D",
+      "code": "PJ25-031-PP17-al.Upper-Border-RC-02"
+    },
+    {
+      "item": 13,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 15,
+      "handle": "937A71",
+      "code": "PJ25-031-PP17-al.Upper-Border-RC-03"
+    },
+    {
+      "item": 14,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 16,
+      "handle": "937A85",
+      "code": "PJ25-031-PP17-al.Upper-Border-RC-04"
+    },
+    {
+      "item": 15,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 17,
+      "handle": "937A99",
+      "code": "PJ25-031-PP17-al.Upper-Border-RC-05"
+    },
+    {
+      "item": 16,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 18,
+      "handle": "937AC1",
+      "code": "PJ25-031-PP17-Al.Lower-Border-C-01"
+    },
+    {
+      "item": 17,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 19,
+      "handle": "937AD5",
+      "code": "PJ25-031-PP17-Al.Lower-Border-C-02"
+    },
+    {
+      "item": 18,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 20,
+      "handle": "937AE9",
+      "code": "PJ25-031-PP17-Al.Lower-Border-C-03"
+    },
+    {
+      "item": 19,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 21,
+      "handle": "937AFD",
+      "code": "PJ25-031-PP17-Al.Lower-Border-C-04"
+    },
+    {
+      "item": 20,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 22,
+      "handle": "937B11",
+      "code": "PJ25-031-PP17-Al.Lower-Border-C-05"
+    },
+    {
+      "item": 21,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 23,
+      "handle": "937BC5",
+      "code": "PJ25-031-PP17-Al.Lower-Border-LC-01"
+    },
+    {
+      "item": 22,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 24,
+      "handle": "937BD9",
+      "code": "PJ25-031-PP17-Al.Lower-Border-LC-02"
+    },
+    {
+      "item": 23,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 25,
+      "handle": "937BED",
+      "code": "PJ25-031-PP17-Al.Lower-Border-LC-03"
+    },
+    {
+      "item": 24,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 26,
+      "handle": "937C01",
+      "code": "PJ25-031-PP17-Al.Lower-Border-LC-04"
+    },
+    {
+      "item": 25,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 27,
+      "handle": "937C15",
+      "code": "PJ25-031-PP17-Al.Lower-Border-LC-05"
+    },
+    {
+      "item": 26,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 28,
+      "handle": "937CC9",
+      "code": "PJ25-031-PP17-Al.Lower-Border-RC-01"
+    },
+    {
+      "item": 27,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 29,
+      "handle": "937CDD",
+      "code": "PJ25-031-PP17-Al.Lower-Border-RC-02"
+    },
+    {
+      "item": 28,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 30,
+      "handle": "937CF1",
+      "code": "PJ25-031-PP17-Al.Lower-Border-RC-03"
+    },
+    {
+      "item": 29,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 31,
+      "handle": "937D05",
+      "code": "PJ25-031-PP17-Al.Lower-Border-RC-04"
+    },
+    {
+      "item": 30,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 32,
+      "handle": "937D19",
+      "code": "PJ25-031-PP17-Al.Lower-Border-RC-05"
+    },
+    {
+      "item": 31,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 33,
+      "handle": "937EF9",
+      "code": "PJ25-031-Al-plate-01"
+    },
+    {
+      "item": 32,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 34,
+      "handle": "9387CF",
+      "code": "PJ25-031-Al-plate-02"
+    },
+    {
+      "item": 33,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 35,
+      "handle": "9387E3",
+      "code": "PJ25-031-Al-plate-03"
+    },
+    {
+      "item": 34,
+      "sheet": "PP17 ALL BORDER + AC",
+      "row": 36,
+      "handle": "9387F7",
+      "code": "PJ25-031-Al-plate-04"
+    },
+    {
+      "item": 35,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 3,
+      "handle": "937869",
+      "code": "PJ25-031-PP18-al.Upper-Border-C-01"
+    },
+    {
+      "item": 36,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 4,
+      "handle": "93787D",
+      "code": "PJ25-031-PP18-al.Upper-Border-C-02"
+    },
+    {
+      "item": 37,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 5,
+      "handle": "937891",
+      "code": "PJ25-031-PP18-al.Upper-Border-C-03"
+    },
+    {
+      "item": 38,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 6,
+      "handle": "9378A5",
+      "code": "PJ25-031-PP18-al.Upper-Border-C-04"
+    },
+    {
+      "item": 39,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 7,
+      "handle": "9378B9",
+      "code": "PJ25-031-PP18-al.Upper-Border-C-05"
+    },
+    {
+      "item": 40,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 8,
+      "handle": "9378CD",
+      "code": "PJ25-031-PP18-al.Upper-Border-LC-01"
+    },
+    {
+      "item": 41,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 9,
+      "handle": "9378E1",
+      "code": "PJ25-031-PP18-al.Upper-Border-LC-02"
+    },
+    {
+      "item": 42,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 10,
+      "handle": "9378F5",
+      "code": "PJ25-031-PP18-al.Upper-Border-LC-03"
+    },
+    {
+      "item": 43,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 11,
+      "handle": "937909",
+      "code": "PJ25-031-PP18-al.Upper-Border-LC-04"
+    },
+    {
+      "item": 44,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 12,
+      "handle": "93791D",
+      "code": "PJ25-031-PP18-al.Upper-Border-RC-01"
+    },
+    {
+      "item": 45,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 13,
+      "handle": "937931",
+      "code": "PJ25-031-PP18-al.Upper-Border-RC-02"
+    },
+    {
+      "item": 46,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 14,
+      "handle": "937945",
+      "code": "PJ25-031-PP18-al.Upper-Border-RC-03"
+    },
+    {
+      "item": 47,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 15,
+      "handle": "937959",
+      "code": "PJ25-031-PP18-al.Upper-Border-RC-04"
+    },
+    {
+      "item": 48,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 16,
+      "handle": "937AAD",
+      "code": "PJ25-031-PP18-al.Upper-Border-C-06"
+    },
+    {
+      "item": 49,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 17,
+      "handle": "937B25",
+      "code": "PJ25-031-PP18-Al.Lower-Border-C-01"
+    },
+    {
+      "item": 50,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 18,
+      "handle": "937B39",
+      "code": "PJ25-031-PP18-Al.Lower-Border-C-02"
+    },
+    {
+      "item": 51,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 19,
+      "handle": "937B4D",
+      "code": "PJ25-031-PP18-Al.Lower-Border-C-03"
+    },
+    {
+      "item": 52,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 20,
+      "handle": "937B61",
+      "code": "PJ25-031-PP18-Al.Lower-Border-C-04"
+    },
+    {
+      "item": 53,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 21,
+      "handle": "937B75",
+      "code": "PJ25-031-PP18-Al.Lower-Border-C-05"
+    },
+    {
+      "item": 54,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 22,
+      "handle": "937C29",
+      "code": "PJ25-031-PP18-Al.Lower-Border-LC-01"
+    },
+    {
+      "item": 55,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 23,
+      "handle": "937C3D",
+      "code": "PJ25-031-PP18-Al.Lower-Border-LC-02"
+    },
+    {
+      "item": 56,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 24,
+      "handle": "937C51",
+      "code": "PJ25-031-PP18-Al.Lower-Border-LC-03"
+    },
+    {
+      "item": 57,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 25,
+      "handle": "937C65",
+      "code": "PJ25-031-PP18-Al.Lower-Border-LC-04"
+    },
+    {
+      "item": 58,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 26,
+      "handle": "937D2D",
+      "code": "PJ25-031-PP18-Al.Lower-Border-RC-01"
+    },
+    {
+      "item": 59,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 27,
+      "handle": "937D41",
+      "code": "PJ25-031-PP18-Al.Lower-Border-RC-02"
+    },
+    {
+      "item": 60,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 28,
+      "handle": "937D55",
+      "code": "PJ25-031-PP18-Al.Lower-Border-RC-03"
+    },
+    {
+      "item": 61,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 29,
+      "handle": "937D69",
+      "code": "PJ25-031-PP18-Al.Lower-Border-RC-04"
+    },
+    {
+      "item": 62,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 30,
+      "handle": "93880B",
+      "code": "PJ25-031-Al-plate-05"
+    },
+    {
+      "item": 63,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 31,
+      "handle": "93881F",
+      "code": "PJ25-031-Al-plate-06"
+    },
+    {
+      "item": 64,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 32,
+      "handle": "938833",
+      "code": "PJ25-031-Al-plate-07"
+    },
+    {
+      "item": 65,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 33,
+      "handle": "938847",
+      "code": "PJ25-031-Al-plate-08"
+    },
+    {
+      "item": 66,
+      "sheet": "PP18 ALL BORDER + AC",
+      "row": 34,
+      "handle": "93885B",
+      "code": "PJ25-031-Al-plate-09"
+    }
+  ],
+  "lengthConflicts": [
+    {
+      "row": 33,
+      "code": "PJ25-031-Al-plate-01",
+      "nameLength": "320",
+      "lengthColumn": "930mm.",
+      "sheet": "PP17 ALL BORDER + AC",
+      "item": 31
+    },
+    {
+      "row": 34,
+      "code": "PJ25-031-Al-plate-02",
+      "nameLength": "238",
+      "lengthColumn": "930mm.",
+      "sheet": "PP17 ALL BORDER + AC",
+      "item": 32
+    },
+    {
+      "row": 35,
+      "code": "PJ25-031-Al-plate-03",
+      "nameLength": "238",
+      "lengthColumn": "930mm.",
+      "sheet": "PP17 ALL BORDER + AC",
+      "item": 33
+    },
+    {
+      "row": 36,
+      "code": "PJ25-031-Al-plate-04",
+      "nameLength": "238",
+      "lengthColumn": "930mm.",
+      "sheet": "PP17 ALL BORDER + AC",
+      "item": 34
+    },
+    {
+      "row": 30,
+      "code": "PJ25-031-Al-plate-05",
+      "nameLength": "140",
+      "lengthColumn": "930mm.",
+      "sheet": "PP18 ALL BORDER + AC",
+      "item": 62
+    },
+    {
+      "row": 31,
+      "code": "PJ25-031-Al-plate-06",
+      "nameLength": "90",
+      "lengthColumn": "930mm.",
+      "sheet": "PP18 ALL BORDER + AC",
+      "item": 63
+    },
+    {
+      "row": 32,
+      "code": "PJ25-031-Al-plate-07",
+      "nameLength": "90",
+      "lengthColumn": "930mm.",
+      "sheet": "PP18 ALL BORDER + AC",
+      "item": 64
+    },
+    {
+      "row": 33,
+      "code": "PJ25-031-Al-plate-08",
+      "nameLength": "143",
+      "lengthColumn": "930mm.",
+      "sheet": "PP18 ALL BORDER + AC",
+      "item": 65
+    },
+    {
+      "row": 34,
+      "code": "PJ25-031-Al-plate-09",
+      "nameLength": "127",
+      "lengthColumn": "930mm.",
+      "sheet": "PP18 ALL BORDER + AC",
+      "item": 66
+    }
+  ]
+}
