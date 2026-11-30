@@ -59,6 +59,7 @@
 | [A_FUNC_CountUnique_V5.bas](A_FUNC_CountUnique_V5.bas) | `=COUNTUNIQUE_V5(C1,S1,C2,S2,C3,S3,C4,S4,C5,S5,[Heading],[RemoveBlank])` | ต้องใส่ครบ **5** เงื่อนไข; C1 เป็นแถว, C2–C5 เป็นหัวคอลัมน์ |
 | [A_FUNC_CountUnique_V6.bas](A_FUNC_CountUnique_V6.bas) | `=COUNTUNIQUE_V6(Heading,IncludeEmpty,Range1,Sort1,Range2,Sort2,...)` | อย่างน้อย 2 คู่ Range/Sort; เพิ่มคู่ได้เพื่อเพิ่มระดับหัวคอลัมน์ |
 | [A_FUNC_CountUnique_V7.bas](A_FUNC_CountUnique_V7.bas) | `=COUNTUNIQUE_V7(Heading,IncludeEmpty,Range1,Sort1,Range2,Sort2,...)` | เหมือน V6 แต่ Sort แต่ละช่วงรับ `0`, `1`, `"1<"`, `"1>"`; ดู [คู่มือ V7](COUNTUNIQUE_V7_MANUAL.md) |
+| [A_FUNC_CountUnique_V8.bas](A_FUNC_CountUnique_V8.bas) | `=COUNTUNIQUE_V8(Heading,IncludeEmpty,Range1,SortKey1,SortOrder1,...)` | รองรับช่วงเดียวและ `LAMBDA` เป็นคีย์เรียง; `SortOrder` ใช้ `0/1/-1`; ดู [คู่มือ V8](UNIQUE_V8_MANUAL.md) |
 
 สำหรับ V4/V5: `RemoveBlank=TRUE` (ค่าเริ่มต้น) ตัด **คอลัมน์ผลลัพธ์ที่ไม่มีจำนวนทุกแถวของ C1**; `FALSE` เก็บชุดหัวคอลัมน์ครบ แม้ไม่มีจำนวน ไม่ได้หมายถึงลบเซลล์ต้นทางที่ว่าง หากไม่ใส่ `Heading` สามารถใส่ `TRUE/FALSE` เป็น argument ท้ายแทนได้
 
@@ -84,6 +85,7 @@
 | [A_FUNC_SumUnique_V2.bas](A_FUNC_SumUnique_V2.bas) | `=SUMUNIQUE_V2(C1,S1,C2,S2,SumRange,[Heading])` | C1, C2, ผลรวม |
 | [A_FUNC_SumUnique_V3.bas](A_FUNC_SumUnique_V3.bas) | `=SUMUNIQUE_V3(C1,S1,C2,S2,C3,S3,SumRange,[Heading])` | C1, C2, C3, ผลรวม |
 | [A_FUNC_SumUnique_V6.bas](A_FUNC_SumUnique_V6.bas) | `=SUMUNIQUE_V6(Heading,IncludeEmpty,SumRange,Range1,Sort1,Range2,Sort2,...)` | ตารางผลรวมแบบ V6; เพิ่มคู่ Range/Sort ได้ |
+| [A_FUNC_SumUnique_V8.bas](A_FUNC_SumUnique_V8.bas) | `=SUMUNIQUE_V8(Heading,IncludeEmpty,SumRange,Range1,SortKey1,SortOrder1,...)` | รองรับช่วงเดียวและ `LAMBDA` เป็นคีย์เรียง; `SortOrder` ใช้ `0/1/-1`; ดู [คู่มือ V8](UNIQUE_V8_MANUAL.md) |
 | [UniqueIfs.bas](UniqueIfs.bas) | `=UNIQUEIFS(UniqueRange,CriteriaRange1,Criteria1,[CriteriaRange2,Criteria2],...)` | รายการไม่ซ้ำที่ผ่านเงื่อนไข; เพิ่มเงื่อนไขเป็นคู่ช่วง/ค่า |
 
 `SUMUNIQUE_V6` ใช้ `Heading` และ `IncludeEmpty` เหมือน `COUNTUNIQUE_V6` แต่ต้องวาง `SumRange` **ตำแหน่ง 3** ก่อนคู่ Range/Sort; ตัวอย่าง `=SUMUNIQUE_V6("สรุป",1,M3:M101,L3:L101,1,F3:F101,0)` จำนวนเซลล์ของ `SumRange` และ key ทุกช่วงต้องเท่ากัน ค่ารวมที่ไม่ใช่ตัวเลข/ว่าง/error ถูกข้าม; ผลรวมจริงที่เท่ากับ 0 แสดง `0`
