@@ -2,13 +2,21 @@
 name: master-schedule-project
 description: Maintain the local Master Schedule HTML application, its embedded project data, hierarchy rollups, ribbon tools, and Excel export. Use for changes in this project, including its legacy drawing groups.
 metadata:
-  updated: "2026-11-24"
+  updated: "2026-12-02"
   timezone: Asia/Bangkok
 ---
 
 # Master Schedule Project
 
-อัปเดตล่าสุด: **24 พฤศจิกายน 2569 (2026-11-24)** · เขตเวลา **Asia/Bangkok**
+## Universal tree controls (2026-12-02)
+
+- Keep the quick star and lock controls in fixed 24px slots. Hover/focus may change opacity only, never width, minimum width, margin, or surrounding layout. Render the lock with monochrome CSS strokes rather than a colored emoji.
+- Treat hierarchy level as universal UI structure: group/project = LV1, direct task = LV2, then LV3 and LV4 by following `parentId`. Use `treeLevel()` for stars, locks, view hierarchy and copy/paste compatibility. Keep `databaseLevel()` only for database-specific field semantics and Excel mappings.
+- `treeLocked: true` is allowed on LV1–LV3. A locked record remains visible but descendants must not be rendered or revealed by expand, search, filters, weekly tracking, or summary Tree. This is UI visibility only; preserve descendants in state, HTML import/export and Excel/CSV export. Viewer may see the locked icon but only Editor may change it.
+- Direct row controls in Editor are `คัดลอกแผน`, `คัดลอกแผนทั้งหมด`, and `วางแผน`. Copy-all applies to LV2–LV3, LV4 copies only itself, paste requires the same `treeLevel()`, stages data in the edit dialog and requires Save. Generate new IDs for copied descendants and never copy `followMode` or `treeLocked`.
+- Follow stars work for all project models. LV1–LV3 may choose self/subtree; LV4 is self-only and may exclude itself from inherited subtree tracking.
+
+อัปเดตล่าสุด: **2 ธันวาคม 2569 (2026-12-02)** · เขตเวลา **Asia/Bangkok**
 
 ใช้เอกสารนี้กับโปรเจกต์ `master schedule project` ตรวจโค้ดปัจจุบันก่อนแก้ เพราะผู้ใช้อาจบันทึกข้อมูลใหม่จากหน้าเว็บระหว่างงานได้ วันที่ด้านบนเป็นวันที่ตรวจและปรับเอกสาร ไม่ใช่วันรายงานของโครงการ
 
@@ -65,7 +73,8 @@ metadata:
 - “สรุปสถานการณ์” เป็นหน้าแยก ไม่ใช่แผงเครื่องมือความสูงคงที่ของ Ribbon; ตัวเลือกแยกตามโครงการ/ภาพรวม/รายสัปดาห์ต้องซ้อนอยู่ใน `summary-submenu` ใต้แท็บสรุปหลัก ไม่วางเป็นแถวค้างใน `ribbon-panel-summary` เลือกแล้วพับเมนู คลิกนอกเมนูหรือ `Esc` พับได้ และ `ArrowDown` เปิดพร้อมโฟกัสรายการที่เลือก มีการติดตาม `followMode: 'self' | 'subtree' | 'exclude'` และสรุปรายสัปดาห์อ้างอิงวันรายงาน มุมมอง “เรื่องต้องติดตามอาทิตย์นี้” ต้องใช้รูปแบบตารางงานและค่าเริ่มต้นแสดงเฉพาะรายการที่ `isFollowed()` เป็นจริง; checkbox Tree เติมเฉพาะโครงการ/หัวข้อแม่ที่จำเป็นต่อเส้นทาง ไม่เติมงานพี่น้อง และเมื่อเอาเครื่องหมายถูกออกต้องกลับเป็นเฉพาะรายการดาวโดยไม่แก้ state/dirty/draft/Auto-save
 - ตาราง “เรื่องต้องติดตามอาทิตย์นี้” ต้องใช้ `table-layout: fixed` กับ `colgroup` ให้หัวตารางตรงกับข้อมูล รักษาการจัดชิดซ้ายของชื่อ/ผู้รับผิดชอบ/เหตุผล และกึ่งกลางของ WBS/วันที่/ตัวเลข/สถานะ; คอลัมน์ Description, owner, Start, End, เหตุผล และ Gantt ลากปรับได้ ใช้ลูกศรซ้าย/ขวาได้ จำค่าด้วย localStorage เป็น view preference เท่านั้น และต้องมีปุ่มคืนค่าเริ่มต้น ห้ามทำให้ state/dirty/draft/Auto-save เปลี่ยน
 - แท็บ **มุมมอง** มีปุ่ม `#show-followed-only` เป็นไอคอนดาวถัดจาก LV4 ใช้กรองเฉพาะ `isFollowed()` โดยคงโครงการและบรรพบุรุษที่จำเป็นต่อ Tree ซ่อนงานพี่น้องที่ไม่ติดดาว รองรับ `self`, `subtree` และ `exclude`; สถานะปุ่มเป็น view state ไม่จำข้ามการเปิดไฟล์ และห้ามแก้ state/dirty/draft/Auto-save หรือขอบเขต Export
-- ปุ่มดาวด่วนอยู่หลังชื่อ LV2/LV3/LV4: ไม่มีวงกลม เส้นขอบ หรือพื้นหลัง แต่คงพื้นที่กดโปร่งใส 24×24; รายการที่ยังไม่ติดตามแสดง `☆` จางเมื่อ hover/focus ส่วนที่ติดตามแสดง `★` เหลืองตลอด ในโหมดตารางเต็มจอต้องยกเว้น `dialog` จาก `inert` เพื่อให้หน้าต่างเลือกขอบเขตของ LV2/LV3 กดได้
+- ปุ่มดาวด่วนและแม่กุญแจอยู่ต่อจากชื่อใน `db-title-main` ตามลำดับ ดาว → กุญแจ ใช้ขาว–ดำแบบเส้นบาง ไม่มีวงกลม เส้นขอบ พื้นหลัง แสงเรือง หรืออีโมจิสี และต้องจองพื้นที่กดคงที่ 24×24 ทั้งสถานะปกติ/hover/focus/active ห้ามกลับไปใช้ `width:0`, เปลี่ยน `min-width`, margin หรือ transition ที่เปลี่ยน geometry เพราะจะทำให้ชื่อและไอคอนข้างกันกระโดด รายการยังไม่เลือกใช้ opacity ต่ำ ส่วนรายการที่ติดตามหรือล็อกใช้สีขาวทึบ; ในโหมดตารางเต็มจอต้องยกเว้น `dialog` จาก `inert` เพื่อให้หน้าต่างเลือกขอบเขตกดได้
+- แม่กุญแจ LV1–LV3 วาดด้วย CSS stroke สีเดียว (`currentColor`) โดยสถานะปลดล็อกเอียงเฉพาะห่วงกุญแจภายในช่องเดิม ห้ามใช้ `🔒`/`🔓` เพราะรูปร่างและสีขึ้นกับระบบปฏิบัติการและทำให้ alignment ต่างกัน; LV4 ไม่มีปุ่มกุญแจเพราะไม่มีรายการลูก
 - `followMode: 'self' | 'subtree' | 'exclude'`: `subtree` ของ LV2/LV3 ต้องแสดงดาวบนลูกทุกระดับและล้าง `exclude` เก่าของลูกเมื่อผู้ใช้เลือก “งานย่อยทั้งหมด” ใหม่; LV4 ที่รับดาวสืบทอดกดดาวเพื่อตั้ง `exclude` เฉพาะตัวเองได้โดยไม่กระทบแม่หรือพี่น้อง กดอีกครั้งเพื่อล้างข้อยกเว้นและกลับมารับดาวสืบทอด ห้ามคัดลอกสถานะดาวไปกับสำเนาแผนงาน
 - Ctrl+คลิก Start/End เพื่อเลือกแก้วันที่หลายรายการ; Ctrl+C / Ctrl+V รองรับวันที่และตาราง Start/End จาก Excel อย่ากลับไปใช้ Shift+คลิก
 - คลิกแถบ Plan/Actual เลือกสีแยกกันได้ และ Ctrl+คลิกเลือกหลายแถบ; `planBarColor`, `actualBarColor`, `barColor` มีหน้าที่ต่างกัน
@@ -98,6 +107,7 @@ node --test tests/LV2AutoProgress.test.cjs tests/LV2ProgressMode.test.cjs tests/
 node --test tests/LV2PlanDates.test.cjs tests/LV2ActualDates.test.cjs tests/LV3PartialDates.test.cjs tests/LV3Progress.test.cjs
 node --test tests/ExcelLevels.test.cjs tests/ExcelProgressColumn.test.cjs tests/ExcelGanttReferenceStyle.test.cjs
 node --test tests/SearchFilter.test.cjs tests/SummaryTracking.test.cjs tests/ContinuousBarsProgress.test.cjs tests/HTMLTimelineGrid.test.cjs
+node --test tests/UniversalTreeControls.test.cjs tests/SummaryTracking.test.cjs tests/PlanClipboard.test.cjs
 ```
 
 สำหรับ save/import ให้เพิ่ม `tests/HTMLImport.test.cjs`; สำหรับสีเลือก `RowColor`, `TimelineColor`, `OverdueText`, `CompletedText`; สำหรับวันหลายรายการเลือก `BatchDates`, `DateClipboard` ตามงาน
