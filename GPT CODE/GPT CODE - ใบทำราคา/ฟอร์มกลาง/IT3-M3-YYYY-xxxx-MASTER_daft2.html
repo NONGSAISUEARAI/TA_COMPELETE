@@ -27,7 +27,7 @@ body{min-height:100vh}
 .page-shell{position:relative;margin:0 auto;width:var(--page-w);height:var(--page-h)}
 .paper{position:absolute;left:0;top:0;width:var(--page-w);height:var(--page-h);transform-origin:0 0;background:#fff;overflow:hidden;box-shadow:0 1px 8px #0003}
 .reference-bg{position:absolute;inset:0;width:792px;height:612px;object-fit:fill;pointer-events:none;user-select:none}
-.vector-reference-bg{position:absolute;inset:0;width:792px;height:612px;pointer-events:none;user-select:none}.vector-reference-bg svg{display:block;width:792px;height:612px}.logo-raster{position:absolute;left:10px;top:8px;width:100px;height:32px;overflow:hidden;pointer-events:none;user-select:none}.logo-raster img{position:absolute;left:-10px;top:-8px;width:792px;height:612px;max-width:none}
+.vector-reference-bg{position:absolute;inset:0;width:792px;height:612px;pointer-events:none;user-select:none}.vector-reference-bg svg{display:block;width:792px;height:612px}.grid-reinforcement{position:absolute;z-index:2;inset:0;width:792px;height:612px;pointer-events:none;user-select:none}.logo-raster{position:absolute;left:10px;top:8px;width:100px;height:32px;overflow:hidden;pointer-events:none;user-select:none}.logo-raster img{position:absolute;left:-10px;top:-8px;width:792px;height:612px;max-width:none}
 .ink{position:absolute;border:0;background:transparent;color:#111;margin:0;padding:1.35px 1.2px 0;font-family:RFQCordia,Arial,sans-serif;font-size:6.25px;line-height:1;outline:none;overflow:hidden;white-space:pre-wrap}
 input.ink,select.ink,textarea.ink{appearance:none;-webkit-appearance:none;width:auto;min-width:0;resize:none}
 select.ink{padding-right:10px}
@@ -309,7 +309,7 @@ function drawFooter(paper,svg,pageIndex){
 function buildPage(pageIndex){
   const shell=document.createElement('section');shell.className='page-shell';
   const paper=document.createElement('article');paper.className='paper';paper.classList.toggle('strong-text',strongText.checked);paper.dataset.page=String(pageIndex);paper.setAttribute('aria-label',`ใบขอตัวอย่างสินค้าสั่งทำพิเศษ หน้า ${pageIndex+1}`);
-  const vectorBackground=document.createElement('div');vectorBackground.className='vector-reference-bg';vectorBackground.innerHTML=RFQ_VECTOR_SVG;paper.append(vectorBackground);const logoClip=document.createElement('div');logoClip.className='logo-raster';const logoSource=document.createElement('img');logoSource.src=RFQ_BG_DATA_URI;logoSource.alt='';logoClip.append(logoSource);paper.append(logoClip);
+  const vectorBackground=document.createElement('div');vectorBackground.className='vector-reference-bg';vectorBackground.innerHTML=RFQ_VECTOR_SVG;paper.append(vectorBackground);const grid=document.createElementNS(SVG_NS,'svg');grid.classList.add('grid-reinforcement');grid.setAttribute('viewBox',`0 0 ${PAGE_W} ${PAGE_H}`);for(const rect of rfqPdfGridRects()){const line=document.createElementNS(SVG_NS,'line'),horizontal=rect.width>=rect.height;if(horizontal){line.setAttribute('x1',rect.x);line.setAttribute('y1',PAGE_H-rect.y-rect.height/2);line.setAttribute('x2',rect.x+rect.width);line.setAttribute('y2',PAGE_H-rect.y-rect.height/2);}else{line.setAttribute('x1',rect.x+rect.width/2);line.setAttribute('y1',PAGE_H-rect.y-rect.height);line.setAttribute('x2',rect.x+rect.width/2);line.setAttribute('y2',PAGE_H-rect.y);}line.setAttribute('stroke','#000');line.setAttribute('stroke-width','.48');line.setAttribute('stroke-linecap','butt');grid.append(line);}paper.append(grid);const logoClip=document.createElement('div');logoClip.className='logo-raster';const logoSource=document.createElement('img');logoSource.src=RFQ_BG_DATA_URI;logoSource.alt='';logoClip.append(logoSource);paper.append(logoClip);
   drawHeader(paper,null,pageIndex);drawTable(paper,null,pageIndex);drawFooter(paper,null,pageIndex);
   shell.append(paper);pages.append(shell);
 }
@@ -432,10 +432,31 @@ async function rfqPdfDrawText(page,el,paper,fonts,doc){
     ops.push(endText(),PDFLib.endMarkedContent(),popGraphicsState());page.pushOperators(...ops);
   }
 }
+let rfqPdfGridRectCache=null;
+function rfqPdfGridRects(){
+  if(rfqPdfGridRectCache)return rfqPdfGridRectCache;
+  const svg=new DOMParser().parseFromString(RFQ_VECTOR_SVG,'image/svg+xml'),rects=[];
+  const rectangle=/M\s+(-?[\d.]+)\s+(-?[\d.]+)\s+L\s+(-?[\d.]+)\s+(-?[\d.]+)\s+L\s+(-?[\d.]+)\s+(-?[\d.]+)\s+L\s+(-?[\d.]+)\s+(-?[\d.]+)\s+Z/g;
+  for(const path of svg.querySelectorAll('path[fill="#000000"]')){
+    let match;while((match=rectangle.exec(path.getAttribute('d')||''))){
+      const xs=[Number(match[1]),Number(match[3]),Number(match[5]),Number(match[7])],ys=[Number(match[2]),Number(match[4]),Number(match[6]),Number(match[8])];
+      const left=Math.min(...xs),right=Math.max(...xs),top=Math.min(...ys),bottom=Math.max(...ys),width=(right-left)*.75,height=(bottom-top)*.75;
+      if(width<=.76||height<=.76)rects.push({x:left*.75,y:PAGE_H-bottom*.75,width,height});
+    }
+  }
+  return rfqPdfGridRectCache=rects;
+}
+function rfqPdfReinforceGrid(page){
+  const thickness=.48,color=PDFLib.rgb(0,0,0);
+  for(const rect of rfqPdfGridRects()){
+    if(rect.width>=rect.height){const y=rect.y+rect.height/2;page.drawLine({start:{x:rect.x,y},end:{x:rect.x+rect.width,y},thickness,color});}
+    else{const x=rect.x+rect.width/2;page.drawLine({start:{x,y:rect.y},end:{x,y:rect.y+rect.height},thickness,color});}
+  }
+}
 async function createPdf(name){
   if(document.fonts)await document.fonts.ready;rfqPdfReadFonts();const doc=await PDFLib.PDFDocument.create();doc.registerFontkit(fontkit);doc.setTitle(name);doc.setCreator('Sample request HTML');doc.setProducer('Standalone exact-reference PDF');doc.catalog.getOrCreateViewerPreferences().setPrintScaling(PDFLib.PrintScaling.None);
   const backgroundBytes=await (await fetch(RFQ_VECTOR_PDF_DATA_URI)).arrayBuffer(),[background]=await doc.embedPdf(backgroundBytes,[0]),fonts=new Map();
-  for(const paper of pages.querySelectorAll('.paper')){const page=doc.addPage([PAGE_W,PAGE_H]);page.drawPage(background,{x:0,y:0,width:PAGE_W,height:PAGE_H});for(const el of paper.querySelectorAll('.ink'))rfqPdfDrawFieldBackground(page,el,paper);for(const el of paper.querySelectorAll('.ink'))await rfqPdfDrawText(page,el,paper,fonts,doc);await new Promise(resolve=>setTimeout(resolve,0));}return doc.save();
+  for(const paper of pages.querySelectorAll('.paper')){const page=doc.addPage([PAGE_W,PAGE_H]);page.drawPage(background,{x:0,y:0,width:PAGE_W,height:PAGE_H});for(const el of paper.querySelectorAll('.ink'))rfqPdfDrawFieldBackground(page,el,paper);rfqPdfReinforceGrid(page);for(const el of paper.querySelectorAll('.ink'))await rfqPdfDrawText(page,el,paper,fonts,doc);await new Promise(resolve=>setTimeout(resolve,0));}return doc.save();
 }
 document.getElementById('save-pdf').addEventListener('click',async event=>{const button=event.currentTarget;if(button.disabled)return;button.disabled=true;saveStatus.textContent='กำลังสร้าง PDF…';try{const name=exportFileBase(),bytes=await createPdf(name),blob=new Blob([bytes],{type:'application/pdf'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name+'.pdf';a.click();setTimeout(()=>URL.revokeObjectURL(url),60000);saveStatus.textContent='ดาวน์โหลดแล้ว: '+name+'.pdf';}catch(error){console.error(error);saveStatus.textContent='สร้าง PDF ไม่สำเร็จ กรุณาใช้ปุ่มพิมพ์';}finally{button.disabled=false;}});
 
