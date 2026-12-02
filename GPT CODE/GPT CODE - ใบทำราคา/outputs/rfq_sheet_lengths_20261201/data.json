@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "documentNo": "BU2-DE-26xxx",
+    "job": "",
+    "project": "",
+    "customer": "",
+    "dueDay": "",
+    "dueMonth": "",
+    "dueYear": "",
+    "requester": "",
+    "requestDate": ""
+  },
+  "materialName": "Alu.2.0mm.thk.Sheet 1250x2600-3600mm",
+  "fileName": "BU2-DE-26xxx_Alu.2.0mm.thk.Sheet_1250x2600-3600mm",
+  "checks": {
+    "quote": true
+  },
+  "rows": [
+    {"description":"Alu.2.0mm.thk.Sheet 1250x2800mm.","materialCode":"1","thickness":"2.0","width":"1250","length":"2800","specialColor":"PA-1M-U0139","qty":6,"unit":"แผ่น","remark":"PP17 C07 Bulkhead"},
+    {"description":"Alu.2.0mm.thk.Sheet 1250x3150mm.","materialCode":"1","thickness":"2.0","width":"1250","length":"3150","specialColor":"PA-1M-U0139","qty":27,"unit":"แผ่น","remark":"PP17 C07 Bulkhead"},
+    {"description":"Alu.2.0mm.thk.Sheet 1250x2600mm.","materialCode":"1","thickness":"2.0","width":"1250","length":"2600","specialColor":"PA-1M-U0139","qty":2,"unit":"แผ่น","remark":"PP17 C07.1 Stair"},
+    {"description":"Alu.2.0mm.thk.Sheet 1250x2600mm.","materialCode":"1","thickness":"2.0","width":"1250","length":"2600","specialColor":"PA-1S-G0309","qty":39,"unit":"แผ่น","remark":"PP18 C07 Bulkhead"},
+    {"description":"Alu.2.0mm.thk.Sheet 1250x2800mm.","materialCode":"1","thickness":"2.0","width":"1250","length":"2800","specialColor":"PA-1S-G0309","qty":28,"unit":"แผ่น","remark":"PP18 C07 Bulkhead"},
+    {"description":"Alu.2.0mm.thk.Sheet 1250x3150mm.","materialCode":"1","thickness":"2.0","width":"1250","length":"3150","specialColor":"PA-1S-G0309","qty":5,"unit":"แผ่น","remark":"PP18 C07 Bulkhead"},
+    {"description":"Alu.2.0mm.thk.Sheet 1250x2800mm.","materialCode":"1","thickness":"2.0","width":"1250","length":"2800","specialColor":"PA-1S-G0309","qty":7,"unit":"แผ่น","remark":"PP18 C07.1 Stair"},
+    {"description":"Alu.2.0mm.thk.Sheet 1250x2600mm.","materialCode":"1","thickness":"2.0","width":"1250","length":"2600","specialColor":"PA-1S-E0116","qty":13,"unit":"แผ่น","remark":"PP19 C07 Bulkhead"},
+    {"description":"Alu.2.0mm.thk.Sheet 1250x2800mm.","materialCode":"1","thickness":"2.0","width":"1250","length":"2800","specialColor":"PA-1S-E0116","qty":24,"unit":"แผ่น","remark":"PP19 C07 Bulkhead"},
+    {"description":"Alu.2.0mm.thk.Sheet 1250x3150mm.","materialCode":"1","thickness":"2.0","width":"1250","length":"3150","specialColor":"PA-1S-E0116","qty":14,"unit":"แผ่น","remark":"PP19 C07 Bulkhead"},
+    {"description":"Alu.2.0mm.thk.Sheet 1250x3600mm.","materialCode":"1","thickness":"2.0","width":"1250","length":"3600","specialColor":"PA-1S-E0116","qty":4,"unit":"แผ่น","remark":"PP19 C07 Bulkhead"},
+    {"description":"Alu.2.0mm.thk.Sheet 1250x3150mm.","materialCode":"1","thickness":"2.0","width":"1250","length":"3150","specialColor":"PA-1S-E0116","qty":21,"unit":"แผ่น","remark":"PP19 C07.1 Stair"},
+    {"description":"Alu.2.0mm.thk.Sheet 1250x2800mm.","materialCode":"1","thickness":"2.0","width":"1250","length":"2800","specialColor":"PA-2S-W0803","qty":20,"unit":"แผ่น","remark":"PP20 C07 Bulkhead"},
+    {"description":"Alu.2.0mm.thk.Sheet 1250x3150mm.","materialCode":"1","thickness":"2.0","width":"1250","length":"3150","specialColor":"PA-2S-W0803","qty":8,"unit":"แผ่น","remark":"PP20 C07 Bulkhead"},
+    {"description":"Alu.2.0mm.thk.Sheet 1250x3600mm.","materialCode":"1","thickness":"2.0","width":"1250","length":"3600","specialColor":"PA-2S-W0803","qty":4,"unit":"แผ่น","remark":"PP20 C07 Bulkhead"},
+    {"description":"Alu.2.0mm.thk.Sheet 1250x2600mm.","materialCode":"1","thickness":"2.0","width":"1250","length":"2600","specialColor":"PA-2S-W0803","qty":24,"unit":"แผ่น","remark":"PP20 C07.1 Stair"},
+    {"description":"Alu.2.0mm.thk.Sheet 1250x2800mm.","materialCode":"1","thickness":"2.0","width":"1250","length":"2800","specialColor":"PA-2S-W0803","qty":9,"unit":"แผ่น","remark":"PP20 C07.1 Stair"},
+    {"description":"Alu.2.0mm.thk.Sheet 1250x3150mm.","materialCode":"1","thickness":"2.0","width":"1250","length":"3150","specialColor":"PA-2S-W0803","qty":4,"unit":"แผ่น","remark":"PP20 C07.1 Stair"}
+  ]
+}

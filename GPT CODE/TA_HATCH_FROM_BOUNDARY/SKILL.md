@@ -12,8 +12,8 @@ description: Maintain the AutoCAD 2026 TA Hatch From Boundary LISP/C# project, i
 ## พฤติกรรมที่ต้องรักษา
 
 - Preset `0` ใช้ Layer จาก Current Layer Filter ที่เลือกใน Layer Properties Manager ไม่ค้นหา Hatch ต้นแบบ
-- ลำดับ Preset `0` คือ `เลือก 0 → เลือก Boundary → เลือก Hatch/Pattern Preset → สร้าง Hatch`
-- Boundary ของ Preset `0` รับ Pickfirst ด้วย `(ssget "_I")` ก่อน ถ้าไม่มีจึงใช้ `ssget` ให้เลือกใหม่ จากนั้นใช้ `sssetfirst` ส่ง Selection ให้ DLL
+- ลำดับคำสั่งคือ `เลือก Boundary → เลือก Preset`; หากเลือก Preset `0` จึง `เลือก Hatch/Pattern Preset → สร้าง Hatch`
+- Boundary ของทุก Preset รับ Pickfirst ด้วย `(ssget "_I")` ก่อน ถ้าไม่มีจึงใช้ `ssget` ให้เลือกใหม่ เก็บ Selection ไว้ระหว่างถาม Preset แล้วใช้ `sssetfirst` ส่งให้ DLL
 - DLL ต้องประกาศ `CommandFlags.UsePickSet`, อ่าน `Editor.SelectImplied()` และตรวจว่า Boundary ปิดและอยู่ใน Current Space ก่อนสร้าง
 - รายการ Pattern ของ Preset `0` อยู่ใน `PATTERN-PRESETS` รูปแบบ `("ชื่อแสดง" "PatternType" "PatternName" Scale AngleDegrees)` เช่น `("ANSI35 x25" "PreDefined" "ANSI35" 25.0 0.0)` ค่าตัวแรกเป็นเพียงชื่อรายการ ไม่ใช่ชื่อ Hatch จริง
 - Pattern, Scale และ Angle เป็นข้อมูลชุดเดียวกัน ห้ามแยก Scale ออกจากรายการ Pattern จนทำให้เลือกสลับกันได้
@@ -45,10 +45,23 @@ AutoCAD unload managed assembly ระหว่าง session ไม่ได้
 - ชื่อ Assembly ใน `TA_HATCH_FROM_BOUNDARY.csproj` และ `build.ps1`
 - ชื่อไฟล์ `bin/TA_HATCH_FROM_BOUNDARY_vN.dll`
 - `[CommandMethod]` และ `[LispFunction]` ใน C#
-- ชื่อที่ LISP เรียก, readiness check, DLL search order และข้อความ file picker
+- `*TA-HB-DLL-NAME*`, ชื่อที่ LISP เรียก, readiness check และข้อความ file picker
 - README
 
-เพิ่ม DLL รุ่นใหม่เป็นตัวเลือกแรก แต่เก็บ fallback รุ่นเก่าไว้เพื่อช่วยค้นหาไฟล์ อย่าแก้ C# แล้ว Build ทับชื่อ DLL ที่ AutoCAD อาจโหลดค้างอยู่ การแก้เฉพาะ Preset หรือ logic ใน LISP ไม่ต้อง Build DLL ใหม่
+ค้นหาและโหลดเฉพาะ DLL รุ่นที่ตรงกับ API ปัจจุบัน ไม่โหลด DLL รุ่นเก่าเป็น fallback เพราะ readiness check ใช้ API รุ่นปัจจุบันอยู่แล้ว อย่าแก้ C# แล้ว Build ทับชื่อ DLL ที่ AutoCAD อาจโหลดค้างอยู่ การแก้เฉพาะ Preset หรือ logic ใน LISP ไม่ต้อง Build DLL ใหม่
+
+## การค้นหาตำแหน่ง DLL
+
+ยึด `TA:find-in-tree`, `TA-HB:dll-path-in-root`, `TA-HB:try-load-dll` และ `TA-HB:ensure-net` ใน LISP ปัจจุบันเป็นหลัก อย่าย้อนกลับไปใช้ path ตายตัวเพียงตำแหน่งเดียว
+
+- `*TA-HB-DLL-NAME*` ระบุชื่อ DLL รุ่นเดียวที่ตรงกับ API ปัจจุบัน Loader ไม่ค้นหรือ `NETLOAD` รุ่นเก่า
+- `*TA-HB-SEARCH-ROOTS*` เป็นรายการโฟลเดอร์ที่ผู้ใช้เรียงลำดับความสำคัญเอง ต้องรักษาค่าปัจจุบันไว้ ตรวจทีละรายการจากบนลงล่าง และข้ามรายการที่ไม่ใช่โฟลเดอร์จริง
+- สำหรับแต่ละ Search Root ให้ค้นตามลำดับ `root\bin\ชื่อ.dll` → `root\ชื่อ.dll` → โฟลเดอร์ลูกผ่าน `TA:find-in-tree` หากไม่พบให้ไป Root ถัดไป
+- การพบไฟล์ไม่ได้แปลว่าสำเร็จ ต้อง `NETLOAD` แล้วตรวจ `TA-HB:net-api-ready-p` จาก CommandMethod และ LispFunction รุ่นปัจจุบัน หากโหลดหรือ readiness check ไม่ผ่าน ให้ค้น Root ถัดไป
+- หลังตรวจ Search Roots ครบแล้วจึง fallback ตามลำดับ: path เต็ม `TA_HB_DLL_PATH` ที่เคยโหลดสำเร็จ → โฟลเดอร์ LISP → `*TA-HB-ROOT*` → ENV `TA_HB_ROOT` → AutoCAD Support File Search Path ผ่าน `findfile` → `getfiled` ให้ผู้ใช้เลือกเอง
+- บันทึกตำแหน่งเฉพาะเมื่อ DLL โหลดและผ่าน readiness check แล้ว: path เต็มลง `TA_HB_DLL_PATH`; package root ลง `*TA-HB-ROOT*` และ `TA_HB_ROOT` ถ้าไฟล์อยู่ใน `bin` ให้บันทึกโฟลเดอร์แม่ของ `bin` เป็น package root
+- ถ้าพบคำสั่ง DLL รุ่นเก่าค้างอยู่แต่รุ่นใหม่ไม่พร้อม ให้แจ้งปิด AutoCAD ทุกหน้าต่างแล้วเปิดใหม่ ห้ามพยายาม unload managed assembly
+- หาก path ถูกต้องแต่ `NETLOAD` ไม่สำเร็จ ให้ตรวจ `SECURELOAD` และ `TRUSTEDPATHS`; ห้ามลดค่าความปลอดภัยหรือแก้ Trusted Locations ให้อัตโนมัติ
 
 Build จากโฟลเดอร์นี้:
 
@@ -60,7 +73,7 @@ Build จากโฟลเดอร์นี้:
 
 - ตรวจวงเล็บ LISP โดยลบ string/comment ก่อนนับ `(` และ `)`; การนับตัวอักษรดิบทำให้ผลคลาดเคลื่อนจากวงเล็บในข้อความ
 - หลัง Build ตรวจว่า DLL รุ่นใหม่มี CommandMethod และ LispFunction ชื่อรุ่นเดียวกับ LISP
-- ตรวจว่า LISP เลือก DLL รุ่นล่าสุดก่อนรุ่นเก่า และ `TA-HB:net-api-ready-p` ตรวจ API รุ่นเดียวกัน
-- ตรวจ flow Preset `0`: Pickfirst และเลือกใหม่, กด Enter ที่ `run_no`, เลือกเลขอื่น, Pattern/Scale/Angle ที่ส่งเข้า DLL และไม่มีคำถาม Pattern ซ้ำจาก C#
+- ตรวจว่า LISP ไล่ Search Roots ตามลำดับ, ข้าม root ที่ไม่มีจริง, ไป root ถัดไปเมื่อไม่พบหรือโหลดไม่ผ่าน, ไม่ค้น DLL รุ่นเก่า, บันทึกเฉพาะ path ที่ผ่าน readiness check และ `TA-HB:net-api-ready-p` ตรวจ API รุ่นเดียวกัน
+- ตรวจ flow ทุก Preset ว่ารับ Pickfirst/เลือก Boundary ก่อนถาม Preset; สำหรับ Preset `0` ให้ตรวจการกด Enter ที่ `run_no`, เลือกเลขอื่น, Pattern/Scale/Angle ที่ส่งเข้า DLL และไม่มีคำถาม Pattern ซ้ำจาก C#
 - ตรวจ Preset `1..N` แยกจาก Preset `0` เพื่อไม่ให้การย้าย prompt ไป LISP กระทบ Full Preset
 - การทดสอบ AutoCAD จริงให้ APPLOAD LISP ล่าสุด ตรวจ TRUSTEDPATHS แล้วรันในสำเนา DWG; การคอมไพล์ผ่านอย่างเดียวไม่ยืนยัน Layer Filter, annotation context หรือ custom PAT ใน AutoCAD runtime

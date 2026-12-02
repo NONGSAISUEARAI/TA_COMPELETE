@@ -463,7 +463,8 @@
       (if (and (TA:BF:Ensure_style_ preset_)
                (TA:BF:Ensure_style_ (TA:BF:Bend_preset_ preset_)))
         (progn
-          (setvar "OSMODE" 515) ; Endpoint + Midpoint + Nearest
+          ; (setvar "OSMODE" 515) ; Endpoint + Midpoint + Nearest
+          (setvar "OSMODE" 1215) ; Endpoint + Midpoint + Nearest
           (redraw source_ 3)
           ;; Use remembered values; Preset is the first-run fallback only.
           (setq width_ (cond (*TA:BF:Width*) ((cdr (assoc 'Width preset_))))

@@ -2257,6 +2257,101 @@
         )
       ) 
     )
+    (defun TA:SS_Visible_BoundingBox_ (ss_ / i_ obj_ stack_ entry_ temp_ copy_ exploded_ min_ max_ pt_min_ pt_max_ result_ )
+      (vl-load-com)
+
+      (if ss_
+        (progn
+          (setq i_ 0)
+
+          ;นำวัตถุจาก selection set เข้า stack
+          (while (< i_ (sslength ss_))
+            (setq stack_
+              (cons
+                (list
+                  (vlax-ename->vla-object (ssname ss_ i_))
+                  nil ;ไม่ใช่วัตถุชั่วคราว ห้ามลบ
+                )
+                stack_
+              )
+            )
+            (setq i_ (1+ i_))
+          )
+
+          (while stack_
+            (setq entry_ (car stack_))
+            (setq stack_ (cdr stack_))
+            (setq obj_ (car entry_))
+            (setq temp_ (cadr entry_))
+
+            (if
+              (and
+                (vlax-property-available-p obj_ 'Visible)
+                (= (vla-get-Visible obj_) :vlax-true)
+              )
+              (cond
+                ;บล็อก: Copy แล้ว Explode สำเนา เพื่ออ่านชิ้นส่วนที่มองเห็น
+                ((= (vla-get-ObjectName obj_) "AcDbBlockReference")
+                  (setq copy_ (vl-catch-all-apply 'vla-Copy (list obj_)))
+
+                  (if (not (vl-catch-all-error-p copy_))
+                    (progn
+                      (setq exploded_
+                        (vl-catch-all-apply 'vlax-invoke
+                          (list copy_ 'Explode)
+                        )
+                      )
+
+                      (if (not (vl-catch-all-error-p exploded_))
+                        (foreach part_ exploded_
+                          (setq stack_ (cons (list part_ T) stack_))
+                        )
+                      )
+
+                      (vl-catch-all-apply 'vla-Delete (list copy_))
+                    )
+                  )
+                )
+
+                ;วัตถุทั่วไป: อ่าน BoundingBox แล้วรวมกรอบ
+                (T
+                  (if
+                    (not
+                      (vl-catch-all-error-p
+                        (vl-catch-all-apply 'vla-GetBoundingBox
+                          (list obj_ 'min_ 'max_)
+                        )
+                      )
+                    )
+                    (progn
+                      (setq pt_min_ (vlax-safearray->list min_))
+                      (setq pt_max_ (vlax-safearray->list max_))
+
+                      (setq result_
+                        (if result_
+                          (list
+                            (mapcar 'min (car result_) pt_min_)
+                            (mapcar 'max (cadr result_) pt_max_)
+                          )
+                          (list pt_min_ pt_max_)
+                        )
+                      )
+                    )
+                  )
+                )
+              )
+            )
+
+            ;ลบเฉพาะวัตถุที่สร้างจากการ Explode ชั่วคราว
+            (if temp_
+              (vl-catch-all-apply 'vla-Delete (list obj_))
+            )
+          )
+
+          result_
+        )
+      )
+    )
     (defun TA:ss-erase (ss_pre_filter_set_xx_)
       ;preloop_and_while
         (setq ss_pre_filter_set_xx_i 0)
@@ -2268,110 +2363,167 @@
         )
       ;
     )
-    (defun TA:get-visible-boundingbox (blk_obj_ ) ;get coordinate real visible boundingbox 
-      ; (setq blk_ename_ (car (entsel "specify Object")))
-      ; (setq blk_obj_ (vlax-ename->vla-object blk_ename_))
-      (setq blk_obj_rotation (vla-get-rotation blk_obj_))
-      (setq blk_obj_ins_ (vlax-safearray->list (vlax-variant-value (vla-get-insertionpoint blk_obj_))))
-      (setq blk_list_ ())
-      (if (= (vla-get-objectname blk_obj_) "AcDbBlockReference")
-        (progn
-          (setq visible_list_ (ssadd))
-          (setq blkname (cdr (assoc 2 (entget (vlax-vla-object->ename blk_obj_)))))
-          (setq bdef (tblobjname "BLOCK" blkname))
-          
-          (if (= (vl-prin1-to-string (type bdef)) "ENAME") ;สำหรับ ดึงข้อมูลเพื่อทำ vla-getboundingbox
+    (defun TA:SS_Visible_BoundingBox_
+      (ss_ / i_ blk_ename_ blk_obj_ blk_data_ blk_name_ bdef_
+            nested_ nested_data_ nested_obj_ ins_ rotation_ sx_ sy_ sz_
+            base_ box_min_ box_max_ x_ y_ z_ local_ world_
+            c_ s_ result_ xs_ ys_ zs_)
+
+      (vl-load-com)
+      (setq i_ 0)
+      (setq result_ nil)
+
+      (if ss_
+        (while (< i_ (sslength ss_))
+          (setq blk_ename_ (ssname ss_ i_))
+          (setq blk_data_ (entget blk_ename_))
+          (setq blk_obj_ (vlax-ename->vla-object blk_ename_))
+
+          (if (= (cdr (assoc 0 blk_data_)) "INSERT")
             (progn
-              (setq nested (entnext bdef))
-              (while 
-                (and nested 
-                    (/= (cdr (assoc 0 (entget nested))) "ENDBLK")
+              ;ใช้ชื่อจริงใน DXF 2 ไม่ใช้ EffectiveName
+              (setq blk_name_ (cdr (assoc 2 blk_data_)))
+              (setq bdef_ (tblobjname "BLOCK" blk_name_))
+
+              (setq ins_
+                (vlax-safearray->list
+                  (vlax-variant-value (vla-get-InsertionPoint blk_obj_))
                 )
-                (if (and 
-                      (setq nested_obj_ (vlax-ename->vla-object nested))
-                      (/= (vla-get-objectname nested_obj_) "AcDbAttributeDefinition")
-                      (/= (vla-get-objectname nested_obj_) "AcDbAttribute")
-                      (/= (vla-get-objectname nested_obj_) "AcDbSequenceEnd")
-                      (= (vla-get-visible nested_obj_) :vlax-true)
+              )
+              (setq rotation_ (vla-get-Rotation blk_obj_))
+              (setq sx_ (vla-get-XScaleFactor blk_obj_))
+              (setq sy_ (vla-get-YScaleFactor blk_obj_))
+              (setq sz_ (vla-get-ZScaleFactor blk_obj_))
+              (setq c_ (cos rotation_))
+              (setq s_ (sin rotation_))
+
+              ;Base point ของ block definition
+              (setq base_
+                (cond
+                  ((cdr (assoc 10 (entget bdef_))))
+                  ('(0.0 0.0 0.0))
+                )
+              )
+
+              (setq nested_ (entnext bdef_))
+
+              (while
+                (and
+                  nested_
+                  (/= (cdr (assoc 0 (entget nested_))) "ENDBLK")
+                )
+
+                (setq nested_data_ (entget nested_))
+
+                ;DXF 60: 1 = invisible, ไม่มีค่า/0 = visible
+                (if
+                  (and
+                    (/= (cdr (assoc 60 nested_data_)) 1)
+                    (/= (cdr (assoc 0 nested_data_)) "ATTDEF")
+                    (/= (cdr (assoc 0 nested_data_)) "SEQEND")
+                  )
+                  (progn
+                    (setq nested_obj_ (vlax-ename->vla-object nested_))
+
+                    (if
+                      (not
+                        (vl-catch-all-error-p
+                          (vl-catch-all-apply
+                            'vla-GetBoundingBox
+                            (list nested_obj_ 'box_min_ 'box_max_)
+                          )
+                        )
+                      )
+                      (progn
+                        (setq box_min_ (vlax-safearray->list box_min_))
+                        (setq box_max_ (vlax-safearray->list box_max_))
+
+                        ;แปลงมุมทั้ง 8 ของ bounding box จาก
+                        ;block definition -> block reference -> WCS
+                        (foreach x_ (list (car box_min_) (car box_max_))
+                          (foreach y_ (list (cadr box_min_) (cadr box_max_))
+                            (foreach z_ (list (caddr box_min_) (caddr box_max_))
+                              (setq local_
+                                (list
+                                  (* (- x_ (car base_)) sx_)
+                                  (* (- y_ (cadr base_)) sy_)
+                                  (* (- z_ (caddr base_)) sz_)
+                                )
+                              )
+
+                              (setq local_
+                                (list
+                                  (- (* (car local_) c_) (* (cadr local_) s_))
+                                  (+ (* (car local_) s_) (* (cadr local_) c_))
+                                  (caddr local_)
+                                )
+                              )
+
+                              ;trans แบบ displacement รองรับ extrusion/OCS
+                              (setq world_
+                                (mapcar
+                                  '+
+                                  ins_
+                                  (trans local_ blk_ename_ 0 T)
+                                )
+                              )
+
+                              (setq result_
+                                (if result_
+                                  (list
+                                    (mapcar 'min (car result_) world_)
+                                    (mapcar 'max (cadr result_) world_)
+                                  )
+                                  (list world_ world_)
+                                )
+                              )
+                            )
+                          )
+                        )
+                      )
                     )
-                  (progn 
-                    (setq nested_ename (vlax-vla-object->ename nested_obj_))
-                    (setq nested_obj_getboundingbox (vla-getboundingbox nested_obj_ 'min_ 'max_)) 
-                    (setq nested_min_ (vlax-safearray->list min_)) 
-                    (setq nested_max_ (vlax-safearray->list max_)) 
-                    (command "rectangle" nested_min_ nested_max_)
-                    (setq visible_list_ (ssadd (entlast) visible_list_))
-                    (sslength visible_list_)
                   )
                 )
-                (setq nested (entnext nested))
-                
+
+                (setq nested_ (entnext nested_))
+              )
+            )
+
+            ;กรณี selection set มีวัตถุทั่วไป ไม่ใช่ INSERT
+            (if
+              (and
+                (/= (cdr (assoc 60 blk_data_)) 1)
+                (not
+                  (vl-catch-all-error-p
+                    (vl-catch-all-apply
+                      'vla-GetBoundingBox
+                      (list blk_obj_ 'box_min_ 'box_max_)
+                    )
+                  )
+                )
+              )
+              (progn
+                (setq box_min_ (vlax-safearray->list box_min_))
+                (setq box_max_ (vlax-safearray->list box_max_))
+
+                (setq result_
+                  (if result_
+                    (list
+                      (mapcar 'min (car result_) box_min_)
+                      (mapcar 'max (cadr result_) box_max_)
+                    )
+                    (list box_min_ box_max_)
+                  )
+                )
               )
             )
           )
-          (if (/= (sslength visible_list_ ) 0) ;สำหรับ reset ตำแหน่ง vla-getboundingbox
-            (progn
-              (command "pselect"  visible_list_ "" )
-              (setq sss_ (ssget "i") )
-              (setq ssssss (TA:ss_vla-getboundingbox sss_))
-              (command "rectangle" (car ssssss) (cadr ssssss) )
-              (vla-rotate 
-                (vlax-ename->vla-object (entlast))
-                (vlax-3d-point 0 0 0)
-                blk_obj_rotation
-              )
-              (vla-move  
-                (vlax-ename->vla-object (entlast))
-                (vlax-3d-point 0 0 0)
-                (vlax-3d-point blk_obj_ins_)
-              )
-              (command "erase" visible_list_ "")
-              (setq lasted_ename (entlast))
-              (setq lasted_sss_ (ssadd  ))
-              (setq lasted_sss_ (ssadd lasted_ename lasted_sss_))
-              (setq lasted_gbound_ (TA:ss_vla-getboundingbox lasted_sss_))
-              ;get-data_
-                (setq main_border_ (TA:ss_vla-getboundingbox lasted_sss_ ) )
-                (setq ptmid_ (TA:midpoint (car main_border_) (cadr main_border_)))  
-                (setq pt1 (list 
-                    (car (car main_border_)) 
-                    (cadr (car main_border_)) 
-                    0 
-                  )
-                )
-                (setq pt2 (list 
-                    (car (cadr main_border_)) 
-                    (cadr (car main_border_)) 
-                    0 
-                  )
-                )
-                (setq pt3 (list 
-                    (car (cadr main_border_)) 
-                    (cadr (cadr main_border_)) 
-                    0 
-                  )
-                )
-                (setq pt4 (list 
-                    (car (car main_border_)) 
-                    (cadr (cadr main_border_)) 
-                    0 
-                  )
-                )
-                (setq Len_1 (distance pt1 pt2))
-                (setq Len_2 (distance pt2 pt3))
-                (setq Len_3 (distance pt3 pt4))
-                (setq Len_4 (distance pt4 pt1))
-              ;
-            )
-          )
-          ;result
-            (list 
-              (list pt1 pt2 pt3 pt4 )
-              (list Len_1 Len_2 Len_3 Len_4)
-            )
-          ;
+
+          (setq i_ (1+ i_))
         )
       )
+
+      result_
     )
     (defun TA:get-visible-boundingbox (blk_obj_ ) ;get coordinate real visible boundingbox 
       ; (setq blk_ename_ (car (entsel "specify Object")))
@@ -16066,6 +16218,7 @@
                                                               )
       )
     )
+    
   ;
   ;UNDO FUNC
     (defun _StartUndo ( doc ) (_EndUndo doc)
@@ -22176,7 +22329,7 @@
       ;user-input blocklist 
         (setq blocklist_list_ (list 
                           "user_input"
-                          "A$Ce1a8a797"
+                          "A$Cccd8f08b"
                           "000 - EXISTING_COLUMN"
                           "000 - CONCRETE_WALL"
                           "000 - CONCRETE_PRECAST"
@@ -22215,39 +22368,29 @@
           (setq ss_pre_filter_set_xx_ename_ (ssname ss_pre_filter_set_xx_ ss_pre_filter_set_xx_i))
           (setq ss_pre_filter_set_xx_obj_ (vlax-ename->vla-object  ss_pre_filter_set_xx_ename_))
           (setq ss_pre_filter_set_xx_obj_getboundingbox (vla-getboundingbox ss_pre_filter_set_xx_obj_ 'min_ 'max_)) 
+          (setq ss_pre_filter_set_xx_obj_ins_ (vlax-safearray->list (vlax-variant-value (vla-get-insertionpoint ss_pre_filter_set_xx_obj_))))
           (setq ss_pre_filter_set_xx_min_ (vlax-safearray->list min_)) 
           (setq ss_pre_filter_set_xx_max_ (vlax-safearray->list max_)) 
           
-          (setq ssbol_vertex_list_2 (nth 2 (TA:assembly_coordinate_coner (list ss_pre_filter_set_xx_min_ ss_pre_filter_set_xx_max_ ))))
+          (setq ssbol_vertex_list_all (TA:assembly_coordinate_coner (list ss_pre_filter_set_xx_min_ ss_pre_filter_set_xx_max_ )))
+          (setq ssbol_vertex_list_2 (nth 0 (TA:assembly_coordinate_coner (list ss_pre_filter_set_xx_min_ ss_pre_filter_set_xx_max_ ))))
           (setq ssbol_vertex_list_3 (nth 3 (TA:assembly_coordinate_coner (list ss_pre_filter_set_xx_min_ ss_pre_filter_set_xx_max_ ))))
           (TA:vla-insertblock
             blocklist_input_obj_efname_
-            (nth 0 (TA:assembly_coordinate_coner (list ss_pre_filter_set_xx_min_ ss_pre_filter_set_xx_max_ )))
+            (TA:midpoint ssbol_vertex_list_2 ssbol_vertex_list_3)
+            ; ss_pre_filter_set_xx_obj_ins_
             1
             (deg-to-rad 0)
           )
           ;EXTENSION_FUNCTION
             ;new_blk_entlast object
-              ; (setq newcode_ename (entlast))
-              ; (setq newcode_obj (vlax-ename->vla-object newcode_ename))
+              (setq newcode_ename (entlast))
+              (setq newcode_obj (vlax-ename->vla-object newcode_ename))
               ; (setq newcode_obj_layer_ (vla-put-layer newcode_obj "009 - AHP_06_DATA_TEXT" ))
               ; (setq newcode_obj_color_ (vla-put-color newcode_obj 256))
-              ; (setq overerall_size_ (TA:assembly_coordinate_coner (list ss_pre_filter_set_xx_min_ ss_pre_filter_set_xx_max_ )))
-              ; (setq overerall_size_1 (list 
-              ;                       (distance (nth 0 overerall_size_) (nth 1 overerall_size_))
-              ;                       (distance (nth 0 overerall_size_) (nth 3 overerall_size_))
-              ;                     )
-              ; )
-              ; (if (= dictr_  "v")
-              ;   (progn 
-              ;     (LM:vl-setattributevalue newcode_obj "panel_length" (distance (nth 0 overerall_size_) (nth 3 overerall_size_)) )
-              ;     (LM:vl-setattributevalue newcode_obj "panel_width" (distance (nth 0 overerall_size_) (nth 1 overerall_size_))  )
-              ;   )
-              ;   ( list
-              ;     (LM:vl-setattributevalue newcode_obj "panel_length" (distance (nth 0 overerall_size_) (nth 1 overerall_size_)) )
-              ;     (LM:vl-setattributevalue newcode_obj "panel_width" (distance (nth 0 overerall_size_) (nth 3 overerall_size_)) )
-              ;   )
-              ; )
+              (LM:setdynpropvalue newcode_obj "distance1" (nth 6 ssbol_vertex_list_all ))
+              (LM:setdynpropvalue newcode_obj "distance2" (nth 5 ssbol_vertex_list_all ))
+              
 
             ;
           ;
@@ -22269,6 +22412,7 @@
       ; )
 
     )
+    
     (defun c:intert_by_boundary-area_blk4[temp] ()
       (setq vertext_seq_ 0)
       ;selection_set_for_fillter_blk_name
@@ -60954,64 +61098,69 @@
     (command "-layer" "off" (vla-get-layer layeroff_obj_) "")
   )
 
-  (defun c:multi_viewportclip_mulvpc ()
-    (setq vpc_ename_ (car (entsel "specify Object")))
-    (setq vpc_obj_ (vlax-ename->vla-object vpc_ename_))
-    (setq vpc_ss_ (ssadd))
-    (setq vpc_ss_ (ssadd vpc_ename_ vpc_ss_))
-    (if  ;pre_select_ssget_or_post_select_ssget
-      (=
-        (setq ss_pre_filter_set_xx_ (ssget "i"
-                                          (list
-                                            (cons 0 "LWPOLYLINE") ;type of object
-                                            ; (cons 8 "000 - GRID")   ;kind of layer
-                                            ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
-                                            ; (cons 62 1)           ;kind of color call sign with color code index
+  (defun c:multi_viewportclip_mulvpc25 (/ vpc_ename_ vpc_obj_ ss_pre_filter_set_xx_ ss_i circle_ename_ target_vpc_obj_ target_vpc_ename_ ) 
+    (setq vpc_ename_ (car (entsel "\nSelect source viewport: ")))
+    (if vpc_ename_ 
+      (progn 
+        (setq vpc_obj_ (vlax-ename->vla-object vpc_ename_))
+        (if (= (vla-get-ObjectName vpc_obj_) "AcDbViewport") 
+          (progn 
+            ;selection_set_for_fillter_blk_name
+            (if 
+              (= 
+                (setq ss_pre_filter_set_xx_ (ssget "i" 
+                                                  (list 
+                                                    (cons 0 "CIRCLE") ;type of object
+                                                    ; (cons 8 "0")    ;kind of layer
+                                                  )
+                                            )
+                )
+                nil
+              )
+              (setq ss_pre_filter_set_xx_ (ssget 
+                                            (list 
+                                              (cons 0 "CIRCLE") ;type of object
+                                              ; (cons 8 "0")    ;kind of layer
+                                            )
                                           )
-                                    )
+              )
+              (sslength ss_pre_filter_set_xx_)
+            )
+            ;
+
+            (if ss_pre_filter_set_xx_ 
+              (progn 
+                (setq ss_i 0)
+
+                (while (< ss_i (sslength ss_pre_filter_set_xx_)) 
+                  (setq circle_ename_ (ssname ss_pre_filter_set_xx_ ss_i))
+                  (vla-copy (vlax-ename->vla-object circle_ename_)) ;copy circle to make sure it is not deleted when viewport is clipped ;คัดลอก viewport ใหญ่ 1 ตัว ต่อวงกลม 1 วง
+                  (setq target_vpc_obj_ (vla-Copy vpc_obj_))
+                  (setq target_vpc_ename_ (vlax-vla-object->ename target_vpc_obj_))
+
+                  ;clip สำเนาตัวนี้ด้วยวงกลมตัวนี้โดยตรง
+                  (command "_.VPCLIP" target_vpc_ename_ circle_ename_)
+
+                  (setq ss_i (+ ss_i 1))
+                )
+              )
+              (princ "\nNo circles selected.")
+            )
+          )
+          (princ "\nSelected object is not a viewport.")
         )
-        nil
       )
-      (progn
-        (setq ss_pre_filter_set_xx_ (ssget
-                                          (list
-                                            (cons 0 "LWPOLYLINE") ;type of object
-                                            ; (cons 8 "000 - GRID")   ;kind of layer
-                                            ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
-                                            ; (cons 62 1)           ;kind of color call sign with color code index
-                                          )
-                                    )
-        )
-      )
-      (sslength ss_pre_filter_set_xx_)
     )
+    (princ)
     ;preloop_and_while
-      (setq ss_i 0)
-      (while (< ss_i (- (sslength ss_pre_filter_set_xx_) 1))
-        ;new_blk_entlast object
-          (vla-copy vpc_obj_)
-          (setq ss_ename (entlast))
-          (setq ss_obj (vlax-ename->vla-object ss_ename))
-          (setq vpc_ss_ (ssadd ss_ename vpc_ss_))
-        ;
-    
-        (setq ss_i (+ ss_i 1))
+      (setq ss_pre_filter_set_xx_i 0)
+      (while (< ss_pre_filter_set_xx_i (sslength ss_pre_filter_set_xx_))
+        (setq ss_pre_filter_set_xx_ename_ (ssname ss_pre_filter_set_xx_ ss_pre_filter_set_xx_i))
+        (setq ss_pre_filter_set_xx_obj_ (vlax-ename->vla-object  ss_pre_filter_set_xx_ename_))
+        (vla-copy ss_pre_filter_set_xx_obj_ )
+        (setq ss_pre_filter_set_xx_i (+ ss_pre_filter_set_xx_i 1))
       )
     ;
-    (vla-copy vpc_obj_)
-    
-
-    ;selection_set_for_fillter_blk_name
-      ;preloop_and_while
-        (setq ss_pre_filter_set_xx_i 0)
-        (while (< ss_pre_filter_set_xx_i (sslength ss_pre_filter_set_xx_))
-          (setq ss_pre_filter_set_xx_ename_ (ssname ss_pre_filter_set_xx_ ss_pre_filter_set_xx_i))
-          (setq vpc_ss_ename (ssname  vpc_ss_ ss_pre_filter_set_xx_i))
-          (command "vpclip" vpc_ss_ename ss_pre_filter_set_xx_ename_)
-      
-          (setq ss_pre_filter_set_xx_i (+ ss_pre_filter_set_xx_i 1))
-        )
-      ;
   )
   (defun c:c:multi_viewportclipdelete_vcdel ()
     ;selection_set_for_fillter_blk_name
@@ -69051,45 +69200,103 @@
   (princ)
 )
 
-(defun c:temp1 ()
-  ;selection_set_for_fillter_blk_name
-    (if  ;pre_select_ssget_or_post_select_ssget
-      (=
-        (setq ss_pre_filter_set_xx_ (ssget "i"
-                                          (list
-                                            (cons 0 "INSERT") ;type of object
-                                            ; (cons 8 "000 - GRID")   ;kind of layer
-                                            ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
-                                            ; (cons 62 1)           ;kind of color call sign with color code index
-                                          )
-                                    )
+
+
+
+    (defun c:foo ()
+      ;selection_set_for_fillter_blk_name
+        (if  ;pre_select_ssget_or_post_select_ssget
+          (=
+            (setq ss_pre_filter_set_xx_ (ssget "i"
+                                              (list
+                                                ; (cons 0 "INSERT") ;type of object
+                                                ; (cons 8 "000 - GRID")   ;kind of layer
+                                                ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                                ; (cons 62 1)           ;kind of color call sign with color code index
+                                              )
+                                        )
+            )
+            nil
+          )
+          (progn
+            (setq ss_pre_filter_set_xx_ (ssget
+                                              (list
+                                                ; (cons 0 "INSERT") ;type of object
+                                                ; (cons 8 "000 - GRID")   ;kind of layer
+                                                ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                                ; (cons 62 1)           ;kind of color call sign with color code index
+                                              )
+                                        )
+            )
+          )
+          (sslength ss_pre_filter_set_xx_)
         )
-        nil
+      ;
+      ; (command "rectangle" (nth 0 (TA:SS_Visible_BoundingBox_ ss_pre_filter_set_xx_)) (nth 1 (TA:SS_Visible_BoundingBox_ ss_pre_filter_set_xx_)))
+      ;
+      (setq bbox_ (TA:assembly_coordinate_coner (TA:SS_Visible_BoundingBox_ ss_pre_filter_set_xx_)))
+      
+      (TA:vla-insertblock 
+        "A$Cae9f1e8f"
+        (nth 4 bbox_ )
+        1
+        0
       )
-      (progn
-        (setq ss_pre_filter_set_xx_ (ssget
-                                          (list
-                                            (cons 0 "INSERT") ;type of object
-                                            ; (cons 8 "000 - GRID")   ;kind of layer
-                                            ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
-                                            ; (cons 62 1)           ;kind of color call sign with color code index
-                                          )
-                                    )
+    )
+
+
+    (defun c:e1 ()
+      ;selection_set_for_fillter_blk_name
+        (if  ;pre_select_ssget_or_post_select_ssget
+          (=
+            (setq ss_pre_filter_set_xx_ (ssget "i"
+                                              (list
+                                                (cons 0 "INSERT") ;type of object
+                                                ; (cons 8 "000 - GRID")   ;kind of layer
+                                                ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                                ; (cons 62 1)           ;kind of color call sign with color code index
+                                              )
+                                        )
+            )
+            nil
+          )
+          (progn
+            (setq ss_pre_filter_set_xx_ (ssget
+                                              (list
+                                                (cons 0 "INSERT") ;type of object
+                                                ; (cons 8 "000 - GRID")   ;kind of layer
+                                                ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                                ; (cons 62 1)           ;kind of color call sign with color code index
+                                              )
+                                        )
+            )
+          )
+          (sslength ss_pre_filter_set_xx_)
         )
-      )
-      (sslength ss_pre_filter_set_xx_)
+      ;
+
+          (setq ssbol_vertex_list_min_ (nth 0 (TA:SS_Visible_BoundingBox_ ss_pre_filter_set_xx_ )))
+          (setq ssbol_vertex_list_max_ (nth 1 (TA:SS_Visible_BoundingBox_ ss_pre_filter_set_xx_ )))
+          (setq ssbol_vertex_list_all (TA:assembly_coordinate_coner (list ssbol_vertex_list_min_ ssbol_vertex_list_max_ )   ))
+          (setq ssbol_vertex_list_2 (nth 0 ssbol_vertex_list_all))
+          (setq ssbol_vertex_list_3 (nth 3 ssbol_vertex_list_all))
+          (TA:vla-insertblock
+            blocklist_input_obj_efname_
+            (TA:midpoint ssbol_vertex_list_2 ssbol_vertex_list_3)
+            ; ss_pre_filter_set_xx_obj_ins_
+            1
+            (deg-to-rad 0)
+          )
+          ;EXTENSION_FUNCTION
+            ;new_blk_entlast object
+              (setq newcode_ename (entlast))
+              (setq newcode_obj (vlax-ename->vla-object newcode_ename))
+              ; (setq newcode_obj_layer_ (vla-put-layer newcode_obj "009 - AHP_06_DATA_TEXT" ))
+              ; (setq newcode_obj_color_ (vla-put-color newcode_obj 256))
+              (LM:setdynpropvalue newcode_obj "distance1" (- (nth 6 ssbol_vertex_list_all ) 80))
+              (LM:setdynpropvalue newcode_obj "distance2" (nth 5 ssbol_vertex_list_all ))
+              
+
+            ;
+          ;
     )
-    
-  ;
-  ;preloop_and_while
-    (setq ss_pre_filter_set_xx_i 0)
-    (while (< ss_pre_filter_set_xx_i (sslength ss_pre_filter_set_xx_))
-      (setq ss_pre_filter_set_xx_ename_ (ssname ss_pre_filter_set_xx_ ss_pre_filter_set_xx_i))
-      (setq ss_pre_filter_set_xx_obj_ (vlax-ename->vla-object  ss_pre_filter_set_xx_ename_))
-      (setq TTL_PJ_PART-NAME (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "TTL_PJ_PART-NAME" ))
-      (setq TTL_PJ_PART-NAME_subfix (substr TTL_PJ_PART-NAME (+ (vl-string-search "x" TTL_PJ_PART-NAME) 2)))
-      (LM:vl-setattributevalue ss_pre_filter_set_xx_obj_ "TTL_PJ_PART-LENGTH" TTL_PJ_PART-NAME_subfix )
-      (setq ss_pre_filter_set_xx_i (+ ss_pre_filter_set_xx_i 1))
-    )
-  ;
-)

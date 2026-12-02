@@ -22,7 +22,7 @@
 ; A number = absolute angle in degrees, counterclockwise from drawing +X.
 ; Examples: 0 = horizontal, 90 = vertical, -45 = clockwise 45 degrees.
 ; Applies in both physical-scale and auto-fit modes; source blocks are unchanged.
-(setq count:preview_rotation 0)
+(setq count:preview_rotation T)
 
 ; 5. Decimal places for numeric Lookup/Dynamic values BEFORE filtering/grouping.
 ; 2 = 1900 and 1900.0001 become 1900; 0 = whole numbers.

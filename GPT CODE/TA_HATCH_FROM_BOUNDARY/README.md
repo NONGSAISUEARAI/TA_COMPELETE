@@ -21,8 +21,8 @@
 1. ใช้ `APPLOAD` โหลด `TA_HATCH_FROM_BOUNDARY.lsp`
 2. เปิด Layer Properties Manager แล้วเลือก Layer Filter ที่ต้องการ
 3. รัน `TAHB`
-4. เลือก LISP preset หรือเลือก `0` เพื่อใช้ Layer จาก Current Layer Filter
-5. เลือก closed Polyline, Circle, Ellipse หรือ Spline
+4. เลือก closed Polyline, Circle, Ellipse หรือ Spline
+5. เลือก LISP preset หรือเลือก `0` เพื่อใช้ Layer จาก Current Layer Filter
 
 สามารถเลือก Boundary ไว้ก่อนรัน `TAHB` ได้ โปรแกรมจะอ่าน Pickfirst/Implied
 Selection เทียบเท่า `(ssget "_I")` โดยอัตโนมัติ ถ้าไม่มี closed boundary ที่ใช้ได้
@@ -33,11 +33,23 @@ Selection เทียบเท่า `(ssget "_I")` โดยอัตโนม
 - `TAHB` หรือ `TAHATCHBOUNDARY` — สร้าง Hatch
 - `TAHATCHPRESETS` — แสดงรายการ preset ที่กำหนดใน LISP
 
-LISP จะโหลด DLL จากโฟลเดอร์ `bin` อัตโนมัติ ถ้าย้ายไฟล์ สามารถกำหนด root ก่อนโหลด:
+LISP จะอ่าน `*TA-HB-SEARCH-ROOTS*` จากบนลงล่าง ตรวจว่าแต่ละ Directory
+มีอยู่จริง แล้วค้น DLL รุ่นที่กำหนดใน `*TA-HB-DLL-NAME*` ที่ `root\bin`,
+ตัว root และโฟลเดอร์ลูก ถ้าไม่พบหรือ `NETLOAD`/API check ไม่ผ่านจะไปยัง
+Directory รายการถัดไป โดยไม่โหลด DLL รุ่นเก่าเป็น fallback
+
+หลังตรวจ Search Roots ครบแล้วจึงตรวจ path ที่เคยโหลดสำเร็จ, ตำแหน่ง LISP,
+`*TA-HB-ROOT*`, `TA_HB_ROOT` และ AutoCAD Support File Search Path หากยังไม่สำเร็จ
+จะเปิดหน้าต่างให้เลือก DLL เอง หากย้าย package สามารถกำหนด root ก่อนโหลด:
 
 ```lisp
 (setq *TA-HB-ROOT* "D:/CAD/TA_HATCH_FROM_BOUNDARY")
 ```
+
+เมื่อ DLL โหลดและผ่านการตรวจ API แล้ว โปรแกรมจะจำ path เต็มไว้ใน
+`TA_HB_DLL_PATH` และจำ package root ไว้ใน `TA_HB_ROOT` ของ AutoCAD Profile
+ครั้งถัดไปจึงค้นจากตำแหน่งเดิมได้ หากค้นพบไฟล์แต่โหลดไม่ได้ โปรแกรมจะเปิดหน้าต่าง
+ให้เลือก DLL รุ่นปัจจุบันเองหนึ่งครั้ง
 
 หาก AutoCAD บล็อก DLL ด้วย `SECURELOAD` ให้เพิ่มเฉพาะโฟลเดอร์ `bin` นี้ใน
 Options > Files > Trusted Locations (`TRUSTEDPATHS`) แล้วโหลดใหม่ โปรแกรมจะไม่ลด
@@ -92,7 +104,7 @@ Preset หมายเลข `0` แยกอยู่ใน `*TA-HB-CURRENT-FIL
 )
 ```
 
-ลำดับ Preset `0` คือ `เลือก 0 → เลือก Boundary → เลือก Pattern Preset` โดย LISP
+ลำดับ Preset `0` คือ `เลือก Boundary → เลือก 0 → เลือก Pattern Preset` โดย LISP
 ใช้ตัวแปร Global `run_no` จดจำหมายเลข Pattern Preset ล่าสุดสำหรับการกด Enter
 และยังจำรายการหลังปิด–เปิด AutoCAD ผ่านค่า `TA_HB_LAST_FILTER_PATTERN`
 ใน AutoCAD profile

@@ -15,7 +15,7 @@
 (setq precision_maxlength_ 2)               ; จำนวนทศนิยม LENGTH: 0 ถึง 8
 ;
 ; ขนาด ตำแหน่ง และการแสดงผล
-(setq height_maxlength_    0.01)            ; สเกลบล็อก / ความสูงข้อความของนิยามเริ่มต้น
+(setq height_maxlength_    1)            ; สเกลบล็อก / ความสูงข้อความของนิยามเริ่มต้น
 (setq offset_maxlength_    0)            ; ระยะจากด้านถึงจุดแทรก หน่วยแบบ ไม่คูณสเกล/ความสูง
 (setq offset_xy_maxlength_ '(0.0 0.0))    ; เลื่อน X/Y ตาม WCS หลังหากึ่งกลางด้าน ไม่คูณสเกล
 (setq layer_maxlength_     "TA-PLINE-MAXLENGTH") ; เลเยอร์ของป้าย
