@@ -7,7 +7,7 @@ $ErrorActionPreference = 'Stop'
 $projectRoot = $PSScriptRoot
 $sourcePath = Join-Path $projectRoot 'src\HatchCommands.cs'
 $outputDirectory = Join-Path $projectRoot 'bin'
-$outputPath = Join-Path $outputDirectory 'TA_HATCH_FROM_BOUNDARY_v6.dll'
+$outputPath = Join-Path $outputDirectory 'TA_HATCH_FROM_BOUNDARY_v7.dll'
 $presetSource = Join-Path $projectRoot 'TA_HATCH_PRESETS.json'
 $presetOutput = Join-Path $outputDirectory 'TA_HATCH_PRESETS.json'
 $roslynPath = Split-Path -Parent (Get-Process -Id $PID).Path
@@ -43,7 +43,7 @@ $options = [Microsoft.CodeAnalysis.CSharp.CSharpCompilationOptions]::new(
     [Microsoft.CodeAnalysis.Platform]::X64
 )
 $compilation = [Microsoft.CodeAnalysis.CSharp.CSharpCompilation]::Create(
-    'TA_HATCH_FROM_BOUNDARY_V6',
+    'TA_HATCH_FROM_BOUNDARY_V7',
     [Microsoft.CodeAnalysis.SyntaxTree[]]@($syntax),
     $references.ToArray(),
     $options
@@ -62,7 +62,7 @@ foreach ($diagnostic in $result.Diagnostics) {
     }
 }
 if (-not $result.Success) {
-    throw 'TA_HATCH_FROM_BOUNDARY_v6.dll compilation failed.'
+    throw 'TA_HATCH_FROM_BOUNDARY_v7.dll compilation failed.'
 }
 
 Copy-Item -LiteralPath $presetSource -Destination $presetOutput -Force

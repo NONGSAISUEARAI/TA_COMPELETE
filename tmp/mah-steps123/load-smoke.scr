@@ -1,0 +1,9 @@
+(load "C:/TA/TA_COMPELETE/GPT CODE/TA_HATCH_FROM_BOUNDARY/TA_HATCH_FROM_BOUNDARY.lsp")
+(load "C:/TA/TA_COMPELETE/GPT CODE/TA_HATCH_FROM_BOUNDARY/TA_match-hatch_MAH.lsp")
+(princ (strcat "\nMAH_LOAD_CHECK: " (if (member "C:TA_MATCH-HATCH_MAH" (atoms-family 1)) "PASS" "FAIL")))
+_.NETLOAD
+C:/TA/TA_COMPELETE/GPT CODE/TA_HATCH_FROM_BOUNDARY/bin/TA_HATCH_FROM_BOUNDARY_v7.dll
+(princ (strcat "\nMAH_DLL_CHECK: " (if (TA-HB:net-api-ready-p) "PASS" "FAIL")))
+(princ (strcat "\nMAH_FILTER_API: " (vl-prin1-to-string (TA_HATCH_GET_FILTER_LAYERS_V7))))
+_.QUIT
+_N

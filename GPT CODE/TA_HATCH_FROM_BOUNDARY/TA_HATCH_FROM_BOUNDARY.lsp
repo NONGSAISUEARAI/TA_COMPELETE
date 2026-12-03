@@ -4,6 +4,7 @@
 ;;; Commands:
 ;;;   TAHB / TAHATCHBOUNDARY - create associative hatch from closed boundaries
 ;;;   TAHATCHPRESETS         - list annotation-scale presets and config path
+;;;   TA_match-hatch_MAH     - prepare existing Hatch conversion (steps 1-3)
 
 (vl-load-com)
 
@@ -22,7 +23,47 @@
 )
 
 ;;; Only this DLL version is valid for the API used by this LISP.
-(setq *TA-HB-DLL-NAME* "TA_HATCH_FROM_BOUNDARY_v6.dll")
+(setq *TA-HB-DLL-NAME* "TA_HATCH_FROM_BOUNDARY_v7.dll")
+
+;;; ================================================================
+;;; MAH PRESETTING - steps 1-3 only; edit then APPLOAD again.
+;;; Layer menu: 0 = Keep Layer, 1 = User Input, 2+ = this list.
+;;; User Input reads Current Layer Filter, including child filters.
+;;; ================================================================
+(setq *TA-HBC-LAYER-OPTIONS*
+  (list
+    "HATCH"
+    "HATCH-DETAIL"
+    "009 - AHP_06_PANEL_HATCH_"))
+(setq *TA-HBC-DEFAULT-LAYER-INDEX* 0)
+(setq *TA-HBC-FILTER-LAYER-PATTERN* "*HATCH*")
+(setq *TA-HBC-LAYER-PROMPT* "Match Hatch Layer?")
+(setq *TA-HBC-USER-LAYER-PROMPT* "Select HATCH Layer from Current Filter")
+(setq *TA-HBC-PRESET-PROMPT* "Select Hatch conversion preset")
+
+;;; These presets specify scale/annotation only: original Pattern and Angle
+;;; are preserved. Values are examples for the future conversion step.
+;;; SCALES items: (name paper-units drawing-units).
+(setq *TA-HBC-PRESETS*
+  (list
+    (list "SC 0.10 - Annotative 1:50"
+      (cons 'PATTERN-SCALE 0.10)
+      (cons 'ANNOTATIVE T)
+      (cons 'SCALES (list (list "1:50" 1.0 50.0))))
+    (list "SC 1.00 - Annotative 1:20 + 1:50"
+      (cons 'PATTERN-SCALE 1.0)
+      (cons 'ANNOTATIVE T)
+      (cons 'SCALES
+        (list (list "1:20" 1.0 20.0) (list "1:50" 1.0 50.0))))))
+(setq *TA-HBC-DEFAULT-PRESET* "SC 0.10 - Annotative 1:50")
+
+;;; Each menu remembers its own value for Enter and APPLOAD in this drawing.
+(if (not (boundp '*TA-HBC-LAST-LAYER-INDEX*))
+  (setq *TA-HBC-LAST-LAYER-INDEX* *TA-HBC-DEFAULT-LAYER-INDEX*))
+(if (not (boundp '*TA-HBC-LAST-USER-LAYER*))
+  (setq *TA-HBC-LAST-USER-LAYER* nil))
+(if (not (boundp '*TA-HBC-LAST-PRESET*))
+  (setq *TA-HBC-LAST-PRESET* *TA-HBC-DEFAULT-PRESET*))
 
 (defun TA-HB:non-empty-string-p (value)
   (and (eq (type value) 'STR) (> (strlen value) 0))
@@ -381,7 +422,7 @@
 
 (defun TA-HB:send-preset (preset / result)
   (setq result
-    (TA_HATCH_SET_LISP_PRESET_V6
+    (TA_HATCH_SET_LISP_PRESET_V7
       (car preset)
       (TA-HB:pattern-name preset)
       (TA-HB:get 'PATTERN-TYPE preset)
@@ -397,7 +438,7 @@
 (defun TA-HB:send-current-filter-preset (pattern-item / preset result)
   (setq preset *TA-HB-CURRENT-FILTER-PRESET*)
   (setq result
-    (TA_HATCH_SET_FILTER_PRESET_V6
+    (TA_HATCH_SET_FILTER_PRESET_V7
       (car preset)
       (TA-HB:get 'COLOR preset)
       (if (TA-HB:get 'ANNOTATIVE preset) 1 0)
@@ -409,7 +450,7 @@
 
 (defun TA-HB:remember-last-pattern (/ result)
   (setq result
-    (vl-catch-all-apply 'TA_HATCH_GET_LAST_PATTERN_V6 '()))
+    (vl-catch-all-apply 'TA_HATCH_GET_LAST_PATTERN_V7 '()))
   (if (and (not (vl-catch-all-error-p result))
            (eq (type result) 'STR))
     (progn
@@ -464,14 +505,14 @@
 )
 
 (defun TA-HB:net-api-ready-p (/ result)
-  ;; An older DLL may expose an earlier command but not the v6 command and
+  ;; An older DLL may expose an earlier command but not the v7 command and
   ;; its matching LispFunction entry points.
   (and
-    (getcname "TAHATCHBOUNDARYNET6")
+    (getcname "TAHATCHBOUNDARYNET7")
     (not
       (vl-catch-all-error-p
         (setq result
-          (vl-catch-all-apply 'TA_HATCH_CLEAR_LISP_PRESET_V6 '()))))
+          (vl-catch-all-apply 'TA_HATCH_CLEAR_LISP_PRESET_V7 '()))))
     result
   )
 )
@@ -510,7 +551,8 @@
     ((TA-HB:net-api-ready-p) T)
     (T
       (setq old-dll-loaded
-        (or (getcname "TAHATCHBOUNDARYNET5")
+        (or (getcname "TAHATCHBOUNDARYNET6")
+            (getcname "TAHATCHBOUNDARYNET5")
             (getcname "TAHATCHBOUNDARYNET4")
             (getcname "TAHATCHBOUNDARYNET3")
             (getcname "TAHATCHBOUNDARYNET2")
@@ -594,7 +636,7 @@
   (if (setq boundary-selection (TA-HB:select-boundaries))
     (if (TA-HB:ensure-net)
       (progn
-        (TA_HATCH_CLEAR_LISP_PRESET_V6)
+        (TA_HATCH_CLEAR_LISP_PRESET_V7)
         (if (setq preset (TA-HB:choose-preset))
           (cond
             ((eq preset 'CURRENT-FILTER)
@@ -602,11 +644,11 @@
                 (if (TA-HB:send-current-filter-preset pattern-item)
                   (progn
                     (sssetfirst nil boundary-selection)
-                    (vl-cmdf "_.TAHATCHBOUNDARYNET6")
+                    (vl-cmdf "_.TAHATCHBOUNDARYNET7")
                     (TA-HB:remember-last-pattern)))))
             ((TA-HB:send-preset preset)
               (sssetfirst nil boundary-selection)
-              (vl-cmdf "_.TAHATCHBOUNDARYNET6"))
+              (vl-cmdf "_.TAHATCHBOUNDARYNET7"))
           )
         )
       )
@@ -624,5 +666,126 @@
   (princ)
 )
 
-(princ "\nTA Hatch loaded. Type TAHB to create hatch. TAHATCHPRESETS lists presets.")
+(defun TA-HBC:select-hatches (/ selection)
+  (setq selection (ssget "_I" (list (cons 0 "HATCH"))))
+  (if (not selection)
+    (progn
+      (princ "\nSelect existing Hatches: ")
+      (setq selection (ssget (list (cons 0 "HATCH"))))))
+  selection
+)
+
+(defun TA-HBC:filter-hatch-layers (/ result name layers)
+  (if (TA-HB:ensure-net)
+    (progn
+      (setq result
+        (vl-catch-all-apply 'TA_HATCH_GET_FILTER_LAYERS_V7 (list)))
+      (if (eq (type result) 'STR)
+        (setq result (list result)))
+      (if (vl-catch-all-error-p result)
+        (princ (strcat "\nMAH: " (vl-catch-all-error-message result)))
+        (foreach name result
+          (if (and (eq (type name) 'STR)
+                   (wcmatch (strcase name)
+                            (strcase *TA-HBC-FILTER-LAYER-PATTERN*)))
+            (setq layers (cons name layers)))))))
+  (if layers (acad_strlsort layers))
+)
+
+(defun TA-HBC:choose-layer-index (/ options maximum previous text n value)
+  ;; Main menu is zero-based. Leave the shared, one-based v4 unchanged.
+  (setq options (append (list "Keep Layer" "User Input")
+                        *TA-HBC-LAYER-OPTIONS*)
+        maximum (1- (length options))
+        previous *TA-HBC-LAST-LAYER-INDEX*)
+  (if (not (and (eq (type previous) 'INT)
+                (<= 0 previous) (<= previous maximum)))
+    (setq previous *TA-HBC-DEFAULT-LAYER-INDEX*))
+  (if (not (and (eq (type previous) 'INT)
+                (<= 0 previous) (<= previous maximum)))
+    (setq previous 0))
+  (setq text (strcat "\n" *TA-HBC-LAYER-PROMPT*) n 0)
+  (foreach value options
+    (setq text (strcat text "\n" (itoa n) " = " value)
+          n (1+ n)))
+  (setq text (strcat text "\n<" (itoa previous) "> : ") value nil)
+  (while (null value)
+    (initget 4)
+    (setq value (getint text))
+    (cond
+      ((null value) (setq value previous))
+      ((> value maximum)
+        (princ (strcat "\nEnter a number from 0 to " (itoa maximum) "."))
+        (setq value nil))))
+  value
+)
+
+(defun TA-HBC:choose-layer (/ index layers target done)
+  (while (not done)
+    (setq index (TA-HBC:choose-layer-index))
+    (cond
+      ((= index 0) (setq done T))
+      ((= index 1)
+        (if (setq layers (TA-HBC:filter-hatch-layers))
+          (progn
+            (setq target
+              (TA:choose_list_v4 layers *TA-HBC-USER-LAYER-PROMPT*
+                                 *TA-HBC-LAST-USER-LAYER*))
+            (if target
+              (setq *TA-HBC-LAST-USER-LAYER* target done T)))
+          (princ "\nMAH: No matching HATCH layers returned. Choose another Layer option.")))
+      (T
+        ;; Preset layer names may be absent in the DWG. This preparation
+        ;; stage records the target name without creating a new layer.
+        (setq target (nth (- index 2) *TA-HBC-LAYER-OPTIONS*) done T))))
+  (setq *TA-HBC-LAST-LAYER-INDEX* index)
+  (list (cons 'MODE (if (= index 0) "KEEP" "MATCH"))
+        (cons 'SOURCE (cond ((= index 0) "KEEP")
+                            ((= index 1) "CURRENT-FILTER") (T "PRESET")))
+        (cons 'TARGET target))
+)
+
+(defun c:TA_match-hatch_MAH
+  (/ *error* selection layer-choice preset-label preset)
+  (defun *error* (message)
+    (setq *TA-HBC-LAST-REQUEST* nil)
+    (if (and message
+             (not (wcmatch (strcase message) "*CANCEL*,*QUIT*,*BREAK*")))
+      (princ (strcat "\nMAH: " message)))
+    (princ))
+  ;; An interrupted run must not leave a previous request ready for use.
+  (setq *TA-HBC-LAST-REQUEST* nil)
+  (if (setq selection (TA-HBC:select-hatches))
+    (cond
+      ((not (and (member "TA:CHOOSE_LIST_V4" (atoms-family 1))
+                 (member "TA:LIST-TO-TEXT" (atoms-family 1))))
+        (princ "\nMAH: Load z-main containing TA:choose_list_v4 and TA:list-to-Text first."))
+      ((not *TA-HBC-PRESETS*)
+        (princ "\nMAH: Configure at least one Hatch conversion preset."))
+      (T
+        ;; 2. Layer mode/target. 3. Scale and annotation preset.
+        (setq layer-choice (TA-HBC:choose-layer)
+              preset-label
+                (TA:choose_list_v4
+                  (mapcar 'car *TA-HBC-PRESETS*)
+                  *TA-HBC-PRESET-PROMPT* *TA-HBC-LAST-PRESET*))
+        (if (setq preset (assoc preset-label *TA-HBC-PRESETS*))
+          (progn
+            (setq *TA-HBC-LAST-PRESET* preset-label
+                  *TA-HBC-LAST-REQUEST*
+                    (list
+                      (cons 'HATCHES selection)
+                      (cons 'LAYER layer-choice)
+                      (cons 'PRESET preset)))
+            (princ
+              (strcat "\nMAH prepared: " (itoa (sslength selection))
+                " hatch(es) | Layer: "
+                (if (= (cdr (assoc 'MODE layer-choice)) "KEEP")
+                  "Keep Layer" (cdr (assoc 'TARGET layer-choice)))
+                " | Preset: " preset-label))
+            (princ "\nSteps 1-3 complete. No Hatch properties have been changed."))))))
+  (princ)
+)
+
+(princ "\nTA Hatch loaded. TAHB creates hatch; TA_match-hatch_MAH prepares conversion (steps 1-3). TAHATCHPRESETS lists presets.")
 (princ)

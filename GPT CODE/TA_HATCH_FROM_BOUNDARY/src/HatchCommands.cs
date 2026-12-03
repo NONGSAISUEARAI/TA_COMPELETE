@@ -103,7 +103,7 @@ namespace TA.HatchFromBoundary
         // command. Arguments:
         // name, pattern, pattern-type, pattern-scale, angle-degrees,
         // layer, color, annotative(0/1), packed scales.
-        [LispFunction("TA_HATCH_SET_LISP_PRESET_V6")]
+        [LispFunction("TA_HATCH_SET_LISP_PRESET_V7")]
         public static ResultBuffer SetLispPreset(ResultBuffer arguments)
         {
             try
@@ -113,7 +113,7 @@ namespace TA.HatchFromBoundary
                     : arguments.AsArray();
                 if (values.Length < 9)
                     throw new ArgumentException(
-                        "TA_HATCH_SET_LISP_PRESET_V6 requires 9 arguments.");
+                        "TA_HATCH_SET_LISP_PRESET_V7 requires 9 arguments.");
 
                 string patternTypeText = TextValue(values[2]);
                 string layerName = TextValue(values[5]);
@@ -165,7 +165,7 @@ namespace TA.HatchFromBoundary
             }
         }
 
-        [LispFunction("TA_HATCH_SET_FILTER_PRESET_V6")]
+        [LispFunction("TA_HATCH_SET_FILTER_PRESET_V7")]
         public static ResultBuffer SetFilterPreset(ResultBuffer arguments)
         {
             try
@@ -175,7 +175,7 @@ namespace TA.HatchFromBoundary
                     : arguments.AsArray();
                 if (values.Length < 6)
                     throw new ArgumentException(
-                        "TA_HATCH_SET_FILTER_PRESET_V6 requires 6 arguments.");
+                        "TA_HATCH_SET_FILTER_PRESET_V7 requires 6 arguments.");
 
                 string name = TextValue(values[0]);
                 bool annotative = IntValue(values[2]) != 0;
@@ -216,14 +216,14 @@ namespace TA.HatchFromBoundary
             }
         }
 
-        [LispFunction("TA_HATCH_CLEAR_LISP_PRESET_V6")]
+        [LispFunction("TA_HATCH_CLEAR_LISP_PRESET_V7")]
         public static ResultBuffer ClearLispPreset(ResultBuffer arguments)
         {
             _pendingLispPreset = null;
             return new ResultBuffer(new TypedValue((int)LispDataType.T_atom));
         }
 
-        [LispFunction("TA_HATCH_GET_LAST_PATTERN_V6")]
+        [LispFunction("TA_HATCH_GET_LAST_PATTERN_V7")]
         public static ResultBuffer GetLastPattern(ResultBuffer arguments)
         {
             if (string.IsNullOrWhiteSpace(_lastFilterPatternLabel))
@@ -232,7 +232,7 @@ namespace TA.HatchFromBoundary
                 (int)LispDataType.Text, _lastFilterPatternLabel));
         }
 
-        [CommandMethod("TAHATCHBOUNDARYNET6",
+        [CommandMethod("TAHATCHBOUNDARYNET7",
             CommandFlags.Modal | CommandFlags.UsePickSet)]
         public static void CreateHatchFromBoundary()
         {
@@ -435,7 +435,7 @@ namespace TA.HatchFromBoundary
             }
         }
 
-        [CommandMethod("TAHATCHPRESETSNET6", CommandFlags.Modal)]
+        [CommandMethod("TAHATCHPRESETSNET7", CommandFlags.Modal)]
         public static void ListPresets()
         {
             Document document = Application.DocumentManager.MdiActiveDocument;
@@ -528,6 +528,45 @@ namespace TA.HatchFromBoundary
             foreach (LayerFilter child in filter.NestedFilters)
                 if (FilterTreeMatchesLayer(child, layer)) return true;
             return false;
+        }
+
+        // Read-only support for steps 1-3 of TA_match-hatch_MAH.
+        // Current filter plus descendants; never creates or changes a layer.
+        [LispFunction("TA_HATCH_GET_FILTER_LAYERS_V7")]
+        public static ResultBuffer GetFilterLayersForMatch(ResultBuffer arguments)
+        {
+            Document document = Application.DocumentManager.MdiActiveDocument;
+            if (document == null)
+                return new ResultBuffer(new TypedValue((int)LispDataType.Nil));
+            try
+            {
+                Database database = document.Database;
+                LayerFilter current = database.LayerFilters.Current;
+                if (current == null)
+                    throw new InvalidOperationException("No Current Layer Filter.");
+                List<string> names = new List<string>();
+                using (Transaction transaction = database.TransactionManager.StartTransaction())
+                {
+                    LayerTable table = (LayerTable)transaction.GetObject(
+                        database.LayerTableId, OpenMode.ForRead);
+                    foreach (ObjectId id in table)
+                    {
+                        LayerTableRecord layer = (LayerTableRecord)transaction.GetObject(
+                            id, OpenMode.ForRead);
+                        if (FilterTreeMatchesLayer(current, layer)) names.Add(layer.Name);
+                    }
+                }
+                names.Sort(StringComparer.OrdinalIgnoreCase);
+                if (names.Count == 0)
+                    return new ResultBuffer(new TypedValue((int)LispDataType.Nil));
+                return new ResultBuffer(names.Select(name =>
+                    new TypedValue((int)LispDataType.Text, name)).ToArray());
+            }
+            catch (System.Exception exception)
+            {
+                document.Editor.WriteMessage("\nMAH Layer Filter: {0}", exception.Message);
+                return new ResultBuffer(new TypedValue((int)LispDataType.Nil));
+            }
         }
 
         private static List<HatchItem> FindHatchesInCurrentFilter(

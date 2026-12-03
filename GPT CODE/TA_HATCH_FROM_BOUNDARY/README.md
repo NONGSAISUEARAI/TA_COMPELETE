@@ -13,7 +13,7 @@
 ./build.ps1
 ```
 
-ผลลัพธ์อยู่ที่ `bin/TA_HATCH_FROM_BOUNDARY_v6.dll` และ
+ผลลัพธ์อยู่ที่ `bin/TA_HATCH_FROM_BOUNDARY_v7.dll` และ
 `bin/TA_HATCH_PRESETS.json`
 
 ## โหลดและใช้งานผ่าน LISP
@@ -56,7 +56,7 @@ Options > Files > Trusted Locations (`TRUSTEDPATHS`) แล้วโหลดใ
 ค่าความปลอดภัยหรือแก้ Trusted Locations ให้อัตโนมัติ
 
 หาก AutoCAD เคยโหลด DLL รุ่นเก่า ตัวโหลดล่าสุดจะเลือก
-`TA_HATCH_FROM_BOUNDARY_v6.dll` ซึ่งใช้ชื่อ Assembly และคำสั่งภายในคนละชื่อ
+`TA_HATCH_FROM_BOUNDARY_v7.dll` ซึ่งใช้ชื่อ Assembly และคำสั่งภายในคนละชื่อ
 จึงไม่ชนกับรุ่นเก่า หากเครื่องยังปฏิเสธการโหลด ให้ปิด AutoCAD ทุกหน้าต่าง เปิดใหม่
 แล้ว APPLOAD ไฟล์ LISP รุ่นล่าสุด
 
@@ -78,7 +78,32 @@ Options > Files > Trusted Locations (`TRUSTEDPATHS`) แล้วโหลดใ
 - ถ้ามี Scale ชื่อเดียวกันแต่ ratio ต่างกัน จะใช้ค่าเดิมใน DWG และแจ้ง warning
 - Gradient Hatch ยังไม่ใช้เป็นต้นแบบในรุ่นนี้
 
-## แก้ Full Preset ใน LISP
+## TA_match-hatch_MAH — เตรียมข้อมูลถึงข้อ 3
+
+คำสั่งนี้รวมอยู่ใน `TA_HATCH_FROM_BOUNDARY.lsp` แล้ว ใช้ `APPLOAD` โหลดไฟล์เดียว
+สำหรับทั้ง `TAHB` และ `TA_match-hatch_MAH` และโหลด z-main ที่มี
+`TA:choose_list_v4` กับ `TA:list-to-Text` ก่อน แล้วรัน `TA_match-hatch_MAH`:
+
+1. รับ Hatch จาก Pickfirst (`ssget "_I"`) ถ้าไม่มีจึงให้เลือก Hatch ใหม่
+2. เลือก Layer: `0 = Keep Layer`, `1 = User Input`, `2+` เป็นชื่อ Layer จาก
+   `*TA-HBC-LAYER-OPTIONS*` ตามลำดับ
+3. เลือก Preset ของ Pattern Scale, Annotative และ Annotation Scales ผ่าน
+   `TA:choose_list_v4` โดยจำค่าของเมนู Layer และ Preset แยกกัน
+
+`User Input` ใช้ DLL v7 อ่านสมาชิก Current Layer Filter รวม Filter ลูก แล้วกรอง
+ชื่อที่มี `HATCH` (ไม่แยกตัวพิมพ์เล็กใหญ่) มาให้เลือกผ่าน `TA:choose_list_v4`;
+ถ้าไม่มีรายการจะกลับไปเลือกเมนู Layer โดยใช้ loader ของ TAHB หา DLL v7
+และเปิดให้เลือก DLL เมื่อจำเป็น
+
+ค่าตั้งต้นและข้อความเมนูอยู่ส่วน `MAH PRESETTING` ต้นไฟล์
+`TA_HATCH_FROM_BOUNDARY.lsp`; รายการตั้งค่าทั้งหมด
+ใช้ `(list ...)` ตัวอย่าง Preset ที่ใส่ไว้แก้ไขได้ตามมาตรฐานงาน
+
+จบข้อ 3 จะเก็บข้อมูลใน `*TA-HBC-LAST-REQUEST*` (HATCHES, LAYER, PRESET)
+และรายงานสรุป **ยังไม่แก้ Hatch ไม่สร้าง Layer และไม่เพิ่ม Annotation Scale
+ลง DWG** ค่า request จะถูกล้างเมื่อเริ่มใหม่หรือยกเลิกคำสั่ง
+
+### Preset ของคำสั่ง TAHB เดิม
 
 แก้ตัวแปร `*TA-HB-PRESETS*` ที่ด้านบนของ `TA_HATCH_FROM_BOUNDARY.lsp`
 ไม่ต้อง Build DLL ใหม่ แล้ว APPLOAD ไฟล์ LISP อีกครั้ง

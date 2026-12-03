@@ -12920,7 +12920,7 @@
               (progn
                 (setq ss_pre_filter_set_xx_ (ssget "CP" pl_entget_list_vtx_pt_
                                                   (list
-                                                    (cons 0 "circle") ;type of object
+                                                    (cons 0 "lwpolyine,circle") ;type of object
                                                     ; (cons 8 "000 - GRID")   ;kind of layer
                                                     ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
                                                     ; (cons 62 1)           ;kind of color call sign with color code index
@@ -61110,7 +61110,7 @@
               (= 
                 (setq ss_pre_filter_set_xx_ (ssget "i" 
                                                   (list 
-                                                    (cons 0 "CIRCLE") ;type of object
+                                                    (cons 0 "LWPOLYLINE,CIRCLE") ;type of object
                                                     ; (cons 8 "0")    ;kind of layer
                                                   )
                                             )
@@ -61119,7 +61119,7 @@
               )
               (setq ss_pre_filter_set_xx_ (ssget 
                                             (list 
-                                              (cons 0 "CIRCLE") ;type of object
+                                              (cons 0 "LWPOLYLINE,CIRCLE") ;type of object
                                               ; (cons 8 "0")    ;kind of layer
                                             )
                                           )
