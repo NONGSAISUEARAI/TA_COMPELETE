@@ -6320,7 +6320,9 @@
                            "FL-PJ26-008-PL1065V-\\PLOT-2-PART-(xxx)"
                            "FL-PJ26-008-PL2065V-\\PLOT-1-PART-(xxx)"
                            "PJ25-031-Al-plate-(xx)"
-                           "PJ25-031-PART-C10-(xxx)"
+                           "PJ25-031-PART-PP17-\\PC10-(xxx)"
+                           "PJ25-031-PART-PP18-\\PC10-(xxx)"
+                           "PJ25-031-PART-PP19-\\PC10-(xxx)"
 
                          )
       )
@@ -6345,15 +6347,15 @@
                 (cond
                   (;_case_1
                      (and
-                        (= (wcmatch prefix-str_sort_mode "*only number 0*") T)
+                        (= (wcmatch prefix-str_sort_mode "*only number 0") T)
                      )
                      (progn
-                       (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ BLKATTsort_start_num_i)
+                       (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ BLKATTsort_start_num)
                      )
                   )
                   (;_case_2
                      (and
-                        (= (wcmatch prefix-str_sort_mode "*only number 00*") T)
+                        (= (wcmatch prefix-str_sort_mode "*only number 00") T)
                      )
                      (progn
                        (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ (setq BLKATTsort_start_num_i (TA:prefix_value_00 BLKATTsort_start_num)))
@@ -6361,7 +6363,7 @@
                   )
                   (;_case_2
                      (and
-                        (= (wcmatch prefix-str_sort_mode "*only number 000*") T)
+                        (= (wcmatch prefix-str_sort_mode "*only number 000") T)
                      )
                      (progn
                        (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ (setq BLKATTsort_start_num_i (TA:prefix_value_000 BLKATTsort_start_num)))
@@ -6394,6 +6396,11 @@
                                                                                                                 BLKATTsort_start_num
                                                                                                               ) 
                        )
+                       (if (= (LM:EffectiveName ss_pre_filter_set_xx_sorted_obj_) "FAMELINE_MUST HAVE ATT AND DYN BLOCK")
+                        (progn
+                          (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ "TTL_PJ_SHEET_NO" BLKATTsort_start_num)
+                        )
+                       )
                      )
                   )
                   (;_case_2
@@ -6406,6 +6413,11 @@
                                                                                                                 (TA:prefix_value_00 BLKATTsort_start_num)
                                                                                                               ) 
                        )
+                       (if (= (LM:EffectiveName ss_pre_filter_set_xx_sorted_obj_) "FAMELINE_MUST HAVE ATT AND DYN BLOCK")
+                        (progn
+                          (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ "TTL_PJ_SHEET_NO" (TA:prefix_value_00 BLKATTsort_start_num))
+                        )
+                       )
                      )
                   )
                   (;_case_3
@@ -6417,6 +6429,11 @@
                                                                                                                 (LM:StringSubst "" "(xxx)" prefix-str_sort_mode) 
                                                                                                                 (TA:prefix_value_000 BLKATTsort_start_num)
                                                                                                               ) 
+                       )
+                       (if (= (LM:EffectiveName ss_pre_filter_set_xx_sorted_obj_) "FAMELINE_MUST HAVE ATT AND DYN BLOCK")
+                        (progn
+                          (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ "TTL_PJ_SHEET_NO" (TA:prefix_value_000 BLKATTsort_start_num))
+                        )
                        )
                      )
                   )
@@ -12889,7 +12906,7 @@
       (setq pl_ename_ (car (entsel "specify Object")))
       (setq pl_obj_ (vlax-ename->vla-object pl_ename_))
       (setq pl_entget_ (entget pl_ename_))
-      (setq pl_entget_list_vtx_pt_  (mapcar 'cdr (vl-remove-if-not '(lambda (x) (= 10 (car x))) pl_entget_)))
+      (setq pl_entget_list_vtx_pt_ (mapcar '(lambda (x) (if (= (getvar "WORLDUCS") 0) (trans (cdr x) 0 1) (cdr x) ) ) (vl-remove-if-not '(lambda (x) (= 10 (car x))) pl_entget_ ) ) )
       
       (setq ERR_
         (vl-catch-all-apply
@@ -61162,6 +61179,24 @@
       )
     ;
   )
+  (defun c:DELVPCLIP (/ vp_ename_ vp_obj_)
+    (setq vp_ename_ (car (entsel "\nSelect clipped viewport: ")))
+
+    (if vp_ename_
+      (progn
+        (setq vp_obj_ (vlax-ename->vla-object vp_ename_))
+
+        (if (= (vla-get-ObjectName vp_obj_) "AcDbViewport")
+          (if (= (vla-get-Clipped vp_obj_) :vlax-true)
+            (command "_.VPCLIP" vp_ename_ "_Delete")
+            (princ "\nThis viewport is not clipped.")
+          )
+          (princ "\nSelected object is not a viewport.")
+        )
+      )
+    )
+    (princ)
+  )
   (defun c:c:multi_viewportclipdelete_vcdel ()
     ;selection_set_for_fillter_blk_name
       (if  ;pre_select_ssget_or_post_select_ssget
@@ -69300,3 +69335,4 @@
             ;
           ;
     )
+

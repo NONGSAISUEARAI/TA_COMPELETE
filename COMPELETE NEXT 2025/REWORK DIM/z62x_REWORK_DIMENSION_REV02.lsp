@@ -18531,6 +18531,12 @@
           (vla-put-PrimaryUnitsPrecision dim_obj_ 0)
           (vla-put-ExtensionLineOffset dim_obj_ 0.0)
           (vla-put-ExtensionLineExtend dim_obj_ 0.0)
+        
+        
+          
+          
+          
+          
           ; (command "_AIDIMPREC" dimprec dim_ename "" )
         ;
       )

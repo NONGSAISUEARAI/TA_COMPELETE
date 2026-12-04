@@ -31,7 +31,8 @@ def put_model(text, model):
     escaped = lambda value: html_module.escape(str(value), quote=False)
     text = re.sub(r'<title>.*?</title>', lambda _: '<title>' + escaped(model['fileNaming']['baseName']) + '</title>', text, count=1, flags=re.S)
     text = re.sub(r'(<header\b[^>]*>\s*<h1>).*?(</h1>)', lambda m: m.group(1) + escaped(model['headers']['documentNo']) + m.group(2), text, count=1, flags=re.S)
-    text = re.sub(r'(<option value="document">).*?(</option>)', lambda m: m.group(1) + f'ใบขอราคา {len(model["current"])} รายการ' + m.group(2), text, count=1, flags=re.S)
+    item_count = len(model['current']) + sum(len(page_rows) for page_rows in model.get('secondary', []))
+    text = re.sub(r'(<option value="document">).*?(</option>)', lambda m: m.group(1) + f'ใบขอราคา {item_count} รายการ' + m.group(2), text, count=1, flags=re.S)
     text = re.sub(r'(<span\b[^>]*\bid="summary"[^>]*>).*?(</span>)', lambda m: m.group(1) + m.group(2), text, count=1, flags=re.S)
     # Clear stale preview values in the template's editable header spans as well.
     text = re.sub(r'(<span\b[^>]*\bdata-header="([^"]+)"[^>]*>).*?(</span>)', lambda m: m.group(1) + escaped(model['headers'].get(m.group(2), '')) + m.group(3), text, flags=re.S)
