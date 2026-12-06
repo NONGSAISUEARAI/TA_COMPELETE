@@ -1,0 +1,9 @@
+tests/bin/
+tests/*.log
+tests/*-result.txt
+tests/result.txt
+tests/*.dwg
+tests/*.bak
+tests/*.dwl
+tests/*.dwl2
+

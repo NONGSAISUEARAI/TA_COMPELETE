@@ -1,0 +1,21 @@
+/* Screen-only theme: original field colors and vector artwork stay intact. */
+@media screen {
+  html[data-rfq-theme="dark"]{color-scheme:dark;background:#15191f}
+  html[data-rfq-theme="dark"] body{background:#15191f;color:#d9e1eb}
+  html[data-rfq-theme="dark"] :is(.rfq-tools,.toolbar,.pattern-card,.stamp-panel){background:#20262f;color:#d9e1eb;border-color:#4d5b6d}
+  html[data-rfq-theme="dark"] .file-settings{background:#1b212a;color:#d9e1eb;border-color:#4d5b6d}
+  html[data-rfq-theme="dark"] :is(.toolbar button,.toolbar select,.file-settings input,.file-settings button,.add-page,.cell-selection-status button,.stamp-handle,.show-toolbar,.pattern-dot){background:#2b3441;color:#e0e8f2;border-color:#53647a}
+  html[data-rfq-theme="dark"] :is(.toolbar button[aria-pressed="true"],.pattern-dot.active){background:#334d68;color:#edf5ff;border-color:#82baff}
+  html[data-rfq-theme="dark"] :is(.summary,.save-status,.pattern-help,.pattern-status,.pattern-close,.stamp-panel p){color:#b3c2d4}
+  html[data-rfq-theme="dark"] .pattern-status.error{color:#ffb4ab}
+  html[data-rfq-theme="dark"] .pattern-lines polyline{stroke:#82baff}
+  html[data-rfq-theme="dark"] .cell-selection-status{background:#222e3c;color:#e0e8f2;border-color:#66829f;box-shadow:0 3px 14px #0006}
+  html[data-rfq-theme="dark"] .file-settings input::placeholder{color:#a1afc0}
+  html[data-rfq-theme="dark"] :is(button,select,input):focus-visible{outline:2px solid #91c5f3;outline-offset:2px}
+  html[data-rfq-theme="dark"] :is(button,input[type="checkbox"]){accent-color:#82baff}
+  html[data-rfq-theme="dark"] .paper{color-scheme:light;filter:invert(.9) hue-rotate(180deg);box-shadow:none}
+}
+@media print {
+  html[data-rfq-theme] .paper{filter:none!important;color-scheme:light}
+  html[data-rfq-theme],html[data-rfq-theme] body{color-scheme:light;background:#fff!important}
+}

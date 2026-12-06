@@ -1,0 +1,18 @@
+_.NETLOAD
+"C:/TA/TA_COMPELETE/GPT CODE/TA_ADD_ATTRIBUTE/tests/bin/TA_ADD_ATTRIBUTE_tests.dll"
+TAADDATTTESTS
+(load "C:/TA/TA_COMPELETE/GPT CODE/TA_ADD_ATTRIBUTE/TA_ADD_ATTRIBUTE.lsp")
+(princ (strcat "\nTAADDATT_LISP_LOAD: " (if (member "C:TAADDATT" (atoms-family 1)) "PASS" "FAIL")))
+(load "C:/TA/TA_COMPELETE/GPT CODE/TA_ADD_ATTRIBUTE/tests/wrapper-tests.lsp")
+(setq aa-menu-block (entmakex (list (cons 0 "INSERT") (cons 2 "TA_ADDATT_WRAPPER_TEST") (cons 10 (list 70.0 80.0 0.0)))))
+(sssetfirst nil (ssadd aa-menu-block))
+TAADDATT
+
+
+
+(setq aa-menu-log (open "C:/TA/TA_COMPELETE/GPT CODE/TA_ADD_ATTRIBUTE/tests/menu-result.txt" "w"))
+(write-line (if (and *TA-ADDATT-LAST-RESULT* (= 1 (car *TA-ADDATT-LAST-RESULT*)) (= 2 (nth 2 *TA-ADDATT-LAST-RESULT*))) "PASS: full command adds Attributes using Pickfirst and Enter defaults" "FAIL: full command") aa-menu-log)
+(close aa-menu-log)
+_.QUIT
+_Y
+

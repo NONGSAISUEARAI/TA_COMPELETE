@@ -1,0 +1,193 @@
+{
+  "source": "C:\\TA\\PPLINE CKST\\C1-C2_Finishes-Reflected Ceiling Plan\\Generic\\NEW SUM C1\\C1 C10\\CAD\\C10 ทำราคา\\BU2-DE-26110_โครงการ MRT PURPLE LINE 4 STATION (PP17 - PP20) PP18 C10 AL.BORDER+ACESSORIES+HOOK ON.html",
+  "sourceSha256": "86fca48ab683055217f1cf1217248250c25af5377784e78848f7342f6acb10e0",
+  "output": "C:\\TA\\TA_COMPELETE\\GPT CODE\\GPT CODE - ใบทำราคา\\outputs\\rfq_26110_border_updated_20261206\\BU2-DE-26110_โครงการ MRT PURPLE LINE 4 STATION (PP17 - PP20) PP18 C10 AL.BORDER+ACESSORIES+HOOK ON.html",
+  "mapping": [
+    {
+      "item": 16,
+      "code": "PJ25-031-PP18-al.Upper-Border-C-01",
+      "length": 1138,
+      "width": 870,
+      "qty": 4
+    },
+    {
+      "item": 17,
+      "code": "PJ25-031-PP18-al.Upper-Border-C-02",
+      "length": 1162,
+      "width": 870,
+      "qty": 12
+    },
+    {
+      "item": 18,
+      "code": "PJ25-031-PP18-al.Upper-Border-C-03",
+      "length": 1786,
+      "width": 870,
+      "qty": 32
+    },
+    {
+      "item": 19,
+      "code": "PJ25-031-PP18-al.Upper-Border-C-04",
+      "length": 1882,
+      "width": 870,
+      "qty": 20
+    },
+    {
+      "item": 20,
+      "code": "PJ25-031-PP18-al.Upper-Border-C-05",
+      "length": 2278,
+      "width": 870,
+      "qty": 8
+    },
+    {
+      "item": 21,
+      "code": "PJ25-031-PP18-al.Upper-Border-LC-01",
+      "length": 1088,
+      "width": 870,
+      "qty": 4
+    },
+    {
+      "item": 22,
+      "code": "PJ25-031-PP18-al.Upper-Border-LC-02",
+      "length": 1407,
+      "width": 870,
+      "qty": 1
+    },
+    {
+      "item": 23,
+      "code": "PJ25-031-PP18-al.Upper-Border-LC-03",
+      "length": 1443,
+      "width": 870,
+      "qty": 1
+    },
+    {
+      "item": 24,
+      "code": "PJ25-031-PP18-al.Upper-Border-LC-04",
+      "length": 1575,
+      "width": 870,
+      "qty": 2
+    },
+    {
+      "item": 25,
+      "code": "PJ25-031-PP18-Al.Lower-Border-C-01",
+      "length": 1138,
+      "width": 200,
+      "qty": 4
+    },
+    {
+      "item": 26,
+      "code": "PJ25-031-PP18-Al.Lower-Border-C-02",
+      "length": 1162,
+      "width": 200,
+      "qty": 12
+    },
+    {
+      "item": 27,
+      "code": "PJ25-031-PP18-Al.Lower-Border-C-03",
+      "length": 1786,
+      "width": 200,
+      "qty": 32
+    },
+    {
+      "item": 28,
+      "code": "PJ25-031-PP18-Al.Lower-Border-C-04",
+      "length": 1882,
+      "width": 200,
+      "qty": 20
+    },
+    {
+      "item": 29,
+      "code": "PJ25-031-PP18-Al.Lower-Border-C-05",
+      "length": 2278,
+      "width": 200,
+      "qty": 2
+    },
+    {
+      "item": 30,
+      "code": "PJ25-031-PP18-Al.Lower-Border-LC-01",
+      "length": 1162,
+      "width": 200,
+      "qty": 4
+    },
+    {
+      "item": 31,
+      "code": "PJ25-031-PP18-Al.Lower-Border-LC-02",
+      "length": 1481,
+      "width": 200,
+      "qty": 1
+    },
+    {
+      "item": 32,
+      "code": "PJ25-031-PP18-Al.Lower-Border-LC-03",
+      "length": 1517,
+      "width": 200,
+      "qty": 1
+    },
+    {
+      "item": 33,
+      "code": "PJ25-031-PP18-Al.Lower-Border-LC-04",
+      "length": 1650,
+      "width": 200,
+      "qty": 2
+    },
+    {
+      "item": 34,
+      "code": "PJ25-031-PP18-Al.Lower-Border-RC-01",
+      "length": 1162,
+      "width": 200,
+      "qty": 4
+    },
+    {
+      "item": 35,
+      "code": "PJ25-031-PP18-Al.Lower-Border-RC-02",
+      "length": 1481,
+      "width": 200,
+      "qty": 1
+    },
+    {
+      "item": 36,
+      "code": "PJ25-031-PP18-Al.Lower-Border-RC-03",
+      "length": 1517,
+      "width": 200,
+      "qty": 1
+    },
+    {
+      "item": 37,
+      "code": "PJ25-031-PP18-Al.Lower-Border-RC-04",
+      "length": 1650,
+      "width": 200,
+      "qty": 2
+    },
+    {
+      "item": 38,
+      "code": "PJ25-031-PP18-al.Upper-Border-RC-01",
+      "length": 1088,
+      "width": 870,
+      "qty": 4
+    },
+    {
+      "item": 39,
+      "code": "PJ25-031-PP18-al.Upper-Border-RC-02",
+      "length": 1407,
+      "width": 870,
+      "qty": 1
+    },
+    {
+      "item": 40,
+      "code": "PJ25-031-PP18-al.Upper-Border-RC-03",
+      "length": 1443,
+      "width": 870,
+      "qty": 1
+    },
+    {
+      "item": 41,
+      "code": "PJ25-031-PP18-al.Upper-Border-RC-04",
+      "length": 1575,
+      "width": 870,
+      "qty": 2
+    }
+  ],
+  "replacementQuantity": 178,
+  "upperQuantity": 92,
+  "lowerQuantity": 86,
+  "specPending": "Upper first nine source rows contain 1091-1099 H14; retained as reference only, FL stays blank as confirmed."
+}

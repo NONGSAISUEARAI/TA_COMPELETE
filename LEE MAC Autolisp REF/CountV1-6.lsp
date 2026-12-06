@@ -4,7 +4,7 @@
 ; nil = follow preview_scale; both nil = original table size (1.0).
 ; A numeric value must be greater than zero. Newly created tables only.
 ; This value comes directly from this file; saved .cfg does not override it.
-(setq count:table-scale 25)
+(setq count:table-scale 5)
 
 ; 2. Merge adjacent equal block names in Lookup/Dynamic/Attribute tables.
 ; T = merge, nil = repeat the name on every row. New tables only.

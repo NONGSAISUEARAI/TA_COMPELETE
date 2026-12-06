@@ -69336,3 +69336,86 @@
           ;
     )
 
+
+  (defun c:xline_val_  ()
+    (setq xline_val_ (cond ( (getint (strcat "\nspecify get rotation\n<" (rtos (setq xline_val_ (cond (xline_val_) (0) ) ) ) "> : " ) ) ) (xline_val_) ) )
+  )
+  (defun c:xline-line_xll (/ sel_ xline_ename_ xline_obj_ xline_obj_ins_)
+    (vl-load-com)
+
+    (if (setq sel_ (entsel "\nSpecify Block: "))
+      (progn
+        (setq xline_ename_ (car sel_))
+
+        (if (= "INSERT" (cdr (assoc 0 (entget xline_ename_))))
+          (progn
+            (setq xline_obj_
+              (vlax-ename->vla-object xline_ename_))
+
+            (setq xline_obj_ins_
+              (vlax-safearray->list
+                (vlax-variant-value
+                  (vla-get-InsertionPoint xline_obj_)
+                )
+              )
+            )
+            (cond
+              (;_case_1
+                 (and
+                    (= xline_val_ 0)
+
+                 )
+                  ;; สร้าง XLINE แนวนอน
+                    (entmake
+                      (list
+                        '(0 . "XLINE")
+                        '(100 . "AcDbEntity")
+                        '(100 . "AcDbXline")
+                        (cons 10 xline_obj_ins_)
+                        '(11 1.0 0.0 0.0)
+                      )
+                    )
+                   (princ "_case_1")
+              
+              )
+              (;_case_1
+                 (and
+                    (= xline_val_ 1)
+
+                 )
+                 (progn
+                   ;; สร้าง XLINE แนวตั้ง
+                    (entmake
+                      (list
+                        '(0 . "XLINE")
+                        '(100 . "AcDbEntity")
+                        '(100 . "AcDbXline")
+                        (cons 10 xline_obj_ins_)
+                        '(11 0.0 1.0 0.0)
+                      )
+                    )
+                   (princ "_case_1")
+                 )
+              )
+              (
+               (and 
+                (= xline_val_ nil)
+               )
+               (progn
+                 (alert "xline_val_ is nil. Please set xline_val_ to 0 or 1 before running the command.")
+               )
+              )
+            )
+          )
+              
+            
+                  
+          
+          (princ "\nSelected object is not a block.")
+        )
+      )
+    )
+    (princ)
+  )
+  
+    

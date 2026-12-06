@@ -1,0 +1,189 @@
+{
+  "source": "C:\\TA\\PPLINE CKST\\C1-C2_Finishes-Reflected Ceiling Plan\\Generic\\NEW SUM C1\\C1 C10\\CAD\\C10 ทำราคา\\BU2-DE-26110_โครงการ MRT PURPLE LINE 4 STATION (PP17 - PP20) PP18 C10 AL.BORDER+ACESSORIES+HOOK ON.html",
+  "sourceSha256": "c9afea94a0eab630824e81542400634dbd937f215ea9bacaa95d10f495d17ed0",
+  "output": "C:\\TA\\TA_COMPELETE\\GPT CODE\\GPT CODE - ใบทำราคา\\outputs\\rfq_26110_border_sorted_20261206\\BU2-DE-26110_โครงการ MRT PURPLE LINE 4 STATION (PP17 - PP20) PP18 C10 AL.BORDER+ACESSORIES+HOOK ON.html",
+  "mapping": [
+    {
+      "item": 16,
+      "description": "AL.2.0mm.thk.Sheet 870x1088mm. (PJ25-031-PP18-al.Upper-Border-RC-01)",
+      "qty": 4,
+      "length": "1088",
+      "width": "870"
+    },
+    {
+      "item": 17,
+      "description": "AL.2.0mm.thk.Sheet 870x1407mm. (PJ25-031-PP18-al.Upper-Border-RC-02)",
+      "qty": 1,
+      "length": "1407",
+      "width": "870"
+    },
+    {
+      "item": 18,
+      "description": "AL.2.0mm.thk.Sheet 870x1443mm. (PJ25-031-PP18-al.Upper-Border-RC-03)",
+      "qty": 1,
+      "length": "1443",
+      "width": "870"
+    },
+    {
+      "item": 19,
+      "description": "AL.2.0mm.thk.Sheet 870x1575mm. (PJ25-031-PP18-al.Upper-Border-RC-04)",
+      "qty": 2,
+      "length": "1575",
+      "width": "870"
+    },
+    {
+      "item": 20,
+      "description": "AL.2.0mm.thk.Sheet 870x1088mm. (PJ25-031-PP18-al.Upper-Border-LC-01)",
+      "qty": 4,
+      "length": "1088",
+      "width": "870"
+    },
+    {
+      "item": 21,
+      "description": "AL.2.0mm.thk.Sheet 870x1407mm. (PJ25-031-PP18-al.Upper-Border-LC-02)",
+      "qty": 1,
+      "length": "1407",
+      "width": "870"
+    },
+    {
+      "item": 22,
+      "description": "AL.2.0mm.thk.Sheet 870x1443mm. (PJ25-031-PP18-al.Upper-Border-LC-03)",
+      "qty": 1,
+      "length": "1443",
+      "width": "870"
+    },
+    {
+      "item": 23,
+      "description": "AL.2.0mm.thk.Sheet 870x1575mm. (PJ25-031-PP18-al.Upper-Border-LC-04)",
+      "qty": 2,
+      "length": "1575",
+      "width": "870"
+    },
+    {
+      "item": 24,
+      "description": "AL.2.0mm.thk.Sheet 870x1138mm. (PJ25-031-PP18-al.Upper-Border-C-01)",
+      "qty": 4,
+      "length": "1138",
+      "width": "870"
+    },
+    {
+      "item": 25,
+      "description": "AL.2.0mm.thk.Sheet 870x1162mm. (PJ25-031-PP18-al.Upper-Border-C-02)",
+      "qty": 12,
+      "length": "1162",
+      "width": "870"
+    },
+    {
+      "item": 26,
+      "description": "AL.2.0mm.thk.Sheet 870x1786mm. (PJ25-031-PP18-al.Upper-Border-C-03)",
+      "qty": 32,
+      "length": "1786",
+      "width": "870"
+    },
+    {
+      "item": 27,
+      "description": "AL.2.0mm.thk.Sheet 870x1882mm. (PJ25-031-PP18-al.Upper-Border-C-04)",
+      "qty": 20,
+      "length": "1882",
+      "width": "870"
+    },
+    {
+      "item": 28,
+      "description": "AL.2.0mm.thk.Sheet 870x2278mm. (PJ25-031-PP18-al.Upper-Border-C-05)",
+      "qty": 8,
+      "length": "2278",
+      "width": "870"
+    },
+    {
+      "item": 29,
+      "description": "AL.2.0mm.thk.Sheet 200x1162mm. (PJ25-031-PP18-Al.Lower-Border-RC-01)",
+      "qty": 4,
+      "length": "1162",
+      "width": "200"
+    },
+    {
+      "item": 30,
+      "description": "AL.2.0mm.thk.Sheet 200x1481mm. (PJ25-031-PP18-Al.Lower-Border-RC-02)",
+      "qty": 1,
+      "length": "1481",
+      "width": "200"
+    },
+    {
+      "item": 31,
+      "description": "AL.2.0mm.thk.Sheet 200x1517mm. (PJ25-031-PP18-Al.Lower-Border-RC-03)",
+      "qty": 1,
+      "length": "1517",
+      "width": "200"
+    },
+    {
+      "item": 32,
+      "description": "AL.2.0mm.thk.Sheet 200x1650mm. (PJ25-031-PP18-Al.Lower-Border-RC-04)",
+      "qty": 2,
+      "length": "1650",
+      "width": "200"
+    },
+    {
+      "item": 33,
+      "description": "AL.2.0mm.thk.Sheet 200x1162mm. (PJ25-031-PP18-Al.Lower-Border-LC-01)",
+      "qty": 4,
+      "length": "1162",
+      "width": "200"
+    },
+    {
+      "item": 34,
+      "description": "AL.2.0mm.thk.Sheet 200x1481mm. (PJ25-031-PP18-Al.Lower-Border-LC-02)",
+      "qty": 1,
+      "length": "1481",
+      "width": "200"
+    },
+    {
+      "item": 35,
+      "description": "AL.2.0mm.thk.Sheet 200x1517mm. (PJ25-031-PP18-Al.Lower-Border-LC-03)",
+      "qty": 1,
+      "length": "1517",
+      "width": "200"
+    },
+    {
+      "item": 36,
+      "description": "AL.2.0mm.thk.Sheet 200x1650mm. (PJ25-031-PP18-Al.Lower-Border-LC-04)",
+      "qty": 2,
+      "length": "1650",
+      "width": "200"
+    },
+    {
+      "item": 37,
+      "description": "AL.2.0mm.thk.Sheet 200x1138mm. (PJ25-031-PP18-Al.Lower-Border-C-01)",
+      "qty": 4,
+      "length": "1138",
+      "width": "200"
+    },
+    {
+      "item": 38,
+      "description": "AL.2.0mm.thk.Sheet 200x1162mm. (PJ25-031-PP18-Al.Lower-Border-C-02)",
+      "qty": 12,
+      "length": "1162",
+      "width": "200"
+    },
+    {
+      "item": 39,
+      "description": "AL.2.0mm.thk.Sheet 200x1786mm. (PJ25-031-PP18-Al.Lower-Border-C-03)",
+      "qty": 32,
+      "length": "1786",
+      "width": "200"
+    },
+    {
+      "item": 40,
+      "description": "AL.2.0mm.thk.Sheet 200x1882mm. (PJ25-031-PP18-Al.Lower-Border-C-04)",
+      "qty": 20,
+      "length": "1882",
+      "width": "200"
+    },
+    {
+      "item": 41,
+      "description": "AL.2.0mm.thk.Sheet 200x2278mm. (PJ25-031-PP18-Al.Lower-Border-C-05)",
+      "qty": 2,
+      "length": "2278",
+      "width": "200"
+    }
+  ]
+}

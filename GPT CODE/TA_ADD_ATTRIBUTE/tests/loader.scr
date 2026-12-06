@@ -1,0 +1,14 @@
+(load "C:/TA/TA_COMPELETE/GPT CODE/TA_ADD_ATTRIBUTE/TA_ADD_ATTRIBUTE.lsp")
+(setq aa-old-env-name *TA-ADDATT-DLL-PATH-ENV* *TA-ADDATT-DLL-PATH-ENV* "TA_ADDATT_LOADER_TEST_PATH_V1")
+(setq *TA-ADDATT-SEARCH-ROOTS* (list "C:/TA/TA_COMPELETE/GPT CODE/TA_ADD_ATTRIBUTE/tests/no-such-folder" "C:/TA/TA_COMPELETE/GPT CODE/TA_ADD_ATTRIBUTE"))
+(setq aa-loader-found (TA:find-in-tree "C:/TA/TA_COMPELETE/GPT CODE/TA_ADD_ATTRIBUTE" *TA-ADDATT-DLL-NAME*))
+(setq aa-loader-ready (TA-AA:ensure-net))
+(setq aa-loader-log (open "C:/TA/TA_COMPELETE/GPT CODE/TA_ADD_ATTRIBUTE/tests/loader-result.txt" "w"))
+(write-line (if aa-loader-found "PASS: TA:find-in-tree finds production DLL" "FAIL: recursive lookup") aa-loader-log)
+(write-line (if aa-loader-ready "PASS: loader skips nonexistent root then NETLOADs production DLL" "FAIL: loader readiness") aa-loader-log)
+(write-line (if (getenv *TA-ADDATT-DLL-PATH-ENV*) "PASS: successful DLL path remembered" "FAIL: path memory") aa-loader-log)
+(close aa-loader-log)
+(setq *TA-ADDATT-DLL-PATH-ENV* aa-old-env-name)
+_.QUIT
+_Y
+
