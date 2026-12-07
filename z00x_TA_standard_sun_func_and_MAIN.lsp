@@ -15659,6 +15659,220 @@
       ;
       (command "pselect"  att-pre_filter_set_xx_new-ss_ "" )
     )
+    (defun c:finding_dynamic_finddynval ()
+      (if (and 
+            ; (/= dyn-pre_filter_set_xx_ nil)
+            ; (= (TA:getkword "new input selection-set ?"  "Yes" "No"  dyn-pre_filter_set_xx_ "false") nil) ;พัง
+            (= 1 1)
+          )
+        (progn
+          ;selection_set_for_fillter_blk_name
+            (if  ;pre_select_ssget_or_post_select_ssget
+              (=
+                (setq dyn-pre_filter_set_xx_ (ssget "i"
+                                                  (list
+                                                    (cons 0 "INSERT") ;type of object
+                                                    ; (cons 8 "000 - GRID")   ;kind of layer
+                                                    ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                                    ; (cons 62 1)           ;kind of color call sign with color code index
+                                                  )
+                                            )
+                )
+                nil
+              )
+              (progn
+                (setq dyn-pre_filter_set_xx_ (ssget
+                                                  (list
+                                                    (cons 0 "INSERT") ;type of object
+                                                    ; (cons 8 "000 - GRID")   ;kind of layer
+                                                    ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                                    ; (cons 62 1)           ;kind of color call sign with color code index
+                                                  )
+                                            )
+                )
+              )
+              (sslength dyn-pre_filter_set_xx_)
+            )
+          ;
+        )
+      )
+      (setq dyn_list_ (list 
+                           "user input"
+                           "" 
+                           "" 
+                           "" 
+                           "" 
+                           "" 
+                           "" 
+                         )
+      )
+      (setq dyn_list_mode
+        (TA:choose_list_v4
+          dyn_list_
+          "select dyn_list_ mode"
+          dyn_list_mode
+        )
+      )
+      (setq dyn-value_list_ (list "user input" "PP17" "S2214V" "SA-09101" "PP18" "SA-05611" "PP19" "NS-1S-E0114" "SD-9211" "standard_varies_shape") )
+      (setq dyn-value_multi-list_ (list 
+                                    (list "")
+                                    (list "Detail 1" "Detail 2" "Detail 3" "Detail 4" "Detail 5" "Detail 6"  )
+                                    (list "Detail 7" "Detail 8" "Detail 9" "Detail 10" "Detail 11" "Detail 12" )
+                                    (list "Detail 13" "Detail 14" "Detail 15" "Detail 16" "Detail 17" "Detail 18"  )
+                                    (list "Detail 19" "Detail 20")
+                                    (list "A-1" "A-2" "B-1" "B-2" "D-1") ;6
+                                    (list "B-3" "C-1" ) ;7
+                                    (list "TYPE 26" "TYPE 2" "TYPE 28" ) ;7
+                                  )
+      )
+      (cond
+        ( (= dyn-finder_mode "match_value")
+          (progn 
+            (setq dyn-match_value_ (TA:choose_list_v3
+                               dyn-value_list_
+                               "Specify Macth Case Attribute Value"
+                               (if (and
+                                        (= dyn-match_value_exval nil)
+                                        (= dyn-match_value_ nil)
+                                   )
+                                 (progn
+                                   (setq dyn-match_value_exval 1)
+                                 )
+                                 (setq dyn-match_value_exval
+                                       (+ (vl-position
+                                            dyn-match_value_
+                                            dyn-value_list_
+                                          )
+                                          1
+                                       )
+                                 )
+                               )
+                     )
+            )
+            (setq dyn-value_list_val dyn-match_value_)
+          )
+        )
+        ( (= dyn-finder_mode "*wildcard_value*")
+          (progn
+            (if (and 
+                  (= 
+                    (vl-catch-all-error-p 
+                      (vl-catch-all-apply 
+                        (function 
+                          (lambda () 
+                            (setq wildcard_value 
+                                  (TA:choose_list_v3 
+                                    dyn-value_list_
+                                    "select block"
+                                    (if (or (= wildcard_value_exval nil) (= wildcard_value nil) )
+                                      (progn 
+                                        (setq wildcard_value_exval 1)
+                                      )
+                                      (setq wildcard_value_exval (+ (vl-position wildcard_value dyn-value_list_ ) 1 ) )
+                                    )
+                                  )
+                            )
+                          )
+                        )
+                      )
+                    )
+                    nil
+                  )
+                  (/= wildcard_value "user input")
+                )
+              (progn
+                wildcard_value
+              )
+              (setq wildcard_value_str-val_ ;Get-string by keep previous value
+                  (if
+                    (or
+                      (/= (setq wildcard_value_str-val_val (getstring (strcat "\nSpecify Pattern name <" (if wildcard_value_str-val_ wildcard_value_str-val_ "") ">: ") ) ) "" )
+                    )
+                      (progn
+                        (setq wildcard_value_str-val_ wildcard_value_str-val_val)
+                        (setq wildcard_value_str-val_keep_val_ wildcard_value_str-val_val)
+                      )
+                    (setq wildcard_value_str-val_val wildcard_value_str-val_keep_val_)
+                  )
+              )
+            )
+            (setq dyn-value_list_val wildcard_value_str-val_)
+          )
+        )
+        ( (= dyn-finder_mode "numbering")
+          (progn
+            (setq filter_min_range_ (cond ( (getreal (strcat "\nspecify get filter_min_range_ \n<" (rtos (setq filter_min_range_ (cond (filter_min_range_) (1.0) ) ) ) "> : " ) ) ) (filter_min_range_) ) )
+            (setq filter_max_range_ (cond ( (getreal (strcat "\nspecify get filter_max_range_ \n<" (rtos (setq filter_max_range_ (cond (filter_max_range_) (1.0) ) ) ) "> : " ) ) ) (filter_max_range_) ) )
+          )
+        )
+        ( (= dyn-finder_mode "multi-name")
+          (progn
+            (setq dyn-value_multi-list_val_ (cond ( (getint (strcat "\nspecify list set for matching \n<" (rtos (setq dyn-value_multi-list_val_ (cond (dyn-value_multi-list_val_) (1.0) ) ) ) "> : " ) ) ) (dyn-value_multi-list_val_) ) )
+              
+          )
+        )
+        
+      )
+      
+      ;preloop_and_while
+        (setq dyn-pre_filter_set_xx_i 0)
+        (setq dyn-pre_filter_set_xx_new-ss_ (ssadd))
+        (while (and 
+                 (= (type dyn-pre_filter_set_xx_) 'PICKSET)
+                 (< dyn-pre_filter_set_xx_i (sslength dyn-pre_filter_set_xx_))
+               )
+          (setq dyn-pre_filter_set_xx_ename_ (ssname dyn-pre_filter_set_xx_ dyn-pre_filter_set_xx_i)) 
+          (setq dyn-pre_filter_set_xx_obj_ (vlax-ename->vla-object  dyn-pre_filter_set_xx_ename_))
+          (if (and 
+                (= (vla-get-isdynamicblock dyn-pre_filter_set_xx_obj_) :vlax-true)
+                (/= (setq dyn-pre_filter_set_xx_obj_val-list_ (LM:get dyn-pre_filter_set_xx_obj_)) nil)
+                (or 
+                  (= dyn-finder_mode "match_value")
+                  (= dyn-finder_mode "*wildcard_value*")
+                )
+              )
+            (progn
+              (if (/= (setq dyn-pre_filter_set_xx_obj_match-val_ (TA:wcmatch_list  (list dyn-value_list_val) dyn-pre_filter_set_xx_obj_val-list_ nil)) nil)
+                (progn
+                  (setq dyn-pre_filter_set_xx_new-ss_ (ssadd dyn-pre_filter_set_xx_ename_ dyn-pre_filter_set_xx_new-ss_ ))
+                )
+              )
+              
+            )
+          )
+          (if (and 
+                (= (vla-get-hasattributes dyn-pre_filter_set_xx_obj_) :vlax-true)
+                (/= (setq dyn-pre_filter_set_xx_obj_val-list_ (LM:vl-getattributevalue-val-TA-Modifies dyn-pre_filter_set_xx_obj_)) nil)
+                (or 
+                  (= dyn-finder_mode "numbering")
+                )
+              )
+            (progn
+              (setq tester_save (list "asd245"  "2dsg398598ifasa" "Sdasf" "900 mm.") )
+              
+              (vl-list->string tester_save )
+            )
+          )
+          (if (and 
+                (= (vla-get-hasattributes dyn-pre_filter_set_xx_obj_) :vlax-true)
+                (/= (setq dyn-pre_filter_set_xx_obj_val-list_ (LM:vl-getattributevalue-val-TA-Modifies dyn-pre_filter_set_xx_obj_)) nil)
+                (and 
+                  (= dyn-finder_mode "multi-name")
+                )
+              )
+            (progn
+              (if (/= (setq dyn-pre_filter_set_xx_obj_match-val_ (TA:wcmatch_list  (nth (fix dyn-value_multi-list_val_) dyn-value_multi-list_) dyn-pre_filter_set_xx_obj_val-list_ nil)) nil)
+                (progn
+                  (setq dyn-pre_filter_set_xx_new-ss_ (ssadd dyn-pre_filter_set_xx_ename_ dyn-pre_filter_set_xx_new-ss_ ))
+                )
+              )
+            )
+          )
+          (setq dyn-pre_filter_set_xx_i (+ dyn-pre_filter_set_xx_i 1))
+        )
+      ;
+      (command "pselect"  att-pre_filter_set_xx_new-ss_ "" )
+    )
     (defun c:FINDTXT (/ key ss)
       (setq key (getstring T "\nSpecify text to find: "))
 
