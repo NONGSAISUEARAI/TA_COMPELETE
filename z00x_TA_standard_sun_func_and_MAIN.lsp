@@ -1661,6 +1661,115 @@
       ;คงพฤติกรรมเรียงกลับตามฟังก์ชันเดิม
       (reverse filter_result_)
     )
+    (defun TA:wcmatch_list_rev03
+      (include_list_ exclude_list_ list_data_ strcase_val
+      / result_ data_i_ pattern_i_ item_ pattern_ text_
+        test_pattern_ excluded_ found_ all_found_ matched_)
+
+      ;1. ถ้าพบ exclude ที่ใดในข้อมูล ให้ nil ทั้งชุด
+      (setq excluded_ nil)
+      (setq data_i_ 0)
+
+      (while (and (not excluded_) (< data_i_ (length list_data_)))
+        (setq item_ (nth data_i_ list_data_))
+
+        (if (= (type item_) 'STR)
+          (progn
+            (setq text_ (if strcase_val item_ (strcase item_ T)))
+            (setq pattern_i_ 0)
+
+            (while (and (not excluded_)
+                        (< pattern_i_ (length exclude_list_)))
+              (setq pattern_ (nth pattern_i_ exclude_list_))
+
+              (if (= (type pattern_) 'STR)
+                (progn
+                  (setq test_pattern_
+                    (if strcase_val pattern_ (strcase pattern_ T))
+                  )
+                  (if (wcmatch text_ test_pattern_)
+                    (setq excluded_ T)
+                  )
+                )
+              )
+              (setq pattern_i_ (1+ pattern_i_))
+            )
+          )
+        )
+        (setq data_i_ (1+ data_i_))
+      )
+
+      ;2. ตรวจว่า include ทุก pattern พบในข้อมูล
+      (setq all_found_ (not excluded_))
+      (setq pattern_i_ 0)
+
+      (while (and all_found_ (< pattern_i_ (length include_list_)))
+        (setq pattern_ (nth pattern_i_ include_list_))
+        (setq test_pattern_
+          (if strcase_val pattern_ (strcase pattern_ T))
+        )
+        (setq found_ nil)
+        (setq data_i_ 0)
+
+        (while (and (not found_) (< data_i_ (length list_data_)))
+          (setq item_ (nth data_i_ list_data_))
+
+          (if
+            (and
+              (= (type item_) 'STR)
+              (wcmatch
+                (if strcase_val item_ (strcase item_ T))
+                test_pattern_
+              )
+            )
+            (setq found_ T)
+          )
+          (setq data_i_ (1+ data_i_))
+        )
+
+        (if (not found_)
+          (setq all_found_ nil)
+        )
+        (setq pattern_i_ (1+ pattern_i_))
+      )
+
+      ;3. ถ้าผ่าน ให้คืนเฉพาะข้อมูลที่ตรง include
+      (if all_found_
+        (progn
+          (setq result_ ())
+          (setq data_i_ 0)
+
+          (while (< data_i_ (length list_data_))
+            (setq item_ (nth data_i_ list_data_))
+            (setq matched_ nil)
+            (setq pattern_i_ 0)
+
+            (if (= (type item_) 'STR)
+              (while (and (not matched_)
+                          (< pattern_i_ (length include_list_)))
+                (setq pattern_ (nth pattern_i_ include_list_))
+                (if
+                  (wcmatch
+                    (if strcase_val item_ (strcase item_ T))
+                    (if strcase_val pattern_ (strcase pattern_ T))
+                  )
+                  (setq matched_ T)
+                )
+                (setq pattern_i_ (1+ pattern_i_))
+              )
+            )
+
+            (if matched_
+              (setq result_ (cons item_ result_))
+            )
+            (setq data_i_ (1+ data_i_))
+          )
+
+          (reverse result_)
+        )
+        nil
+      )
+    )
     (defun TA:list-to-ss (ename-lst ss-name)  
       (setq ss-name (ssadd))
       (if (= (type ename-lst) 'LIST)
@@ -15501,15 +15610,18 @@
       )
       (setq att-value_list_ (list "user input" "PP17" "S2214V" "SA-09101" "PP18" "SA-05611" "PP19" "NS-1S-E0114" "SD-9211" "standard_varies_shape") )
       (setq att-value_multi-list_ (list 
-                                    (list "")
-                                    (list "Detail 1" "Detail 2" "Detail 3" "Detail 4" "Detail 5" "Detail 6"  )
-                                    (list "Detail 7" "Detail 8" "Detail 9" "Detail 10" "Detail 11" "Detail 12" )
-                                    (list "Detail 13" "Detail 14" "Detail 15" "Detail 16" "Detail 17" "Detail 18"  )
-                                    (list "Detail 19" "Detail 20")
-                                    (list "A-1" "A-2" "B-1" "B-2" "D-1") ;6
-                                    (list "B-3" "C-1" ) ;7
+                                    (list "user input")
+                                    (list "Detail 1" "Detail 2" "Detail 3" "Detail 4" "Detail 5" "Detail 6"  ) ;1
+                                    (list "Detail 7" "Detail 8" "Detail 9" "Detail 10" "Detail 11" "Detail 12" ) ;2
+                                    (list "Detail 13" "Detail 14" "Detail 15" "Detail 16" "Detail 17" "Detail 18"  ) ;3
+                                    (list "Detail 19" "Detail 20") ;4
+                                    (list "A-1" "A-2" "B-1" "B-2" "D-1") ;5
+                                    (list "B-3" "C-1" ) ;6
                                     (list "TYPE 26" "TYPE 2" "TYPE 28" ) ;7
-                                  )
+                                    (list (list "*SINGLE BLANK*" "*1163*") (list "*corner*" "*edge*")) ;8
+                                    (list (list "*DOUBLE BLANK*" "*1440*") (list "*corner*" "*edge*")) ;9
+                                    (list (list "*SINGLE BLANK*" (getstring )) (list "*corner*" "*edge*")) ;10
+                                    (list (list "*DOUBLE BLANK*" (getstring )) (list "*corner*" "*edge*")) ;11
       )
       (cond
         ( (= att-finder_mode "match_value")
@@ -15593,12 +15705,69 @@
         )
         ( (= att-finder_mode "multi-name")
           (progn
-            (setq att-value_multi-list_val_ (cond ( (getint (strcat "\nspecify list set for matching \n<" (rtos (setq att-value_multi-list_val_ (cond (att-value_multi-list_val_) (1.0) ) ) ) "> : " ) ) ) (att-value_multi-list_val_) ) )
-              
+            (setq att-value_multi-list_val_ (cond ( (getint (strcat "\nspecify list set for matching" "\n0 = user input" (progn (setq att-value_i_ 0) (apply 'strcat (mapcar '(lambda (item_) (setq att-value_i_ (1+ att-value_i_)) (strcat "\n" (itoa att-value_i_) " = " (vl-princ-to-string item_) ) ) (cdr att-value_multi-list_) ) ) ) "\n<" (rtos (setq att-value_multi-list_val_ (cond (att-value_multi-list_val_) (1.0)) ) ) "> : " ) ) ) (att-value_multi-list_val_) ) )
+            (if ( = att-value_multi-list_val_ 0)
+              (progn
+                (setq att-value_multi-list_txt ;Get-string by keep previous value
+                    (if
+                      (or
+                        (/= (setq att-value_multi-list_txtval (getstring T (strcat "\nSpecify Pattern name \npess \\ for spilt finder <" (if att-value_multi-list_txt att-value_multi-list_txt "") ">: ") ) ) "" )
+                      )
+                        (progn
+                          (setq att-value_multi-list_txt att-value_multi-list_txtval)
+                          (setq att-value_multi-list_txtkeep_val_ att-value_multi-list_txtval)
+                        )
+                      (setq att-value_multi-list_txtval att-value_multi-list_txtkeep_val_)
+                    )
+                )
+                (defun TAS:Split_Quoted_By_SlashSlash
+                  (input_ / group_list_ result_ part_ pos_ start_ quote_ text_ item_list_)
+
+                  ;แบ่งเป็นกลุ่มด้วย //
+                  (setq group_list_ ())
+                  (setq start_ 1)
+
+                  (while (setq pos_ (vl-string-search "//" input_ (1- start_)))
+                    (setq part_ (substr input_ start_ (- pos_ (1- start_))))
+                    (setq group_list_ (cons part_ group_list_))
+                    (setq start_ (+ pos_ 3))
+                  )
+
+                  (setq group_list_ (reverse (cons (substr input_ start_) group_list_)))
+
+                  ;ดึงข้อความที่อยู่ระหว่างเครื่องหมาย "
+                  (setq result_ ())
+                  (while group_list_
+                    (setq part_ (car group_list_))
+                    (setq item_list_ ())
+
+                    (while (setq pos_ (vl-string-search "\"" part_))
+                      (setq part_ (substr part_ (+ pos_ 2)))
+
+                      (if (setq quote_ (vl-string-search "\"" part_))
+                        (progn
+                          (setq text_ (substr part_ 1 quote_))
+                          (setq item_list_ (cons text_ item_list_))
+                          (setq part_ (substr part_ (+ quote_ 2)))
+                        )
+                        (setq part_ "")
+                      )
+                    )
+
+                    (setq result_ (cons (reverse item_list_) result_))
+                    (setq group_list_ (cdr group_list_))
+                  )
+
+                  (reverse result_)
+                )
+                (setq att-value_multi-list_func_ (TAS:Split_Quoted_By_SlashSlash att-value_multi-list_txt))
+              )
+            )
+            
           )
         )
         
-      )
+      ) 
       
       ;preloop_and_while
         (setq att-pre_filter_set_xx_i 0)
@@ -15647,7 +15816,16 @@
                 )
               )
             (progn
-              (if (/= (setq att-pre_filter_set_xx_obj_match-val_ (TA:wcmatch_list  (nth (fix att-value_multi-list_val_) att-value_multi-list_) att-pre_filter_set_xx_obj_val-list_ nil)) nil)
+              (if (/= 
+                    (setq att-pre_filter_set_xx_obj_match-val_ (TA:wcmatch_list_rev03 
+                                                                 (car (nth (fix att-value_multi-list_val_) att-value_multi-list_ ) )
+                                                                 (cadr (nth (fix att-value_multi-list_val_) att-value_multi-list_ ) )
+                                                                 att-pre_filter_set_xx_obj_val-list_
+                                                                 nil
+                                                               )
+                    )
+                    nil
+                  )
                 (progn
                   (setq att-pre_filter_set_xx_new-ss_ (ssadd att-pre_filter_set_xx_ename_ att-pre_filter_set_xx_new-ss_ ))
                 )
