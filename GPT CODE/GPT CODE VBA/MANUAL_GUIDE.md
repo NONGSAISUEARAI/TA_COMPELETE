@@ -19,16 +19,18 @@
 
 ### `FORCSV` — [A_FUNC_FORCSV.bas](A_FUNC_FORCSV.bas)
 
-`=FORCSV(SourceRange,[AdditionalRange...],[Separator],[RemoveBlank])`
+`=FORCSV(SourceValue,[AdditionalValue...],[Separator],[RemoveBlank])`
 
 | Argument | ความหมาย |
 | --- | --- |
-| `SourceRange` | ช่วงแรกที่ต้องการต่อข้อความ |
-| `AdditionalRange...` | ช่วงเพิ่มเติมได้หลายช่วง ต่อข้อมูลตามลำดับที่ส่งเข้าไป |
+| `SourceValue` | ช่วงเซลล์ ค่าเดี่ยว หรือผลลัพธ์ของสูตร/array ที่ต้องการต่อข้อความ |
+| `AdditionalValue...` | ช่วงเซลล์ ค่าเดี่ยว หรือผลลัพธ์ของสูตร/array เพิ่มเติม ต่อข้อมูลตามลำดับที่ส่งเข้าไป |
 | `Separator` | ข้อความคั่น; ค่าเริ่มต้น `","` |
 | `RemoveBlank` | `TRUE` (ค่าเริ่มต้น) ข้ามเซลล์ว่าง; `FALSE` รักษาตำแหน่งว่างไว้ |
 
-ตัวอย่าง `=FORCSV(A1:D1,",",FALSE)` อาจได้ `A,,C,D` ถ้า B1 ว่าง; `=FORCSV(A1:D1,F1:G1,";",TRUE)` ต่อหลายช่วงโดยคั่น `;`
+ตัวอย่าง `=FORCSV(A1:D1,",",FALSE)` อาจได้ `A,,C,D` ถ้า B1 ว่าง; `=FORCSV(A1:D1,F1:G1,";",TRUE)` ต่อหลายช่วงโดยคั่น `;`; `=FORCSV(TEXTBEFORE(A1,"-"),B1:C1,",",TRUE)` ใช้ผลลัพธ์ของสูตรเป็น argument แรก; `=FORCSV(A1:D1,IF(E1="","",UPPER(E1))," | ",FALSE)` ใช้สูตรใน argument เพิ่มเติม; `=FORCSV(SEQUENCE(1,3),",")` ต่อค่า array เป็น `1,2,3` โดยอ่านทีละแถว
+
+เมื่อส่งสูตรที่คืน **ข้อความ** ใน argument เพิ่มเติม ให้ระบุ `Separator` ต่อท้ายข้อความนั้นเสมอ เพราะข้อความตัวสุดท้ายจะถูกตีความว่าเป็นตัวคั่น
 
 ### `CSVFIELD` — เลือก revision เดียว
 

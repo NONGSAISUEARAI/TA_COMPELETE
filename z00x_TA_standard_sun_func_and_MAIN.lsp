@@ -13017,15 +13017,7 @@
       (setq pl_entget_ (entget pl_ename_))
       (setq pl_entget_list_vtx_pt_ (mapcar '(lambda (x) (if (= (getvar "WORLDUCS") 0) (trans (cdr x) 0 1) (cdr x) ) ) (vl-remove-if-not '(lambda (x) (= 10 (car x))) pl_entget_ ) ) )
       
-      (setq ERR_
-        (vl-catch-all-apply
-          (function
-            (lambda ()
-              (setq selection_object_list_value_ (TA:choose_list_ selection_object_list_))
-            )
-          )
-        )
-      )
+
       (if (= (vl-catch-all-error-p err) nil)
         (progn
           (setvar "osmode" 0)
@@ -15622,6 +15614,7 @@
                                     (list (list "*DOUBLE BLANK*" "*1440*") (list "*corner*" "*edge*")) ;9
                                     (list (list "*SINGLE BLANK*" (getstring )) (list "*corner*" "*edge*")) ;10
                                     (list (list "*DOUBLE BLANK*" (getstring )) (list "*corner*" "*edge*")) ;11
+                                  )
       )
       (cond
         ( (= att-finder_mode "match_value")

@@ -1,0 +1,6 @@
+(setvar "SECURELOAD" 0)
+(princ (strcat "\nTRUSTEDPATHS=" (getvar "TRUSTEDPATHS")))
+(load "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/GPT CODE/GPT CODEX HTML/selins.LSP")
+(princ "\nSELINS_LOAD_TEST_OK")
+(princ (_selins:mcs->wcs '(-1.0 1.0 0.0) '((0.707107 0.707107 0.0) (-0.707107 0.707107 0.0) (0.0 0.0 1.0) (4.94975 4.94975 0.0))))
+(princ)
