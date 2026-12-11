@@ -1,10 +1,10 @@
 ; presetting
 ; Overall table scale relative to the current Table Style.
 ; 1.0 = original size, 2.0 = double size, 0.5 = half size.
-; nil = follow preview_scale; both nil = original table size (1.0).
+; nil = follow preview_scale; Preview nil/0 = original table size (1.0).
 ; A numeric value must be greater than zero. Newly created tables only.
 ; This value comes directly from this file; saved .cfg does not override it.
-(setq count:table-scale 5)
+(setq count:table-scale 3)
 
 ; 2. Merge adjacent equal block names in Lookup/Dynamic/Attribute tables.
 ; T = merge, nil = repeat the name on every row. New tables only.
@@ -13,10 +13,11 @@
 
 ; 3. Physical Preview scale: drawing convention 1 drawing unit = 1 mm.
 ; 1.0 = 1:1 (1900 mm -> 1900 units), 0.1 = 1:10, 0.01 = 1:100.
-; nil = auto-fit (size follows table-scale). A number must be greater than zero.
+; nil = auto-fit (size follows table-scale); 0 = hide the Preview column.
+; A positive number specifies the physical Preview scale.
 ; Applied AFTER table-scale, so the requested Preview size is not multiplied again.
 ; A representative source reference is copied, preserving its actual Scale/state.
-(setq count:preview_scale nil)
+(setq count:preview_scale 0)
 
 ; 4. Preview rotation: T = keep the representative source block's actual angle.
 ; A number = absolute angle in degrees, counterclockwise from drawing +X.
@@ -30,6 +31,33 @@
 ; Display uses the same precision, without padding trailing zeros.
 ; Attribute strings, block geometry, Preview scales and Count are not rounded.
 (setq count:decimal_precision 2)
+
+; 6. Name column: 0 = hide, 1 = show (including normal Block Name reports).
+; Name is display metadata in field reports, never an implicit grouping key.
+; With no selected Lookup/Dynamic/Attribute field, count by block name as usual.
+; Name-cell merging is skipped while Name is hidden.
+(setq count:show_name 0)
+
+; 7. Row number column: 0 = off, 1 = on. Numbers run 1..N after sorting.
+; Display only: does not affect grouping, Count, or merge with Name cells.
+(setq count:show_number 1)
+
+; 8. Column widths in FINAL drawing units (1 unit = 1 mm in mm drawings).
+; nil = automatic width per column; a positive number = requested width.
+; Applied after table-scale, so explicit widths are not multiplied again.
+; AutoCAD minimum widths still apply. Physical Preview expands if needed
+; to preserve preview_scale; auto-fit Preview uses the requested cell width.
+(setq count:column_widths
+   '(
+        (number    . 50)  ; No.
+        (name      . nil)  ; Name / Block Name
+        (preview   . nil)  ; Preview
+        (lookup    . nil)  ; Lookup
+        (dynamic   . nil)  ; Dynamic Parameter
+        (attribute . nil)  ; Attribute
+        (count     . nil)  ; Count
+    )
+)
 
 ; Default settings for Count V1.6.
 ; Existing saved settings (.cfg / BLKCOUNTSETTINGS) take priority.
@@ -121,6 +149,12 @@
 ;;    both physical-scale and auto-fit Preview modes.                 ;;
 ;;  - 2026-11-27: Numeric decimal precision before filtering/grouping  ;;
 ;;    and display; preserves Attribute text and original geometry.     ;;
+;;  - 2026-12-11: Count by selected fields only across block names;    ;;
+;;    retain contributing names and representative Preview as metadata.;;
+;;  - Optional No. column (0/1), numbered after sorting; adjusts Name  ;;
+;;    merge and Preview column indexes without changing Count.        ;;
+;;  - Independent column widths: auto or explicit final drawing units,;;
+;;    mapped by field kind and compatible with physical Preview scale.;;
 ;;----------------------------------------------------------------------;;
 
 (setq count:version "1-6")
@@ -166,7 +200,7 @@
         fil flt fnm fields headers fileheaders
         hgt
         idx ins
-        lst named
+        lst named namevisible
         ord out
         row range
         sel srt
@@ -276,6 +310,10 @@
                   lst (count:buildfilterreport sel fields))
             (if named
                 (setq ed4 "Count" tg2 "1" tg3 "1"))
+            (setq namevisible (count:leadingnamep fields))
+            ;; A normal count without Name still needs quantity information.
+            (if (and (null fields) (not (count:shownamep))) (setq tg3 "1"))
+            (setq tg2 (count:previewcolumn tg2))
             (setq headers (count:reportheaders fields tg2 tg3 ed2 ed3 ed4)
                   fileheaders (count:reportheaders fields "0" tg3 ed2 ed3 ed4))
             (setq lst (count:sortreport lst (if (= "tab" out) "blk" srt) ord))
@@ -291,12 +329,8 @@
                     )
                     (prinn (count:lst->str fileheaders "\t"))
                     (prinn (count:padbetween "" "" "-"   60))
-                    (if (= "1" tg3)
-                        (foreach itm lst
-                            (prinn (count:lst->str (car (count:reporttextrows (list itm) "1" named)) "\t"))
-                        )
-                        (foreach itm lst (prinn (car itm)))
-                    )
+                    (foreach itm (count:reporttextrows lst tg3 named)
+                        (prinn (count:lst->str itm "\t")))
                     (prinn (count:padbetween "" "" "=" 60))
                     (textpage)
                 )
@@ -340,11 +374,13 @@
                     (setq row 2)
                     (foreach itm lst
                         (setq col -1)
-                        (if named (vla-settext tab row (setq col (1+ col)) (cadddr itm)))
+                        (if (count:shownumberp)
+                            (vla-settext tab row (setq col (1+ col)) (itoa (1- row))))
+                        (if namevisible (vla-settext tab row (setq col (1+ col)) (cadddr itm)))
                         (if (= "1" tg2)
                             (count:setblocktablerecord tab row (setq col (1+ col)) (caddr itm))
                         )
-                        (foreach txt (car (count:reporttextrows (list itm) tg3 nil))
+                        (foreach txt (count:reportcells itm tg3 nil)
                             (vla-settext tab row (setq col (1+ col)) txt)
                         )
                         (setq row (1+ row))
@@ -353,9 +389,10 @@
                         (vla-settext tab 0 0 ed1)
                         (vla-deleterows tab 0 1)
                     )
-                    (if named
+                    (if namevisible
                         (foreach range (count:namemergegroups lst (if (= "1" tg1) 2 1) count:merge-name-cells)
-                            (vla-mergecells tab (car range) (cdr range) 0 0)))
+                            (vla-mergecells tab (car range) (cdr range)
+                                (count:namecolumnindex) (count:namecolumnindex))))
                     (setq tablescale (count:tablescalefactor))
                     (if (/= 1.0 tablescale)
                         (progn
@@ -364,9 +401,10 @@
                             (vla-scaleentity tab (vlax-3D-point (trans ins 1 0)) tablescale)
                         )
                     )
+                    (count:applycolumnwidths tab lst fields tg2 tg3 headers (* hgt tablescale))
                     (if (= "1" tg2)
                         (count:applypreviews tab lst (if (= "1" tg1) 2 1)
-                                            (if named 1 0) (count:previewscalefactor)))
+                                            (count:previewcolumnindex fields) (count:previewscalefactor)))
                 )
                 (   (setenv "LMac\\countdir" (count:fixdir (vl-filename-directory fnm)))
                     (if
@@ -420,19 +458,28 @@
 (defun count:tablescalefactor nil
     (cond
         ((null count:table-scale)
-            (if (null count:preview_scale) 1.0 (count:previewscalefactor)))
+            (if (or (null count:preview_scale) (count:previewdisabledp))
+                1.0 (count:previewscalefactor)))
         ((and (numberp count:table-scale) (< 0 count:table-scale)) count:table-scale)
         (t
             (princ "\nInvalid count:table-scale; using 1.0. Use nil to follow Preview or a positive number.")
             1.0))
 )
 
+(defun count:previewdisabledp nil
+    (and (numberp count:preview_scale) (= 0 count:preview_scale))
+)
+
+(defun count:previewcolumn ( requested )
+    (if (count:previewdisabledp) "0" requested)
+)
+
 (defun count:previewscalefactor nil
     (cond
-        ((null count:preview_scale) nil)
+        ((or (null count:preview_scale) (count:previewdisabledp)) nil)
         ((and (numberp count:preview_scale) (< 0 count:preview_scale)) count:preview_scale)
         (t
-            (princ "\nInvalid count:preview_scale; using 1.0. Use nil for auto-fit or a positive scale.")
+            (princ "\nInvalid count:preview_scale; using 1.0. Use 0 to hide, nil for auto-fit, or a positive scale.")
             1.0))
 )
 
@@ -976,35 +1023,48 @@
     (count:lookupentry (vlax-ename->vla-object ent) spec)
 )
 
-;; Report rows: (value-or-values quantity preview-block-record-name effective-name [source-ename]).
-;; Keep the actual DXF 2 block record so dynamic previews show the selected state.
-(defun count:addreportrow ( value preview name rows / old )
+;; Report rows: (value-or-values quantity preview-record display-names source-ename names-list).
+;; Selected-field reports group ONLY by selected values; name/Preview are metadata.
+;; The plain block counter (no selected fields) explicitly groups by block name.
+(defun count:accumulatereportrow ( value preview name ent rows byname / old names )
     (setq value (count:roundvalue value))
     (if (setq old (vl-some
-            '(lambda ( x ) (if (and (= (strcase name) (strcase (cadddr x)))
+            '(lambda ( x ) (if (and (or (not byname) (= (strcase name) (strcase (cadddr x))))
                                    (count:lookupvalueequal value (car x))) x)) rows))
-        (subst (append (list (car old) (1+ (cadr old)) (caddr old) (cadddr old)) (cddddr old)) old rows)
-        (append rows (list (list value 1 preview name))))
+        (progn
+            (setq names (nth 5 old))
+            (if (null names) (setq names (list (cadddr old))))
+            (if (not (member (strcase name) (mapcar 'strcase names)))
+                (setq names (vl-sort (cons name names)
+                    '(lambda (a b) (< (strcase a) (strcase b))))))
+            (subst (list (car old) (1+ (cadr old)) (caddr old)
+                         (count:lst->str names ", ")
+                         (if (nth 4 old) (nth 4 old) ent) names) old rows))
+        (append rows (list (list value 1 preview name ent (list name)))))
 )
 
-(defun count:addreportentity ( value preview name ent rows / result lastrow )
-    (setq result (count:addreportrow value preview name rows))
-    (if (< (length rows) (length result))
-        (progn
-            (setq lastrow (last result))
-            (setq result (subst (append lastrow (list ent)) lastrow result))))
-    result
+(defun count:addreportrow ( value preview name rows )
+    (count:accumulatereportrow value preview name nil rows T)
+)
+
+(defun count:addreportentity ( value preview name ent rows )
+    (count:accumulatereportrow value preview name ent rows T)
+)
+
+(defun count:addselectedentity ( value preview name ent rows )
+    (count:accumulatereportrow value preview name ent rows nil)
 )
 
 (defun count:buildreport ( sel lookup / idx ent entry name rows )
+    (if lookup
+        (mapcar '(lambda ( x ) (cons (count:variantstring (caar x)) (cdr x)))
+            (count:buildfilterreport sel (list (list 'lookup lookup))))
+        (progn
     (setq idx 0)
     (repeat (sslength sel)
-        (setq ent (ssname sel idx) idx (1+ idx) name (count:effectivename ent))
-        (if lookup
-            (if (setq entry (count:entitylookupentry ent lookup))
-                (setq rows (count:addreportentity (car entry) (cdr (assoc 2 (entget ent))) name ent rows)))
-            (setq rows (count:addreportentity name name name ent rows))))
-    (mapcar '(lambda ( x ) (append (list (count:variantstring (car x)) (cadr x) (caddr x) (cadddr x)) (cddddr x))) rows)
+                (setq ent (ssname sel idx) idx (1+ idx) name (count:effectivename ent)
+                      rows (count:addreportentity name name name ent rows)))
+            rows))
 )
 
 ;; Fields are ordered descriptors: (kind (property-name selected-value)).
@@ -1025,12 +1085,90 @@
                 (caadr field))) fields)
 )
 
+(defun count:shownamep nil
+    (not (and (numberp count:show_name) (= 0 count:show_name)))
+)
+
+(defun count:leadingnamep ( fields )
+    (and fields (count:shownamep))
+)
+
+(defun count:shownumberp nil
+    (not (and (numberp count:show_number) (= 0 count:show_number)))
+)
+
+(defun count:namecolumnindex nil
+    (if (count:shownumberp) 1 0)
+)
+
+(defun count:previewcolumnindex ( fields )
+    (+ (count:namecolumnindex) (if (count:leadingnamep fields) 1 0))
+)
+
 (defun count:reportheaders ( fields preview quantity previewtitle nametitle counttitle )
     (append
-        (if fields (list "Name"))
+        (if (count:shownumberp) (list "No."))
+        (if (count:leadingnamep fields) (list "Name"))
         (if (= "1" preview) (list previewtitle))
-        (if fields (count:reportheadings fields) (list nametitle))
+        (if fields (count:reportheadings fields) (if (count:shownamep) (list nametitle)))
         (if (= "1" quantity) (list counttitle)))
+)
+
+;; Semantic column kinds use the same ordering as headers and body cells.
+;; Presets therefore keep targeting the right field when columns are hidden.
+(defun count:reportcolumnkinds ( fields preview quantity )
+    (append
+        (if (count:shownumberp) (list 'number))
+        (if (count:leadingnamep fields) (list 'name))
+        (if (= "1" preview) (list 'preview))
+        (if fields (mapcar 'car fields) (if (count:shownamep) (list 'name)))
+        (if (= "1" quantity) (list 'count)))
+)
+
+(defun count:tabletextrows ( rows fields preview quantity / index )
+    (setq index 0)
+    (mapcar '(lambda ( item )
+        (setq index (1+ index))
+        (append
+            (if (count:shownumberp) (list (itoa index)))
+            (if (count:leadingnamep fields) (list (cadddr item)))
+            (if (= "1" preview) (list ""))
+            (count:reportcells item quantity nil))) rows)
+)
+
+(defun count:columnwidthpreset ( kind / value )
+    (setq value (cdr (assoc kind count:column_widths)))
+    (cond
+        ((null value) nil)
+        ((and (numberp value) (< 0 value)) value)
+        (t
+            (princ (strcat "\nInvalid column width for " (vl-symbol-name kind) "; using automatic width."))
+            nil))
+)
+
+(defun count:columnwidthplan ( kinds headers textrows height padding / index kind cells chars fixed widths )
+    (setq index 0)
+    (foreach kind kinds
+        (setq chars (strlen (nth index headers)))
+        (foreach cells textrows (setq chars (max chars (strlen (nth index cells)))))
+        (setq fixed (count:columnwidthpreset kind)
+              widths (append widths (list
+                  (if fixed fixed
+                      (max (+ padding (* height (+ chars 2)))
+                           (if (eq 'preview kind) (* 12.0 height) 0.0))))))
+        (setq index (1+ index)))
+    widths
+)
+
+(defun count:applycolumnwidths ( tab rows fields preview quantity headers height / index width widths )
+    (setq widths (count:columnwidthplan
+                      (count:reportcolumnkinds fields preview quantity) headers
+                      (count:tabletextrows rows fields preview quantity)
+                      height (* 2.0 (vla-get-horzcellmargin tab)))
+          index 0)
+    (foreach width widths
+        (vla-setcolumnwidth tab index (max width (vla-getminimumcolumnwidth tab index)))
+        (setq index (1+ index)))
 )
 
 (defun count:reportfieldentry ( ent field / pair spec found )
@@ -1058,7 +1196,7 @@
                         (setq values (append values entry))
                         (setq valid nil)))
                 (if valid
-                    (setq rows (count:addreportentity values (cdr (assoc 2 (entget ent)))
+                    (setq rows (count:addselectedentity values (cdr (assoc 2 (entget ent)))
                                                    (count:effectivename ent) ent rows))))
             rows))
 )
@@ -1121,11 +1259,19 @@
             (reverse groups)))
 )
 
-(defun count:reporttextrows ( rows quantity named )
+(defun count:reportcells ( row quantity named )
+    (append (if (and named (count:shownamep)) (list (cadddr row)))
+            (if (listp (car row)) (mapcar 'count:variantstring (car row))
+                (if (count:shownamep) (list (car row))))
+            (if (= "1" quantity) (list (itoa (cadr row)))))
+)
+
+(defun count:reporttextrows ( rows quantity named / index )
+    (setq index 0)
     (mapcar '(lambda ( x )
-        (append (if named (list (cadddr x)))
-                (if (listp (car x)) (mapcar 'count:variantstring (car x)) (list (car x)))
-                (if (= "1" quantity) (list (itoa (cadr x)))))) rows)
+        (setq index (1+ index))
+        (append (if (count:shownumberp) (list (itoa index)))
+                (count:reportcells x quantity named))) rows)
 )
 
 ;;----------------------------------------------------------------------;;

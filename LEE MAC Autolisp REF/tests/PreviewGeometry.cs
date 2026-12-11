@@ -95,6 +95,17 @@ public static class CountPreviewGeometry {
                     }
                     }
                 }
+                // Explicit column widths are final drawing units, applied after table scale.
+                var widthTable = new Table { TableStyle = db.Tablestyle, Position = Point3d.Origin };
+                widthTable.SetSize(3, 7); widthTable.SetRowHeight(10); widthTable.SetColumnWidth(100);
+                space.AppendEntity(widthTable); tr.AddNewlyCreatedDBObject(widthTable, true);
+                widthTable.TransformBy(Matrix3d.Scaling(3, Point3d.Origin));
+                double[] finalWidths = { 100, 600, 900, 400, 500, 700, 200 };
+                for (int col = 0; col < finalWidths.Length; col++) widthTable.Columns[col].Width = finalWidths[col];
+                widthTable.GenerateLayout();
+                for (int col = 0; col < finalWidths.Length; col++)
+                    Check(Math.Abs(widthTable.Columns[col].Width - finalWidths[col]) < 1e-6,
+                        "per-column final width not multiplied by table scale", ref passed);
                 // Deliberately abort the transaction; fixtures never persist.
                 tr.Abort();
             }

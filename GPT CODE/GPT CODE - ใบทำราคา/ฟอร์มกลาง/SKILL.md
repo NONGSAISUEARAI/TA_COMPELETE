@@ -39,6 +39,14 @@ description: Create Thai BU2-DE RFQ documents from the shared HTML master, with 
 - หมายเหตุให้สั้นเป็นสถานีกับหมวดงาน เช่น `PP19 PANEL`, `PP19 UPPER/LOWER BORDER`, `PP18 HOOK ON`; ถ้ารวมรายการข้ามหมวดให้ระบุทั้งสองหมวด เช่น `PP19 PANEL + BORDER`
 - ถ้าข้อความในชื่อรายการขัดกับคอลัมน์เฉพาะ เช่น `LENGTH` หรือ `THK` ให้ใช้ค่าจากคอลัมน์เฉพาะและแจ้งความขัดแย้งแก่ผู้ใช้ ห้ามเดาหรือแก้เงียบ ๆ
 
+## กติกาเฉพาะ BU2-DE-26111: Performance Louver Panel
+
+- ใช้ข้อมูลดิบของงาน 111 และไฟล์ HTML ล่าสุดในโฟลเดอร์ `BU2-DE-26111` เป็นแหล่งตรวจย้อนกลับ ไม่ใช้ร่าง 34 รายการแทนฉบับล่าสุด 51 รายการ 166 ชิ้น 3 หน้า
+- ช่องรายการของ `PL-1065V` ใช้ `PL-1065V Vertical Single Bank Louver [กว้าง]x[ยาว]mm. / TYPE [เลข] [ตำแหน่ง] [(CONNER) ถ้ามี]`
+- ช่องรายการของ `PL-2065V` ใช้ `PL-2065V Vertical Double Bank Louver [กว้าง]x[ยาว]mm. / TYPE [เลข] [ตำแหน่ง] [(CONNER) ถ้ามี]`
+- ตำแหน่งให้คงตามข้อมูลดิบ เช่น `PP18 ENT2`, `PP18 ENT4`, `PP19 ENT1`, `IV01`, `VS01` อย่าเติม `PPxx ENTxx` ให้รายการ IV01 หรือ VS01 ที่ต้นทางไม่ได้ระบุ
+- คงเลข TYPE รวมถึงค่าแบบ `164+64` หรือ `38, 39` ตามรายการที่จับคู่ไว้ แก้คำสะกด `TPYE` เป็น `TYPE` เมื่อจัดรูปแบบชื่อ และคงหมายเหตุแยกในช่องเดิมเพื่อให้ตรวจย้อนกลับได้
+
 ## สร้างไฟล์งาน
 
 อ่าน [references/data-schema.md](../skills/rfq-html/references/data-schema.md) เมื่อต้องเตรียม JSON สำหรับตัวช่วย แล้วใช้ [scripts/create_rfq.py](../skills/rfq-html/scripts/create_rfq.py) ซึ่งใช้ Python standard library:

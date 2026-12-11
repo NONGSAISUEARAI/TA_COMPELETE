@@ -2,6 +2,8 @@
 ;; Native getint is exercised by the script; COM discovery is stubbed.
 (setq ct:failed 0 ct:passed 0)
 (setq count:decimal_precision 2)
+(setq count:show_name 1)
+(setq count:show_number 0)
 (defun ct:check ( label condition )
     (if condition
         (progn (setq ct:passed (1+ ct:passed)) (princ (strcat "\nPASS " label)))
@@ -67,10 +69,18 @@
     (setq ct:data (cons (list ct:e (cons "Size" (cadr ct:spec))) ct:data)))
 (defun count:entitylookupentry ( ent spec )
     (count:lookupentry (cdr (assoc ent ct:data)) spec))
-(setq ct:report (count:buildreport ct:ss '("Size" all)))
-(ct:check "All splits 6 refs into 5 Name plus Lookup rows" (= 5 (length ct:report)))
+;; Explicit per-name fixture for column rendering, sorting and Name-cell merging.
+;; Counting selected fields is tested separately and must NOT group by Name.
+(setq ct:report nil ct:fixtureidx 0)
+(repeat (sslength ct:ss)
+    (setq ct:fixtureent (ssname ct:ss ct:fixtureidx) ct:fixtureidx (1+ ct:fixtureidx)
+          ct:report (count:addreportentity
+              (car (count:entitylookupentry ct:fixtureent '("Size" all)))
+              (cdr (assoc 2 (entget ct:fixtureent))) (count:effectivename ct:fixtureent)
+              ct:fixtureent ct:report)))
+(ct:check "per-name rendering fixture has 5 rows" (= 5 (length ct:report)))
 (ct:check "total counts all 6 across block names" (= 6 (apply '+ (mapcar 'cadr ct:report))))
-(ct:check "same value keeps different block names separate" (= 2 (length (vl-remove-if-not '(lambda (r) (= "A" (car r))) ct:report))))
+(ct:check "rendering fixture covers repeated values under different names" (= 2 (length (vl-remove-if-not '(lambda (r) (= "A" (car r))) ct:report))))
 (ct:check "same name and value combine" (= 2 (cadr (assoc "C" ct:report))))
 (ct:check "representative preview is actual record" (= "CT-C" (caddr (assoc "C" ct:report))))
 (ct:check "distinct values have distinct previews" (/= (caddr (assoc "B" ct:report)) (caddr (assoc "C" ct:report))))
@@ -78,7 +88,7 @@
     (equal '(("CT-A" "A" "1") ("CT-B" "A" "1") ("CT-A" "B" "1") ("CT-C" "C" "2") ("CT-B" "B" "1"))
            (count:reporttextrows ct:report "1" t)))
 (setq ct:specific (count:buildreport ct:ss '("Size" "A")))
-(ct:check "specific value includes two named rows" (and (= 2 (length ct:specific)) (= 2 (apply '+ (mapcar 'cadr ct:specific)))))
+(ct:check "specific Lookup value combines two block names" (and (= 1 (length ct:specific)) (= 2 (apply '+ (mapcar 'cadr ct:specific)))))
 (setq ct:legacy (count:buildreport ct:ss nil))
 (ct:check "original Block count mode preserved" (= 3 (length ct:legacy)))
 (ct:check "sort tied quantities retains rows" (= 5 (length (vl-sort-i ct:report '(lambda (a b) (< (cadr a) (cadr b)))))))
@@ -165,7 +175,7 @@
 (setq ct:dynamicfiltered (count:filterselection ct:ss '((name include "CT-B") (lookup "Size" "A") (dynamic "Distance" 200))))
 (ct:check "Name Lookup Dynamic combine with AND" (= 1 (sslength ct:dynamicfiltered)))
 (setq ct:dynamicreport (count:buildparameterreport ct:ss nil '("Distance" all)))
-(ct:check "Dynamic All groups by name and value" (= 3 (length ct:dynamicreport)))
+(ct:check "Dynamic All groups by selected value only" (= 2 (length ct:dynamicreport)))
 (ct:check "Dynamic All keeps total quantity" (= 6 (apply '+ (mapcar 'cadr ct:dynamicreport))))
 (ct:check "Dynamic numeric cell value" (= 200 (car (car (nth 1 ct:dynamicreport)))))
 (ct:check "Dynamic report heading" (equal '("Dynamic: Distance")
@@ -296,6 +306,8 @@
 (setq count:preview_scale nil)
 (ct:check "nil restores legacy auto-fit" (null (count:previewscalefactor)))
 (setq count:preview_scale 0)
+(ct:check "zero Preview scale disables Preview" (and (count:previewdisabledp) (null (count:previewscalefactor))))
+(setq count:preview_scale -1)
 (ct:check "invalid Preview scale falls back to 1:1" (= 1.0 (count:previewscalefactor)))
 (setq count:preview_scale 1.0)
 (setq count:table-scale nil count:preview_scale 0.1)
@@ -346,7 +358,7 @@
     (not (count:matchattributepairs '(("CODE" . "1900.00")) '("CODE" "1900.0"))))
 (ct:check "large values round without FIX overflow"
     (equal 1234567890.12 (count:roundvalue 1234567890.12345) 0.000001))
-;; Native six-reference report: all six lengths round to 1900.00, but Name stays a grouping key.
+;; Native six-reference report: all six lengths round to 1900.00 and combine across Name.
 (setq ct:originaldata ct:data ct:rounddata nil ct:index 0)
 (foreach ct:length '(1900.0 1900.0001 1900.0049 1900.004 1900.0049 1900.0001)
     (setq ct:ent (ssname ct:ss ct:index) ct:index (1+ ct:index)
@@ -357,10 +369,10 @@
 (setq ct:roundedfiltered (count:filterselection ct:ss '((dynamic "Distance" 1900))))
 (ct:check "rounded Dynamic filter includes all six refs" (= 6 (sslength ct:roundedfiltered)))
 (setq ct:roundedreport (count:buildfilterreport ct:ss (count:reportfields '((dynamic "Distance" all)))))
-(ct:check "rounded report combines noisy lengths per block name" (= 3 (length ct:roundedreport)))
+(ct:check "rounded report combines noisy lengths across all names" (= 1 (length ct:roundedreport)))
 (ct:check "rounded report count preserved" (= 6 (apply '+ (mapcar 'cadr ct:roundedreport))))
 (ct:check "rounded report outputs canonical length and quantity"
-    (equal '("CT-A" "1900" "2") (car (count:reporttextrows ct:roundedreport "1" t))))
+    (equal '("CT-A, CT-B, CT-C" "1900" "6") (car (count:reporttextrows ct:roundedreport "1" t))))
 (ct:check "remembered raw numeric choice matches new precision"
     (count:entitylookupentry (ssname ct:ss 0) '("Distance" 1900.0001)))
 (setq count:decimal_precision 4)
@@ -373,10 +385,171 @@
 (ct:check "nil restores exact numeric comparison"
     (not (count:lookupvalueequal 1900 1900.0001)))
 (ct:check "nil report preserves distinct original values"
-    (= 6 (length (count:buildfilterreport ct:ss (count:reportfields '((dynamic "Distance" all)))))))
+    (= 4 (length (count:buildfilterreport ct:ss (count:reportfields '((dynamic "Distance" all)))))))
 (setq count:decimal_precision -1)
 (ct:check "invalid precision safely uses two decimals"
     (count:lookupvalueequal 1900 1900.0001))
 (setq ct:data ct:originaldata count:decimal_precision 2)
+(setq count:preview_scale 0 count:table-scale nil)
+(ct:check "zero overrides visible Preview column" (= "0" (count:previewcolumn "1")))
+(ct:check "zero works with a hidden Preview setting" (= "0" (count:previewcolumn "0")))
+(ct:check "nil table scale with disabled Preview uses 1:1" (= 1.0 (count:tablescalefactor)))
+(ct:check "no Preview filtered table keeps parameter columns"
+    (equal '("Name" "Lookup: Size" "Dynamic: Distance" "Attribute: MATERIAL" "Count")
+           (count:reportheaders ct:fields (count:previewcolumn "1") "1" "Preview" "Block Name" "Count")))
+(ct:check "no Preview legacy table retains name and quantity"
+    (equal '("Block Name" "Count")
+           (count:reportheaders nil (count:previewcolumn "1") "1" "Preview" "Block Name" "Count")))
+(setq count:table-scale 25)
+(ct:check "explicit table scale works with disabled Preview" (= 25 (count:tablescalefactor)))
+(setq count:preview_scale nil)
+(ct:check "nil Preview scale still enables auto-fit column" (= "1" (count:previewcolumn "1")))
+(setq count:preview_scale 0.1)
+(ct:check "positive Preview scale still shows Preview" (= "1" (count:previewcolumn "1")))
+(setq count:preview_scale 1.0 count:table-scale nil)
+(setq count:show_name 0)
+(ct:check "Name preset zero hides Name" (not (count:shownamep)))
+(ct:check "Name hidden disables leading column and Name merging" (not (count:leadingnamep ct:fields)))
+(ct:check "Name hidden keeps Preview and separate category headings"
+    (equal '("Preview" "Lookup: Size" "Dynamic: Distance" "Attribute: MATERIAL" "Count")
+           (count:reportheaders ct:fields "1" "1" "Preview" "Block Name" "Count")))
+(ct:check "Name and Preview both hidden keep only data columns"
+    (equal '("Lookup: Size" "Dynamic: Distance" "Attribute: MATERIAL" "Count")
+           (count:reportheaders ct:fields "0" "1" "Preview" "Block Name" "Count")))
+(ct:check "Name hidden text row has only separate values and Count"
+    (equal '("A" "100" "STEEL" "1") (car (count:reporttextrows ct:fullreport "1" t))))
+(ct:check "Name hidden table header and cell counts align"
+    (= (length (count:reportheaders ct:fields "1" "1" "Preview" "Block Name" "Count"))
+       (1+ (length (car (count:reporttextrows ct:fullreport "1" t))))))
+(ct:check "legacy Block Name also hides"
+    (equal '("Preview" "Count") (count:reportheaders nil "1" "1" "Preview" "Block Name" "Count")))
+(ct:check "legacy Name and Preview hidden leaves Count"
+    (equal '("Count") (count:reportheaders nil "0" "1" "Preview" "Block Name" "Count")))
+(ct:check "legacy rows hide block name text"
+    (equal '("2") (car (count:reporttextrows ct:legacy "1" nil))))
+(ct:check "hiding Name preserves underlying group names"
+    (equal '("CT-A" "CT-A" "CT-B" "CT-B" "CT-C" "CT-C")
+           (mapcar 'cadddr (count:sortreport (reverse ct:fullreport) "blk" "asc"))))
+(setq count:show_name 1)
+(ct:check "Name preset one restores Name" (count:leadingnamep ct:fields))
+(ct:check "Name preset one restores all headings"
+    (equal '("Name" "Preview" "Lookup: Size" "Dynamic: Distance" "Attribute: MATERIAL" "Count")
+           (count:reportheaders ct:fields "1" "1" "Preview" "Block Name" "Count")))
+;; Regression: Excel-style filtering/counting must use selected fields only.
+(setq ct:onlylookup (count:buildfilterreport ct:ss (count:reportfields '((lookup "Size" all)))))
+(ct:check "Lookup only combines matching values across block names" (= 3 (length ct:onlylookup)))
+(ct:check "Lookup ignores unselected differing Dynamic values"
+    (and (= 2 (cadar ct:onlylookup)) (= "CT-A, CT-B" (cadddr (car ct:onlylookup)))))
+(ct:check "Lookup grouped source names retained as metadata"
+    (equal '("CT-A" "CT-B") (nth 5 (car ct:onlylookup))))
+(ct:check "legacy Lookup entry point also combines names"
+    (= 3 (length (count:buildreport ct:ss '("Size" all)))))
+(setq ct:onlydynamic (count:buildfilterreport ct:ss (count:reportfields '((dynamic "Distance" all)))))
+(ct:check "Dynamic only ignores unselected Lookup values and names" (= 2 (length ct:onlydynamic)))
+(ct:check "Dynamic value 100 counts four refs across two names" (= 4 (cadar ct:onlydynamic)))
+(ct:check "Dynamic representative Preview and source remain available"
+    (and (= "CT-A" (caddar ct:onlydynamic)) (eq 'ename (type (nth 4 (car ct:onlydynamic))))))
+;; Give all six refs the same chosen Attribute; their other fields still differ.
+(setq ct:originalattdata ct:attdata)
+(setq ct:attdata (mapcar '(lambda ( x ) (append x '(("CATEGORY" . "SAME")))) ct:attdata))
+(setq ct:onlyatt (count:buildfilterreport ct:ss (count:reportfields '((attribute "CATEGORY" all)))))
+(ct:check "Attribute only combines all six refs into one row" (= 1 (length ct:onlyatt)))
+(ct:check "Attribute only ignores unselected names Lookup Dynamic and other Tags" (= 6 (cadar ct:onlyatt)))
+(ct:check "Attribute combined Name lists all contributing names"
+    (= "CT-A, CT-B, CT-C" (cadddr (car ct:onlyatt))))
+(setq ct:attlookup (count:buildfilterreport ct:ss (count:reportfields '((attribute "CATEGORY" all) (lookup "Size" all)))))
+(ct:check "two selected fields group by that tuple only" (= 3 (length ct:attlookup)))
+(ct:check "two selected fields preserve total Count" (= 6 (apply '+ (mapcar 'cadr ct:attlookup))))
+(setq ct:attdynamic (count:buildfilterreport ct:ss (count:reportfields '((attribute "CATEGORY" all) (dynamic "Distance" all)))))
+(ct:check "Attribute plus Dynamic ignores unselected Lookup" (= 2 (length ct:attdynamic)))
+(setq ct:allselected (count:buildfilterreport ct:ss
+    (count:reportfields '((attribute "CATEGORY" all) (dynamic "Distance" all) (lookup "Size" all)))))
+(ct:check "three selected fields retain distinct tuples" (= 5 (length ct:allselected)))
+(setq ct:namerestricted (count:filterselection ct:ss '((name include "CT-A" "CT-B") (attribute "CATEGORY" "SAME"))))
+(ct:check "Name filter limits input without splitting Attribute Count"
+    (= 4 (cadar (count:buildfilterreport ct:namerestricted (count:reportfields '((attribute "CATEGORY" "SAME")))))))
+(setq count:show_name 0 count:preview_scale 0)
+(ct:check "hidden Name and Preview do not change selected grouping"
+    (equal '(("SAME" "6")) (count:reporttextrows (count:buildfilterreport ct:ss
+        (count:reportfields '((attribute "CATEGORY" all)))) "1" t)))
+(setq count:show_name 1 count:preview_scale 1.0)
+(ct:check "shown Name and Preview do not change selected grouping"
+    (= 1 (length (count:buildfilterreport ct:ss (count:reportfields '((attribute "CATEGORY" all)))))))
+(ct:check "no selected field retains ordinary per-block counting"
+    (= 3 (length (count:buildfilterreport ct:ss nil))))
+(setq ct:attdata ct:originalattdata)
+(setq count:show_number 1 count:show_name 1)
+(ct:check "number preset one enables No column" (count:shownumberp))
+(ct:check "number header is first before Name and Preview"
+    (equal '("No." "Name" "Preview" "Lookup: Size" "Dynamic: Distance" "Attribute: MATERIAL" "Count")
+           (count:reportheaders ct:fields "1" "1" "Preview" "Block Name" "Count")))
+(setq ct:numbered (count:reporttextrows (count:sortreport ct:report "blk" "asc") "1" t))
+(ct:check "numbers begin at one after sorting" (equal '("1" "CT-A" "A" "1") (car ct:numbered)))
+(ct:check "numbers run through final row" (equal '("5" "CT-C" "C" "2") (last ct:numbered)))
+(ct:check "number is not Count" (and (= "5" (car (last ct:numbered))) (= "2" (last (last ct:numbered)))))
+(ct:check "descending sort starts numbering at one"
+    (equal '("1" "CT-C" "C" "2")
+           (car (count:reporttextrows (count:sortreport ct:report "blk" "des") "1" t))))
+(ct:check "Name merge index moves past No" (= 1 (count:namecolumnindex)))
+(ct:check "Preview index moves past No and Name" (= 2 (count:previewcolumnindex ct:fields)))
+(ct:check "table body cells do not duplicate number"
+    (equal '("A" "100" "STEEL" "1") (count:reportcells (car ct:fullreport) "1" nil)))
+(ct:check "numbered table headers and text cells align"
+    (= (length (count:reportheaders ct:fields "1" "1" "Preview" "Block Name" "Count"))
+       (1+ (length (car (count:reporttextrows ct:fullreport "1" t))))))
+(setq count:show_name 0)
+(ct:check "No remains visible when Name and Preview are hidden"
+    (equal '("No." "Lookup: Size" "Dynamic: Distance" "Attribute: MATERIAL" "Count")
+           (count:reportheaders ct:fields "0" "1" "Preview" "Block Name" "Count")))
+(ct:check "Preview index with hidden Name stays after No" (= 1 (count:previewcolumnindex ct:fields)))
+(ct:check "legacy Count-only report includes sequence"
+    (equal '("1" "2") (car (count:reporttextrows ct:legacy "1" nil))))
+(setq count:show_number 0)
+(ct:check "number preset zero disables No column" (not (count:shownumberp)))
+(ct:check "Preview without No and Name returns to first column" (= 0 (count:previewcolumnindex ct:fields)))
+(ct:check "number setting does not change grouped counts"
+    (= 6 (apply '+ (mapcar 'cadr ct:onlylookup))))
+(setq count:show_name 1 count:show_number 1)
+(setq count:column_widths '((number . 15) (name . 120) (preview . 200)
+    (lookup . 80) (dynamic . 60) (attribute . 90) (count . 25)))
+(setq ct:kinds (count:reportcolumnkinds ct:fields "1" "1")
+      ct:heads (count:reportheaders ct:fields "1" "1" "Preview" "Block Name" "Count")
+      ct:cellrows (count:tabletextrows ct:fullreport ct:fields "1" "1"))
+(ct:check "width kinds match visible column order"
+    (equal '(number name preview lookup dynamic attribute count) ct:kinds))
+(ct:check "width helper body has Preview placeholder in correct position"
+    (equal '("1" "CT-A" "" "A" "100" "STEEL" "1") (car ct:cellrows)))
+(ct:check "width helper headers and cells have same length" (= (length ct:heads) (length (car ct:cellrows))))
+(ct:check "independent widths applied in semantic order"
+    (equal '(15 120 200 80 60 90 25) (count:columnwidthplan ct:kinds ct:heads ct:cellrows 7.5 2.0)))
+(ct:check "explicit widths do not multiply with table text scale"
+    (equal '(15 120 200 80 60 90 25) (count:columnwidthplan ct:kinds ct:heads ct:cellrows 75.0 20.0)))
+(setq count:show_name 0)
+(ct:check "width kinds track hidden Name and Preview"
+    (equal '(number lookup dynamic attribute count) (count:reportcolumnkinds ct:fields "0" "1")))
+(ct:check "hidden columns do not shift Attribute or Count widths"
+    (equal '(15 80 60 90 25)
+        (count:columnwidthplan (count:reportcolumnkinds ct:fields "0" "1")
+            (count:reportheaders ct:fields "0" "1" "Preview" "Block Name" "Count")
+            (count:tabletextrows ct:fullreport ct:fields "0" "1") 7.5 2.0)))
+(setq count:show_number 0 count:show_name 1)
+(ct:check "normal Block Name reports use Name width preset"
+    (equal '(200 120 25)
+        (count:columnwidthplan (count:reportcolumnkinds nil "1" "1")
+            (count:reportheaders nil "1" "1" "Preview" "Block Name" "Count")
+            (count:tabletextrows ct:legacy nil "1" "1") 7.5 2.0)))
+(setq count:show_number 1)
+(setq count:column_widths nil)
+(setq ct:autowidths (count:columnwidthplan ct:kinds ct:heads ct:cellrows 3.0 2.0))
+(ct:check "automatic width returns one width per visible column" (= 7 (length ct:autowidths)))
+(ct:check "automatic width uses individual text lengths"
+    (< (car ct:autowidths) (nth 5 ct:autowidths)))
+(ct:check "automatic Preview gets practical image space" (<= 36.0 (nth 2 ct:autowidths)))
+(setq count:column_widths '((lookup . 99)))
+(ct:check "manual and automatic widths mix"
+    (= 99 (nth 3 (count:columnwidthplan ct:kinds ct:heads ct:cellrows 3.0 2.0))))
+(setq count:column_widths '((attribute . 0)))
+(ct:check "zero column width falls back to auto instead of hiding" (null (count:columnwidthpreset 'attribute)))
+(setq count:column_widths nil)
 (princ (strcat "\nCOUNT_LOOKUP_TESTS: " (itoa ct:passed) " passed, " (itoa ct:failed) " failed.\n"))
 (princ)

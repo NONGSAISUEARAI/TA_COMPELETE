@@ -13674,8 +13674,6 @@
 
       (princ)
     )
-
-
     (defun c:DELSS
       (
         /
@@ -69623,103 +69621,103 @@
 
 
 
-    (defun c:foo ()
-      ;selection_set_for_fillter_blk_name
-        (if  ;pre_select_ssget_or_post_select_ssget
-          (=
-            (setq ss_pre_filter_set_xx_ (ssget "i"
-                                              (list
-                                                ; (cons 0 "INSERT") ;type of object
-                                                ; (cons 8 "000 - GRID")   ;kind of layer
-                                                ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
-                                                ; (cons 62 1)           ;kind of color call sign with color code index
-                                              )
-                                        )
-            )
-            nil
+  (defun c:foo ()
+    ;selection_set_for_fillter_blk_name
+      (if  ;pre_select_ssget_or_post_select_ssget
+        (=
+          (setq ss_pre_filter_set_xx_ (ssget "i"
+                                            (list
+                                              ; (cons 0 "INSERT") ;type of object
+                                              ; (cons 8 "000 - GRID")   ;kind of layer
+                                              ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                              ; (cons 62 1)           ;kind of color call sign with color code index
+                                            )
+                                      )
           )
-          (progn
-            (setq ss_pre_filter_set_xx_ (ssget
-                                              (list
-                                                ; (cons 0 "INSERT") ;type of object
-                                                ; (cons 8 "000 - GRID")   ;kind of layer
-                                                ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
-                                                ; (cons 62 1)           ;kind of color call sign with color code index
-                                              )
-                                        )
-            )
-          )
-          (sslength ss_pre_filter_set_xx_)
+          nil
         )
-      ;
-      ; (command "rectangle" (nth 0 (TA:SS_Visible_BoundingBox_ ss_pre_filter_set_xx_)) (nth 1 (TA:SS_Visible_BoundingBox_ ss_pre_filter_set_xx_)))
-      ;
-      (setq bbox_ (TA:assembly_coordinate_coner (TA:SS_Visible_BoundingBox_ ss_pre_filter_set_xx_)))
-      
-      (TA:vla-insertblock 
-        "A$Cae9f1e8f"
-        (nth 4 bbox_ )
-        1
-        0
+        (progn
+          (setq ss_pre_filter_set_xx_ (ssget
+                                            (list
+                                              ; (cons 0 "INSERT") ;type of object
+                                              ; (cons 8 "000 - GRID")   ;kind of layer
+                                              ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                              ; (cons 62 1)           ;kind of color call sign with color code index
+                                            )
+                                      )
+          )
+        )
+        (sslength ss_pre_filter_set_xx_)
       )
+    ;
+    ; (command "rectangle" (nth 0 (TA:SS_Visible_BoundingBox_ ss_pre_filter_set_xx_)) (nth 1 (TA:SS_Visible_BoundingBox_ ss_pre_filter_set_xx_)))
+    ;
+    (setq bbox_ (TA:assembly_coordinate_coner (TA:SS_Visible_BoundingBox_ ss_pre_filter_set_xx_)))
+    
+    (TA:vla-insertblock 
+      "A$Cae9f1e8f"
+      (nth 4 bbox_ )
+      1
+      0
     )
+  )
 
 
-    (defun c:e1 ()
-      ;selection_set_for_fillter_blk_name
-        (if  ;pre_select_ssget_or_post_select_ssget
-          (=
-            (setq ss_pre_filter_set_xx_ (ssget "i"
-                                              (list
-                                                (cons 0 "INSERT") ;type of object
-                                                ; (cons 8 "000 - GRID")   ;kind of layer
-                                                ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
-                                                ; (cons 62 1)           ;kind of color call sign with color code index
-                                              )
-                                        )
-            )
-            nil
+  (defun c:e1 ()
+    ;selection_set_for_fillter_blk_name
+      (if  ;pre_select_ssget_or_post_select_ssget
+        (=
+          (setq ss_pre_filter_set_xx_ (ssget "i"
+                                            (list
+                                              (cons 0 "INSERT") ;type of object
+                                              ; (cons 8 "000 - GRID")   ;kind of layer
+                                              ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                              ; (cons 62 1)           ;kind of color call sign with color code index
+                                            )
+                                      )
           )
-          (progn
-            (setq ss_pre_filter_set_xx_ (ssget
-                                              (list
-                                                (cons 0 "INSERT") ;type of object
-                                                ; (cons 8 "000 - GRID")   ;kind of layer
-                                                ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
-                                                ; (cons 62 1)           ;kind of color call sign with color code index
-                                              )
-                                        )
-            )
-          )
-          (sslength ss_pre_filter_set_xx_)
+          nil
         )
-      ;
-
-          (setq ssbol_vertex_list_min_ (nth 0 (TA:SS_Visible_BoundingBox_ ss_pre_filter_set_xx_ )))
-          (setq ssbol_vertex_list_max_ (nth 1 (TA:SS_Visible_BoundingBox_ ss_pre_filter_set_xx_ )))
-          (setq ssbol_vertex_list_all (TA:assembly_coordinate_coner (list ssbol_vertex_list_min_ ssbol_vertex_list_max_ )   ))
-          (setq ssbol_vertex_list_2 (nth 0 ssbol_vertex_list_all))
-          (setq ssbol_vertex_list_3 (nth 3 ssbol_vertex_list_all))
-          (TA:vla-insertblock
-            blocklist_input_obj_efname_
-            (TA:midpoint ssbol_vertex_list_2 ssbol_vertex_list_3)
-            ; ss_pre_filter_set_xx_obj_ins_
-            1
-            (deg-to-rad 0)
+        (progn
+          (setq ss_pre_filter_set_xx_ (ssget
+                                            (list
+                                              (cons 0 "INSERT") ;type of object
+                                              ; (cons 8 "000 - GRID")   ;kind of layer
+                                              ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                              ; (cons 62 1)           ;kind of color call sign with color code index
+                                            )
+                                      )
           )
-          ;EXTENSION_FUNCTION
-            ;new_blk_entlast object
-              (setq newcode_ename (entlast))
-              (setq newcode_obj (vlax-ename->vla-object newcode_ename))
-              ; (setq newcode_obj_layer_ (vla-put-layer newcode_obj "009 - AHP_06_DATA_TEXT" ))
-              ; (setq newcode_obj_color_ (vla-put-color newcode_obj 256))
-              (LM:setdynpropvalue newcode_obj "distance1" (- (nth 6 ssbol_vertex_list_all ) 80))
-              (LM:setdynpropvalue newcode_obj "distance2" (nth 5 ssbol_vertex_list_all ))
-              
+        )
+        (sslength ss_pre_filter_set_xx_)
+      )
+    ;
 
-            ;
+        (setq ssbol_vertex_list_min_ (nth 0 (TA:SS_Visible_BoundingBox_ ss_pre_filter_set_xx_ )))
+        (setq ssbol_vertex_list_max_ (nth 1 (TA:SS_Visible_BoundingBox_ ss_pre_filter_set_xx_ )))
+        (setq ssbol_vertex_list_all (TA:assembly_coordinate_coner (list ssbol_vertex_list_min_ ssbol_vertex_list_max_ )   ))
+        (setq ssbol_vertex_list_2 (nth 0 ssbol_vertex_list_all))
+        (setq ssbol_vertex_list_3 (nth 3 ssbol_vertex_list_all))
+        (TA:vla-insertblock
+          blocklist_input_obj_efname_
+          (TA:midpoint ssbol_vertex_list_2 ssbol_vertex_list_3)
+          ; ss_pre_filter_set_xx_obj_ins_
+          1
+          (deg-to-rad 0)
+        )
+        ;EXTENSION_FUNCTION
+          ;new_blk_entlast object
+            (setq newcode_ename (entlast))
+            (setq newcode_obj (vlax-ename->vla-object newcode_ename))
+            ; (setq newcode_obj_layer_ (vla-put-layer newcode_obj "009 - AHP_06_DATA_TEXT" ))
+            ; (setq newcode_obj_color_ (vla-put-color newcode_obj 256))
+            (LM:setdynpropvalue newcode_obj "distance1" (- (nth 6 ssbol_vertex_list_all ) 80))
+            (LM:setdynpropvalue newcode_obj "distance2" (nth 5 ssbol_vertex_list_all ))
+            
+
           ;
-    )
+        ;
+  )
 
 
   (defun c:xline_val_  ()
