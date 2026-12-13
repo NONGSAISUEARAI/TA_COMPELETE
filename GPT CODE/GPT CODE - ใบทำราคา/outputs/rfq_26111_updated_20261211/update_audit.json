@@ -1,0 +1,2512 @@
+{
+  "source": "C:\\TA\\PPLINE CKST\\C1&C2_0121-1 Update (29.01.26) PPedit\\MRT ABOVE GROUND ขอราคา\\BU2-DE-26111\\BU2-DE-26111_MRT PURPLE LINE 4 STATION ABOVE GROUND_PERFORMANCE LOUVER PANEL.html",
+  "sourceSha256": "6a805e2da26f6d3b9705a6aa1ae23d893f2d2e6fad41c90f3a12a1025cc1c4e8",
+  "output": "C:\\TA\\TA_COMPELETE\\GPT CODE\\GPT CODE - ใบทำราคา\\outputs\\rfq_26111_updated_20261211\\BU2-DE-26111_MRT PURPLE LINE 4 STATION ABOVE GROUND_PERFORMANCE LOUVER PANEL.html",
+  "rows": [
+    {
+      "no": "1",
+      "description": "PL-1065V SIZE 350x1290mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "350",
+      "height": "",
+      "length": "1290",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 3,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT2 TYPE 37 (CONNER)"
+    },
+    {
+      "no": "2",
+      "description": "PL-1065V SIZE 750x1290mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "750",
+      "height": "",
+      "length": "1290",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 3,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT2 TYPE 53 (CONNER)"
+    },
+    {
+      "no": "3",
+      "description": "PL-1065V SIZE 800x1290mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "800",
+      "height": "",
+      "length": "1290",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 3,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT2 TYPE 164+64 (CONNER)"
+    },
+    {
+      "no": "4",
+      "description": "PL-1065V SIZE 1320x1290mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1320",
+      "height": "",
+      "length": "1290",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 3,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT2 TYPE 119 (CONNER)"
+    },
+    {
+      "no": "5",
+      "description": "PL-1065V SIZE 1775x1290mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1775",
+      "height": "",
+      "length": "1290",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 3,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT2 TYPE 164+63 (CONNER)"
+    },
+    {
+      "no": "6",
+      "description": "PL-1065V SIZE 1380x1290mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1380",
+      "height": "",
+      "length": "1290",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 9,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT2 TYPE 12"
+    },
+    {
+      "no": "7",
+      "description": "PL-1065V SIZE 350x1030mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "350",
+      "height": "",
+      "length": "1030",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT2 TYPE 37 (CONNER)"
+    },
+    {
+      "no": "8",
+      "description": "PL-1065V SIZE 750x330mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "750",
+      "height": "",
+      "length": "330",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT2 TYPE 53 (CONNER)"
+    },
+    {
+      "no": "9",
+      "description": "PL-1065V SIZE 800x1030mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "800",
+      "height": "",
+      "length": "1030",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT2 TYPE 164+64 (CONNER)"
+    },
+    {
+      "no": "10",
+      "description": "PL-1065V SIZE 1320x1030mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1320",
+      "height": "",
+      "length": "1030",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT2 TYPE 119 (CONNER)"
+    },
+    {
+      "no": "11",
+      "description": "PL-1065V SIZE 1775x330mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1775",
+      "height": "",
+      "length": "330",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT2 TYPE 164+63 (CONNER)"
+    },
+    {
+      "no": "12",
+      "description": "PL-1065V SIZE 1380x330mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1380",
+      "height": "",
+      "length": "330",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 2,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT2 TYPE 12"
+    },
+    {
+      "no": "13",
+      "description": "PL-1065V SIZE 1380x1030mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1380",
+      "height": "",
+      "length": "1030",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT2 TYPE 12"
+    },
+    {
+      "no": "14",
+      "description": "PL-1065V SIZE 630x1456mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "630",
+      "height": "",
+      "length": "1456",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 2,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT4 TYPE 60 (CONNER)"
+    },
+    {
+      "no": "15",
+      "description": "PL-1065V SIZE 1400x1456mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1400",
+      "height": "",
+      "length": "1456",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 2,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT4 TYPE 211+213 (CONNER)"
+    },
+    {
+      "no": "16",
+      "description": "PL-1065V SIZE 1550x1456mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1550",
+      "height": "",
+      "length": "1456",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 2,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT4 TYPE 211+212 (CONNER)"
+    },
+    {
+      "no": "17",
+      "description": "PL-1065V SIZE 1380x1456mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1380",
+      "height": "",
+      "length": "1456",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 4,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT4 TYPE 18"
+    },
+    {
+      "no": "18",
+      "description": "PL-1065V SIZE 630x1036mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "630",
+      "height": "",
+      "length": "1036",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT4 TYPE 60 (CONNER)"
+    },
+    {
+      "no": "19",
+      "description": "PL-1065V SIZE 1400x1037mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1400",
+      "height": "",
+      "length": "1037",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT4 TYPE 211+213 (CONNER)"
+    },
+    {
+      "no": "20",
+      "description": "PL-1065V SIZE 1550x1037mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1550",
+      "height": "",
+      "length": "1037",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT4 TYPE 211+212 (CONNER)"
+    },
+    {
+      "no": "21",
+      "description": "PL-1065V SIZE 1380x1037mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1380",
+      "height": "",
+      "length": "1037",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 2,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP18 ENT4 TYPE 18"
+    },
+    {
+      "no": "22",
+      "description": "PL-2065V SIZE 1450x1283mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1450",
+      "height": "",
+      "length": "1283",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 6,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP19 ENT1 TYPE 175+176 (CONNER)"
+    },
+    {
+      "no": "23",
+      "description": "PL-2065V SIZE 1700x1283mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1700",
+      "height": "",
+      "length": "1283",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 6,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP19 ENT1 TYPE 175+220 (CONNER)"
+    },
+    {
+      "no": "24",
+      "description": "PL-2065V SIZE 1450x700mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1450",
+      "height": "",
+      "length": "700",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP19 ENT1 TYPE 175+176 (CONNER)"
+    },
+    {
+      "no": "25",
+      "description": "PL-2065V SIZE 1700x700mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1700",
+      "height": "",
+      "length": "700",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "PP19 ENT1 TYPE 175+220 (CONNER)"
+    },
+    {
+      "no": "26",
+      "description": "PL-1065V SIZE 1050x1147mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1050",
+      "height": "",
+      "length": "1147",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "IV01 TYPE 90 (CONNER)"
+    },
+    {
+      "no": "27",
+      "description": "PL-1065V SIZE 1090x1147mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1090",
+      "height": "",
+      "length": "1147",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 2,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "IV01 TYPE 90 (CONNER)"
+    },
+    {
+      "no": "28",
+      "description": "PL-1065V SIZE 1100x1147mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1100",
+      "height": "",
+      "length": "1147",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 2,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "IV01 TYPE 94 (CONNER)"
+    },
+    {
+      "no": "29",
+      "description": "PL-1065V SIZE 1300x1147mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1300",
+      "height": "",
+      "length": "1147",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 5,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "IV01 TYPE 125, 151 (CONNER)"
+    },
+    {
+      "no": "30",
+      "description": "PL-1065V SIZE 1380x1147mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1380",
+      "height": "",
+      "length": "1147",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 29,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "IV01 TYPE 38, 39"
+    },
+    {
+      "no": "31",
+      "description": "PL-1065V SIZE 1050x630mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1050",
+      "height": "",
+      "length": "630",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "IV01 TYPE 90 (CONNER)"
+    },
+    {
+      "no": "32",
+      "description": "PL-1065V SIZE 1090x630mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1090",
+      "height": "",
+      "length": "630",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 2,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "IV01 TYPE 90 (CONNER)"
+    },
+    {
+      "no": "33",
+      "description": "PL-1065V SIZE 1100x464mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1100",
+      "height": "",
+      "length": "464",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "IV01 TYPE 94 (CONNER)"
+    },
+    {
+      "no": "34",
+      "description": "PL-1065V SIZE 1300x464mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1300",
+      "height": "",
+      "length": "464",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "IV01 TYPE 151 (CONNER)"
+    },
+    {
+      "no": "35",
+      "description": "PL-1065V SIZE 1300x630mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1300",
+      "height": "",
+      "length": "630",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 3,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "IV01 TYPE 125 (CONNER)"
+    },
+    {
+      "no": "36",
+      "description": "PL-1065V SIZE 1380x464mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1380",
+      "height": "",
+      "length": "464",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 9,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "IV01 TYPE 39"
+    },
+    {
+      "no": "37",
+      "description": "PL-1065V SIZE 1380x630mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1380",
+      "height": "",
+      "length": "630",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 11,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "IV01 TYPE 38"
+    },
+    {
+      "no": "38",
+      "description": "PL-1065V SIZE 1030x1225mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1030",
+      "height": "",
+      "length": "1225",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 2,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "VS01 TYPE 173 (CONNER)"
+    },
+    {
+      "no": "39",
+      "description": "PL-1065V SIZE 1120x1225mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1120",
+      "height": "",
+      "length": "1225",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 2,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "VS01 TYPE 40 (CONNER)"
+    },
+    {
+      "no": "40",
+      "description": "PL-1065V SIZE 1320x1225mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1320",
+      "height": "",
+      "length": "1225",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 3,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "VS01 TYPE 44 (CONNER)"
+    },
+    {
+      "no": "41",
+      "description": "PL-1065V SIZE 1380x1100mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1380",
+      "height": "",
+      "length": "1100",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 2,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "VS01 TYPE 95 (CONNER)"
+    },
+    {
+      "no": "42",
+      "description": "PL-1065V SIZE 1580x1225mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1580",
+      "height": "",
+      "length": "1225",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 2,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "VS01 TYPE 173+174 (CONNER)"
+    },
+    {
+      "no": "43",
+      "description": "PL-1065V SIZE 1660x1225mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1660",
+      "height": "",
+      "length": "1225",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 2,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "VS01 TYPE 173+174 (CONNER)"
+    },
+    {
+      "no": "44",
+      "description": "PL-1065V SIZE 1380x1225mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1380",
+      "height": "",
+      "length": "1225",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 13,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "VS01 TYPE 41"
+    },
+    {
+      "no": "45",
+      "description": "PL-1065V SIZE 1030x550mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1030",
+      "height": "",
+      "length": "550",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "VS01 TYPE 173 (CONNER)"
+    },
+    {
+      "no": "46",
+      "description": "PL-1065V SIZE 1120x550mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1120",
+      "height": "",
+      "length": "550",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "VS01 TYPE 40 (CONNER)"
+    },
+    {
+      "no": "47",
+      "description": "PL-1065V SIZE 1320x550mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1320",
+      "height": "",
+      "length": "550",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "VS01 TYPE 44 (CONNER)"
+    },
+    {
+      "no": "48",
+      "description": "PL-1065V SIZE 1380x800mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1380",
+      "height": "",
+      "length": "800",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "VS01 TYPE 95 (CONNER)"
+    },
+    {
+      "no": "49",
+      "description": "PL-1065V SIZE 1580x550mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1580",
+      "height": "",
+      "length": "550",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "VS01 TYPE 173+174 (CONNER)"
+    },
+    {
+      "no": "50",
+      "description": "PL-1065V SIZE 1660x550mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1660",
+      "height": "",
+      "length": "550",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 1,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "VS01 TYPE 173+174 (CONNER)"
+    },
+    {
+      "no": "51",
+      "description": "PL-1065V SIZE 1380x550mm.",
+      "materialCode": "6",
+      "material": "Alu.extruded, coat",
+      "thickness": "",
+      "special": "",
+      "width": "1380",
+      "height": "",
+      "length": "550",
+      "cc": "",
+      "sp": "",
+      "pc": "",
+      "acp": "",
+      "otherCoat": "",
+      "specialColor": "RAL-7045",
+      "paintType": "PE or PC",
+      "brand": "SHERWIN",
+      "sides": "",
+      "qty": 6,
+      "unit": "ชิ้น",
+      "cost": "",
+      "remark": "VS01 TYPE 41"
+    }
+  ],
+  "groups": [
+    {
+      "product": "PL-1065V",
+      "w": 350,
+      "l": 1290,
+      "kind": "CONNER",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT2",
+      "type": "TYPE 37 (CONNER)",
+      "q": 3,
+      "sources": [
+        {
+          "line": 3,
+          "side": 0,
+          "qty": 3,
+          "raw": "PL-1065V SIZE 350x1290mm. CONNER RAL-7045 PP18 ENT2 TYPE 37 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 750,
+      "l": 1290,
+      "kind": "CONNER",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT2",
+      "type": "TYPE 53 (CONNER)",
+      "q": 3,
+      "sources": [
+        {
+          "line": 4,
+          "side": 0,
+          "qty": 3,
+          "raw": "PL-1065V SIZE 750x1290mm. CONNER RAL-7045 PP18 ENT2 TYPE 53 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 800,
+      "l": 1290,
+      "kind": "CONNER",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT2",
+      "type": "TYPE 164+64 (CONNER)",
+      "q": 3,
+      "sources": [
+        {
+          "line": 8,
+          "side": 0,
+          "qty": 3,
+          "raw": "PL-1065V SIZE 800x1290mm. CONNER RAL-7045 PP18 ENT2 TYPE 164+64 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1320,
+      "l": 1290,
+      "kind": "CONNER",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT2",
+      "type": "TYPE 119 (CONNER)",
+      "q": 3,
+      "sources": [
+        {
+          "line": 1,
+          "side": 0,
+          "qty": 3,
+          "raw": "PL-1065V SIZE 1320x1290mm. CONNER RAL-7045 PP18 ENT2 TYPE 119 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1775,
+      "l": 1290,
+      "kind": "CONNER",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT2",
+      "type": "TYPE 164+63 (CONNER)",
+      "q": 3,
+      "sources": [
+        {
+          "line": 7,
+          "side": 0,
+          "qty": 3,
+          "raw": "PL-1065V SIZE 1775x1290mm. CONNER RAL-7045 PP18 ENT2 TYPE 164+63 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1380,
+      "l": 1290,
+      "kind": "TYP",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT2",
+      "type": "TYPE 12",
+      "q": 9,
+      "sources": [
+        {
+          "line": 2,
+          "side": 0,
+          "qty": 3,
+          "raw": "PL-1065V SIZE 1380x1290mm.TYP RAL-7045 PP18 ENT2 TYPE 12"
+        },
+        {
+          "line": 5,
+          "side": 0,
+          "qty": 3,
+          "raw": "PL-1065V SIZE 1380x1290mm.TYP RAL-7045 PP18 ENT2 TYPE 12"
+        },
+        {
+          "line": 6,
+          "side": 0,
+          "qty": 3,
+          "raw": "PL-1065V SIZE 1380x1290mm.TYP RAL-7045 PP18 ENT2 TYPE 12"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 350,
+      "l": 1030,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT2",
+      "type": "TYPE 37 (CONNER)",
+      "q": 1,
+      "sources": [
+        {
+          "line": 3,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 350x1030mm. CONNER-VAR RAL-7045 PP18 ENT2 TYPE 37 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 750,
+      "l": 330,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT2",
+      "type": "TYPE 53 (CONNER)",
+      "q": 1,
+      "sources": [
+        {
+          "line": 4,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 750x330mm. CONNER-VAR RAL-7045 PP18 ENT2 TYPE 53 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 800,
+      "l": 1030,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT2",
+      "type": "TYPE 164+64 (CONNER)",
+      "q": 1,
+      "sources": [
+        {
+          "line": 8,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 800x1030mm. CONNER-VAR RAL-7045 PP18 ENT2 TYPE 164+64 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1320,
+      "l": 1030,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT2",
+      "type": "TYPE 119 (CONNER)",
+      "q": 1,
+      "sources": [
+        {
+          "line": 1,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1320x1030mm. CONNER-VAR RAL-7045 PP18 ENT2 TYPE 119 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1775,
+      "l": 330,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT2",
+      "type": "TYPE 164+63 (CONNER)",
+      "q": 1,
+      "sources": [
+        {
+          "line": 7,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1775x330mm. CONNER-VAR RAL-7045 PP18 ENT2 TYPE 164+63 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1380,
+      "l": 330,
+      "kind": "TYP-VAR",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT2",
+      "type": "TYPE 12",
+      "q": 2,
+      "sources": [
+        {
+          "line": 5,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x330mm.TYP-VAR RAL-7045 PP18 ENT2 TYPE 12"
+        },
+        {
+          "line": 6,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x330mm.TYP-VAR RAL-7045 PP18 ENT2 TYPE 12"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1380,
+      "l": 1030,
+      "kind": "TYP-VAR",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT2",
+      "type": "TYPE 12",
+      "q": 1,
+      "sources": [
+        {
+          "line": 2,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x1030mm.TYP-VAR RAL-7045 PP18 ENT2 TYPE 12"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 630,
+      "l": 1456,
+      "kind": "CONNER",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT4",
+      "type": "TYPE 60 (CONNER)",
+      "q": 2,
+      "sources": [
+        {
+          "line": 21,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 630x1456mm. CONNER RAL-7045 PP18 ENT4 TYPE 60 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1400,
+      "l": 1456,
+      "kind": "CONNER",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT4",
+      "type": "TYPE 211+213 (CONNER)",
+      "q": 2,
+      "sources": [
+        {
+          "line": 18,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1400x1456mm. CONNER RAL-7045 PP18 ENT4 TYPE 211+213 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1550,
+      "l": 1456,
+      "kind": "CONNER",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT4",
+      "type": "TYPE 211+212 (CONNER)",
+      "q": 2,
+      "sources": [
+        {
+          "line": 17,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1550x1456mm. CONNER RAL-7045 PP18 ENT4 TYPE 211+212 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1380,
+      "l": 1456,
+      "kind": "TYP",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT4",
+      "type": "TYPE 18",
+      "q": 4,
+      "sources": [
+        {
+          "line": 19,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1380x1456mm.TYP RAL-7045 PP18 ENT4 TYPE 18"
+        },
+        {
+          "line": 20,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1380x1456mm.TYP RAL-7045 PP18 ENT4 TYPE 18"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 630,
+      "l": 1036,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT4",
+      "type": "TYPE 60 (CONNER)",
+      "q": 1,
+      "sources": [
+        {
+          "line": 21,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 630x1036mm. CONNER-VAR RAL-7045 PP18 ENT4 TYPE 60 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1400,
+      "l": 1037,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT4",
+      "type": "TYPE 211+213 (CONNER)",
+      "q": 1,
+      "sources": [
+        {
+          "line": 18,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1400x1037mm. CONNER-VAR RAL-7045 PP18 ENT4 TYPE 211+213 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1550,
+      "l": 1037,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT4",
+      "type": "TYPE 211+212 (CONNER)",
+      "q": 1,
+      "sources": [
+        {
+          "line": 17,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1550x1037mm. CONNER-VAR RAL-7045 PP18 ENT4 TYPE 211+212 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1380,
+      "l": 1037,
+      "kind": "TYP-VAR",
+      "color": "RAL-7045",
+      "loc": "PP18 ENT4",
+      "type": "TYPE 18",
+      "q": 2,
+      "sources": [
+        {
+          "line": 19,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x1037mm.TYP-VAR RAL-7045 PP18 ENT4 TYPE 18"
+        },
+        {
+          "line": 20,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x1037mm.TYP-VAR RAL-7045 PP18 ENT4 TYPE 18"
+        }
+      ]
+    },
+    {
+      "product": "PL-2065V",
+      "w": 1450,
+      "l": 1283,
+      "kind": "CONNER",
+      "color": "RAL-7045",
+      "loc": "PP19 ENT1",
+      "type": "TYPE 175+176 (CONNER)",
+      "q": 6,
+      "sources": [
+        {
+          "line": 27,
+          "side": 0,
+          "qty": 6,
+          "raw": "PL-2065V SIZE\" 1450x1283mm. CONNER RAL-7045 PP19 ENT1 TYPE 175+176 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-2065V",
+      "w": 1700,
+      "l": 1283,
+      "kind": "CONNER",
+      "color": "RAL-7045",
+      "loc": "PP19 ENT1",
+      "type": "TYPE 175+220 (CONNER)",
+      "q": 6,
+      "sources": [
+        {
+          "line": 26,
+          "side": 0,
+          "qty": 6,
+          "raw": "PL-2065V SIZE\" 1700x1283mm. CONNER RAL-7045 PP19 ENT1 TYPE 175+220 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-2065V",
+      "w": 1450,
+      "l": 700,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "PP19 ENT1",
+      "type": "TYPE 175+176 (CONNER)",
+      "q": 1,
+      "sources": [
+        {
+          "line": 27,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-2065V SIZE\" 1450x700mm. CONNER-VAR RAL-7045 PP19 ENT1 TYPE 175+176 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-2065V",
+      "w": 1700,
+      "l": 700,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "PP19 ENT1",
+      "type": "TYPE 175+220 (CONNER)",
+      "q": 1,
+      "sources": [
+        {
+          "line": 26,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-2065V SIZE\" 1700x700mm. CONNER-VAR RAL-7045 PP19 ENT1 TYPE 175+220 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1050,
+      "l": 1147,
+      "kind": "CONNER",
+      "color": "RAL-7045",
+      "loc": "IV01",
+      "type": "TYPE 90 (CONNER)",
+      "q": 1,
+      "sources": [
+        {
+          "line": 36,
+          "side": 0,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1050x1147mm. CONNER RAL-7045 IV01 TYPE 90 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1090,
+      "l": 1147,
+      "kind": "CONNER",
+      "color": "RAL-7045",
+      "loc": "IV01",
+      "type": "TYPE 90 (CONNER)",
+      "q": 2,
+      "sources": [
+        {
+          "line": 48,
+          "side": 0,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1090x1147mm. CONNER RAL-7045 IV01 TYPE 90 (CONNER)"
+        },
+        {
+          "line": 58,
+          "side": 0,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1090x1147mm. CONNER RAL-7045 IV01 TYPE 90 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1100,
+      "l": 1147,
+      "kind": "CONNER",
+      "color": "RAL-7045",
+      "loc": "IV01",
+      "type": "TYPE 94 (CONNER)",
+      "q": 2,
+      "sources": [
+        {
+          "line": 37,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1100x1147mm. CONNER RAL-7045 IV01 TYPE 94 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1300,
+      "l": 1147,
+      "kind": "CONNER",
+      "color": "RAL-7045",
+      "loc": "IV01",
+      "type": "TYPE 125, 151 (CONNER)",
+      "q": 5,
+      "sources": [
+        {
+          "line": 34,
+          "side": 0,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1300x1147mm. CONNER RAL-7045 IV01 TYPE 125 (CONNER)"
+        },
+        {
+          "line": 59,
+          "side": 0,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1300x1147mm. CONNER RAL-7045 IV01 TYPE 125 (CONNER)"
+        },
+        {
+          "line": 61,
+          "side": 0,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1300x1147mm. CONNER RAL-7045 IV01 TYPE 125 (CONNER)"
+        },
+        {
+          "line": 47,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1300x1147mm. CONNER RAL-7045 IV01 TYPE 151 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1380,
+      "l": 1147,
+      "kind": "TYP",
+      "color": "RAL-7045",
+      "loc": "IV01",
+      "type": "TYPE 38, 39",
+      "q": 29,
+      "sources": [
+        {
+          "line": 35,
+          "side": 0,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 49,
+          "side": 0,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 50,
+          "side": 0,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 51,
+          "side": 0,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 52,
+          "side": 0,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 53,
+          "side": 0,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 54,
+          "side": 0,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 55,
+          "side": 0,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 56,
+          "side": 0,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 57,
+          "side": 0,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 60,
+          "side": 0,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 38,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01 TPYE 39"
+        },
+        {
+          "line": 39,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01 TPYE 39"
+        },
+        {
+          "line": 40,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01 TPYE 39"
+        },
+        {
+          "line": 41,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01 TPYE 39"
+        },
+        {
+          "line": 42,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01 TPYE 39"
+        },
+        {
+          "line": 43,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01 TPYE 39"
+        },
+        {
+          "line": 44,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01 TPYE 39"
+        },
+        {
+          "line": 45,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01 TPYE 39"
+        },
+        {
+          "line": 46,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01 TPYE 39"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1050,
+      "l": 630,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "IV01",
+      "type": "TYPE 90 (CONNER)",
+      "q": 1,
+      "sources": [
+        {
+          "line": 36,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1050x630mm. CONNER-VAR RAL-7045 IV01 TYPE 90 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1090,
+      "l": 630,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "IV01",
+      "type": "TYPE 90 (CONNER)",
+      "q": 2,
+      "sources": [
+        {
+          "line": 48,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1090x630mm. CONNER-VAR RAL-7045 IV01 TYPE 90 (CONNER)"
+        },
+        {
+          "line": 58,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1090x630mm. CONNER-VAR RAL-7045 IV01 TYPE 90 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1100,
+      "l": 464,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "IV01",
+      "type": "TYPE 94 (CONNER)",
+      "q": 1,
+      "sources": [
+        {
+          "line": 37,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1100x464mm. CONNER-VAR RAL-7045 IV01 TYPE 94 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1300,
+      "l": 464,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "IV01",
+      "type": "TYPE 151 (CONNER)",
+      "q": 1,
+      "sources": [
+        {
+          "line": 47,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1300x464mm. CONNER-VAR RAL-7045 IV01 TYPE 151 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1300,
+      "l": 630,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "IV01",
+      "type": "TYPE 125 (CONNER)",
+      "q": 3,
+      "sources": [
+        {
+          "line": 34,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1300x630mm. CONNER-VAR RAL-7045 IV01 TYPE 125 (CONNER)"
+        },
+        {
+          "line": 59,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1300x630mm. CONNER-VAR RAL-7045 IV01 TYPE 125 (CONNER)"
+        },
+        {
+          "line": 61,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1300x630mm. CONNER-VAR RAL-7045 IV01 TYPE 125 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1380,
+      "l": 464,
+      "kind": "TYP-VAR",
+      "color": "RAL-7045",
+      "loc": "IV01",
+      "type": "TYPE 39",
+      "q": 9,
+      "sources": [
+        {
+          "line": 38,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x464mm.TYP-VAR RAL-7045 IV01 TPYE 39"
+        },
+        {
+          "line": 39,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x464mm.TYP-VAR RAL-7045 IV01 TPYE 39"
+        },
+        {
+          "line": 40,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x464mm.TYP-VAR RAL-7045 IV01 TPYE 39"
+        },
+        {
+          "line": 41,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x464mm.TYP-VAR RAL-7045 IV01 TPYE 39"
+        },
+        {
+          "line": 42,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x464mm.TYP-VAR RAL-7045 IV01 TPYE 39"
+        },
+        {
+          "line": 43,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x464mm.TYP-VAR RAL-7045 IV01 TPYE 39"
+        },
+        {
+          "line": 44,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x464mm.TYP-VAR RAL-7045 IV01 TPYE 39"
+        },
+        {
+          "line": 45,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x464mm.TYP-VAR RAL-7045 IV01 TPYE 39"
+        },
+        {
+          "line": 46,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x464mm.TYP-VAR RAL-7045 IV01 TPYE 39"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1380,
+      "l": 630,
+      "kind": "TYP-VAR",
+      "color": "RAL-7045",
+      "loc": "IV01",
+      "type": "TYPE 38",
+      "q": 11,
+      "sources": [
+        {
+          "line": 35,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 49,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 50,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 51,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 52,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 53,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 54,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 55,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 56,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 57,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01 TYPE 38"
+        },
+        {
+          "line": 60,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01 TYPE 38"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1030,
+      "l": 1225,
+      "kind": "CONNER",
+      "color": "RAL-7045",
+      "loc": "VS01",
+      "type": "TYPE 173 (CONNER)",
+      "q": 2,
+      "sources": [
+        {
+          "line": 68,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1030x1225mm. CONNER RAL-7045 VS01 TYPE 173 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1120,
+      "l": 1225,
+      "kind": "CONNER",
+      "color": "RAL-7045",
+      "loc": "VS01",
+      "type": "TYPE 40 (CONNER)",
+      "q": 2,
+      "sources": [
+        {
+          "line": 67,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1120x1225mm. CONNER RAL-7045 VS01 TYPE 40 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1320,
+      "l": 1225,
+      "kind": "CONNER",
+      "color": "RAL-7045",
+      "loc": "VS01",
+      "type": "TYPE 44 (CONNER)",
+      "q": 3,
+      "sources": [
+        {
+          "line": 77,
+          "side": 0,
+          "qty": 3,
+          "raw": "PL-1065V SIZE 1320x1225mm. CONNER RAL-7045 VS01 TYPE 44 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1380,
+      "l": 1100,
+      "kind": "CONNER",
+      "color": "RAL-7045",
+      "loc": "VS01",
+      "type": "TYPE 95 (CONNER)",
+      "q": 2,
+      "sources": [
+        {
+          "line": 66,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1380x1100mm. CONNER RAL-7045 VS01 TPYE 95 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1580,
+      "l": 1225,
+      "kind": "CONNER",
+      "color": "RAL-7045",
+      "loc": "VS01",
+      "type": "TYPE 173+174 (CONNER)",
+      "q": 2,
+      "sources": [
+        {
+          "line": 74,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1580x1225mm. CONNER RAL-7045 VS01 TYPE 173+174 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1660,
+      "l": 1225,
+      "kind": "CONNER",
+      "color": "RAL-7045",
+      "loc": "VS01",
+      "type": "TYPE 173+174 (CONNER)",
+      "q": 2,
+      "sources": [
+        {
+          "line": 73,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1660x1225mm. CONNER RAL-7045 VS01 TYPE 173+174 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1380,
+      "l": 1225,
+      "kind": "TYP",
+      "color": "RAL-7045",
+      "loc": "VS01",
+      "type": "TYPE 41",
+      "q": 13,
+      "sources": [
+        {
+          "line": 69,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1380x1225mm.TYP RAL-7045 VS01 TYPE 41"
+        },
+        {
+          "line": 70,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1380x1225mm.TYP RAL-7045 VS01 TYPE 41"
+        },
+        {
+          "line": 71,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1380x1225mm.TYP RAL-7045 VS01 TYPE 41"
+        },
+        {
+          "line": 72,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1380x1225mm.TYP RAL-7045 VS01 TYPE 41"
+        },
+        {
+          "line": 75,
+          "side": 0,
+          "qty": 3,
+          "raw": "PL-1065V SIZE 1380x1225mm.TYP RAL-7045 VS01 TYPE 41"
+        },
+        {
+          "line": 76,
+          "side": 0,
+          "qty": 2,
+          "raw": "PL-1065V SIZE 1380x1225mm.TYP RAL-7045 VS01 TYPE 41"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1030,
+      "l": 550,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "VS01",
+      "type": "TYPE 173 (CONNER)",
+      "q": 1,
+      "sources": [
+        {
+          "line": 68,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1030x550mm. CONNER-VAR RAL-7045 VS01 TYPE 173 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1120,
+      "l": 550,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "VS01",
+      "type": "TYPE 40 (CONNER)",
+      "q": 1,
+      "sources": [
+        {
+          "line": 67,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1120x550mm. CONNER-VAR RAL-7045 VS01 TYPE 40 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1320,
+      "l": 550,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "VS01",
+      "type": "TYPE 44 (CONNER)",
+      "q": 1,
+      "sources": [
+        {
+          "line": 77,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1320x550mm. CONNER-VAR RAL-7045 VS01 TYPE 44 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1380,
+      "l": 800,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "VS01",
+      "type": "TYPE 95 (CONNER)",
+      "q": 1,
+      "sources": [
+        {
+          "line": 66,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x800mm. CONNER-VAR RAL-7045 VS01 TPYE 95 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1580,
+      "l": 550,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "VS01",
+      "type": "TYPE 173+174 (CONNER)",
+      "q": 1,
+      "sources": [
+        {
+          "line": 74,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1580x550mm. CONNER-VAR RAL-7045 VS01 TYPE 173+174 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1660,
+      "l": 550,
+      "kind": "CONNER-VAR",
+      "color": "RAL-7045",
+      "loc": "VS01",
+      "type": "TYPE 173+174 (CONNER)",
+      "q": 1,
+      "sources": [
+        {
+          "line": 73,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1660x550mm. CONNER-VAR RAL-7045 VS01 TYPE 173+174 (CONNER)"
+        }
+      ]
+    },
+    {
+      "product": "PL-1065V",
+      "w": 1380,
+      "l": 550,
+      "kind": "TYP-VAR",
+      "color": "RAL-7045",
+      "loc": "VS01",
+      "type": "TYPE 41",
+      "q": 6,
+      "sources": [
+        {
+          "line": 69,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x550mm.TYP-VAR RAL-7045 VS01 TYPE 41"
+        },
+        {
+          "line": 70,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x550mm.TYP-VAR RAL-7045 VS01 TYPE 41"
+        },
+        {
+          "line": 71,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x550mm.TYP-VAR RAL-7045 VS01 TYPE 41"
+        },
+        {
+          "line": 72,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x550mm.TYP-VAR RAL-7045 VS01 TYPE 41"
+        },
+        {
+          "line": 75,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x550mm.TYP-VAR RAL-7045 VS01 TYPE 41"
+        },
+        {
+          "line": 76,
+          "side": 1,
+          "qty": 1,
+          "raw": "PL-1065V SIZE 1380x550mm.TYP-VAR RAL-7045 VS01 TYPE 41"
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "1550x1456 PP18 ENT4 quantity 2 retained provisionally from previous preview; malformed latest source quantity"
+  ],
+  "oldRows": 34,
+  "items": 51,
+  "quantity": 166,
+  "pages": 3
+}

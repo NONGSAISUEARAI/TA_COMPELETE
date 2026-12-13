@@ -1,0 +1,50 @@
+{
+  "source": "C:\\TA\\TA_COMPELETE\\GPT CODE\\GPT CODE - ใบทำราคา\\outputs\\rfq_26111_height454_20261213\\BU2-DE-26111_height454.pdf",
+  "output": "C:\\TA\\TA_COMPELETE\\GPT CODE\\GPT CODE - ใบทำราคา\\output\\pdf\\BU2-DE-26111_height454_วงเมฆรายการแก้ไข.pdf",
+  "clouds": [
+    {
+      "page": 1,
+      "rows": [
+        16
+      ],
+      "top": 264.23,
+      "bottom": 274.31
+    },
+    {
+      "page": 1,
+      "rows": [
+        20
+      ],
+      "top": 304.57,
+      "bottom": 314.65
+    },
+    {
+      "page": 2,
+      "rows": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "top": 183.59,
+      "bottom": 223.91
+    },
+    {
+      "page": 2,
+      "rows": [
+        35
+      ],
+      "top": 254.15,
+      "bottom": 264.23
+    },
+    {
+      "page": 2,
+      "rows": [
+        37,
+        38
+      ],
+      "top": 274.31,
+      "bottom": 294.49
+    }
+  ]
+}

@@ -9826,7 +9826,7 @@
                 (progn
                   (setq pre-name_ (strcat (TA:Mtext_format_to_text_ (strcat (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "DWG-NO") )) "-REV" (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "REV_VAL") ) )
                 )
-                (setq pre-name_ (TA:Mtext_format_to_text_ (strcat (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "DWG-NO") "[" part-code-val_ "]"))) 
+                (setq pre-name_ (TA:Mtext_format_to_text_ (strcat (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "DWG-NO") "[" (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "TTL_HIDDEN_PREFIXNAME") "]"))) 
               )
               ; (LM:vl-setattributevalue ss_pre_filter_set_xx_obj_ "REV_DATE_01" "27-10-2025")
               ; (LM:vl-setattributevalue ss_pre_filter_set_xx_obj_ "DESIGNED_BY_DATE_val" DESIGNED_BY_DATE_val )
@@ -10006,118 +10006,916 @@
     )
   )
 
-    (defun c:xplot ()
-      ;selection_set_for_fillter_blk_name
-        (if  ;pre_select_ssget_or_post_select_ssget
-          (=
-            (setq ss_pre_filter_set_xx_ (ssget "i"
-                                              (list
-                                                (cons 0 "INSERT") ;type of object
-                                                ; (cons 8 "000 - GRID")   ;kind of layer
-                                                ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
-                                                ; (cons 62 1)           ;kind of color call sign with color code index
-                                              )
-                                        )
-            )
-            nil
+  (defun c:xplot ()
+    ;selection_set_for_fillter_blk_name
+      (if  ;pre_select_ssget_or_post_select_ssget
+        (=
+          (setq ss_pre_filter_set_xx_ (ssget "i"
+                                            (list
+                                              (cons 0 "INSERT") ;type of object
+                                              ; (cons 8 "000 - GRID")   ;kind of layer
+                                              ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                              ; (cons 62 1)           ;kind of color call sign with color code index
+                                            )
+                                      )
           )
-          (progn
-            (setq ss_pre_filter_set_xx_ (ssget
-                                              (list
-                                                (cons 0 "INSERT") ;type of object
-                                                ; (cons 8 "000 - GRID")   ;kind of layer
-                                                ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
-                                                ; (cons 62 1)           ;kind of color call sign with color code index
-                                              )
-                                        )
-            )
+          nil
+        )
+        (progn
+          (setq ss_pre_filter_set_xx_ (ssget
+                                            (list
+                                              (cons 0 "INSERT") ;type of object
+                                              ; (cons 8 "000 - GRID")   ;kind of layer
+                                              ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                              ; (cons 62 1)           ;kind of color call sign with color code index
+                                            )
+                                      )
           )
-          (sslength ss_pre_filter_set_xx_)
-          
         )
-        (setq ss_pre_filter_set_xx_1 (TA:EF_Filter_ss_set_V2_ ss_pre_filter_set_xx_ (list "jjj" "6UU56" "4Y4Y" "8o8o") ))
-        (setq ss_pre_filter_set_xx_1_ (TA:standard_list_croodinate_sorting ss_pre_filter_set_xx_1 "X"))
-      ;
-      ;preloop_and_while
-        (setq ii (getint "spec number"))
-        (setq ss_pre_filter_set_xx_1_i 0)
-        (while (< ss_pre_filter_set_xx_1_i (length ss_pre_filter_set_xx_1_))
-          (setq ss_pre_filter_set_xx_1_ename_ (car (nth  ss_pre_filter_set_xx_1_i ss_pre_filter_set_xx_1_)))
-          (setq ss_pre_filter_set_xx_1_obj_ (vlax-ename->vla-object  ss_pre_filter_set_xx_1_ename_))
-          (setq namefile_ (strcat (LM:StringSubst "" ".dwg" (getvar "dwgname")) "_") )
-          
-          (TA:danaiplot_ ss_pre_filter_set_xx_1_obj_ namefile_ (- ii 1))
-          (setq ii (+ ii 1))
-          (setq ss_pre_filter_set_xx_1_i (+ ss_pre_filter_set_xx_1_i 1))
-        )
-      ;
-    )
-
-  
-    (defun c:savefilebytittleblock_savttb_ ()
-      ;presetting 
-        (setq doc_      (vla-get-ActiveDocument (vlax-get-acad-object)))
-        (setq full_path_ (vla-get-FullName doc_))
-        (setq curr_path_ (strcat (vl-filename-directory full_path_) ))
+        (sslength ss_pre_filter_set_xx_)
         
-      ;
-      ;selection_set_for_fillter_blk_name
-        (if  ;pre_select_ssget_or_post_select_ssget
-          (=
-            (setq ss_pre_filter_set_xx_ (ssget "i"
-                                              (list
-                                                (cons 0 "INSERT") ;type of object
-                                                ; (cons 8 "000 - GRID")   ;kind of layer
-                                                ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
-                                                ; (cons 62 1)           ;kind of color call sign with color code index
-                                              )
-                                        )
-            )
-            nil
-          )
-          (progn
-            (setq ss_pre_filter_set_xx_ (ssget
-                                              (list
-                                                (cons 0 "INSERT") ;type of object
-                                                ; (cons 8 "000 - GRID")   ;kind of layer
-                                                ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
-                                                ; (cons 62 1)           ;kind of color call sign with color code index
-                                              )
-                                        )
-            )
-          )
-          (sslength ss_pre_filter_set_xx_)
-        )
-        (setq ss_pre_filter_set_xx_ (TA:EF_Filter_ss_set_V2_ ss_pre_filter_set_xx_ (list "Title Block_Under Ground_C1 v3" "300HK ORDER FROM CHINA REV.2-LOT 2_20260529-185614FLxx" "D5HU" "1eu" "2eu" "3eu" "D5HU_FAKE") ))
-      ;
-      ;
-      ;preloop_and_while
-        (setq ss_pre_filter_set_xx_i 0)
-        (while (< ss_pre_filter_set_xx_i (sslength ss_pre_filter_set_xx_))
-          (setq ss_pre_filter_set_xx_ename_ (ssname ss_pre_filter_set_xx_ ss_pre_filter_set_xx_i))
-          (setq ss_pre_filter_set_xx_obj_ (vlax-ename->vla-object  ss_pre_filter_set_xx_ename_))
-          (setq ss_pre_filter_set_xx_obj_namefile (strcat 
-                                                    
-                                                    (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "STATUS_val")
-                                                    "-"
-                                                    (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "DRAWING_NO_val")
-                                                    "-"
-                                                    (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "REV_NO_val")
-                                                  )
-          )
-          
-          (if (= (findfile (strcat curr_path_ "\\" ss_pre_filter_set_xx_obj_namefile ".dwg")) nil)
-            (progn 
-              (vl-file-copy full_path_ (strcat curr_path_ "\\" ss_pre_filter_set_xx_obj_namefile ".dwg"))
-            )
-            (vl-file-delete (strcat curr_path_ "\\" ss_pre_filter_set_xx_obj_namefile ".dwg"))
-          )
-          
-          
-          (setq ss_pre_filter_set_xx_i (+ ss_pre_filter_set_xx_i 1))
-        )
-      ;
-      
+      )
+      (setq ss_pre_filter_set_xx_1 (TA:EF_Filter_ss_set_V2_ ss_pre_filter_set_xx_ (list "jjj" "6UU56" "4Y4Y" "8o8o") ))
+      (setq ss_pre_filter_set_xx_1_ (TA:standard_list_croodinate_sorting ss_pre_filter_set_xx_1 "X"))
+    ;
+    ;preloop_and_while
+      (setq ii (getint "spec number"))
+      (setq ss_pre_filter_set_xx_1_i 0)
+      (while (< ss_pre_filter_set_xx_1_i (length ss_pre_filter_set_xx_1_))
+        (setq ss_pre_filter_set_xx_1_ename_ (car (nth  ss_pre_filter_set_xx_1_i ss_pre_filter_set_xx_1_)))
+        (setq ss_pre_filter_set_xx_1_obj_ (vlax-ename->vla-object  ss_pre_filter_set_xx_1_ename_))
+        (setq namefile_ (strcat (LM:StringSubst "" ".dwg" (getvar "dwgname")) "_") )
+        
+        (TA:danaiplot_ ss_pre_filter_set_xx_1_obj_ namefile_ (- ii 1))
+        (setq ii (+ ii 1))
+        (setq ss_pre_filter_set_xx_1_i (+ ss_pre_filter_set_xx_1_i 1))
+      )
+    ;
+  )
 
+
+  (defun c:savefilebytittleblock_savttb_ ()
+    ;presetting 
+      (setq doc_      (vla-get-ActiveDocument (vlax-get-acad-object)))
+      (setq full_path_ (vla-get-FullName doc_))
+      (setq curr_path_ (strcat (vl-filename-directory full_path_) ))
+      
+    ;
+    ;selection_set_for_fillter_blk_name
+      (if  ;pre_select_ssget_or_post_select_ssget
+        (=
+          (setq ss_pre_filter_set_xx_ (ssget "i"
+                                            (list
+                                              (cons 0 "INSERT") ;type of object
+                                              ; (cons 8 "000 - GRID")   ;kind of layer
+                                              ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                              ; (cons 62 1)           ;kind of color call sign with color code index
+                                            )
+                                      )
+          )
+          nil
+        )
+        (progn
+          (setq ss_pre_filter_set_xx_ (ssget
+                                            (list
+                                              (cons 0 "INSERT") ;type of object
+                                              ; (cons 8 "000 - GRID")   ;kind of layer
+                                              ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                              ; (cons 62 1)           ;kind of color call sign with color code index
+                                            )
+                                      )
+          )
+        )
+        (sslength ss_pre_filter_set_xx_)
+      )
+      (setq ss_pre_filter_set_xx_ (TA:EF_Filter_ss_set_V2_ ss_pre_filter_set_xx_ (list "Title Block_Under Ground_C1 v3" "300HK ORDER FROM CHINA REV.2-LOT 2_20260529-185614FLxx" "D5HU" "1eu" "2eu" "3eu" "D5HU_FAKE") ))
+    ;
+    ;
+    ;preloop_and_while
+      (setq ss_pre_filter_set_xx_i 0)
+      (while (< ss_pre_filter_set_xx_i (sslength ss_pre_filter_set_xx_))
+        (setq ss_pre_filter_set_xx_ename_ (ssname ss_pre_filter_set_xx_ ss_pre_filter_set_xx_i))
+        (setq ss_pre_filter_set_xx_obj_ (vlax-ename->vla-object  ss_pre_filter_set_xx_ename_))
+        (setq ss_pre_filter_set_xx_obj_namefile (strcat 
+                                                  
+                                                  (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "STATUS_val")
+                                                  "-"
+                                                  (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "DRAWING_NO_val")
+                                                  "-"
+                                                  (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "REV_NO_val")
+                                                )
+        )
+        
+        (if (= (findfile (strcat curr_path_ "\\" ss_pre_filter_set_xx_obj_namefile ".dwg")) nil)
+          (progn 
+            (vl-file-copy full_path_ (strcat curr_path_ "\\" ss_pre_filter_set_xx_obj_namefile ".dwg"))
+          )
+          (vl-file-delete (strcat curr_path_ "\\" ss_pre_filter_set_xx_obj_namefile ".dwg"))
+        )
+        
+        
+        (setq ss_pre_filter_set_xx_i (+ ss_pre_filter_set_xx_i 1))
+      )
+    ;
+    
+
+  )
+
+
+
+(defun c:Plotter_1111
+  (
+    /
+    *error*
+    _cleanup
+    _point2d
+    _window
+    acad doc lay plot configs backup
+    backup-name backup-index
+    old-background old-center old-size
+    ss filter-list block-names
+    i obj part-code dwg-no rev-val pre-name filename
+    box window-points preset style
+    paper-width paper-height
+    result plotted
+  )
+
+  (vl-load-com)
+
+  ;; Convert a point to a two-element double array.
+  (defun _point2d (pt)
+    (vlax-make-variant
+      (vlax-safearray-fill
+        (vlax-make-safearray
+          vlax-vbDouble
+          '(0 . 1)
+        )
+        (list
+          (float (car pt))
+          (float (cadr pt))
+        )
+      )
     )
+  )
+
+  ;; LM:boundingbox returns four WCS corners.
+  ;; Convert all corners to DCS before calculating the plot window.
+  (defun _window (corners / points)
+    (setq points
+      (mapcar
+        '(lambda (pt)
+          (trans pt 0 2)
+        )
+        corners
+      )
+    )
+
+    (list
+      (list
+        (apply 'min (mapcar 'car points))
+        (apply 'min (mapcar 'cadr points))
+      )
+      (list
+        (apply 'max (mapcar 'car points))
+        (apply 'max (mapcar 'cadr points))
+      )
+    )
+  )
+
+  ;; Restore settings on completion, cancellation, or error.
+  (defun _cleanup (/ restore-result)
+    (if (and lay backup)
+      (progn
+        (setq restore-result
+          (vl-catch-all-apply
+            'vla-CopyFrom
+            (list lay backup)
+          )
+        )
+
+        (if (vl-catch-all-error-p restore-result)
+          (princ
+            (strcat
+              "\nWarning: could not restore plot settings."
+              "\nBackup retained: "
+              backup-name
+            )
+          )
+          (vl-catch-all-apply
+            'vla-Delete
+            (list backup)
+          )
+        )
+
+        (setq backup nil)
+      )
+    )
+
+    (if (numberp old-background)
+      (setvar "BACKGROUNDPLOT" old-background)
+    )
+
+    (if (and acad old-center old-size)
+      (vl-catch-all-apply
+        'vla-ZoomCenter
+        (list
+          acad
+          (vlax-3d-point
+            (list
+              (car old-center)
+              (cadr old-center)
+              0.0
+            )
+          )
+          old-size
+        )
+      )
+    )
+
+    (princ)
+  )
+
+  (defun *error* (msg)
+    (_cleanup)
+
+    (if msg
+      (if
+        (not
+          (wcmatch
+            (strcase msg)
+            "*CANCEL*,*QUIT*,*BREAK*"
+          )
+        )
+        (princ
+          (strcat "\nError: " msg)
+        )
+      )
+    )
+
+    (princ)
+  )
+
+  (setq acad           (vlax-get-acad-object)
+        doc            (vla-get-ActiveDocument acad)
+        lay            (vla-get-ActiveLayout doc)
+        plot           (vla-get-Plot doc)
+        configs        (vla-get-PlotConfigurations doc)
+        old-background (getvar "BACKGROUNDPLOT")
+        old-center     (getvar "VIEWCTR")
+        old-size       (getvar "VIEWSIZE")
+        plotted        0
+  )
+
+  (cond
+
+    ;; In a layout, run from paper space.
+    (
+      (and
+        (= (getvar "TILEMODE") 0)
+        (> (getvar "CVPORT") 1)
+      )
+
+      (princ
+        "\nSwitch to PAPER space before running this command."
+      )
+    )
+
+    (T
+
+      (setq block-names
+        '(
+          "300HK ORDER FROM CHINA REV.2-LOT 2_20260529-185614FLxx"
+          "D5HU"
+          "1eu"
+          "2eu"
+          "3eu"
+          "D5HU_FAKE"
+        )
+      )
+
+      (setq filter-list
+        (list
+          '(0 . "INSERT")
+          (cons 410 (getvar "CTAB"))
+        )
+      )
+
+      ;; Use preselection, otherwise ask for blocks.
+      (setq ss
+        (ssget "_I" filter-list)
+      )
+
+      (if (null ss)
+        (progn
+          (princ "\nSelect title blocks to plot: ")
+          (setq ss (ssget filter-list))
+        )
+      )
+
+      (if ss
+        (setq ss
+          (TA:EF_Filter_ss_set_V2_
+            ss
+            block-names
+          )
+        )
+      )
+
+      (if (or (null ss) (= (sslength ss) 0))
+
+        (princ "\nNo matching title blocks found.")
+
+        (progn
+
+          ;; Read the first non-empty project part code.
+          (setq i 0
+                part-code ""
+          )
+
+          (while
+            (and
+              (< i (sslength ss))
+              (= part-code "")
+            )
+
+            (setq obj
+              (vlax-ename->vla-object
+                (ssname ss i)
+              )
+            )
+
+            (setq part-code
+              (LM:vl-getattributevalue
+                obj
+                "TTL_PJ_PART-CODE"
+              )
+            )
+
+            (if (null part-code)
+              (setq part-code "")
+            )
+
+            (setq i (1+ i))
+          )
+
+          ;; Find an unused name for the temporary page setup.
+          (setq backup-index 0
+                backup-name "TA_PLOT_BACKUP_0"
+          )
+
+          (while
+            (not
+              (vl-catch-all-error-p
+                (vl-catch-all-apply
+                  'vla-Item
+                  (list configs backup-name)
+                )
+              )
+            )
+
+            (setq backup-index (1+ backup-index)
+                  backup-name
+                    (strcat
+                      "TA_PLOT_BACKUP_"
+                      (itoa backup-index)
+                    )
+            )
+          )
+
+          ;; Save the current layout plot settings.
+          (setq backup
+            (vla-Add
+              configs
+              backup-name
+              (vla-get-ModelType lay)
+            )
+          )
+
+          (vla-CopyFrom backup lay)
+
+          ;; ActiveX plotting must run in the foreground.
+          (setvar "BACKGROUNDPLOT" 0)
+
+          ;; Get plot style from the existing preset function.
+          (setq preset
+            (TA:preset_plotter_mode_3-2)
+          )
+
+          (setq style (nth 3 preset))
+
+          (if
+            (or
+              (/= (type style) 'STR)
+              (= style "")
+            )
+            (error
+              "TA:preset_plotter_mode_3-2 did not return a plot style."
+            )
+          )
+
+          ;; Device and paper.
+          (vla-put-ConfigName
+            lay
+            "DWG To PDF.pc3"
+          )
+
+          (vla-RefreshPlotDeviceInfo lay)
+
+          (vla-put-CanonicalMediaName
+            lay
+            "ISO_full_bleed_A1_(841.00_x_594.00_MM)"
+          )
+
+          ;; 1 = acMillimeters.
+          (vla-put-PaperUnits lay 1)
+
+          ;; Determine rotation from the paper's native dimensions.
+          ;; 0 = ac0degrees, 1 = ac90degrees.
+          (vla-put-PlotRotation lay 0)
+          (vla-GetPaperSize
+            lay
+            'paper-width
+            'paper-height
+          )
+
+          (vla-put-PlotRotation
+            lay
+            (if (< paper-width paper-height)
+              1
+              0
+            )
+          )
+
+          ;; Plot style and lineweights.
+          (vla-put-StyleSheet lay style)
+          (vla-put-PlotWithPlotStyles lay :vlax-true)
+          (vla-put-PlotWithLineweights lay :vlax-true)
+
+          ;; ScaleLineweights is for paper-space layouts.
+          (if (= (vla-get-ModelType lay) :vlax-false)
+            (vla-put-ScaleLineweights lay :vlax-true)
+          )
+
+          ;; Do not hide paper-space objects during plotting.
+          (vla-put-PlotHidden lay :vlax-false)
+
+          ;; Plot each selected title block.
+          (setq i 0)
+
+          (while (< i (sslength ss))
+
+            (setq obj
+              (vlax-ename->vla-object
+                (ssname ss i)
+              )
+            )
+
+            (setq dwg-no
+              (LM:vl-getattributevalue obj "DWG-NO")
+            )
+
+            (if (or (null dwg-no) (= dwg-no ""))
+              (error
+                (strcat
+                  "Missing DWG-NO in block "
+                  (itoa (1+ i))
+                  "."
+                )
+              )
+            )
+
+            (setq dwg-no
+              (TA:Mtext_format_to_text_ dwg-no)
+            )
+
+            (setq rev-val
+              (LM:vl-getattributevalue obj "REV_VAL")
+            )
+
+            ;; Preserve the original file-naming rule.
+            (setq pre-name
+              (if
+                (and
+                  rev-val
+                  (/= (atoi rev-val) 0)
+                )
+                (strcat dwg-no "-REV" rev-val)
+                (strcat dwg-no "[" part-code "]")
+              )
+            )
+
+            ;; Validate the filename before accessing the filesystem.
+            (if
+              (vl-some
+                '(lambda (ch)
+                  (member
+                    ch
+                    '(34 42 47 58 60 62 63 92 124)
+                  )
+                )
+                (vl-string->list pre-name)
+              )
+              (error
+                (strcat
+                  "Invalid filename characters: "
+                  pre-name
+                )
+              )
+            )
+
+            (setq filename
+              (strcat
+                (getvar "DWGPREFIX")
+                pre-name
+                ".pdf"
+              )
+            )
+
+            ;; Get the same title-block boundary as the original code.
+            (setq box (LM:boundingbox obj))
+
+            (if (null box)
+              (error "Could not get the block bounding box.")
+            )
+
+            (setq window-points (_window box))
+
+            (if
+              (or
+                (equal
+                  (car (car window-points))
+                  (car (cadr window-points))
+                  1e-8
+                )
+                (equal
+                  (cadr (car window-points))
+                  (cadr (cadr window-points))
+                  1e-8
+                )
+              )
+              (error "The plot window has zero width or height.")
+            )
+
+            ;; Window coordinates must be two-element double arrays.
+            (vla-SetWindowToPlot
+              lay
+              (_point2d (car window-points))
+              (_point2d (cadr window-points))
+            )
+
+            ;; 4 = acWindow.
+            (vla-put-PlotType lay 4)
+
+            ;; 0 = acScaleToFit.
+            (vla-put-UseStandardScale lay :vlax-true)
+            (vla-put-StandardScale lay 0)
+            (vla-put-CenterPlot lay :vlax-true)
+
+            ;; Preserve overwrite behavior from the original code.
+            (if (findfile filename)
+              (if (not (vl-file-delete filename))
+                (error
+                  (strcat
+                    "Cannot overwrite PDF. Close the file first: "
+                    filename
+                  )
+                )
+              )
+            )
+
+            (princ
+              (strcat
+                "\nPlotting "
+                (itoa (1+ i))
+                "/"
+                (itoa (sslength ss))
+                ": "
+                pre-name
+                ".pdf"
+              )
+            )
+
+            ;; ActiveX plot: no command / -plot call.
+            (setq result
+              (vla-PlotToFile plot filename)
+            )
+
+            (if (= result :vlax-true)
+              (setq plotted (1+ plotted))
+              (error
+                (strcat
+                  "PlotToFile failed: "
+                  filename
+                )
+              )
+            )
+
+            (setq i (1+ i))
+          )
+
+          (princ
+            (strcat
+              "\nCompleted: "
+              (itoa plotted)
+              " PDF file(s)."
+            )
+          )
+        )
+      )
+    )
+  )
+
+  (_cleanup)
+  (princ)
+)
+
+
+
+(defun TA:preset_plotter_mode_3-2 ( / adoc lyout styleSheet cfgName paperName )
+  (vl-load-com)
+
+  ;; Fixed settings
+  (setq styleSheet "FAMELINE-CKST.ctb")
+  (setq cfgName "AutoCAD PDF (High Quality Print).pc3")
+  (setq paperName "ISO_full_bleed_A4_(297.00_x_210.00_MM)")
+
+  (setq adoc
+    (vla-get-ActiveDocument
+      (vlax-get-acad-object)
+    )
+  )
+
+  (setq lyout
+    (vla-get-ActiveLayout adoc)
+  )
+
+  ;; Plotter
+  (vla-put-ConfigName lyout cfgName)
+  (vla-RefreshPlotDeviceInfo lyout)
+
+  ;; Paper
+  (vla-put-CanonicalMediaName lyout paperName)
+  (vla-put-PaperUnits lyout 1)     ; acMillimeters
+  (vla-put-PlotRotation lyout 0)   ; ac90degrees
+
+  ;; Plot area
+  (vla-put-PlotType lyout 4)       ; acWindow
+
+  ;; Scale / Center
+  (vla-put-UseStandardScale lyout :vlax-true)
+  (vla-put-StandardScale lyout 0)  ; acScaleToFit
+  (vla-put-CenterPlot lyout :vlax-true)
+
+  ;; Style / Lineweights
+  (vla-put-PlotWithLineweights lyout :vlax-true)
+  (vla-put-PlotWithPlotStyles lyout :vlax-true)
+  (vla-put-StyleSheet lyout styleSheet)
+  (vla-put-PlotHidden lyout :vlax-false)
+
+  (if (= (vla-get-ModelType lyout) :vlax-false)
+    (vla-put-ScaleLineweights lyout :vlax-true)
+  )
+
+  ;; Transparency
+  (setvar "PLOTTRANSPARENCYOVERRIDE" 2)
+
+  ;; nth 0 = Document
+  ;; nth 1 = Layout
+  ;; nth 2 = Plotter name
+  ;; nth 3 = Plot style
+  (list adoc lyout cfgName styleSheet)
+)
+
+(defun TA:PlotWindowPDF (box filename / preset doc lay points lower upper old-background result)
+  (vl-load-com)
+
+  (setq old-background (getvar "BACKGROUNDPLOT"))
+
+  (setq result
+    (vl-catch-all-apply
+      '(lambda ()
+
+        ;; Apply fixed settings
+        (setq preset (TA:preset_plotter_mode_3-2))
+        (setq doc (nth 0 preset))
+        (setq lay (nth 1 preset))
+
+        ;; Plot in foreground
+        (setvar "BACKGROUNDPLOT" 0)
+
+        ;; Convert bounding-box corners from WCS to DCS
+        (setq points
+          (mapcar
+            '(lambda (pt)
+              (trans pt 0 2)
+            )
+            box
+          )
+        )
+
+        ;; Lower-left window point
+        (setq lower
+          (vlax-make-safearray
+            vlax-vbDouble
+            '(0 . 1)
+          )
+        )
+
+        (vlax-safearray-fill
+          lower
+          (list
+            (apply 'min (mapcar 'car points))
+            (apply 'min (mapcar 'cadr points))
+          )
+        )
+
+        ;; Upper-right window point
+        (setq upper
+          (vlax-make-safearray
+            vlax-vbDouble
+            '(0 . 1)
+          )
+        )
+
+        (vlax-safearray-fill
+          upper
+          (list
+            (apply 'max (mapcar 'car points))
+            (apply 'max (mapcar 'cadr points))
+          )
+        )
+
+        ;; Set plot window
+        (vla-SetWindowToPlot lay lower upper)
+
+        ;; Delete existing PDF
+        (if (findfile filename)
+          (vl-file-delete filename)
+        )
+
+        ;; Export PDF
+        (vla-PlotToFile
+          (vla-get-Plot doc)
+          filename
+        )
+      )
+      nil
+    )
+  )
+
+  ;; Restore background plotting
+  (setvar "BACKGROUNDPLOT" old-background)
+
+  (cond
+    (
+      (vl-catch-all-error-p result)
+      (princ
+        (strcat
+          "\nPlot error: "
+          (vl-catch-all-error-message result)
+        )
+      )
+      nil
+    )
+    (
+      (= result :vlax-true)
+      T
+    )
+    (
+      T
+      (princ "\nPlot failed or was cancelled.")
+      nil
+    )
+  )
+)
+
+(defun c:FLplotaspg_ ()
+  ;selection_set_for_fillter_blk_name
+    (if  ;pre_select_ssget_or_post_select_ssget
+      (=
+        (setq ss_pre_filter_set_xx_ (ssget "i"
+                                          (list
+                                            (cons 0 "INSERT") ;type of object
+                                            ; (cons 8 "000 - GRID")   ;kind of layer
+                                            ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                            ; (cons 62 1)           ;kind of color call sign with color code index
+                                          )
+                                    )
+        )
+        nil
+      )
+      (progn
+        (setq ss_pre_filter_set_xx_ (ssget
+                                          (list
+                                            (cons 0 "INSERT") ;type of object
+                                            ; (cons 8 "000 - GRID")   ;kind of layer
+                                            ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                            ; (cons 62 1)           ;kind of color call sign with color code index
+                                          )
+                                    )
+        )
+      )
+      (sslength ss_pre_filter_set_xx_)
+    )
+    (setq ss_pre_filter_set_xx_ (TA:EF_Filter_ss_set_ ss_pre_filter_set_xx_ "D5HU_FAKE"))
+  ;
+  ;preloop_and_while
+    (setq ss_pre_filter_set_xx_i 0)
+    (setq ss_pre_filter_set_xx_obj_cons_ ())
+    (while (< ss_pre_filter_set_xx_i (sslength ss_pre_filter_set_xx_))
+      (setq ss_pre_filter_set_xx_ename_ (ssname ss_pre_filter_set_xx_ ss_pre_filter_set_xx_i))
+      (setq ss_pre_filter_set_xx_obj_ (vlax-ename->vla-object  ss_pre_filter_set_xx_ename_))
+      (setq ss_pre_filter_set_xx_obj_cons_ (cons (LM:vl-getattributevalues ss_pre_filter_set_xx_obj_ ) ss_pre_filter_set_xx_obj_cons_))
+      (setq ss_pre_filter_set_xx_i (+ ss_pre_filter_set_xx_i 1))
+    )
+  ;
+  ;
+    (setvar "selectionpreview" 3)
+    (setq TTL_ename_ (car (entsel "specify title block Object")))
+    (setq TTL_obj_ (vlax-ename->vla-object TTL_ename_))
+    (setq TTL_obj_ins_ (vlax-safearray->list (vlax-variant-value (vla-get-insertionpoint TTL_obj_))))
+    (setq TTL_obj_getboundingbox (vla-getboundingbox TTL_obj_ 'min_ 'max_)) 
+    (setq TTL_min_ (vlax-safearray->list min_)) 
+    (setq TTL_max_ (vlax-safearray->list max_)) 
+    (setvar "selectionpreview" 0)
+    ; (setq name_ename_ (car (nentsel "specify prefix name Object")))
+    ; (setq name_obj_ (vlax-ename->vla-object name_ename_))
+    ; (setq name_text_ (strcat  "[" (vla-get-textstring name_obj_ ) "]" ))
+  ;
+  ;preloop_and_while
+    (setq ss_pre_filter_set_xx_obj_cons_i 0)
+    (while (< ss_pre_filter_set_xx_obj_cons_i (length ss_pre_filter_set_xx_obj_cons_))
+      (setq ss_pre_filter_set_xx_obj_cons_sublist_ (nth ss_pre_filter_set_xx_obj_cons_i ss_pre_filter_set_xx_obj_cons_))
+      (foreach x ss_pre_filter_set_xx_obj_cons_sublist_
+        (LM:vl-setattributevalue TTL_obj_ (car x) (cdr x))
+      )
+      ; (setq name_text_ (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "TTL_HIDDEN_PREFIXNAME"))
+      (setq filename 
+             (strcat (getvar "DWGPREFIX") (strcat (LM:StringSubst "" "\\P" (cdr (nth 2 ss_pre_filter_set_xx_obj_cons_sublist_))) " [" (cdr (nth 6 ss_pre_filter_set_xx_obj_cons_sublist_))) "]" ".pdf" ) 
+      )
+      
+      (TA:PlotWindowPDF (list TTL_min_ TTL_max_) filename)
+      (setq ss_pre_filter_set_xx_obj_cons_i (+ ss_pre_filter_set_xx_obj_cons_i 1))
+    )
+  ;
+)
+(defun c:FAMELINEPLOT_1 ()
+  ;selection_set_for_fillter_blk_name
+    (if  ;pre_select_ssget_or_post_select_ssget
+      (=
+        (setq ss_pre_filter_set_xx_ (ssget "i"
+                                          (list
+                                            (cons 0 "INSERT") ;type of object
+                                            ; (cons 8 "000 - GRID")   ;kind of layer
+                                            (cons 2 "D5HU_FAKE")       ;kind of nameblock
+                                            ; (cons 62 1)           ;kind of color call sign with color code index
+                                          )
+                                    )
+        )
+        nil
+      )
+      (progn
+        (setq ss_pre_filter_set_xx_ (ssget
+                                          (list
+                                            (cons 0 "INSERT") ;type of object
+                                            ; (cons 8 "000 - GRID")   ;kind of layer
+                                            (cons 2 "D5HU_FAKE")       ;kind of nameblock
+                                            ; (cons 62 1)           ;kind of color call sign with color code index
+                                          )
+                                    )
+        )
+      )
+      (sslength ss_pre_filter_set_xx_)
+    )
+    ;preloop_and_while
+      (setq ss_pre_filter_set_xx_i 0)
+      (while (< ss_pre_filter_set_xx_i (sslength ss_pre_filter_set_xx_))
+        (setq ss_pre_filter_set_xx_ename_ (ssname ss_pre_filter_set_xx_ ss_pre_filter_set_xx_i))
+        (setq ss_pre_filter_set_xx_obj_ (vlax-ename->vla-object  ss_pre_filter_set_xx_ename_))
+        ;sub code
+          (setq ss_pre_filter_set_xx_obj_getboundingbox (vla-getboundingbox ss_pre_filter_set_xx_obj_ 'min_ 'max_)) 
+          (setq ss_pre_filter_set_xx_min_ (vlax-safearray->list min_)) 
+          (setq ss_pre_filter_set_xx_max_ (vlax-safearray->list max_)) 
+          (setq ss_pre_filter_set_xx_obj_attlist_ (LM:vl-getattributevalues ss_pre_filter_set_xx_obj_ ))
+          (setq filename 
+              (strcat (getvar "DWGPREFIX") 
+                      (strcat 
+                        "SDDSD"
+                        ; (LM:StringSubst "" "\\P" (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "DWG-NO")) 
+                        ; " "
+                        ; "[" 
+                        ; (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "TTL_HIDDEN_PREFIXNAME")
+                        ; "]"
+                      ) 
+                       ".pdf" 
+              ) 
+          )
+          
+          (TA:PlotWindowPDF (list ss_pre_filter_set_xx_min_ ss_pre_filter_set_xx_max_) filename)
+        ;
+        (setq ss_pre_filter_set_xx_i (+ ss_pre_filter_set_xx_i 1))
+      )
+    ;
+  ;
   
+)

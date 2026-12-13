@@ -2476,11 +2476,15 @@
       (sslength ss_pre_filter_set_xx_)
     )
   ;
-
+  (if (= 12 nil)
+    (progn
+      (setq wildcard_string_ (TA:GetClipboardText))
+    )
+  )
   (setq wildcard_string_ ;Get-string by keep previous value ; old method
         (if
           (or
-            (/= (setq wildcard_string_val (getstring (strcat "\nSpecify Pattern name <" (if wildcard_string_ wildcard_string_ "") ">: ") ) ) "" )
+            (/= (setq wildcard_string_val (getstring T (strcat "\nSpecify Pattern name <" (if wildcard_string_ wildcard_string_ "") ">: ") ) ) "" )
           )
             (progn
               (setq wildcard_string_ wildcard_string_val)

@@ -1,0 +1,11 @@
+const fs=require('fs'),path=require('path'),assert=require('assert/strict'),{pathToFileURL}=require('url');
+const {chromium}=require('C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt/dependencies/node/node_modules/playwright');
+(async()=>{const dir=path.resolve('outputs/rfq_26111_cell_font_20261211');const a=JSON.parse(fs.readFileSync(path.join(dir,'update_audit.json'),'utf8'));const b=await chromium.launch({channel:'msedge',headless:true});try{const p=await b.newPage({viewport:{width:1650,height:1300}}),errors=[];p.on('pageerror',e=>errors.push(e.message));await p.goto(pathToFileURL(a.output).href);await p.evaluate(()=>document.fonts.ready);const rows=await p.locator('[data-section="primary"] [role="row"]').evaluateAll(rs=>rs.map(r=>Object.fromEntries([...r.querySelectorAll('[data-column]')].map(e=>[e.dataset.column,e.textContent]))).filter(r=>r.description));assert.equal(rows.length,51);for(let i=0;i<51;i++)for(const k of Object.keys(a.rows[i]))assert.equal(rows[i][k],String(a.rows[i][k]),`${i+1} ${k}`);assert.equal(await p.locator('.paper').count(),3);
+assert.equal(await p.locator('#font-pick').count(),1);
+const first=p.locator('[data-section="primary"] [data-row="0"][data-column="description"]').first();
+await first.locator('..').click();await p.locator('#font-larger').click();
+assert.ok(Math.abs(await first.evaluate(e=>parseFloat(getComputedStyle(e).fontSize))-4.914)<.001);
+assert.equal(await p.locator('[data-section="primary"] [data-row="1"][data-column="description"]').first().evaluate(e=>parseFloat(getComputedStyle(e).fontSize)),4.68);
+await p.locator('#font-reset').click();assert.equal(await first.evaluate(e=>parseFloat(getComputedStyle(e).fontSize)),4.68);
+assert.deepEqual(await p.evaluate(()=>model.headers),a.headers);
+assert.deepEqual(errors,[]);await p.addStyleTag({content:'#rfq-tools{visibility:hidden!important}'});for(let i=0;i<3;i++)await p.locator('.paper').nth(i).screenshot({path:path.join(dir,`preview-${i+1}.png`)});console.log(JSON.stringify({rows:rows.length,quantity:rows.reduce((s,r)=>s+Number(r.qty),0),pages:3,errors}));}finally{await b.close()}})().catch(e=>{console.error(e);process.exit(1)});

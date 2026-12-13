@@ -146,7 +146,7 @@
   html[data-rfq-theme="dark"] body{background:#15191f;color:#d9e1eb}
   html[data-rfq-theme="dark"] :is(.rfq-tools,.toolbar,.pattern-card,.stamp-panel){background:#20262f;color:#d9e1eb;border-color:#4d5b6d}
   html[data-rfq-theme="dark"] .file-settings{background:#1b212a;color:#d9e1eb;border-color:#4d5b6d}
-  html[data-rfq-theme="dark"] :is(.toolbar button,.toolbar select,.file-settings input,.file-settings button,.add-page,.cell-selection-status button,.stamp-handle,.show-toolbar,.pattern-dot){background:#2b3441;color:#e0e8f2;border-color:#53647a}
+  html[data-rfq-theme="dark"] :is(.toolbar button,.toolbar select,#font-scale,.file-settings input,.file-settings button,.add-page,.cell-selection-status button,.stamp-handle,.show-toolbar,.pattern-dot){background:#2b3441;color:#e0e8f2;border-color:#53647a}
   html[data-rfq-theme="dark"] :is(.toolbar button[aria-pressed="true"],.pattern-dot.active){background:#334d68;color:#edf5ff;border-color:#82baff}
   html[data-rfq-theme="dark"] :is(.summary,.save-status,.pattern-help,.pattern-status,.pattern-close,.stamp-panel p){color:#b3c2d4}
   html[data-rfq-theme="dark"] .pattern-status.error{color:#ffb4ab}
@@ -162,7 +162,17 @@
   html[data-rfq-theme],html[data-rfq-theme] body{color-scheme:light;background:#fff!important}
 }
 
-</style></head><body>
+</style><style>@media screen{.data-cell.font-target{outline:1px solid #178be8;outline-offset:-1px}.ink[data-header].font-target{outline:none;box-shadow:0 0 0 .35px #568edf}}</style>
+<style id="rfq-header-focus">
+@media screen {
+  .paper .text-anchor .ink[contenteditable="true"]:focus {
+    outline: none;
+    box-shadow: 0 0 0 .35px #568edf;
+    outline-offset: 0;
+  }
+}
+</style>
+</head><body>
 
 <div id="rfq-tools" class="rfq-tools"><div id="rfq-tools-content" class="rfq-tools-content">
 <header class="toolbar"><h1>BU2-DE-26xxx</h1>
@@ -171,6 +181,13 @@
 
 <label>ขนาด<select id="zoom"><option value="fit">พอดีความกว้าง</option><option value="1">100%</option><option value="1.25">125%</option><option value="1.5">150%</option><option value="2">200%</option></select></label>
 
+<span id="rfq-font-controls" role="group" aria-label="ปรับขนาดฟอนต์เฉพาะช่องที่เลือก" style="display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap">
+<button type="button" id="font-pick">เลือกช่องปรับฟอนต์</button><span id="font-target-status" aria-live="polite">ยังไม่ได้เลือกช่อง</span>
+<button type="button" id="font-smaller" aria-label="ลดขนาดฟอนต์ข้อมูล">A−</button>
+<label>ฟอนต์ช่องที่เลือก <input id="font-scale" type="number" min="50" max="150" step="5" value="100" style="width:54px;font:12px Tahoma,sans-serif;padding:6px;border:1px solid #a3b1be;border-radius:4px" aria-label="ขนาดฟอนต์ข้อมูลเป็นเปอร์เซ็นต์" title="เลือกช่องก่อน ปรับเฉพาะช่องที่เลือก 50–150% ใช้กับหน้าจอ พิมพ์ และ PDF">%</label>
+<button type="button" id="font-larger" aria-label="เพิ่มขนาดฟอนต์ข้อมูล">A+</button>
+<button type="button" id="font-reset" title="คืนขนาดฟอนต์เฉพาะช่องที่เลือกเป็น 100%">คืนค่า</button>
+</span>
 <button type="button" id="dark-mode" aria-pressed="true" title="เปลี่ยนเป็นโหมดสว่าง">ดาร์กโหมด</button>
 <button type="button" id="edit" aria-pressed="false">แก้ไขข้อมูล</button>
 
@@ -1122,6 +1139,68 @@ function getRow(page,section,row,create=false){
 
 }
 
+let rfqFontTargets=[];
+function rfqCellFontId(page,section,row,column){return [page,section,row,column].join(':');}
+function rfqFontScale(page,section,row,column){
+  const value=Number(model.cellFontScales?.[rfqCellFontId(page,section,row,column)]??100);
+  return Number.isFinite(value)?Math.max(50,Math.min(150,value)):100;
+}
+function rfqRefreshFontTargets(){
+  const input=document.getElementById('font-scale');
+  const values=rfqFontTargets.map(id=>Number(model.cellFontScales?.[id]??100));
+  const common=values.length&&values.every(v=>v===values[0])?values[0]:null;
+  input.value=common===null?'':String(common);input.placeholder=values.length?'หลายขนาด':'เลือกช่อง';input.disabled=!values.length;
+  document.getElementById('font-target-status').textContent=values.length?`เลือก ${values.length} ช่อง`:'ยังไม่ได้เลือกช่อง';
+  for(const id of ['font-smaller','font-larger','font-reset'])document.getElementById(id).disabled=!values.length;
+}
+function rfqApplyHeaderFonts(){
+  for(const ink of pages.querySelectorAll('.ink[data-header]')){
+    if(!ink.dataset.rfqBaseFontSize)ink.dataset.rfqBaseFontSize=String(parseFloat(ink.style.fontSize));
+    const percent=Number(model.cellFontScales?.['header:'+ink.dataset.header]??100);
+    ink.style.fontSize=(Number(ink.dataset.rfqBaseFontSize)*percent/100)+'px';
+  }
+}
+pages.addEventListener('click',event=>{
+  const ink=event.target.closest('.ink[data-header]');if(!ink)return;
+  if(document.getElementById('select-cells').getAttribute('aria-pressed')==='true')document.getElementById('select-cells').click();
+  pages.querySelectorAll('.font-target').forEach(el=>el.classList.remove('font-target'));
+  ink.classList.add('font-target');rfqFontTargets=['header:'+ink.dataset.header];rfqRefreshFontTargets();
+});
+
+function rfqSetFontScale(value,delta=false){
+  if(!rfqFontTargets.length||!Number.isFinite(value)){rfqRefreshFontTargets();return;}
+  model.cellFontScales=model.cellFontScales||{};
+  for(const id of rfqFontTargets){
+    const original=Number(model.cellFontScales[id]??100);
+    const next=Math.round(Math.max(50,Math.min(150,delta?original+value:value)));
+    if(next===100)delete model.cellFontScales[id];else model.cellFontScales[id]=next;
+  }
+  for(const cell of pages.querySelectorAll('.data-cell .ink')){
+    const {page,section,row,column:key}=cell.dataset;
+    if(!rfqFontTargets.includes(rfqCellFontId(page,section,row,key)))continue;
+    const original=key==='description'?4.68:6.36;
+    const base=key==='description'?5.46:key==='material'?5.82:['no','materialCode','thickness','special','height'].includes(key)?6.42:6.30;
+    const size=original*rfqFontScale(page,section,row,key)/100;
+    cell.style.fontSize=size+'px';cell.style.top=(base+(size-original)*0.65)+'px';
+  }
+  rfqApplyHeaderFonts();calibrate();rfqRefreshFontTargets();
+}
+document.getElementById('font-pick').addEventListener('click',()=>{if(document.getElementById('select-cells').getAttribute('aria-pressed')!=='true')document.getElementById('select-cells').click();});
+document.getElementById('font-scale').addEventListener('change',event=>rfqSetFontScale(event.target.value.trim()===''?NaN:Number(event.target.value)));
+document.getElementById('font-smaller').addEventListener('click',()=>rfqSetFontScale(-5,true));
+document.getElementById('font-larger').addEventListener('click',()=>rfqSetFontScale(5,true));
+document.getElementById('font-reset').addEventListener('click',()=>rfqSetFontScale(100));
+document.addEventListener('rfq-cell-selection-change',event=>{rfqFontTargets=event.detail;rfqRefreshFontTargets();});
+pages.addEventListener('click',event=>{
+  if(document.getElementById('select-cells').getAttribute('aria-pressed')==='true')return;
+  const ink=event.target.closest('.data-cell')?.querySelector('[data-column]');if(!ink)return;
+  pages.querySelectorAll('.font-target').forEach(el=>el.classList.remove('font-target'));
+  ink.closest('.data-cell').classList.add('font-target');
+  const {page,section,row,column}=ink.dataset;
+  rfqFontTargets=[rfqCellFontId(page,section,row,column)];rfqRefreshFontTargets();
+});
+new MutationObserver(()=>{rfqFontTargets=[];rfqRefreshFontTargets();}).observe(pages,{childList:true});
+
 function renderRows(paper,page,section){
 
   const cells=paper.querySelector(`[data-section="${section}"]`),tops=section==='primary'?model.rowTops:model.secondaryRowTops;
@@ -1144,11 +1223,12 @@ function renderRows(paper,page,section){
 
       let family=['description','width','length','qty'].includes(key)?'RFQUPC':'RFQCordia';
 
-      const fontSize=key==='description'?4.68:6.36;
+      const originalFontSize=key==='description'?4.68:6.36;
+      const fontSize=originalFontSize*rfqFontScale(page,section,row,key)/100;
 
       const base=key==='description'?5.46:key==='material'?5.82:['no','materialCode','thickness','special','height'].includes(key)?6.42:6.30;
 
-      text.style.cssText=`top:${base}px;font-family:${family};font-size:${fontSize}px;font-weight:${key==='material'?700:400}`;
+      text.style.cssText=`top:${base+(fontSize-originalFontSize)*0.65}px;font-family:${family};font-size:${fontSize}px;font-weight:${key==='material'?700:400}`;
 
       const left=['description','material','remark'].includes(key),right=key==='qty';
 
@@ -1212,7 +1292,7 @@ function renderPages(){
 
   }
 
-  syncHeaders();resize();if(calibrated)calibrate();updateSummary();
+  syncHeaders();rfqApplyHeaderFonts();resize();if(calibrated)calibrate();updateSummary();
 
 }
 
@@ -1326,6 +1406,7 @@ function rfqSerializeHtml(){
   saved.querySelectorAll('[contenteditable]').forEach(el=>el.setAttribute('contenteditable','false'));
 
   saved.querySelectorAll('#save,#save-as,#save-pdf,#save-excel').forEach(button=>{button.disabled=false;button.removeAttribute('aria-busy');});saved.querySelector('#file-save-status').textContent='';saved.querySelector('#save').title='บันทึกทับไฟล์ที่เลือกไว้; ครั้งแรกหลังเปิดต้องเลือกไฟล์ (Ctrl+S)';
+  saved.querySelectorAll('.font-target').forEach(el=>el.classList.remove('font-target'));saved.querySelector('#font-target-status').textContent='ยังไม่ได้เลือกช่อง';saved.querySelector('#font-scale').value='';
   saved.querySelector('#pages').replaceChildren();saved.querySelector('#edit').setAttribute('aria-pressed','false');
   saved.querySelector('#select-cells').setAttribute('aria-pressed','false');saved.querySelector('#cell-selection-status').hidden=true;saved.querySelector('#pages').classList.remove('cell-selection-mode');for(const id of ['selection-count','selection-numeric-count','selection-sum'])saved.querySelector('#'+id).textContent='0';
   saved.querySelector('#pattern-overlay').hidden=true;saved.querySelector('#stamp-rail').hidden=true;const savedUnlock=saved.querySelector('#unlock-button');savedUnlock.textContent='ปลดล็อก';savedUnlock.setAttribute('aria-expanded','false');savedUnlock.setAttribute('aria-pressed','false');
@@ -1718,7 +1799,7 @@ syncFileName();
 
 
 
-renderPages();resize();
+renderPages();resize();rfqRefreshFontTargets();
 
 document.fonts.ready.then(()=>{calibrate();resize();});
 
@@ -2079,6 +2160,7 @@ document.getElementById('save-excel').addEventListener('click',async event=>{
     document.getElementById('selection-count').textContent = selected.size;
     document.getElementById('selection-numeric-count').textContent = numeric;
     document.getElementById('selection-sum').textContent = format.format(Object.is(sum, -0) ? 0 : sum);
+    document.dispatchEvent(new CustomEvent('rfq-cell-selection-change',{detail:[...selected]}));
   }
   function clear() { selected.clear(); anchor = null; drag = null; refresh(); }
   function mode(enabled) {

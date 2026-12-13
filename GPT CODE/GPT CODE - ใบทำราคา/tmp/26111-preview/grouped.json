@@ -1,0 +1,1234 @@
+[
+  {
+    "product": "PL-1065V",
+    "width": 1320,
+    "length": 1290,
+    "kind": "CONNER",
+    "color": "RAL-7045",
+    "location": "PP18 ENT2",
+    "qty": 3,
+    "sources": [
+      {
+        "line": 1,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1320x1290mm. CONNER RAL-7045 PP18 ENT2",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1380,
+    "length": 1290,
+    "kind": "TYP",
+    "color": "RAL-7045",
+    "location": "PP18 ENT2",
+    "qty": 9,
+    "sources": [
+      {
+        "line": 2,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1290mm.TYP RAL-7045 PP18 ENT2",
+        "qty": 3
+      },
+      {
+        "line": 5,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1290mm.TYP RAL-7045 PP18 ENT2",
+        "qty": 3
+      },
+      {
+        "line": 6,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1290mm.TYP RAL-7045 PP18 ENT2",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 350,
+    "length": 1290,
+    "kind": "CONNER",
+    "color": "RAL-7045",
+    "location": "PP18 ENT2",
+    "qty": 3,
+    "sources": [
+      {
+        "line": 3,
+        "side": "left",
+        "raw": "PL-1065V SIZE 350x1290mm. CONNER RAL-7045 PP18 ENT2",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 750,
+    "length": 1290,
+    "kind": "CONNER",
+    "color": "RAL-7045",
+    "location": "PP18 ENT2",
+    "qty": 3,
+    "sources": [
+      {
+        "line": 4,
+        "side": "left",
+        "raw": "PL-1065V SIZE 750x1290mm. CONNER RAL-7045 PP18 ENT2",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1775,
+    "length": 1290,
+    "kind": "CONNER",
+    "color": "RAL-7045",
+    "location": "PP18 ENT2",
+    "qty": 3,
+    "sources": [
+      {
+        "line": 7,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1775x1290mm. CONNER RAL-7045 PP18 ENT2",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 800,
+    "length": 1290,
+    "kind": "CONNER",
+    "color": "RAL-7045",
+    "location": "PP18 ENT2",
+    "qty": 3,
+    "sources": [
+      {
+        "line": 8,
+        "side": "left",
+        "raw": "PL-1065V SIZE 800x1290mm. CONNER RAL-7045 PP18 ENT2",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1320,
+    "length": 1030,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "PP18 ENT2",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 1,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1320x1030mm. CONNER-VAR RAL-7045 PP18 ENT2",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1380,
+    "length": 1030,
+    "kind": "TYP-VAR",
+    "color": "RAL-7045",
+    "location": "PP18 ENT2",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 2,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x1030mm.TYP-VAR RAL-7045 PP18 ENT2",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 350,
+    "length": 1030,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "PP18 ENT2",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 3,
+        "side": "right",
+        "raw": "PL-1065V SIZE 350x1030mm. CONNER-VAR RAL-7045 PP18 ENT2",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 750,
+    "length": 330,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "PP18 ENT2",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 4,
+        "side": "right",
+        "raw": "PL-1065V SIZE 750x330mm. CONNER-VAR RAL-7045 PP18 ENT2",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1380,
+    "length": 330,
+    "kind": "TYP-VAR",
+    "color": "RAL-7045",
+    "location": "PP18 ENT2",
+    "qty": 2,
+    "sources": [
+      {
+        "line": 5,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x330mm.TYP-VAR RAL-7045 PP18 ENT2",
+        "qty": 1
+      },
+      {
+        "line": 6,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x330mm.TYP-VAR RAL-7045 PP18 ENT2",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1775,
+    "length": 330,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "PP18 ENT2",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 7,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1775x330mm. CONNER-VAR RAL-7045 PP18 ENT2",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 800,
+    "length": 1030,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "PP18 ENT2",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 8,
+        "side": "right",
+        "raw": "PL-1065V SIZE 800x1030mm. CONNER-VAR RAL-7045 PP18 ENT2",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1550,
+    "length": 1456,
+    "kind": "CONNER",
+    "color": "RAL-7045",
+    "location": "PP18 ENT4",
+    "qty": 2,
+    "sources": [
+      {
+        "line": 17,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1550x1456mm. CONNER RAL-7045 PP18 ENT4",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1400,
+    "length": 1456,
+    "kind": "CONNER",
+    "color": "RAL-7045",
+    "location": "PP18 ENT4",
+    "qty": 2,
+    "sources": [
+      {
+        "line": 18,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1400x1456mm. CONNER RAL-7045 PP18 ENT4",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1380,
+    "length": 1456,
+    "kind": "TYP",
+    "color": "RAL-7045",
+    "location": "PP18 ENT4",
+    "qty": 4,
+    "sources": [
+      {
+        "line": 19,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1456mm.TYP RAL-7045 PP18 ENT4",
+        "qty": 2
+      },
+      {
+        "line": 20,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1456mm.TYP RAL-7045 PP18 ENT4",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 630,
+    "length": 1456,
+    "kind": "CONNER",
+    "color": "RAL-7045",
+    "location": "PP18 ENT4",
+    "qty": 2,
+    "sources": [
+      {
+        "line": 21,
+        "side": "left",
+        "raw": "PL-1065V SIZE 630x1456mm. CONNER RAL-7045 PP18 ENT4",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1550,
+    "length": 1037,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "PP18 ENT4",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 17,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1550x1037mm. CONNER-VAR RAL-7045 PP18 ENT4",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1400,
+    "length": 1037,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "PP18 ENT4",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 18,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1400x1037mm. CONNER-VAR RAL-7045 PP18 ENT4",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1380,
+    "length": 1037,
+    "kind": "TYP-VAR",
+    "color": "RAL-7045",
+    "location": "PP18 ENT4",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 19,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x1037mm.TYP-VAR RAL-7045 PP18 ENT4",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1380,
+    "length": 330,
+    "kind": "TYP-VAR",
+    "color": "RAL-7045",
+    "location": "PP18 ENT4",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 20,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x330mm.TYP-VAR RAL-7045 PP18 ENT4",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 630,
+    "length": 1036,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "PP18 ENT4",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 21,
+        "side": "right",
+        "raw": "PL-1065V SIZE 630x1036mm. CONNER-VAR RAL-7045 PP18 ENT4",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-2065V",
+    "width": 1700,
+    "length": 1283,
+    "kind": "CONNER",
+    "color": "RAL-7045",
+    "location": "PP19 ENT1",
+    "qty": 6,
+    "sources": [
+      {
+        "line": 26,
+        "side": "left",
+        "raw": "PL-2065V SIZE\" 1700x1283mm. CONNER RAL-7045 PP19 ENT1",
+        "qty": 6
+      }
+    ]
+  },
+  {
+    "product": "PL-2065V",
+    "width": 1450,
+    "length": 1283,
+    "kind": "CONNER",
+    "color": "RAL-7045",
+    "location": "PP19 ENT1",
+    "qty": 6,
+    "sources": [
+      {
+        "line": 27,
+        "side": "left",
+        "raw": "PL-2065V SIZE\" 1450x1283mm. CONNER RAL-7045 PP19 ENT1",
+        "qty": 6
+      }
+    ]
+  },
+  {
+    "product": "PL-2065V",
+    "width": 1700,
+    "length": 700,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "PP19 ENT1",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 26,
+        "side": "right",
+        "raw": "PL-2065V SIZE\" 1700x700mm. CONNER-VAR RAL-7045 PP19 ENT1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-2065V",
+    "width": 1450,
+    "length": 700,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "PP19 ENT1",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 27,
+        "side": "right",
+        "raw": "PL-2065V SIZE\" 1450x700mm. CONNER-VAR RAL-7045 PP19 ENT1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1300,
+    "length": 1147,
+    "kind": "CONNER",
+    "color": "RAL-7045",
+    "location": "IV01",
+    "qty": 5,
+    "sources": [
+      {
+        "line": 34,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1300x1147mm. CONNER RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 47,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1300x1147mm. CONNER RAL-7045 IV01",
+        "qty": 2
+      },
+      {
+        "line": 59,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1300x1147mm. CONNER RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 61,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1300x1147mm. CONNER RAL-7045 IV01",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1380,
+    "length": 1147,
+    "kind": "TYP",
+    "color": "RAL-7045",
+    "location": "IV01",
+    "qty": 29,
+    "sources": [
+      {
+        "line": 35,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 38,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01",
+        "qty": 2
+      },
+      {
+        "line": 39,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01",
+        "qty": 2
+      },
+      {
+        "line": 40,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01",
+        "qty": 2
+      },
+      {
+        "line": 41,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01",
+        "qty": 2
+      },
+      {
+        "line": 42,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01",
+        "qty": 2
+      },
+      {
+        "line": 43,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01",
+        "qty": 2
+      },
+      {
+        "line": 44,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01",
+        "qty": 2
+      },
+      {
+        "line": 45,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01",
+        "qty": 2
+      },
+      {
+        "line": 46,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01",
+        "qty": 2
+      },
+      {
+        "line": 49,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 50,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 51,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 52,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 53,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 54,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 55,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 56,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 57,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 60,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1147mm.TYP RAL-7045 IV01",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1050,
+    "length": 1147,
+    "kind": "CONNER",
+    "color": "RAL-7045",
+    "location": "IV01",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 36,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1050x1147mm. CONNER RAL-7045 IV01",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1100,
+    "length": 1147,
+    "kind": "CONNER",
+    "color": "RAL-7045",
+    "location": "IV01",
+    "qty": 2,
+    "sources": [
+      {
+        "line": 37,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1100x1147mm. CONNER RAL-7045 IV01",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1090,
+    "length": 1147,
+    "kind": "CONNER",
+    "color": "RAL-7045",
+    "location": "IV01",
+    "qty": 2,
+    "sources": [
+      {
+        "line": 48,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1090x1147mm. CONNER RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 58,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1090x1147mm. CONNER RAL-7045 IV01",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1300,
+    "length": 630,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "IV01",
+    "qty": 3,
+    "sources": [
+      {
+        "line": 34,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1300x630mm. CONNER-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 59,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1300x630mm. CONNER-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 61,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1300x630mm. CONNER-VAR RAL-7045 IV01",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1380,
+    "length": 630,
+    "kind": "TYP-VAR",
+    "color": "RAL-7045",
+    "location": "IV01",
+    "qty": 11,
+    "sources": [
+      {
+        "line": 35,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 49,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 50,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 51,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 52,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 53,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 54,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 55,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 56,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 57,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 60,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x630mm.TYP-VAR RAL-7045 IV01",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1050,
+    "length": 630,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "IV01",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 36,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1050x630mm. CONNER-VAR RAL-7045 IV01",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1100,
+    "length": 464,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "IV01",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 37,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1100x464mm. CONNER-VAR RAL-7045 IV01",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1380,
+    "length": 464,
+    "kind": "TYP-VAR",
+    "color": "RAL-7045",
+    "location": "IV01",
+    "qty": 9,
+    "sources": [
+      {
+        "line": 38,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x464mm.TYP-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 39,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x464mm.TYP-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 40,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x464mm.TYP-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 41,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x464mm.TYP-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 42,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x464mm.TYP-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 43,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x464mm.TYP-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 44,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x464mm.TYP-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 45,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x464mm.TYP-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 46,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x464mm.TYP-VAR RAL-7045 IV01",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1300,
+    "length": 464,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "IV01",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 47,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1300x464mm. CONNER-VAR RAL-7045 IV01",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1090,
+    "length": 630,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "IV01",
+    "qty": 2,
+    "sources": [
+      {
+        "line": 48,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1090x630mm. CONNER-VAR RAL-7045 IV01",
+        "qty": 1
+      },
+      {
+        "line": 58,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1090x630mm. CONNER-VAR RAL-7045 IV01",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1380,
+    "length": 1100,
+    "kind": "CONNER",
+    "color": "RAL-7045",
+    "location": "VS01",
+    "qty": 2,
+    "sources": [
+      {
+        "line": 66,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1100mm. CONNER RAL-7045 VS01",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1120,
+    "length": 1225,
+    "kind": "CONNER",
+    "color": "RAL-7045",
+    "location": "VS01",
+    "qty": 2,
+    "sources": [
+      {
+        "line": 67,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1120x1225mm. CONNER RAL-7045 VS01",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1030,
+    "length": 1225,
+    "kind": "CONNER",
+    "color": "RAL-7045",
+    "location": "VS01",
+    "qty": 2,
+    "sources": [
+      {
+        "line": 68,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1030x1225mm. CONNER RAL-7045 VS01",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1380,
+    "length": 1225,
+    "kind": "TYP",
+    "color": "RAL-7045",
+    "location": "VS01",
+    "qty": 13,
+    "sources": [
+      {
+        "line": 69,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1225mm.TYP RAL-7045 VS01",
+        "qty": 2
+      },
+      {
+        "line": 70,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1225mm.TYP RAL-7045 VS01",
+        "qty": 2
+      },
+      {
+        "line": 71,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1225mm.TYP RAL-7045 VS01",
+        "qty": 2
+      },
+      {
+        "line": 72,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1225mm.TYP RAL-7045 VS01",
+        "qty": 2
+      },
+      {
+        "line": 75,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1225mm.TYP RAL-7045 VS01",
+        "qty": 3
+      },
+      {
+        "line": 76,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1380x1225mm.TYP RAL-7045 VS01",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1660,
+    "length": 1225,
+    "kind": "CONNER",
+    "color": "RAL-7045",
+    "location": "VS01",
+    "qty": 2,
+    "sources": [
+      {
+        "line": 73,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1660x1225mm. CONNER RAL-7045 VS01",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1580,
+    "length": 1225,
+    "kind": "CONNER",
+    "color": "RAL-7045",
+    "location": "VS01",
+    "qty": 2,
+    "sources": [
+      {
+        "line": 74,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1580x1225mm. CONNER RAL-7045 VS01",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1320,
+    "length": 1225,
+    "kind": "CONNER",
+    "color": "RAL-7045",
+    "location": "VS01",
+    "qty": 3,
+    "sources": [
+      {
+        "line": 77,
+        "side": "left",
+        "raw": "PL-1065V SIZE 1320x1225mm. CONNER RAL-7045 VS01",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1380,
+    "length": 800,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "VS01",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 66,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x800mm. CONNER-VAR RAL-7045 VS01",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1120,
+    "length": 550,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "VS01",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 67,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1120x550mm. CONNER-VAR RAL-7045 VS01",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1030,
+    "length": 550,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "VS01",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 68,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1030x550mm. CONNER-VAR RAL-7045 VS01",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1380,
+    "length": 550,
+    "kind": "TYP-VAR",
+    "color": "RAL-7045",
+    "location": "VS01",
+    "qty": 6,
+    "sources": [
+      {
+        "line": 69,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x550mm.TYP-VAR RAL-7045 VS01",
+        "qty": 1
+      },
+      {
+        "line": 70,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x550mm.TYP-VAR RAL-7045 VS01",
+        "qty": 1
+      },
+      {
+        "line": 71,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x550mm.TYP-VAR RAL-7045 VS01",
+        "qty": 1
+      },
+      {
+        "line": 72,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x550mm.TYP-VAR RAL-7045 VS01",
+        "qty": 1
+      },
+      {
+        "line": 75,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x550mm.TYP-VAR RAL-7045 VS01",
+        "qty": 1
+      },
+      {
+        "line": 76,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1380x550mm.TYP-VAR RAL-7045 VS01",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1660,
+    "length": 550,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "VS01",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 73,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1660x550mm. CONNER-VAR RAL-7045 VS01",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1580,
+    "length": 550,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "VS01",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 74,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1580x550mm. CONNER-VAR RAL-7045 VS01",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "product": "PL-1065V",
+    "width": 1320,
+    "length": 550,
+    "kind": "CONNER-VAR",
+    "color": "RAL-7045",
+    "location": "VS01",
+    "qty": 1,
+    "sources": [
+      {
+        "line": 77,
+        "side": "right",
+        "raw": "PL-1065V SIZE 1320x550mm. CONNER-VAR RAL-7045 VS01",
+        "qty": 1
+      }
+    ]
+  }
+]
