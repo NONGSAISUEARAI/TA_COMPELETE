@@ -10900,12 +10900,11 @@
           (setq filename 
               (strcat (getvar "DWGPREFIX") 
                       (strcat 
-                        "SDDSD"
-                        ; (LM:StringSubst "" "\\P" (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "DWG-NO")) 
-                        ; " "
-                        ; "[" 
-                        ; (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "TTL_HIDDEN_PREFIXNAME")
-                        ; "]"
+                        (LM:StringSubst "" "\\P" (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "DWG-NO")) 
+                        " "
+                        "[" 
+                        (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "TTL_HIDDEN_PREFIXNAME")
+                        "]"
                       ) 
                        ".pdf" 
               ) 
