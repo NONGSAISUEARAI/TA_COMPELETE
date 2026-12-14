@@ -2428,6 +2428,7 @@
       (setq 2nd_filter_val_main "010 - C10_PANEL_") ;2nd_filter
       (setq 3rd_filter_val_main (list ;3rd_filter
                                   "PANEL";
+                                  "PATTERN";
                                   "BACK-PANEL";
                                   "SOLID-SHEET"
                                   "SOLID-SHEET"

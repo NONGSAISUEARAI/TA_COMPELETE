@@ -20,6 +20,9 @@
 
 ## กติกาที่ต้องรักษา
 
+- แท็บเพิ่มงานด่วน quickadd ใช้ staging แยกตามโครงการใน quickAddRows/localStorage ไม่ใส่ใน schedule-data หรือ Export จนกด Move ทุกช่อง/ปุ่มหนึ่งแถวแนวนอน Move อยู่ท้ายแถว สร้าง ID/WBS ใหม่หลังตรวจ Editor/แม่/ระดับ/หมวด/locks/วัน/% ใหม่อีกครั้ง ป้องกันย้ายซ้ำ แถวผิดคงอยู่และชื่อซ้ำต้องติ๊กยอมรับ ไม่ให้เพิ่ม LV5 เก็บวัน Description ก่อนมี Activity แรก ไม่สมมติข้อมูลลูก กรอก/ตรวจ/คัดลอก/ลบร่างไม่เรียก changed(); โค้ดล่าสุดคง JSON 3 โครงการ/106 งานเดิมทั้งหมด ชุดตรวจ tests/QuickAdd.test.cjs เป็น VM ไม่ใช่ browser QA
+
+
 - แก้ปุ่มไฟล์หล่นบรรทัดเมื่อเปิด: db-title-line มีชื่อคอลัมน์1/summaryคอลัมน์2 แถว1เสมอ ทั้งปิด/เปิด แยก taskFilesBody() เป็น region ถัดจาก title-line ใน tree-content โดย syncTaskFilesDisclosure() อัปเดต hidden/aria-expanded/expandedFileLists จาก native toggle อย่านำกฎ details[open] grid-column:1/-1 กลับมา รักษาลิงก์ไฟล์และ view-all ชุดตรวจ tests/FileDisclosure.test.cjs เป็น VM ไม่ใช่การวัดตำแหน่งในเบราว์เซอร์
 
 

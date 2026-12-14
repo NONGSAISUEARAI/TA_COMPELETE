@@ -10,16 +10,41 @@
 
 ;;; DLL search starting folders. Edit/add paths for this machine.
 ;;; Subfolders of each listed root are searched when direct lookup fails.
-; (setq *TA-HB-SEARCH-ROOTS*
-;   '("C:/TA/TA_COMPELETE" 
-;    )
-  
-; )
 (setq *TA-HB-SEARCH-ROOTS*
   '(
      "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/GPT CODE/TA_HATCH_FROM_BOUNDARY/bin"
+     "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/GPT CODE/TA_HATCH_FROM_BOUNDARY/bin"
    )
   
+)
+(defun TA:FindFileInFolder_ (folder_ filename_ / found_ subfolder_)
+  (if (and (= (type folder_) 'STR)
+           (= (type filename_) 'STR)
+           (vl-file-directory-p folder_))
+    (progn
+      (setq found_ (findfile (strcat folder_ "/" filename_)))
+      (if (not found_)
+        (foreach subfolder_ (vl-directory-files folder_ nil -1)
+          (if (and (not found_) (not (member subfolder_ '("." ".."))))
+            (setq found_
+              (TA:FindFileInFolder_ (strcat folder_ "/" subfolder_) filename_)
+            )
+          )
+        )
+      )
+    )
+  )
+  found_
+)
+
+;;; Generic List-based file finder shared with the loader pattern used by
+;;; Maviewport.lsp. Missing/non-string folders are skipped in List order.
+(defun TA:FindFileFromPaths_ (path_list_ filename_ / found_ path_)
+  (if (and (listp path_list_) (= (type filename_) 'STR))
+    (foreach path_ path_list_
+      (if (and (not found_) (= (type path_) 'STR))
+        (setq found_ (TA:FindFileInFolder_ path_ filename_)))))
+  found_
 )
 
 ;;; Only this DLL version is valid for the API used by this LISP.
@@ -40,6 +65,8 @@
 (setq *TA-HBC-LAYER-PROMPT* "Match Hatch Layer?")
 (setq *TA-HBC-USER-LAYER-PROMPT* "Select HATCH Layer from Current Filter")
 (setq *TA-HBC-PRESET-PROMPT* "Select Hatch conversion preset")
+(setq *TA-HBC-TAHB-PRESET-LABEL* "Use TAHB Preset")
+(setq *TA-HBC-DEFAULT-PRESET-INDEX* 0)
 
 ;;; These presets specify scale/annotation only: original Pattern and Angle
 ;;; are preserved. Values are examples for the future conversion step.
@@ -64,6 +91,8 @@
   (setq *TA-HBC-LAST-USER-LAYER* nil))
 (if (not (boundp '*TA-HBC-LAST-PRESET*))
   (setq *TA-HBC-LAST-PRESET* *TA-HBC-DEFAULT-PRESET*))
+(if (not (boundp '*TA-HBC-LAST-PRESET-INDEX*))
+  (setq *TA-HBC-LAST-PRESET-INDEX* *TA-HBC-DEFAULT-PRESET-INDEX*))
 
 (defun TA-HB:non-empty-string-p (value)
   (and (eq (type value) 'STR) (> (strlen value) 0))
@@ -118,10 +147,11 @@
       ("1:50" 1.0 50.0)
       ("1:75" 1.0 75.0)
       ("1:100" 1.0 100.0)
+      ("1:500" 1.0 500.0)
     )
     (PATTERN-PRESETS
-      ("DOTS" "PreDefined" "DOTS" 0.5 0.0)
-      ("DOTS" "PreDefined" "DOTS" 1 0.0)
+      ("DOTS0.5" "PreDefined" "DOTS" 0.5 0.0)
+      ("DOTS1" "PreDefined" "DOTS" 1 0.0)
       ("ANSI31 x10" "PreDefined" "ANSI31" 0.10 0.0)
       ("ANSI32 x10" "PreDefined" "ANSI31" 0.10 0.0)
       ("C06 CUSTOM x1" "CustomDefined" "000_C06" 1.0 0.0)
@@ -474,20 +504,6 @@
   )
 )
 
-;;; Return the first matching file below root, or nil when not found.
-(defun TA:find-in-tree (root filename / found sub)
-  (if (and (eq (type root) 'STR) (vl-file-directory-p root))
-    (progn
-      (setq root (strcat (vl-string-right-trim "\\/" root) "/")
-            found (findfile (strcat root filename)))
-      (if (not found)
-        (foreach sub (vl-directory-files root nil -1)
-          (if (and (not found) (not (member sub '("." ".."))))
-            (setq found
-              (TA:find-in-tree (strcat root sub) filename)))))))
-  found
-)
-
 (defun TA-HB:dll-path-in-root (root / clean found)
   ;; One list item is handled completely before the next item is checked.
   ;; A missing directory or a directory without the current DLL returns nil.
@@ -499,7 +515,7 @@
               (or
                 (findfile (strcat clean "\\bin\\" *TA-HB-DLL-NAME*))
                 (findfile (strcat clean "\\" *TA-HB-DLL-NAME*))
-                (TA:find-in-tree clean *TA-HB-DLL-NAME*)))
+                (TA:FindFileInFolder_ clean *TA-HB-DLL-NAME*)))
       found)
     nil)
 )
@@ -545,8 +561,28 @@
     nil)
 )
 
+;;; Search a caller-supplied Path List in order. Unlike a filename-only
+;;; finder, a Hatch DLL counts as found only after NETLOAD and the current
+;;; CommandMethod/LispFunction readiness checks both succeed. If either check
+;;; fails, continue with the next Path in the List.
+(defun TA-HB:find-dll-from-list (path-list / root path loaded-path)
+  (if (listp path-list)
+    (foreach root path-list
+      (if (not loaded-path)
+        (progn
+          ;; Call the generic List finder with this one Root so a failed
+          ;; NETLOAD/API check can continue at the next Root in path-list.
+          (setq path
+            (TA:FindFileFromPaths_
+              (list root)
+              *TA-HB-DLL-NAME*))
+          (if (and path (TA-HB:try-load-dll path))
+            (setq loaded-path path))))))
+  loaded-path
+)
+
 (defun TA-HB:ensure-net
-  (/ path old-dll-loaded loaded root saved here profile-root)
+  (/ path old-dll-loaded loaded saved here profile-root)
   (cond
     ((TA-HB:net-api-ready-p) T)
     (T
@@ -558,15 +594,10 @@
             (getcname "TAHATCHBOUNDARYNET2")
             (getcname "TAHATCHBOUNDARYNET")))
 
-      ;; Search the user list in order. An existing root without a usable DLL
-      ;; does not stop the search; the next list item is tried.
-      (setq loaded nil)
-      (foreach root *TA-HB-SEARCH-ROOTS*
-        (if (not loaded)
-          (progn
-            (setq path (TA-HB:dll-path-in-root root))
-            (if path
-              (setq loaded (TA-HB:try-load-dll path))))))
+      ;; Search the caller-configured List through one reusable Sub Function.
+      ;; The returned value is the first DLL path that also passed API checks.
+      (setq path (TA-HB:find-dll-from-list *TA-HB-SEARCH-ROOTS*)
+            loaded (TA-HB:non-empty-string-p path))
 
       ;; Fallback 1: the exact DLL path that previously loaded successfully.
       (setq saved (getenv "TA_HB_DLL_PATH"))
@@ -745,8 +776,93 @@
         (cons 'TARGET target))
 )
 
+(defun TA-HBC:choose-preset-index (/ options maximum previous text n value)
+  ;; 0 delegates to the shared TAHB preset system; 1..N use MAH presets.
+  (setq options
+          (append
+            (list *TA-HBC-TAHB-PRESET-LABEL*)
+            (mapcar 'car *TA-HBC-PRESETS*))
+        maximum (1- (length options))
+        previous *TA-HBC-LAST-PRESET-INDEX*)
+  (if (not (and (eq (type previous) 'INT)
+                (<= 0 previous) (<= previous maximum)))
+    (setq previous *TA-HBC-DEFAULT-PRESET-INDEX*))
+  (if (not (and (eq (type previous) 'INT)
+                (<= 0 previous) (<= previous maximum)))
+    (setq previous 0))
+  (setq text (strcat "\n" *TA-HBC-PRESET-PROMPT*) n 0)
+  (foreach value options
+    (setq text (strcat text "\n" (itoa n) " = " value)
+          n (1+ n)))
+  (setq text (strcat text "\n<" (itoa previous) "> : ") value nil)
+  (while (null value)
+    (initget 4)
+    (setq value (getint text))
+    (cond
+      ((null value) (setq value previous))
+      ((> value maximum)
+        (princ (strcat "\nEnter a number from 0 to " (itoa maximum) "."))
+        (setq value nil))))
+  value
+)
+
+(defun TA-HBC:tahb-preset-record
+  (preset pattern-item
+    / label pattern-type pattern-name pattern-scale pattern-angle)
+  ;; Convert either a Full TAHB preset or Current-Filter + selected Pattern
+  ;; into one complete MAH request record. No drawing object is changed here.
+  (if pattern-item
+    (setq label (strcat "TAHB: " (car preset) " / " (nth 0 pattern-item))
+          pattern-type (nth 1 pattern-item)
+          pattern-name (nth 2 pattern-item)
+          pattern-scale (nth 3 pattern-item)
+          pattern-angle (nth 4 pattern-item))
+    (setq label (strcat "TAHB: " (car preset))
+          pattern-type (TA-HB:get 'PATTERN-TYPE preset)
+          pattern-name (TA-HB:pattern-name preset)
+          pattern-scale (TA-HB:pattern-scale preset)
+          pattern-angle (TA-HB:get 'PATTERN-ANGLE preset)))
+  (list
+    label
+    (cons 'SOURCE "TAHB")
+    (cons 'TAHB-PRESET-NAME (car preset))
+    (cons 'PATTERN-TYPE pattern-type)
+    (cons 'PATTERN pattern-name)
+    (cons 'PATTERN-SCALE pattern-scale)
+    (cons 'PATTERN-ANGLE pattern-angle)
+    (cons 'LAYER (TA-HB:get 'LAYER preset))
+    (cons 'COLOR (TA-HB:get 'COLOR preset))
+    (cons 'ANNOTATIVE (TA-HB:get 'ANNOTATIVE preset))
+    (cons 'SCALES (TA-HB:get 'SCALES preset)))
+)
+
+(defun TA-HBC:choose-tahb-preset (/ selected pattern-item)
+  (setq selected (TA-HB:choose-preset))
+  (cond
+    ((eq selected 'CURRENT-FILTER)
+      (if (setq pattern-item (TA-HB:choose-pattern-preset))
+        (TA-HBC:tahb-preset-record
+          *TA-HB-CURRENT-FILTER-PRESET* pattern-item)))
+    ((and selected (listp selected))
+      (TA-HBC:tahb-preset-record selected nil))
+  )
+)
+
+(defun TA-HBC:layer-from-tahb-preset (preset / layer source)
+  (setq layer (cdr (assoc 'LAYER (cdr preset)))
+        source
+          (if (and (eq (type layer) 'STR)
+                   (= (strcase layer) "CURRENT-FILTER"))
+            "CURRENT-FILTER"
+            "TAHB-PRESET"))
+  (list
+    (cons 'MODE "MATCH")
+    (cons 'SOURCE source)
+    (cons 'TARGET layer))
+)
+
 (defun c:TA_match-hatch_MAH
-  (/ *error* selection layer-choice preset-label preset)
+  (/ *error* selection layer-choice preset-index preset-label preset source)
   (defun *error* (message)
     (setq *TA-HBC-LAST-REQUEST* nil)
     (if (and message
@@ -760,22 +876,30 @@
       ((not (and (member "TA:CHOOSE_LIST_V4" (atoms-family 1))
                  (member "TA:LIST-TO-TEXT" (atoms-family 1))))
         (princ "\nMAH: Load z-main containing TA:choose_list_v4 and TA:list-to-Text first."))
-      ((not *TA-HBC-PRESETS*)
-        (princ "\nMAH: Configure at least one Hatch conversion preset."))
       (T
-        ;; 2. Layer mode/target. 3. Scale and annotation preset.
-        (setq layer-choice (TA-HBC:choose-layer)
-              preset-label
-                (TA:choose_list_v4
-                  (mapcar 'car *TA-HBC-PRESETS*)
-                  *TA-HBC-PRESET-PROMPT* *TA-HBC-LAST-PRESET*))
-        (if (setq preset (assoc preset-label *TA-HBC-PRESETS*))
+        ;; Menu 0 imports all TAHB fields. Local MAH presets retain the
+        ;; original Pattern/Angle behavior and use the separate Layer menu.
+        (setq preset-index (TA-HBC:choose-preset-index)
+              *TA-HBC-LAST-PRESET-INDEX* preset-index)
+        (if (= preset-index 0)
           (progn
-            (setq *TA-HBC-LAST-PRESET* preset-label
+            (setq preset (TA-HBC:choose-tahb-preset))
+            (if preset
+              (setq layer-choice (TA-HBC:layer-from-tahb-preset preset))))
+          (progn
+            (setq preset (nth (1- preset-index) *TA-HBC-PRESETS*))
+            (if preset
+              (setq layer-choice (TA-HBC:choose-layer)))))
+        (if (and preset layer-choice)
+          (progn
+            (setq preset-label (car preset)
+                  source (cdr (assoc 'SOURCE (cdr preset)))
+                  *TA-HBC-LAST-PRESET* preset-label
                   *TA-HBC-LAST-REQUEST*
                     (list
                       (cons 'HATCHES selection)
                       (cons 'LAYER layer-choice)
+                      (cons 'PRESET-SOURCE (if source source "MAH"))
                       (cons 'PRESET preset)))
             (princ
               (strcat "\nMAH prepared: " (itoa (sslength selection))
@@ -786,6 +910,13 @@
             (princ "\nSteps 1-3 complete. No Hatch properties have been changed."))))))
   (princ)
 )
+
+;;; Load and verify the managed API as soon as this LISP finishes loading.
+;;; Command functions are defined first so a failed DLL lookup does not leave
+;;; the LISP file only partially evaluated; TAHB can retry ensure-net later.
+(if (TA-HB:ensure-net)
+  (princ "\nTA Hatch DLL/API ready.")
+  (princ "\nTA Hatch DLL/API not ready; TAHB will retry when invoked."))
 
 (princ "\nTA Hatch loaded. TAHB creates hatch; TA_match-hatch_MAH prepares conversion (steps 1-3). TAHATCHPRESETS lists presets.")
 (princ)

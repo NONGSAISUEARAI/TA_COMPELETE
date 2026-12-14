@@ -18,7 +18,8 @@
 
 ## โหลดและใช้งานผ่าน LISP
 
-1. ใช้ `APPLOAD` โหลด `TA_HATCH_FROM_BOUNDARY.lsp`
+1. ใช้ `APPLOAD` โหลด `TA_HATCH_FROM_BOUNDARY.lsp` โปรแกรมจะค้น, `NETLOAD`
+   และตรวจ DLL/API รุ่นปัจจุบันทันที
 2. เปิด Layer Properties Manager แล้วเลือก Layer Filter ที่ต้องการ
 3. รัน `TAHB`
 4. เลือก closed Polyline, Circle, Ellipse หรือ Spline
@@ -36,7 +37,14 @@ Selection เทียบเท่า `(ssget "_I")` โดยอัตโนม
 LISP จะอ่าน `*TA-HB-SEARCH-ROOTS*` จากบนลงล่าง ตรวจว่าแต่ละ Directory
 มีอยู่จริง แล้วค้น DLL รุ่นที่กำหนดใน `*TA-HB-DLL-NAME*` ที่ `root\bin`,
 ตัว root และโฟลเดอร์ลูก ถ้าไม่พบหรือ `NETLOAD`/API check ไม่ผ่านจะไปยัง
-Directory รายการถัดไป โดยไม่โหลด DLL รุ่นเก่าเป็น fallback
+Directory รายการถัดไปผ่าน Sub Function `TA-HB:find-dll-from-list`
+โดยไม่โหลด DLL รุ่นเก่าเป็น fallback
+
+เมื่อต้องการค้นไฟล์จาก Path List โดยไม่สั่งโหลด สามารถเรียก Generic Sub Function:
+
+```lisp
+(TA:FindFileFromPaths_ *TA-HB-SEARCH-ROOTS* *TA-HB-DLL-NAME*)
+```
 
 หลังตรวจ Search Roots ครบแล้วจึงตรวจ path ที่เคยโหลดสำเร็จ, ตำแหน่ง LISP,
 `*TA-HB-ROOT*`, `TA_HB_ROOT` และ AutoCAD Support File Search Path หากยังไม่สำเร็จ
@@ -85,10 +93,12 @@ Options > Files > Trusted Locations (`TRUSTEDPATHS`) แล้วโหลดใ
 `TA:choose_list_v4` กับ `TA:list-to-Text` ก่อน แล้วรัน `TA_match-hatch_MAH`:
 
 1. รับ Hatch จาก Pickfirst (`ssget "_I"`) ถ้าไม่มีจึงให้เลือก Hatch ใหม่
-2. เลือก Layer: `0 = Keep Layer`, `1 = User Input`, `2+` เป็นชื่อ Layer จาก
-   `*TA-HBC-LAYER-OPTIONS*` ตามลำดับ
-3. เลือก Preset ของ Pattern Scale, Annotative และ Annotation Scales ผ่าน
-   `TA:choose_list_v4` โดยจำค่าของเมนู Layer และ Preset แยกกัน
+2. เลือกแหล่ง Preset: `0 = Use TAHB Preset`, `1+` เป็น Preset เฉพาะ MAH
+3. เมื่อเลือก `0` โปรแกรมจะแสดงเมนู TAHB ต่อและนำ Pattern, Scale, Angle,
+   Layer, Color, Annotative และ Annotation Scales มาครบชุด; TAHB Preset `0`
+   จะแสดง Pattern Preset ให้เลือกด้วย
+4. เมื่อเลือก Preset เฉพาะ MAH จึงเลือก Layer: `0 = Keep Layer`,
+   `1 = User Input`, `2+` เป็นชื่อ Layer จาก `*TA-HBC-LAYER-OPTIONS*`
 
 `User Input` ใช้ DLL v7 อ่านสมาชิก Current Layer Filter รวม Filter ลูก แล้วกรอง
 ชื่อที่มี `HATCH` (ไม่แยกตัวพิมพ์เล็กใหญ่) มาให้เลือกผ่าน `TA:choose_list_v4`;
@@ -99,7 +109,8 @@ Options > Files > Trusted Locations (`TRUSTEDPATHS`) แล้วโหลดใ
 `TA_HATCH_FROM_BOUNDARY.lsp`; รายการตั้งค่าทั้งหมด
 ใช้ `(list ...)` ตัวอย่าง Preset ที่ใส่ไว้แก้ไขได้ตามมาตรฐานงาน
 
-จบข้อ 3 จะเก็บข้อมูลใน `*TA-HBC-LAST-REQUEST*` (HATCHES, LAYER, PRESET)
+เมื่อเลือกครบจะเก็บข้อมูลใน `*TA-HBC-LAST-REQUEST*`
+(HATCHES, LAYER, PRESET-SOURCE, PRESET)
 และรายงานสรุป **ยังไม่แก้ Hatch ไม่สร้าง Layer และไม่เพิ่ม Annotation Scale
 ลง DWG** ค่า request จะถูกล้างเมื่อเริ่มใหม่หรือยกเลิกคำสั่ง
 

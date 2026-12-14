@@ -2,11 +2,21 @@
 name: master-schedule-project
 description: Maintain the local Master Schedule HTML application, its embedded project data, hierarchy rollups, ribbon tools, and Excel export. Use for changes in this project, including its legacy drawing groups.
 metadata:
-  updated: "2026-12-02"
+  updated: "2026-12-14"
   timezone: Asia/Bangkok
 ---
 
 # Master Schedule Project
+
+## เพิ่มงานด่วน (2026-12-14)
+
+- แท็บ `quickadd` เป็นหน้าแยกใน Ribbon หนึ่งงานต่อหนึ่งแถว ทุกช่องและปุ่มแนวนอน ปุ่ม Move อยู่ขวาสุด มีตารางเตรียมงานแยกตาม groupId รองรับ Description LV3 / Activity LV4 และหมวดเอกสาร legacy ด้วย treeLevel()
+- quickAddRows เป็น staging ในหน่วยความจำและ localStorage key master-schedule-quick-add:<projectId> รวมไม่เกิน 500 แถว ไม่ใส่ลง state/schedule-data/snapshot หรือ CSV/XLSX การกรอก/ตรวจ/คัดลอก/ลบ staging ไม่เรียก changed()
+- Move เท่านั้นที่สร้าง task ด้วย ID ใหม่ ตรวจ Editor/กำลังเซฟ/โครงการ/Product/แม่/ระดับ/treeLocked และ hiddenByTreeLock ซ้ำขณะย้าย ห้ามข้ามหมวดหรือเพิ่ม LV5 ถ้าชื่อซ้ำให้ผู้ใช้ติ๊กยอมรับก่อน ไม่จับคู่หรือรวมข้อมูลเดิมเงียบ ๆ
+- หลัง Move เรียงต้นไม้ อัปเดต WBS/changed() เอาแถวสำเร็จออกและคงแถวอื่น ถ้าย้ายใต้ Description ที่เดิมเป็น leaf ให้รักษา Plan/Actual แม่เป็น manual แยกชุดตามข้อมูลเดิม ไม่คัดลอก owner/วัน/%/สี/ไฟล์แม่ให้ลูก ไม่สำเนา pjCode/projectWorks/product/drawingGroup ลงงานฐานข้อมูลลูก
+- TSV paste อ่านจากช่องที่เริ่มวาง ตรวจความกว้างและจำนวนทั้งชุดก่อนรับเข้าร่าง รองรับวันที่ ISO หรือ dd/mm/yyyy พร้อมปี พ.ศ. ค่าไม่ทราบใช้ null เมื่อ Move แยกจาก 0; ไม่สร้างวัน/% ให้เอง จับคู่ ID ก่อนชื่อและปฏิเสธชื่อแม่กำกวม
+- refreshQuickAddRole ไม่วาดแถวใหม่ระหว่างพิมพ์เพียงเพราะ Auto-save กำลังทำงาน หน้าจอเล็กปล่อยเลื่อนทั้งแถวเพื่อไม่ให้คอลัมน์ตรึงทับช่องกรอก ทดสอบด้วย tests/QuickAdd.test.cjs; ต้องแยก VM/fake DOM จากการตรวจเบราว์เซอร์จริง
+- ข้อมูลขณะพัฒนา 3 โครงการ / 106 งานย่อย คง JSON เดิมทุกตัวอักษร; ยึดข้อมูลจริงใหม่กว่าเสมอ สำรอง backups/before-quick-add-2026-12-14T02-16-42-940Z/
 
 ## Universal tree controls (2026-12-02)
 
@@ -16,7 +26,7 @@ metadata:
 - Direct row controls in Editor are `คัดลอกแผน`, `คัดลอกแผนทั้งหมด`, and `วางแผน`. Copy-all applies to LV2–LV3, LV4 copies only itself, paste requires the same `treeLevel()`, stages data in the edit dialog and requires Save. Generate new IDs for copied descendants and never copy `followMode` or `treeLocked`.
 - Follow stars work for all project models. LV1–LV3 may choose self/subtree; LV4 is self-only and may exclude itself from inherited subtree tracking.
 
-อัปเดตล่าสุด: **2 ธันวาคม 2569 (2026-12-02)** · เขตเวลา **Asia/Bangkok**
+อัปเดตล่าสุด: **14 ธันวาคม 2569 (2026-12-14)** · เขตเวลา **Asia/Bangkok**
 
 ใช้เอกสารนี้กับโปรเจกต์ `master schedule project` ตรวจโค้ดปัจจุบันก่อนแก้ เพราะผู้ใช้อาจบันทึกข้อมูลใหม่จากหน้าเว็บระหว่างงานได้ วันที่ด้านบนเป็นวันที่ตรวจและปรับเอกสาร ไม่ใช่วันรายงานของโครงการ
 

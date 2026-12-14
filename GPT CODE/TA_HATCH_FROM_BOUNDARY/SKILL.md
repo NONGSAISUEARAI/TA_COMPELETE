@@ -24,6 +24,7 @@ description: Maintain the AutoCAD 2026 TA Hatch From Boundary LISP/C# project, i
 - สีรองรับ `BYLAYER`, `BYBLOCK`, `ACI:n` และ `RGB:r,g,b`; PatternType รองรับ `PreDefined`, `CustomDefined` และ `UserDefined`
 - Layer ของ Preset `0` เลือกตามลำดับ: Current Layer ถ้าเป็นสมาชิก Filter → Layer ที่ชื่อมี `HATCH` → Layer แรกตามชื่อ รวมสมาชิกใน Filter ลูก และหลีกเลี่ยง Layer dependent เมื่อมี Layer ที่เขียนได้
 - Boundary หนึ่งชิ้นสร้าง Associative Hatch หนึ่งตัว Preset แบบ Annotative เพิ่ม Annotation Scale หลายรายการให้ Hatch เดียวได้
+- เมนู Preset ของ `TA_match-hatch_MAH` ใช้ `0 = Use TAHB Preset`; เมื่อเลือก `0` ให้เลือก TAHB Preset ต่อและบันทึก Pattern, Scale, Angle, Layer, Color, Annotative และ Scales ครบชุดใน `*TA-HBC-LAST-REQUEST*` โดย `PRESET-SOURCE = "TAHB"` ส่วนตัวเลือก `1..N` ยังคงเป็น Preset เฉพาะ MAH และใช้เมนู Layer แยก
 
 ข้อกำหนดเหล่านี้เป็นค่าปัจจุบัน เปลี่ยนได้เมื่อผู้ใช้สั่งเปลี่ยนโดยตรง แต่ห้ามย้อน Preset หรือค่าที่ผู้ใช้แก้เองตามตัวอย่างเก่า
 
@@ -38,9 +39,19 @@ description: Maintain the AutoCAD 2026 TA Hatch From Boundary LISP/C# project, i
 - ตรวจ Pickfirst/Boundary และสร้าง Hatch: `CreateHatchFromBoundary`, `ValidateBoundaries`, `CreateHatchesFromLispPreset`
 - หา Layer จาก Filter: `ResolveLayerNameFromCurrentFilter`, `FilterTreeMatchesLayer`
 
+## สถานะคำสั่ง MAH
+
+- `c:TA_match-hatch_MAH` ปัจจุบันทำเฉพาะขั้นเตรียมข้อมูล: เลือก Hatch, เลือกแหล่ง Preset/Layer และสร้าง `*TA-HBC-LAST-REQUEST*`; ยังไม่แก้ Hatch ไม่สร้าง Layer และไม่เพิ่ม Annotation Scale ใน DWG
+- เมนู MAH Preset เป็นเลขศูนย์ฐาน: `0 = Use TAHB Preset`, `1..N = *TA-HBC-PRESETS*` และจำเลขล่าสุดใน `*TA-HBC-LAST-PRESET-INDEX*`
+- เมื่อเลือก `0` ให้เรียกเมนู TAHB ต่อ ถ้าเป็น TAHB Preset `0` ให้เลือก Pattern Preset ต่อ จากนั้น `TA-HBC:tahb-preset-record` ต้องเก็บ `PATTERN-TYPE`, `PATTERN`, `PATTERN-SCALE`, `PATTERN-ANGLE`, `LAYER`, `COLOR`, `ANNOTATIVE` และ `SCALES` ครบชุด
+- TAHB Preset เป็นผู้กำหนด Layer เมื่อเลือก MAH `0`; Preset MAH `1..N` เท่านั้นที่ใช้ `TA-HBC:choose-layer` และรักษา Pattern/Angle เดิม
+- Request ที่เตรียมสำเร็จต้องมี `HATCHES`, `LAYER`, `PRESET-SOURCE` และ `PRESET`; ล้าง Request เก่าทุกครั้งที่เริ่มใหม่หรือยกเลิก
+- MAH ยังพึ่ง `TA:choose_list_v4` และ `TA:list-to-Text` จาก z-main ตามการตรวจปัจจุบัน
+- หากผู้ใช้ต้องการให้ MAH เปลี่ยน Hatch จริง ต้องเพิ่มขั้น Apply ใน C# พร้อม transaction/undo/error handling และเพิ่มรุ่น Assembly/DLL จาก V7 เป็น V8; ห้ามรายงานว่าคำสั่ง Apply แล้วเพียงเพราะ `*TA-HBC-LAST-REQUEST*` ถูกสร้าง
+
 ## Version และการ Build
 
-AutoCAD unload managed assembly ระหว่าง session ไม่ได้ เมื่อแก้ C# ให้เพิ่มหมายเลขรุ่นพร้อมกันทุกจุด เช่น V6 → V7:
+AutoCAD unload managed assembly ระหว่าง session ไม่ได้ เมื่อแก้ C# ให้เพิ่มหมายเลขรุ่นพร้อมกันทุกจุด เช่น V7 → V8:
 
 - ชื่อ Assembly ใน `TA_HATCH_FROM_BOUNDARY.csproj` และ `build.ps1`
 - ชื่อไฟล์ `bin/TA_HATCH_FROM_BOUNDARY_vN.dll`
@@ -52,11 +63,14 @@ AutoCAD unload managed assembly ระหว่าง session ไม่ได้
 
 ## การค้นหาตำแหน่ง DLL
 
-ยึด `TA:find-in-tree`, `TA-HB:dll-path-in-root`, `TA-HB:try-load-dll` และ `TA-HB:ensure-net` ใน LISP ปัจจุบันเป็นหลัก อย่าย้อนกลับไปใช้ path ตายตัวเพียงตำแหน่งเดียว
+ยึด `TA:FindFileInFolder_`, `TA:FindFileFromPaths_`, `TA-HB:dll-path-in-root`, `TA-HB:find-dll-from-list`, `TA-HB:try-load-dll` และ `TA-HB:ensure-net` ใน LISP ปัจจุบันเป็นหลัก อย่าย้อนกลับไปใช้ path ตายตัวเพียงตำแหน่งเดียว
 
 - `*TA-HB-DLL-NAME*` ระบุชื่อ DLL รุ่นเดียวที่ตรงกับ API ปัจจุบัน Loader ไม่ค้นหรือ `NETLOAD` รุ่นเก่า
 - `*TA-HB-SEARCH-ROOTS*` เป็นรายการโฟลเดอร์ที่ผู้ใช้เรียงลำดับความสำคัญเอง ต้องรักษาค่าปัจจุบันไว้ ตรวจทีละรายการจากบนลงล่าง และข้ามรายการที่ไม่ใช่โฟลเดอร์จริง
-- สำหรับแต่ละ Search Root ให้ค้นตามลำดับ `root\bin\ชื่อ.dll` → `root\ชื่อ.dll` → โฟลเดอร์ลูกผ่าน `TA:find-in-tree` หากไม่พบให้ไป Root ถัดไป
+- `TA-HB:find-dll-from-list` ต้องรับ Path List เป็น argument และคืน path แรกที่ทั้งค้นพบ, `NETLOAD` สำเร็จ และผ่าน API readiness check; ห้ามย้าย `foreach` กลับไปฝังใน `TA-HB:ensure-net`
+- ท้ายไฟล์ LISP ต้องเรียก `TA-HB:ensure-net` หลังประกาศฟังก์ชันทั้งหมด เพื่อค้น, `NETLOAD` และตรวจ API ตั้งแต่ `APPLOAD`; หากไม่สำเร็จให้คำสั่ง `TAHB` เรียกซ้ำได้ภายหลัง
+- `TA:FindFileFromPaths_` เป็น Generic Sub Function ที่รับ `(PathList Filename)` และใช้ `TA:FindFileInFolder_` ค้นโฟลเดอร์ลูก ห้ามส่ง Path List เข้า `TA:FindFileInFolder_` โดยตรงเพราะฟังก์ชันนั้นรับ Folder String หนึ่งค่า
+- Search List หลักใช้ `TA:FindFileFromPaths_`/`TA:FindFileInFolder_` ค้นชื่อ DLL ในแต่ละ Root และโฟลเดอร์ลูกตามลำดับ List; `TA-HB:dll-path-in-root` ใช้กับ fallback root โดยตรวจ `root\bin\ชื่อ.dll` → `root\ชื่อ.dll` → โฟลเดอร์ลูก
 - การพบไฟล์ไม่ได้แปลว่าสำเร็จ ต้อง `NETLOAD` แล้วตรวจ `TA-HB:net-api-ready-p` จาก CommandMethod และ LispFunction รุ่นปัจจุบัน หากโหลดหรือ readiness check ไม่ผ่าน ให้ค้น Root ถัดไป
 - หลังตรวจ Search Roots ครบแล้วจึง fallback ตามลำดับ: path เต็ม `TA_HB_DLL_PATH` ที่เคยโหลดสำเร็จ → โฟลเดอร์ LISP → `*TA-HB-ROOT*` → ENV `TA_HB_ROOT` → AutoCAD Support File Search Path ผ่าน `findfile` → `getfiled` ให้ผู้ใช้เลือกเอง
 - บันทึกตำแหน่งเฉพาะเมื่อ DLL โหลดและผ่าน readiness check แล้ว: path เต็มลง `TA_HB_DLL_PATH`; package root ลง `*TA-HB-ROOT*` และ `TA_HB_ROOT` ถ้าไฟล์อยู่ใน `bin` ให้บันทึกโฟลเดอร์แม่ของ `bin` เป็น package root
@@ -76,4 +90,5 @@ Build จากโฟลเดอร์นี้:
 - ตรวจว่า LISP ไล่ Search Roots ตามลำดับ, ข้าม root ที่ไม่มีจริง, ไป root ถัดไปเมื่อไม่พบหรือโหลดไม่ผ่าน, ไม่ค้น DLL รุ่นเก่า, บันทึกเฉพาะ path ที่ผ่าน readiness check และ `TA-HB:net-api-ready-p` ตรวจ API รุ่นเดียวกัน
 - ตรวจ flow ทุก Preset ว่ารับ Pickfirst/เลือก Boundary ก่อนถาม Preset; สำหรับ Preset `0` ให้ตรวจการกด Enter ที่ `run_no`, เลือกเลขอื่น, Pattern/Scale/Angle ที่ส่งเข้า DLL และไม่มีคำถาม Pattern ซ้ำจาก C#
 - ตรวจ Preset `1..N` แยกจาก Preset `0` เพื่อไม่ให้การย้าย prompt ไป LISP กระทบ Full Preset
+- ตรวจ MAH แยกสองเส้นทาง: `0` ต้องสร้าง Request จาก TAHB ครบทุก field และ `1..N` ต้องใช้ Preset/Layer ของ MAH; จนกว่าจะมีขั้น Apply ให้ยืนยันว่า Hatch ต้นทางไม่เปลี่ยน
 - การทดสอบ AutoCAD จริงให้ APPLOAD LISP ล่าสุด ตรวจ TRUSTEDPATHS แล้วรันในสำเนา DWG; การคอมไพล์ผ่านอย่างเดียวไม่ยืนยัน Layer Filter, annotation context หรือ custom PAT ใน AutoCAD runtime

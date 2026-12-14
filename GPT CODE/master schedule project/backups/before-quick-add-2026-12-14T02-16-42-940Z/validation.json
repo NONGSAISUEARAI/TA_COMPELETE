@@ -1,0 +1,76 @@
+{
+  "dataUnchanged": true,
+  "groups": 3,
+  "tasks": 106,
+  "sha256": "12b5810bdc31a9d8305fb9e083463974a2b53fc52e84946ea7a507aeb147998d",
+  "quickAddChecks": 58,
+  "regression": [
+    {
+      "test": "HTMLImport",
+      "current": "PASS"
+    },
+    {
+      "test": "FileDisclosure",
+      "current": "PASS"
+    },
+    {
+      "test": "DatabaseModel",
+      "current": "FAIL",
+      "baseline": "FAIL"
+    },
+    {
+      "test": "CSVImport",
+      "current": "PASS"
+    },
+    {
+      "test": "Recovery",
+      "current": "PASS"
+    },
+    {
+      "test": "InlineEdit",
+      "current": "PASS"
+    },
+    {
+      "test": "UniversalTreeControls",
+      "current": "PASS"
+    },
+    {
+      "test": "PlanClipboard",
+      "current": "PASS"
+    },
+    {
+      "test": "DateClipboard",
+      "current": "PASS"
+    },
+    {
+      "test": "SearchFilter",
+      "current": "PASS"
+    },
+    {
+      "test": "FollowedOnlyView",
+      "current": "PASS"
+    },
+    {
+      "test": "SummaryTracking",
+      "current": "PASS"
+    },
+    {
+      "test": "BatchDates",
+      "current": "PASS"
+    },
+    {
+      "test": "CalendarRange",
+      "current": "PASS"
+    },
+    {
+      "test": "RowColor",
+      "current": "PASS"
+    },
+    {
+      "test": "TimelineColor",
+      "current": "PASS"
+    }
+  ],
+  "browserQA": "Not performed; VM/fake DOM only",
+  "serverStarted": false
+}

@@ -1,0 +1,18 @@
+const fs=require('fs'),assert=require('assert/strict'),vm=require('vm');
+const file='Master_Schedule.html',before=fs.readFileSync(file,'utf8'),pattern=/<script id="schedule-data" type="application\/json">([\s\S]*?)<\/script>/,data=JSON.parse(before.match(pattern)[1]),backup=fs.readFileSync('.work/quick-add/backup-path.txt','utf8');
+assert.equal(before,fs.readFileSync(backup+'/'+file,'utf8'),'Source changed after backup; read and back up latest before editing');
+let h=before;const once=(a,b)=>{assert.equal(h.split(a).length,2,'Non-unique patch '+a.slice(0,100));h=h.replace(a,()=>b)};
+once('<button type="button" id="ribbon-tab-filter"','<button type="button" id="ribbon-tab-quickadd" role="tab" aria-controls="ribbon-panel-quickadd" aria-selected="false" tabindex="-1">เพิ่มงานด่วน</button><button type="button" id="ribbon-tab-filter"');
+once('</section><div class="schedule-caption">','</section>'+fs.readFileSync('.work/quick-add/panel.html','utf8')+'<div class="schedule-caption">');
+once('</head>','<style id="quick-add-style">\n'+fs.readFileSync('.work/quick-add/style.css','utf8')+'\n</style>\n</head>');
+once("const RIBBON_TABS=['overview','schedule','filter'","const RIBBON_TABS=['overview','schedule','quickadd','filter'");
+once("const summaryPage=key==='summary';document.body.classList.toggle('summary-page-active',summaryPage);","const summaryPage=key==='summary',quickAddPage=key==='quickadd';document.body.classList.toggle('quick-add-page-active',quickAddPage);document.body.classList.toggle('summary-page-active',summaryPage);");
+once("$('ribbon-panels').hidden=summaryPage;$('ribbon-collapse').setAttribute('aria-expanded',String(!summaryPage));","$('ribbon-panels').hidden=summaryPage||quickAddPage;$('ribbon-collapse').setAttribute('aria-expanded',String(!summaryPage&&!quickAddPage));");
+once('if(summaryPage)renderCurrentSummary();','if(summaryPage)renderCurrentSummary();if(quickAddPage&&quickAddInitialized)renderQuickAdd();');
+once("else if(key===activeRibbonTab&&!ribbonCollapsed)$('ribbon-collapse').onclick();","else if(key===activeRibbonTab&&key==='quickadd')selectRibbonTab(key);else if(key===activeRibbonTab&&!ribbonCollapsed)$('ribbon-collapse').onclick();");
+once("if(activeRibbonTab==='summary')return;ribbonCollapsed=","if(activeRibbonTab==='summary'||activeRibbonTab==='quickadd')return;ribbonCollapsed=");
+once('refreshCompletedTextControls();if(!isEditor)cancelInlineEdit()','refreshCompletedTextControls();refreshQuickAddRole();if(!isEditor)cancelInlineEdit()');
+const js=fs.readFileSync('.work/quick-add/quick-add.js','utf8'),split=js.indexOf('function quickAddId');
+once('const expandedFileLists=new Set();','const expandedFileLists=new Set();\n'+js.slice(0,split));
+once('initFollowViewControl();render();saveStatus();setTableExpanded(true);',js.slice(split)+'\ninitQuickAdd();initFollowViewControl();render();saveStatus();setTableExpanded(true);');
+assert.equal(h.match(pattern)[1],before.match(pattern)[1]);for(const script of h.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/g))if(!script[1].includes('application/json'))new vm.Script(script[2]);fs.writeFileSync(file,h);console.log(JSON.stringify({installed:true,backup,groups:data.groups.length,tasks:data.tasks.length,dataUnchanged:true}));

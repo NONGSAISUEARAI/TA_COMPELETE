@@ -4,7 +4,7 @@ function boot(html){
  const elements=new Map(),storage=new Map(),timers=new Map();let timer=0;
  for(const match of html.matchAll(/<([a-z][\w-]*)\b([^>]*\bid="([^"]+)"[^>]*)>/g)){
   let value=match[2].match(/\bvalue="([^"]*)"/)?.[1]||'';
-  const element={id:match[3],textContent:'',innerHTML:'',checked:/\bchecked\b/.test(match[2]),hidden:/\bhidden\b/.test(match[2]),disabled:false,readOnly:false,open:false,style:{setProperty(){}},dataset:{},listeners:{},classList:{toggle(){},add(){},remove(){}},addEventListener(name,fn){(this.listeners[name]??=[]).push(fn)},setAttribute(name,v){this[name]=v},focus(){},click(){},closest(){return this.wrapper??=( {hidden:false} )},contains(){return false},querySelectorAll(){return []},showModal(){this.open=true},close(){this.open=false;for(const fn of this.listeners.close||[])fn()}};
+  const element={id:match[3],textContent:'',innerHTML:'',checked:/\bchecked\b/.test(match[2]),hidden:/\bhidden\b/.test(match[2]),disabled:false,readOnly:false,open:false,style:{setProperty(){}},dataset:{},listeners:{},classList:{toggle(){},add(){},remove(){}},addEventListener(name,fn){(this.listeners[name]??=[]).push(fn)},setAttribute(name,v){this[name]=v},focus(){},click(){},closest(){return this.wrapper??=( {hidden:false} )},contains(){return false},querySelectorAll(){return []},querySelector(){return null},showModal(){this.open=true},close(){this.open=false;for(const fn of this.listeners.close||[])fn()}};
   Object.defineProperty(element,'value',{get:()=>value,set:v=>value=v==null?'':String(v)});elements.set(element.id,element);
  }
  elements.get('schedule-data').textContent=html.match(dataPattern)[1];elements.get('status-filter').value='all';

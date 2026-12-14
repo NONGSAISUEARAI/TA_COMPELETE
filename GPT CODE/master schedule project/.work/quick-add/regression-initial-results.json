@@ -1,0 +1,81 @@
+[
+  {
+    "test": "HTMLImport",
+    "current": "PASS"
+  },
+  {
+    "test": "FileDisclosure",
+    "current": "PASS"
+  },
+  {
+    "test": "DatabaseModel",
+    "current": "FAIL",
+    "baseline": "FAIL",
+    "details": "node:internal/assert/utils:77\r\n    throw err;\r\n    ^\r\n\r\nAssertionError [ERR_ASSERTION]: Description gets add Activity button\r\n    at check (C:\\Users\\tawan.t\\Documents\\GitHub\\TA_COMPELETE\\GPT CODE\\master schedule project\\tests\\Activity.test.cjs:4:34)\r\n    at Object.<anonymous> (C:\\Users\\tawan.t\\Documents\\GitHub\\TA_COMPELETE\\GPT CODE\\master schedule project\\tests\\Activity.test.cjs:14:1)\r\n    at Module._compile (node:internal/modules/cjs/loader:1941:14)\r\n    at Object..js (node:internal/modules/cjs/loader:2072:10)\r\n    at Module.load (node:internal/modules/cjs/loader:1663:32)\r\n    at Module._load (node:internal/modules/cjs/loader:1453:12)\r\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\r\n    at Module.require (node:internal/modules/cjs/loader:1686:12)\r\n    at require (node:internal/modules/helpers:157:16)\r\n    at Object.<anonymous> (C:\\Users\\tawan.t\\Documents\\GitHub\\TA_COMPELETE\\GPT CODE\\master schedule project\\tests\\DatabaseModel.test.cjs:2:1) {\r\n  generatedMessage: false,\r\n  code: 'ERR_ASSERTION',\r\n  actual: false,\r\n  expected: true,\r\n  operator: '==',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v24.24.0\r\n",
+    "baselineDetails": "node:internal/assert/utils:77\r\n    throw err;\r\n    ^\r\n\r\nAssertionError [ERR_ASSERTION]: Description gets add Activity button\r\n    at check (C:\\Users\\tawan.t\\Documents\\GitHub\\TA_COMPELETE\\GPT CODE\\master schedule project\\tests\\Activity.test.cjs:4:34)\r\n    at Object.<anonymous> (C:\\Users\\tawan.t\\Documents\\GitHub\\TA_COMPELETE\\GPT CODE\\master schedule project\\tests\\Activity.test.cjs:14:1)\r\n    at Module._compile (node:internal/modules/cjs/loader:1941:14)\r\n    at Object..js (node:internal/modules/cjs/loader:2072:10)\r\n    at Module.load (node:internal/modules/cjs/loader:1663:32)\r\n    at Module._load (node:internal/modules/cjs/loader:1453:12)\r\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\r\n    at Module.require (node:internal/modules/cjs/loader:1686:12)\r\n    at require (node:internal/modules/helpers:157:16)\r\n    at Object.<anonymous> (C:\\Users\\tawan.t\\Documents\\GitHub\\TA_COMPELETE\\GPT CODE\\master schedule project\\tests\\DatabaseModel.test.cjs:2:1) {\r\n  generatedMessage: false,\r\n  code: 'ERR_ASSERTION',\r\n  actual: false,\r\n  expected: true,\r\n  operator: '==',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v24.24.0\r\n"
+  },
+  {
+    "test": "CSVImport",
+    "current": "PASS"
+  },
+  {
+    "test": "Recovery",
+    "current": "PASS"
+  },
+  {
+    "test": "InlineEdit",
+    "current": "PASS"
+  },
+  {
+    "test": "UniversalTreeControls",
+    "current": "FAIL",
+    "baseline": "FAIL",
+    "details": "node:internal/assert/utils:77\r\n    throw err;\r\n    ^\r\n\r\nAssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\r\n\r\n  assert.ok(elements.get('tasks').innerHTML.includes(`data-task=\"${legacy.lv2}\"`))\r\n\r\n    at Object.<anonymous> (C:\\Users\\tawan.t\\Documents\\GitHub\\TA_COMPELETE\\GPT CODE\\master schedule project\\tests\\UniversalTreeControls.test.cjs:18:8)\r\n    at Module._compile (node:internal/modules/cjs/loader:1941:14)\r\n    at Object..js (node:internal/modules/cjs/loader:2072:10)\r\n    at Module.load (node:internal/modules/cjs/loader:1663:32)\r\n    at Module._load (node:internal/modules/cjs/loader:1453:12)\r\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\r\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\r\n    at node:internal/main/run_main_module:33:47 {\r\n  generatedMessage: true,\r\n  code: 'ERR_ASSERTION',\r\n  actual: false,\r\n  expected: true,\r\n  operator: '==',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v24.24.0\r\n",
+    "baselineDetails": "node:internal/assert/utils:77\r\n    throw err;\r\n    ^\r\n\r\nAssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\r\n\r\n  assert.ok(elements.get('tasks').innerHTML.includes(`data-task=\"${legacy.lv2}\"`))\r\n\r\n    at Object.<anonymous> (C:\\Users\\tawan.t\\Documents\\GitHub\\TA_COMPELETE\\GPT CODE\\master schedule project\\tests\\UniversalTreeControls.test.cjs:18:8)\r\n    at Module._compile (node:internal/modules/cjs/loader:1941:14)\r\n    at Object..js (node:internal/modules/cjs/loader:2072:10)\r\n    at Module.load (node:internal/modules/cjs/loader:1663:32)\r\n    at Module._load (node:internal/modules/cjs/loader:1453:12)\r\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\r\n    at Module.require (node:internal/modules/cjs/loader:1686:12)\r\n    at require (node:internal/modules/helpers:157:16)\r\n    at [eval]:1:455\r\n    at runScriptInThisContext (node:internal/vm:219:10) {\r\n  generatedMessage: true,\r\n  code: 'ERR_ASSERTION',\r\n  actual: false,\r\n  expected: true,\r\n  operator: '==',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v24.24.0\r\n"
+  },
+  {
+    "test": "PlanClipboard",
+    "current": "PASS"
+  },
+  {
+    "test": "DateClipboard",
+    "current": "PASS"
+  },
+  {
+    "test": "SearchFilter",
+    "current": "PASS"
+  },
+  {
+    "test": "FollowedOnlyView",
+    "current": "FAIL",
+    "baseline": "FAIL",
+    "details": "node:assert:885\r\n    throw err;\r\n    ^\r\n\r\nAssertionError [ERR_ASSERTION]: The input did not match the regular expression /พบ 1 \\/ 89 รายการ/. Input:\r\n\r\n'พบ 1 / 109 รายการ · รวมแถวแม่ที่แสดง 4 แถว'\r\n\r\n    at Object.<anonymous> (C:\\Users\\tawan.t\\Documents\\GitHub\\TA_COMPELETE\\GPT CODE\\master schedule project\\tests\\FollowedOnlyView.test.cjs:8:540)\r\n    at Module._compile (node:internal/modules/cjs/loader:1941:14)\r\n    at Object..js (node:internal/modules/cjs/loader:2072:10)\r\n    at Module.load (node:internal/modules/cjs/loader:1663:32)\r\n    at Module._load (node:internal/modules/cjs/loader:1453:12)\r\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\r\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\r\n    at node:internal/main/run_main_module:33:47 {\r\n  generatedMessage: true,\r\n  code: 'ERR_ASSERTION',\r\n  actual: 'พบ 1 / 109 รายการ · รวมแถวแม่ที่แสดง 4 แถว',\r\n  expected: /พบ 1 \\/ 89 รายการ/,\r\n  operator: 'match',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v24.24.0\r\n",
+    "baselineDetails": "node:assert:885\r\n    throw err;\r\n    ^\r\n\r\nAssertionError [ERR_ASSERTION]: The input did not match the regular expression /พบ 1 \\/ 89 รายการ/. Input:\r\n\r\n'พบ 1 / 109 รายการ · รวมแถวแม่ที่แสดง 4 แถว'\r\n\r\n    at Object.<anonymous> (C:\\Users\\tawan.t\\Documents\\GitHub\\TA_COMPELETE\\GPT CODE\\master schedule project\\tests\\FollowedOnlyView.test.cjs:8:540)\r\n    at Module._compile (node:internal/modules/cjs/loader:1941:14)\r\n    at Object..js (node:internal/modules/cjs/loader:2072:10)\r\n    at Module.load (node:internal/modules/cjs/loader:1663:32)\r\n    at Module._load (node:internal/modules/cjs/loader:1453:12)\r\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\r\n    at Module.require (node:internal/modules/cjs/loader:1686:12)\r\n    at require (node:internal/modules/helpers:157:16)\r\n    at [eval]:1:455\r\n    at runScriptInThisContext (node:internal/vm:219:10) {\r\n  generatedMessage: true,\r\n  code: 'ERR_ASSERTION',\r\n  actual: 'พบ 1 / 109 รายการ · รวมแถวแม่ที่แสดง 4 แถว',\r\n  expected: /พบ 1 \\/ 89 รายการ/,\r\n  operator: 'match',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v24.24.0\r\n"
+  },
+  {
+    "test": "SummaryTracking",
+    "current": "FAIL",
+    "baseline": "PASS",
+    "details": "node:assert:152\r\n  throw new AssertionError(obj);\r\n  ^\r\n\r\nAssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\r\n+ actual - expected\r\n\r\n  [\r\n    'overview',\r\n    'schedule',\r\n+   'quickadd',\r\n    'filter',\r\n    'view',\r\n    'calendar',\r\n    'summary',\r\n    'format',\r\n\r\n    at Object.<anonymous> (C:\\Users\\tawan.t\\Documents\\GitHub\\TA_COMPELETE\\GPT CODE\\master schedule project\\tests\\SummaryTracking.test.cjs:15:8)\r\n    at Module._compile (node:internal/modules/cjs/loader:1941:14)\r\n    at Object..js (node:internal/modules/cjs/loader:2072:10)\r\n    at Module.load (node:internal/modules/cjs/loader:1663:32)\r\n    at Module._load (node:internal/modules/cjs/loader:1453:12)\r\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\r\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\r\n    at node:internal/main/run_main_module:33:47 {\r\n  generatedMessage: true,\r\n  code: 'ERR_ASSERTION',\r\n  actual: [\r\n    'overview', 'schedule',\r\n    'quickadd', 'filter',\r\n    'view',     'calendar',\r\n    'summary',  'format',\r\n    'files'\r\n  ],\r\n  expected: [\r\n    'overview', 'schedule',\r\n    'filter',   'view',\r\n    'calendar', 'summary',\r\n    'format',   'files'\r\n  ],\r\n  operator: 'deepStrictEqual',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v24.24.0\r\n",
+    "baselineDetails": "PASS: full-page summary switching, LV2/LV3 subtree stars, LV4 per-item inherited-star withdrawal and restore, quick-row controls, LV3→LV4 detail tree and weekly follow view.\n"
+  },
+  {
+    "test": "BatchDates",
+    "current": "PASS"
+  },
+  {
+    "test": "CalendarRange",
+    "current": "PASS"
+  },
+  {
+    "test": "RowColor",
+    "current": "FAIL",
+    "baseline": "FAIL",
+    "details": "node:internal/assert/utils:77\r\n    throw err;\r\n    ^\r\n\r\nAssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\r\n\r\n  assert(elements.get('tasks').innerHTML.includes('row-custom-color'))\r\n\r\n    at Object.<anonymous> (C:\\Users\\tawan.t\\Documents\\GitHub\\TA_COMPELETE\\GPT CODE\\master schedule project\\tests\\RowColor.test.cjs:1:1089)\r\n    at Module._compile (node:internal/modules/cjs/loader:1941:14)\r\n    at Object..js (node:internal/modules/cjs/loader:2072:10)\r\n    at Module.load (node:internal/modules/cjs/loader:1663:32)\r\n    at Module._load (node:internal/modules/cjs/loader:1453:12)\r\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\r\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\r\n    at node:internal/main/run_main_module:33:47 {\r\n  generatedMessage: true,\r\n  code: 'ERR_ASSERTION',\r\n  actual: false,\r\n  expected: true,\r\n  operator: '==',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v24.24.0\r\n",
+    "baselineDetails": "node:internal/assert/utils:77\r\n    throw err;\r\n    ^\r\n\r\nAssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\r\n\r\n  assert(elements.get('tasks').innerHTML.includes('row-custom-color'))\r\n\r\n    at Object.<anonymous> (C:\\Users\\tawan.t\\Documents\\GitHub\\TA_COMPELETE\\GPT CODE\\master schedule project\\tests\\RowColor.test.cjs:1:1089)\r\n    at Module._compile (node:internal/modules/cjs/loader:1941:14)\r\n    at Object..js (node:internal/modules/cjs/loader:2072:10)\r\n    at Module.load (node:internal/modules/cjs/loader:1663:32)\r\n    at Module._load (node:internal/modules/cjs/loader:1453:12)\r\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\r\n    at Module.require (node:internal/modules/cjs/loader:1686:12)\r\n    at require (node:internal/modules/helpers:157:16)\r\n    at [eval]:1:455\r\n    at runScriptInThisContext (node:internal/vm:219:10) {\r\n  generatedMessage: true,\r\n  code: 'ERR_ASSERTION',\r\n  actual: false,\r\n  expected: true,\r\n  operator: '==',\r\n  diff: 'simple'\r\n}\r\n\r\nNode.js v24.24.0\r\n"
+  },
+  {
+    "test": "TimelineColor",
+    "current": "PASS"
+  }
+]

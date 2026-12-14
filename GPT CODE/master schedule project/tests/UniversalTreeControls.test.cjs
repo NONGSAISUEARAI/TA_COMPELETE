@@ -2,6 +2,8 @@ const fs=require('node:fs'),assert=require('node:assert/strict'),{boot,dataPatte
 const html=fs.readFileSync('Master_Schedule.html','utf8'),saved=html.match(dataPattern)[1],{run,elements}=boot(html);
 
 const legacy=JSON.parse(run(`(()=>{const group=state.groups.find(g=>g.id==='mrt-purple-line-std-dwg-c1'),lv2=state.tasks.find(t=>t.groupId===group.id&&!t.parentId),lv3=state.tasks.find(t=>t.parentId===lv2.id);return JSON.stringify({group:group.id,lv2:lv2.id,lv3:lv3.id})})()`));
+// This scenario tests a child's lock independently of the user's saved project lock.
+run(`state.groups.find(g=>g.id==='${legacy.group}').treeLocked=false`);
 assert.equal(run(`treeLevel(state.groups.find(g=>g.id==='${legacy.group}'))`),1);
 assert.equal(run(`treeLevel(state.tasks.find(t=>t.id==='${legacy.lv2}'))`),2);
 assert.equal(run(`treeLevel(state.tasks.find(t=>t.id==='${legacy.lv3}'))`),3);
