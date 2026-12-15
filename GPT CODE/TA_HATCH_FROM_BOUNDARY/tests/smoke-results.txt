@@ -1,0 +1,25 @@
+PASS: local apply result"\nPASS: local apply result"
+PASS: local preserves pattern angle layer color and loops(T)
+PASS: one Undo restores both original Hatches(T)
+PASS: full preset apply result"\nPASS: full preset apply result"
+PASS: full preset replaces pattern scale angle layer color(T)
+PASS: local multi-scale apply result"\nPASS: local multi-scale apply result"
+PASS: local adds two annotation scales(T)
+PASS: context replacement apply result"\nPASS: context replacement apply result"
+PASS: annotation contexts replaced by preset(T)
+PASS: solid non-annotative result"\nPASS: solid non-annotative result"
+PASS: solid disables annotation(T)
+MAH failed; Hatch edits rolled back: eInvalidInput
+PASS: invalid PAT reports failure"\nPASS: invalid PAT reports failure"
+PASS: invalid PAT rolls back both Hatches(T)
+PASS: new layer rolled back with failed apply"\nPASS: new layer rolled back with failed apply"
+MAH failed; Hatch edits rolled back: Source layer is locked or dependent: HATCH
+PASS: locked layer reports failure"\nPASS: locked layer reports failure"
+PASS: locked batch unchanged(T)
+PASS: current filter apply result"\nPASS: current filter apply result"
+PASS: current filter resolves actual layer and pattern(T)
+PASS: public MAH command applies selected preset(T)
+PASS: public command clears consumed request"\nPASS: public command clears consumed request"
+Command: (princ "\nMAH SMOKE TESTS FINISHED\n")
+MAH SMOKE TESTS FINISHED
+"\nMAH SMOKE TESTS FINISHED\n"

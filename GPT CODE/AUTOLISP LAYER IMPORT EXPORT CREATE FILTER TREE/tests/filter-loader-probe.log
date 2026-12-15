@@ -1,0 +1,131 @@
+Redirect stdout (file: C:\Users\popul\AppData\Local\Temp\accc384322).
+
+AcCoreConsole: StdOutConsoleMode: processed-output: disabled,auto
+
+AutoCAD Core Engine Console - Copyright 2024 Autodesk, Inc.  All rights reserved. (V.162.0.0)
+
+
+
+Execution Path:
+
+C:\Program Files\Autodesk\AutoCAD 2025\accoreconsole.exe
+
+Current Directory: C:\TA\TA_COMPELETE\GPT CODE\AUTOLISP LAYER IMPORT EXPORT CREATE FILTER TREE
+
+
+
+Version Number: V.162.0.0 (UNICODE)
+
+LogFilePath has been set to the working folder.
+
+
+
+************************MessageBox****************************
+
+AutoCAD Alert
+
+C:\Program Files\Autodesk\AutoCAD 2025\Sample\ActiveX\ExtAttr\Assembly Sample.dwg is currently in use or is read-only.
+
+Would you like to open the file read-only?
+
+>>>Responding: Yes.
+
+**************************************************************
+
+CoreHeartBeat
+
+Regenerating model.
+
+
+
+**** System Variable Changed ****
+
+1 of the monitored system variables has changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+
+
+
+AutoCAD menu utilities loaded.
+
+Command:
+
+Command:
+
+
+
+Command:
+
+Command: (setvar "SECURELOAD" 0)
+
+0
+
+
+
+Command: (load "C:/TA/TA_COMPELETE/GPT CODE/AUTOLISP LAYER IMPORT EXPORT CREATE FILTER TREE/LayerFilterTools/TA_FILTER_FROM_OBJECT/TA_FILTER_FROM_OBJECT.lsp")
+
+
+
+TA_FILTER_FROM_OBJECT loaded. TAHF picks an object; TAFILTERLAYERS lists the current Group Filter's layers.
+
+
+
+Command: (setq TA-FFO:tried-paths nil)
+
+nil
+
+
+
+Command: (princ (strcat "\nTA-FFO-FOUND: " (TA-FFO:dll-path-in-root (car *TA-FFO-SEARCH-ROOTS*))))
+
+
+
+TA-FFO-FOUND: C:\TA\TA_COMPELETE\GPT CODE\AUTOLISP LAYER IMPORT EXPORT CREATE FILTER TREE\LayerFilterTools\TA_FILTER_FROM_OBJECT\TA_FILTER_FROM_OBJECT.dll"\nTA-FFO-FOUND: C:\\TA\\TA_COMPELETE\\GPT CODE\\AUTOLISP LAYER IMPORT EXPORT CREATE FILTER TREE\\LayerFilterTools\\TA_FILTER_FROM_OBJECT\\TA_FILTER_FROM_OBJECT.dll"
+
+
+
+Command: (princ (list 'TA-FFO-NETLOAD (TA-FFO:try-load-dll (TA-FFO:dll-path-in-root (car *TA-FFO-SEARCH-ROOTS*)))))
+
+_.NETLOAD Assembly file name: C:\TA\TA_COMPELETE\GPT CODE\AUTOLISP LAYER IMPORT EXPORT CREATE FILTER TREE\LayerFilterTools\TA_FILTER_FROM_OBJECT\TA_FILTER_FROM_OBJECT.dll Cannot load assembly. Error details: System.IO.FileNotFoundException: Could not load file or assembly 'accoremgd, Version=25.1.0.0, Culture=neutral, PublicKeyToken=null'. The system cannot find the file specified.
+
+File name: 'accoremgd, Version=25.1.0.0, Culture=neutral, PublicKeyToken=null'
+
+   at System.ModuleHandle.ResolveType(QCallModule module, Int32 typeToken, IntPtr* typeInstArgs, Int32 typeInstCount, IntPtr* methodInstArgs, Int32 methodInstCount, ObjectHandleOnStack type)
+
+   at System.ModuleHandle.ResolveTypeHandle(Int32 typeToken, RuntimeTypeHandle[] typeInstantiationContext, RuntimeTypeHandle[] methodInstantiationContext)
+
+   at System.Reflection.RuntimeModule.ResolveType(Int32 metadataToken, Type[] genericTypeArguments, Type[] genericMethodArguments)
+
+   at System.Reflection.CustomAttribute.FilterCustomAttributeRecord(MetadataToken caCtorToken, MetadataImport& scope, RuntimeModule decoratedModule, MetadataToken decoratedToken, RuntimeType attributeFilterType, Boolean mustBeInheritable, ListBuilder`1& derivedAttributes, RuntimeType& attributeType, IRuntimeMethodInfo& ctorWithParameters, Boolean& isVarArg)
+
+   at System.Reflection.CustomAttribute.AddCustomAttributes(ListBuilder`1& attributes, RuntimeModule decoratedModule, Int32 decoratedMetadataToken, RuntimeType attributeFilterType, Boolean mustBeInheritable, ListBuilder`1 derivedAttributes)
+
+   at System.Reflection.CustomAttribute.GetCustomAttributes(RuntimeModule decoratedModule, Int32 decoratedMetadataToken, Int32 pcaCount, RuntimeType attributeFilterType)
+
+   at System.Reflection.CustomAttribute.GetCustomAttributes(RuntimeMethodInfo method, RuntimeType caType, Boolean inherit)
+
+   at Autodesk.AutoCAD.ApplicationServices.AutoCADApplicationHolder.Initialize(Assembly assembly)
+
+   at Autodesk.AutoCAD.ApplicationServices.ExtensionLoader.ProcessAssembly(DeferredAssemblyLoadEventArgs e)
+
+Command: (TA-FFO-NETLOAD nil)(TA-FFO-NETLOAD nil)
+
+
+
+Command: (princ (list 'TA-FFO-READY (TA-FFO:net-api-ready-p) TA-FFO:last-load-error))
+
+(TA-FFO-READY nil C:\TA\TA_COMPELETE\GPT CODE\AUTOLISP LAYER IMPORT EXPORT CREATE FILTER TREE\LayerFilterTools\TA_FILTER_FROM_OBJECT\TA_FILTER_FROM_OBJECT.dll | NETLOAD did not expose the required commands. Check DLL compatibility or restart AutoCAD if an older DLL is loaded.)(TA-FFO-READY nil "C:\\TA\\TA_COMPELETE\\GPT CODE\\AUTOLISP LAYER IMPORT EXPORT CREATE FILTER TREE\\LayerFilterTools\\TA_FILTER_FROM_OBJECT\\TA_FILTER_FROM_OBJECT.dll | NETLOAD did not expose the required commands. Check DLL compatibility or restart AutoCAD if an older DLL is loaded.")
+
+
+
+Command: _.QUIT
+
+_Y
+
+Really want to discard all changes to drawing? <N> _Y
+
+
+
+LogFilePath has been restored to ''.
+
+

@@ -1,0 +1,41 @@
+(load "C:/TA/TA_COMPELETE/GPT CODE/TA_HATCH_FROM_BOUNDARY/tests/smoke-setup.lsp")
+MAH_TEST_CREATE
+(setq local (car *TA-HBC-PRESETS*))
+(mah-test:assert "local apply result" (= 2 (TA-HBC:apply-request (mah-test:request local nil nil))))
+(TA_MAH_TEST_CHECK "local preserves pattern angle layer color and loops" "ANSI31" 0.1 0.3 "" 1 "1:50" 3)
+_.U
+(TA_MAH_TEST_CHECK "one Undo restores both original Hatches" "ANSI31" 2.0 0.3 "" 0 "" 3)
+(setq full (TA-HBC:tahb-preset-record (car *TA-HB-PRESETS*) nil))
+(mah-test:assert "full preset apply result" (= 2 (TA-HBC:apply-request (mah-test:request full T "009 - AHP_06_PANEL_HATCH_"))))
+(TA_MAH_TEST_CHECK "full preset replaces pattern scale angle layer color" "ANSI35" 25.0 0.0 "009 - AHP_06_PANEL_HATCH_" 1 "1:50" 256)
+(mah-test:assert "local multi-scale apply result" (= 2 (TA-HBC:apply-request (mah-test:request (cadr *TA-HBC-PRESETS*) nil nil))))
+(TA_MAH_TEST_CHECK "local adds two annotation scales" "ANSI35" 1.0 0.0 "009 - AHP_06_PANEL_HATCH_" 1 "1:20;1:50" 256)
+(mah-test:assert "context replacement apply result" (= 2 (TA-HBC:apply-request (mah-test:request local nil nil))))
+(TA_MAH_TEST_CHECK "annotation contexts replaced by preset" "ANSI35" 0.1 0.0 "009 - AHP_06_PANEL_HATCH_" 1 "1:50" 256)
+(setq full (TA-HBC:tahb-preset-record (nth 3 *TA-HB-PRESETS*) nil))
+(mah-test:assert "solid non-annotative result" (= 2 (TA-HBC:apply-request (mah-test:request full T "HATCH"))))
+(TA_MAH_TEST_CHECK "solid disables annotation" "SOLID" 1.0 0.0 "HATCH" 0 "" 256)
+(setq bad '("Invalid pattern" (PATTERN-TYPE . "PreDefined") (PATTERN . "TA_MISSING_PATTERN_XYZ") (PATTERN-SCALE . 1.0) (PATTERN-ANGLE . 0.0) (COLOR . "BYLAYER") (ANNOTATIVE . nil) (SCALES)))
+(mah-test:assert "invalid PAT reports failure" (null (TA-HBC:apply-request (mah-test:request bad T "MAH_ROLLBACK_LAYER"))))
+(TA_MAH_TEST_CHECK "invalid PAT rolls back both Hatches" "SOLID" 1.0 0.0 "HATCH" 0 "" 256)
+(mah-test:assert "new layer rolled back with failed apply" (null (tblsearch "LAYER" "MAH_ROLLBACK_LAYER")))
+(TA_MAH_TEST_LOCK 1)
+(mah-test:assert "locked layer reports failure" (null (TA-HBC:apply-request (mah-test:request local nil nil))))
+(TA_MAH_TEST_CHECK "locked batch unchanged" "SOLID" 1.0 0.0 "HATCH" 0 "" 256)
+(TA_MAH_TEST_LOCK 0)
+(TA_MAH_TEST_FILTER)
+(setq filter-preset (TA-HBC:tahb-preset-record *TA-HB-CURRENT-FILTER-PRESET* (nth 3 (TA-HB:get 'PATTERN-PRESETS *TA-HB-CURRENT-FILTER-PRESET*))))
+(mah-test:assert "current filter apply result" (= 2 (TA-HBC:apply-request (mah-test:request filter-preset T "CURRENT-FILTER"))))
+(TA_MAH_TEST_CHECK "current filter resolves actual layer and pattern" "ANSI32" 0.2 0.0 (getvar "CLAYER") 1 (TA-HB:join (mapcar 'car (TA-HB:get 'SCALES *TA-HB-CURRENT-FILTER-PRESET*)) ";") 256)
+MAH_TEST_CREATE
+(defun TA:choose_list_v4 (a b c) nil)
+(defun TA:list-to-Text (a) a)
+(sssetfirst nil (TA_MAH_TEST_SELECTION))
+TA_match-hatch_MAH
+1
+0
+(TA_MAH_TEST_CHECK "public MAH command applies selected preset" "ANSI31" 0.1 0.3 "" 1 "1:50" 3)
+(mah-test:assert "public command clears consumed request" (null *TA-HBC-LAST-REQUEST*))
+(princ "\nMAH SMOKE TESTS FINISHED\n")
+_.QUIT
+_Y

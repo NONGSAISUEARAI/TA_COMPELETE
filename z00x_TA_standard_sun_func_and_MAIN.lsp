@@ -1808,7 +1808,503 @@
       )
       (reverse result_)
     )
-  
+    (defun TA:GetLayerFilterTree
+      (
+        /
+        result
+        walk
+        layer-zero
+        layer-table
+        table-data
+        marker
+        xdict
+        record
+        dictionary
+      )
+
+      (setq result
+        (vl-catch-all-apply
+          '(lambda ()
+
+            ;; Internal recursive reader
+            (setq walk
+              '(lambda
+                (
+                  dictionary visited
+                  /
+                  data
+                  pair
+                  entities
+                  entity
+                  filter-data
+                  name
+                  holder
+                  holder-data
+                  nested
+                  nested-data
+                  child-dict
+                  children
+                  tail
+                  layer-data
+                  layer-name
+                  layers
+                  node
+                  nodes
+                )
+
+                (if
+                  (and
+                    dictionary
+                    (not (member dictionary visited))
+                  )
+
+                  (progn
+                    (setq visited
+                      (cons dictionary visited)
+                    )
+
+                    ;; Collect this level before reading children
+                    (setq data
+                      (entget dictionary)
+                    )
+
+                    (foreach pair data
+                      (if
+                        (and
+                          (= (car pair) 350)
+                          (entget (cdr pair))
+                        )
+
+                        (setq entities
+                          (cons (cdr pair) entities)
+                        )
+                      )
+                    )
+
+                    (foreach entity (reverse entities)
+
+                      (setq filter-data
+                        (entget entity)
+                      )
+
+                      (setq name
+                        (cdr (assoc 300 filter-data))
+                      )
+
+                      (if name
+                        (progn
+
+                          ;; Reset values for this node
+                          (setq layers nil)
+                          (setq children nil)
+                          (setq child-dict nil)
+                          (setq tail nil)
+
+                          ;; Read explicit Layer members
+                          (if (assoc 300 filter-data)
+                            (setq tail
+                              (member
+                                (assoc 300 filter-data)
+                                filter-data
+                              )
+                            )
+                          )
+
+                          (foreach pair tail
+                            (if
+                              (and
+                                (= (car pair) 330)
+
+                                (setq layer-data
+                                  (entget (cdr pair))
+                                )
+
+                                (= (cdr (assoc 0 layer-data)) "LAYER")
+
+                                (setq layer-name
+                                  (cdr (assoc 2 layer-data))
+                                )
+
+                                (not (member layer-name layers))
+                              )
+
+                              (setq layers
+                                (cons layer-name layers)
+                              )
+                            )
+                          )
+
+                          (if layers
+                            (setq layers
+                              (acad_strlsort layers)
+                            )
+                          )
+
+                          ;; Find child-filter dictionary
+                          (setq holder
+                            (cdr (assoc 360 filter-data))
+                          )
+
+                          (if holder
+                            (progn
+                              (setq holder-data
+                                (entget holder)
+                              )
+
+                              (setq nested
+                                (cdr (assoc 360 holder-data))
+                              )
+
+                              (setq nested-data
+                                (if nested
+                                  (entget nested)
+                                )
+                              )
+
+                              (cond
+                                (
+                                  (= (cdr (assoc 0 nested-data)) "DICTIONARY")
+                                  (setq child-dict nested)
+                                )
+
+                                (
+                                  (= (cdr (assoc 0 holder-data)) "DICTIONARY")
+                                  (setq child-dict holder)
+                                )
+                              )
+                            )
+                          )
+
+                          ;; Read nested filters
+                          (if child-dict
+                            (setq children
+                              (apply walk
+                                (list child-dict visited)
+                              )
+                            )
+                          )
+
+                          ;; Build one node
+                          (setq node
+                            (list
+                              (cons 'NAME name)
+                              (cons 'LAYERS layers)
+                              (cons 'CHILDREN children)
+                            )
+                          )
+
+                          (setq nodes
+                            (cons node nodes)
+                          )
+                        )
+                      )
+                    )
+                  )
+                )
+
+                (reverse nodes)
+              )
+            )
+
+            ;; Find Layer Table extension dictionary
+            (if
+              (and
+                (setq layer-zero
+                  (tblobjname "LAYER" "0")
+                )
+
+                (setq layer-table
+                  (cdr (assoc 330 (entget layer-zero)))
+                )
+
+                (setq table-data
+                  (entget layer-table)
+                )
+
+                (setq marker
+                  (member
+                    '(102 . "{ACAD_XDICTIONARY")
+                    table-data
+                  )
+                )
+
+                (setq xdict
+                  (cdr (assoc 360 marker))
+                )
+
+                (setq record
+                  (dictsearch xdict "ACLYDICTIONARY")
+                )
+
+                (setq dictionary
+                  (cdr (assoc -1 record))
+                )
+              )
+
+              (apply walk
+                (list dictionary nil)
+              )
+            )
+          )
+
+          nil
+        )
+      )
+
+      (if (vl-catch-all-error-p result)
+        (progn
+          (princ
+            (strcat
+              "\nLayer Filter Tree error: "
+              (vl-catch-all-error-message result)
+            )
+          )
+          nil
+        )
+
+        result
+      )
+    )
+    (defun TA:FindLayerFamily
+      (
+        layer-name tree
+        /
+        walk
+        hatch-walk
+        result
+      )
+
+      (if (= (type layer-name) 'STR)
+        (progn
+
+          ;; Collect HATCH Layer names from a subtree
+          (setq hatch-walk
+            '(lambda
+              (
+                nodes
+                /
+                node
+                item
+                children
+                result
+              )
+
+              (foreach node nodes
+
+                (foreach item (cdr (assoc 'LAYERS node))
+                  (if
+                    (wcmatch
+                      (strcase item)
+                      "*HATCH*"
+                    )
+
+                    (setq result
+                      (append result (list item))
+                    )
+                  )
+                )
+
+                (setq children
+                  (cdr (assoc 'CHILDREN node))
+                )
+
+                (if children
+                  (setq result
+                    (append
+                      result
+                      (apply hatch-walk
+                        (list children)
+                      )
+                    )
+                  )
+                )
+              )
+
+              result
+            )
+          )
+
+          ;; Find source Layer and its family
+          (setq walk
+            '(lambda
+              (
+                nodes parent-path
+                /
+                node
+                name
+                path
+                layers
+                children
+                found-children
+                found-layer
+                sibling
+                sibling-hatches
+                seen
+                item
+                result
+              )
+
+              (foreach node nodes
+
+                (setq name
+                  (cdr (assoc 'NAME node))
+                )
+
+                (setq path
+                  (append parent-path (list name))
+                )
+
+                (setq layers
+                  (cdr (assoc 'LAYERS node))
+                )
+
+                (setq children
+                  (cdr (assoc 'CHILDREN node))
+                )
+
+                ;; Search deeper folders first
+                (setq found-children
+                  (apply walk
+                    (list children path)
+                  )
+                )
+
+                (setq found-layer nil)
+
+                (foreach item layers
+                  (if
+                    (= (strcase item) (strcase layer-name))
+
+                    (setq found-layer item)
+                  )
+                )
+
+                (cond
+
+                  ;; Keep deepest matches in this branch
+                  (
+                    found-children
+
+                    (setq result
+                      (append result found-children)
+                    )
+                  )
+
+                  (
+                    found-layer
+
+                    (setq sibling-hatches nil)
+                    (setq seen nil)
+
+                    ;; NODES are folders under the same parent.
+                    ;; Exclude the matching folder itself.
+                    (if parent-path
+                      (foreach sibling nodes
+
+                        (if (not (eq sibling node))
+                          (foreach item
+                            (apply hatch-walk
+                              (list
+                                (list sibling)
+                              )
+                            )
+
+                            ;; Remove duplicate Layer names
+                            (if
+                              (not
+                                (member
+                                  (strcase item)
+                                  seen
+                                )
+                              )
+
+                              (progn
+                                (setq seen
+                                  (cons
+                                    (strcase item)
+                                    seen
+                                  )
+                                )
+
+                                (setq sibling-hatches
+                                  (cons item sibling-hatches)
+                                )
+                              )
+                            )
+                          )
+                        )
+                      )
+                    )
+
+                    (if sibling-hatches
+                      (setq sibling-hatches
+                        (acad_strlsort sibling-hatches)
+                      )
+                    )
+
+                    ;; Return complete matching-folder data
+                    (setq result
+                      (append
+                        result
+                        (list
+                          (list
+
+                            (cons 'LAYER found-layer)
+
+                            (cons 'FILTER name)
+
+                            (cons 'PARENT
+                              (last parent-path)
+                            )
+
+                            (cons 'PATH path)
+
+                            (cons 'LAYERS layers)
+
+                            (cons 'CHILDREN children)
+
+                            (cons 'SIBLING-HATCH-LAYERS
+                              sibling-hatches
+                            )
+
+                          )
+                        )
+                      )
+                    )
+                  )
+
+                )
+              )
+
+              result
+            )
+          )
+
+          (setq result
+            (apply walk
+              (list tree nil)
+            )
+          )
+
+        )
+      )
+
+      result
+    )
+    (setq filtertree
+      (TA:GetLayerFilterTree)
+    )
+    (cadr 
+      (nth 6 
+          (setq layer-family (TA:FindLayerFamily 
+                                "(FL-OBJECT-APSG-DOOR)_(DOOR_FRAME)_CUT_COLOR_1"
+                                filtertree
+                              )
+          )
+      )
+    )
+
+
   ;
   ;Get_Data Document Ta Trai
     (defun LM:getdocumentobject ( dwg / app dbx dwl err vrs )

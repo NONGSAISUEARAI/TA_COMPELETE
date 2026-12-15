@@ -11,7 +11,7 @@ description: Maintain the AutoCAD 2026 TA Hatch From Boundary LISP/C# project, i
 
 ## พฤติกรรมที่ต้องรักษา
 
-- Preset `0` ใช้ Layer จาก Current Layer Filter ที่เลือกใน Layer Properties Manager ไม่ค้นหา Hatch ต้นแบบ
+- Preset `0` ใช้ Layer ของวัตถุที่เลือกเพื่อหากลุ่ม Layer Filter แล้วใช้ Layer HATCH ในกลุ่มเดียวกัน แยกตาม source Layer; ไม่ใช้ CLAYER หรือ Current Filter และไม่ค้นหา Hatch ต้นแบบ
 - ลำดับคำสั่งคือ `เลือก Boundary → เลือก Preset`; หากเลือก Preset `0` จึง `เลือก Hatch/Pattern Preset → สร้าง Hatch`
 - Boundary ของทุก Preset รับ Pickfirst ด้วย `(ssget "_I")` ก่อน ถ้าไม่มีจึงใช้ `ssget` ให้เลือกใหม่ เก็บ Selection ไว้ระหว่างถาม Preset แล้วใช้ `sssetfirst` ส่งให้ DLL
 - DLL ต้องประกาศ `CommandFlags.UsePickSet`, อ่าน `Editor.SelectImplied()` และตรวจว่า Boundary ปิดและอยู่ใน Current Space ก่อนสร้าง
@@ -22,7 +22,11 @@ description: Maintain the AutoCAD 2026 TA Hatch From Boundary LISP/C# project, i
 - `*TA-HB-LAST-PRESET-INDEX*` จำหมายเลข Preset หลัก โดยยังอัปเดต `exchoice` เพื่อรองรับโค้ดเดิม และเก็บข้าม session ผ่าน `*TA-HB-PRESET-MEMORY-ENV*`
 - Preset `1..N` เป็น Full Preset ใน `*TA-HB-PRESETS*` กำหนด Annotation Scale, Pattern/Scale/Angle, Layer และ Color และไม่ควรถามซ้ำเมื่อข้อมูลครบ
 - สีรองรับ `BYLAYER`, `BYBLOCK`, `ACI:n` และ `RGB:r,g,b`; PatternType รองรับ `PreDefined`, `CustomDefined` และ `UserDefined`
-- Layer ของ Preset `0` เลือกตามลำดับ: Current Layer ถ้าเป็นสมาชิก Filter → Layer ที่ชื่อมี `HATCH` → Layer แรกตามชื่อ รวมสมาชิกใน Filter ลูก และหลีกเลี่ยง Layer dependent เมื่อมี Layer ที่เขียนได้
+- Layer ของ Preset `0` ใช้ `(LAYER . "OBJECT-FILTER")`: อ่านทั้งต้นไม้ ยกเว้น root/Filter ระบบ, ใช้ Group Filter ก่อน Property Filter และใช้กลุ่มที่ลึกสุด หากหลายกลุ่มหรือหลาย Layer HATCH ให้ถาม; หากไม่มี HATCH ที่ไม่ล็อกและไม่ dependent ในกลุ่มให้หยุดทั้งชุด ไม่ fallback ไปกลุ่มอื่น ผลเลือก cache ต่อ source Layer ในรอบคำสั่ง
+- Group Filter ต้องตรวจ `LayerGroup.LayerIds.Contains(layer.ObjectId)`; Property Filter ใช้ `filter.Filter(layer)` รวมกลุ่มย่อยผ่าน `FilterTreeMatchesLayer`
+- ก่อน Resolve ปลายทางแบบ OBJECT-FILTER ให้ `BuildFilterTree` สร้าง snapshot ทั้งต้นไม้ครั้งเดียวต่อ command ใน transaction เดียว แล้ว Resolve จาก snapshot นี้ ไม่วนประเมิน Filter ใหม่ต่อ source Layer; snapshot ต้องไม่มี live DBObject/LayerFilter หลัง transaction จบ
+- `TAHATCHFILTERTREE` และ `TAHATCHLAYERCHECK` เป็นคำสั่งอ่านอย่างเดียว; เก็บ List string-key alist ใน `*TA-HB-FILTER-TREE*` ประกอบด้วย NAME/PATH/TYPE/SYSTEM/LAYERS/MEMBER-LAYERS/HATCH-LAYERS/BLOCKED-HATCH-LAYERS/CHILDREN ต้องแยกสมาชิกตรงกับสมาชิกรวมกลุ่มลูกให้ชัด
+- หลัง TAHB/MAH OBJECT-FILTER ให้คืน List จาก snapshot ที่ใช้จริงผ่าน `TA_HATCH_GET_LAST_FILTER_TREE_V11`; สร้าง snapshot ใหม่ทุก command และไม่ใช้ข้าม DWG หาก source group ไม่ชัดให้ใช้คำสั่งตรวจ List ก่อนสรุปชื่อ Layer ปลายทางจากชื่อวัตถุอย่างเดียว
 - Boundary หนึ่งชิ้นสร้าง Associative Hatch หนึ่งตัว Preset แบบ Annotative เพิ่ม Annotation Scale หลายรายการให้ Hatch เดียวได้
 - เมนู Preset ของ `TA_match-hatch_MAH` ใช้ `0 = Use TAHB Preset`; เมื่อเลือก `0` ให้เลือก TAHB Preset ต่อและบันทึก Pattern, Scale, Angle, Layer, Color, Annotative และ Scales ครบชุดใน `*TA-HBC-LAST-REQUEST*` โดย `PRESET-SOURCE = "TAHB"` ส่วนตัวเลือก `1..N` ยังคงเป็น Preset เฉพาะ MAH และใช้เมนู Layer แยก
 
@@ -37,21 +41,22 @@ description: Maintain the AutoCAD 2026 TA Hatch From Boundary LISP/C# project, i
 - ลำดับคำสั่ง: `c:TAHATCHBOUNDARY`
 - รับ Preset จาก LISP: `SetLispPreset`, `SetFilterPreset`
 - ตรวจ Pickfirst/Boundary และสร้าง Hatch: `CreateHatchFromBoundary`, `ValidateBoundaries`, `CreateHatchesFromLispPreset`
-- หา Layer จาก Filter: `ResolveLayerNameFromCurrentFilter`, `FilterTreeMatchesLayer`
+- หา Layer จากวัตถุ: `ResolveHatchLayerFromObject`, `CollectObjectFilterChoices`, `FilterTreeMatchesLayer`; `ResolveLayerNameFromCurrentFilter` คงไว้สำหรับ API legacy
 
 ## สถานะคำสั่ง MAH
 
-- `c:TA_match-hatch_MAH` ปัจจุบันทำเฉพาะขั้นเตรียมข้อมูล: เลือก Hatch, เลือกแหล่ง Preset/Layer และสร้าง `*TA-HBC-LAST-REQUEST*`; ยังไม่แก้ Hatch ไม่สร้าง Layer และไม่เพิ่ม Annotation Scale ใน DWG
+- `c:TA_match-hatch_MAH` เลือก Hatch และ Preset/Layer แล้วเรียก `TA-HBC:apply-request` ส่งให้ `TA_HATCH_SET_MATCH_PRESET_V11` และคำสั่ง `TAHATCHMATCHNET11` เปลี่ยน Hatch จริง; อ่านจำนวนสำเร็จจาก `TA_HATCH_GET_MATCH_RESULT_V11`
 - เมนู MAH Preset เป็นเลขศูนย์ฐาน: `0 = Use TAHB Preset`, `1..N = *TA-HBC-PRESETS*` และจำเลขล่าสุดใน `*TA-HBC-LAST-PRESET-INDEX*`
 - เมื่อเลือก `0` ให้เรียกเมนู TAHB ต่อ ถ้าเป็น TAHB Preset `0` ให้เลือก Pattern Preset ต่อ จากนั้น `TA-HBC:tahb-preset-record` ต้องเก็บ `PATTERN-TYPE`, `PATTERN`, `PATTERN-SCALE`, `PATTERN-ANGLE`, `LAYER`, `COLOR`, `ANNOTATIVE` และ `SCALES` ครบชุด
 - TAHB Preset เป็นผู้กำหนด Layer เมื่อเลือก MAH `0`; Preset MAH `1..N` เท่านั้นที่ใช้ `TA-HBC:choose-layer` และรักษา Pattern/Angle เดิม
-- Request ที่เตรียมสำเร็จต้องมี `HATCHES`, `LAYER`, `PRESET-SOURCE` และ `PRESET`; ล้าง Request เก่าทุกครั้งที่เริ่มใหม่หรือยกเลิก
+- Request ต้องมี `HATCHES`, `LAYER`, `PRESET-SOURCE` และ `PRESET`; ล้าง Request เก่าทุกครั้งที่เริ่มใหม่ ยกเลิก หรือ Apply จบ
 - MAH ยังพึ่ง `TA:choose_list_v4` และ `TA:list-to-Text` จาก z-main ตามการตรวจปัจจุบัน
-- หากผู้ใช้ต้องการให้ MAH เปลี่ยน Hatch จริง ต้องเพิ่มขั้น Apply ใน C# พร้อม transaction/undo/error handling และเพิ่มรุ่น Assembly/DLL จาก V7 เป็น V8; ห้ามรายงานว่าคำสั่ง Apply แล้วเพียงเพราะ `*TA-HBC-LAST-REQUEST*` ถูกสร้าง
+- Apply ใน V11 ใช้ transaction เดียวและคำสั่ง native เพื่อ Undo ทั้งชุดได้; รายงานสำเร็จเมื่อ commit แล้วเท่านั้น ต้องคง ObjectId, boundary loops และ Associativity; MAH preset คง Pattern/Angle/Color ส่วน TAHB preset เปลี่ยนครบชุด ตรวจ Layer ล็อก/dependent, Current Space และ Gradient ก่อนแก้ไข
+- Annotation Scales ของ Hatch ให้ตรงกับชุดใน Preset; เมื่อเปลี่ยน C# ครั้งต่อไปต้องเพิ่มรุ่นใหม่จาก V11 เพื่อไม่ทับ DLL ที่โหลดค้าง
 
 ## Version และการ Build
 
-AutoCAD unload managed assembly ระหว่าง session ไม่ได้ เมื่อแก้ C# ให้เพิ่มหมายเลขรุ่นพร้อมกันทุกจุด เช่น V7 → V8:
+AutoCAD unload managed assembly ระหว่าง session ไม่ได้ เมื่อแก้ C# ให้เพิ่มหมายเลขรุ่นพร้อมกันทุกจุด เช่น V7 → V11:
 
 - ชื่อ Assembly ใน `TA_HATCH_FROM_BOUNDARY.csproj` และ `build.ps1`
 - ชื่อไฟล์ `bin/TA_HATCH_FROM_BOUNDARY_vN.dll`
@@ -90,5 +95,13 @@ Build จากโฟลเดอร์นี้:
 - ตรวจว่า LISP ไล่ Search Roots ตามลำดับ, ข้าม root ที่ไม่มีจริง, ไป root ถัดไปเมื่อไม่พบหรือโหลดไม่ผ่าน, ไม่ค้น DLL รุ่นเก่า, บันทึกเฉพาะ path ที่ผ่าน readiness check และ `TA-HB:net-api-ready-p` ตรวจ API รุ่นเดียวกัน
 - ตรวจ flow ทุก Preset ว่ารับ Pickfirst/เลือก Boundary ก่อนถาม Preset; สำหรับ Preset `0` ให้ตรวจการกด Enter ที่ `run_no`, เลือกเลขอื่น, Pattern/Scale/Angle ที่ส่งเข้า DLL และไม่มีคำถาม Pattern ซ้ำจาก C#
 - ตรวจ Preset `1..N` แยกจาก Preset `0` เพื่อไม่ให้การย้าย prompt ไป LISP กระทบ Full Preset
-- ตรวจ MAH แยกสองเส้นทาง: `0` ต้องสร้าง Request จาก TAHB ครบทุก field และ `1..N` ต้องใช้ Preset/Layer ของ MAH; จนกว่าจะมีขั้น Apply ให้ยืนยันว่า Hatch ต้นทางไม่เปลี่ยน
+- ตรวจ MAH แยกสองเส้นทาง: `0` เปลี่ยนตาม TAHB ทุก field และ `1..N` เปลี่ยน Scale/Annotation/Layer โดยรักษา Pattern/Angle/Color; ตรวจ Undo ครั้งเดียวและ rollback ทั้งชุดเมื่อเกิดข้อผิดพลาด
 - การทดสอบ AutoCAD จริงให้ APPLOAD LISP ล่าสุด ตรวจ TRUSTEDPATHS แล้วรันในสำเนา DWG; การคอมไพล์ผ่านอย่างเดียวไม่ยืนยัน Layer Filter, annotation context หรือ custom PAT ใน AutoCAD runtime
+
+## การหา HATCH จาก role พี่น้อง (V11)
+
+Tree งานจริงมี CUT/MAIN/SUB เป็น role leaf และ HATCH เป็น sibling ภายใต้แม่เดียวกัน.
+เมื่อ source leaf ไม่มี HATCH ให้ใช้ ResolveSiblingHatchChoice/SiblingHatchLayers
+เพื่อหาเฉพาะ HATCH sibling ในแม่โดยตรง ไม่ไล่ ancestor กว้างจนข้ามตระกูลสินค้า.
+หาก HATCH ที่มีอยู่ล็อก/dependent หรือไม่มี sibling ให้หยุด ไม่ fallback ไปกลุ่มอื่น.
+PARENT-PATH และ SIBLING-HATCH-LAYERS ใน List ใช้ตรวจความสัมพันธ์ดังกล่าว.

@@ -1,0 +1,28 @@
+(load "C:/TA/TA_COMPELETE/GPT CODE/TA_HATCH_FROM_BOUNDARY/tests/smoke-setup.lsp")
+MAH_TEST_CREATE
+(TA_MAH_TEST_OBJECT_FILTERS 5)
+(TA-HB:refresh-filter-tree)
+(setq node (mah-test:node *TA-HB-FILTER-TREE* "MAH_SOURCE" "PP18_CUT_COLOR_1"))
+(mah-test:assert "CUT role has no direct HATCH target" (null (cdr (assoc "HATCH-LAYERS" node))))
+(mah-test:assert "CUT role exposes its sibling HATCH layer" (equal '("PP18-HATCH") (cdr (assoc "SIBLING-HATCH-LAYERS" node))))
+(sssetfirst nil (TA_MAH_TEST_BOUNDARIES))
+TAHB
+0
+1
+(TA_MAH_TEST_NEW_HATCHES 1)
+_.U
+(TA_MAH_TEST_NEW_HATCHES 0)
+(setq preset (TA-HBC:tahb-preset-record *TA-HB-CURRENT-FILTER-PRESET* (car (TA-HB:get 'PATTERN-PRESETS *TA-HB-CURRENT-FILTER-PRESET*))))
+(mah-test:assert "MAH applies through sibling HATCH role" (= 2 (TA-HBC:apply-request (mah-test:request preset T "OBJECT-FILTER"))))
+(TA_MAH_TEST_CHECK "CUT objects route to HATCH sibling in same family" "DOTS" 0.5 0.0 "PP18-HATCH|PP19-HATCH" 1 (TA-HB:join (mapcar 'car (TA-HB:get 'SCALES *TA-HB-CURRENT-FILTER-PRESET*)) ";") 256)
+_.U
+(TA_MAH_TEST_CHECK "sibling routing Undo restores originals" "ANSI31" 2.0 0.3 "" 0 "" 3)
+(TA_MAH_TEST_OBJECT_FILTERS 6)
+(mah-test:assert "locked HATCH sibling stops batch" (null (TA-HBC:apply-request (mah-test:request preset T "OBJECT-FILTER"))))
+(TA_MAH_TEST_CHECK "locked sibling never falls back to another family" "ANSI31" 2.0 0.3 "" 0 "" 3)
+(TA_MAH_TEST_OBJECT_FILTERS 7)
+(mah-test:assert "missing sibling stops batch" (null (TA-HBC:apply-request (mah-test:request preset T "OBJECT-FILTER"))))
+(TA_MAH_TEST_CHECK "missing sibling never falls back to another family" "ANSI31" 2.0 0.3 "" 0 "" 3)
+(princ "\nSIBLING FILTER TESTS FINISHED\n")
+_.QUIT
+_Y

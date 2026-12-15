@@ -1,0 +1,7 @@
+(setvar "SECURELOAD" 0)
+_.UNDO
+_AUTO
+_OFF
+(load "C:/TA/TA_COMPELETE/GPT CODE/AUTOLISP LAYER IMPORT EXPORT CREATE FILTER TREE/tests/generate_filter_list_test.lsp")
+_.QUIT
+_Y

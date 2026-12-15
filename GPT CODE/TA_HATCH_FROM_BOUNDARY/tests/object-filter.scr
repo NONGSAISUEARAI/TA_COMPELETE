@@ -1,0 +1,61 @@
+(load "C:/TA/TA_COMPELETE/GPT CODE/TA_HATCH_FROM_BOUNDARY/tests/smoke-setup.lsp")
+MAH_TEST_CREATE
+(TA_MAH_TEST_OBJECT_FILTERS 0)
+TAHATCHFILTERTREE
+(mah-test:assert "tree is a nested association list" (= (cadr (assoc "SYSTEM" *TA-HB-FILTER-TREE*)) "YES"))
+(setq node (mah-test:node *TA-HB-FILTER-TREE* "MAH_SOURCE" "PP18"))
+(mah-test:assert "tree includes source layer in correct nested group" (member "MAH_SOURCE" (cdr (assoc "LAYERS" node))))
+(mah-test:assert "tree shows eligible HATCH in same group" (equal '("PP18-HATCH") (cdr (assoc "HATCH-LAYERS" node))))
+(mah-test:assert "system filters are excluded from source lookup" (= 2 (length (TA-HB:filter-nodes-for-layer *TA-HB-FILTER-TREE* "MAH_SOURCE"))))
+(mah-test:assert "tree inspection does not create Hatches" (TA_MAH_TEST_NEW_HATCHES 0))
+(sssetfirst nil (TA_MAH_TEST_BOUNDARIES))
+TAHB
+0
+1
+(TA_MAH_TEST_NEW_HATCHES 1)
+(mah-test:assert "TAHB exports the exact snapshot used for routing" (equal *TA-HB-FILTER-TREE* (TA_HATCH_GET_LAST_FILTER_TREE_V11)))
+(mah-test:assert "no literal OBJECT-FILTER layer created" (null (tblsearch "LAYER" "OBJECT-FILTER")))
+_.U
+(TA_MAH_TEST_NEW_HATCHES 0)
+(setq object-preset (TA-HBC:tahb-preset-record *TA-HB-CURRENT-FILTER-PRESET* (car (TA-HB:get 'PATTERN-PRESETS *TA-HB-CURRENT-FILTER-PRESET*))))
+(mah-test:assert "MAH object group apply result" (= 2 (TA-HBC:apply-request (mah-test:request object-preset T "OBJECT-FILTER"))))
+(TA_MAH_TEST_CHECK "MAH uses source groups despite wrong current filter and CLAYER" "DOTS" 0.5 0.0 "PP18-HATCH|PP19-HATCH" 1 (TA-HB:join (mapcar 'car (TA-HB:get 'SCALES *TA-HB-CURRENT-FILTER-PRESET*)) ";") 256)
+_.U
+(TA_MAH_TEST_CHECK "Undo restores original source layers after group match" "ANSI31" 2.0 0.3 "" 0 "" 3)
+(TA_MAH_TEST_OBJECT_FILTERS 1)
+(TA-HB:refresh-filter-tree)
+(mah-test:assert "fresh tree reflects removed HATCH membership" (null (cdr (assoc "HATCH-LAYERS" (mah-test:node *TA-HB-FILTER-TREE* "MAH_SOURCE" "PP18")))))
+(mah-test:assert "missing HATCH in source group stops MAH" (null (TA-HBC:apply-request (mah-test:request object-preset T "OBJECT-FILTER"))))
+(TA_MAH_TEST_CHECK "missing group target leaves batch unchanged" "ANSI31" 2.0 0.3 "" 0 "" 3)
+(sssetfirst nil (TA_MAH_TEST_BOUNDARIES))
+TAHB
+0
+1
+(TA_MAH_TEST_NEW_HATCHES 0)
+(TA_MAH_TEST_OBJECT_FILTERS 2)
+(TA-HB:refresh-filter-tree)
+(setq node (mah-test:node *TA-HB-FILTER-TREE* "MAH_SOURCE" "PP18"))
+(mah-test:assert "locked HATCH is listed separately for diagnosis" (and (null (cdr (assoc "HATCH-LAYERS" node))) (equal '("PP18-HATCH") (cdr (assoc "BLOCKED-HATCH-LAYERS" node)))) )
+(mah-test:assert "locked HATCH target stops MAH" (null (TA-HBC:apply-request (mah-test:request object-preset T "OBJECT-FILTER"))))
+(TA_MAH_TEST_CHECK "locked target leaves batch unchanged" "ANSI31" 2.0 0.3 "" 0 "" 3)
+(TA_MAH_TEST_OBJECT_FILTERS 3)
+(sssetfirst nil (TA_MAH_TEST_BOUNDARIES))
+TAHB
+0
+1
+1
+(TA_MAH_TEST_NEW_HATCHES 1)
+_.U
+(TA_MAH_TEST_NEW_HATCHES 0)
+(TA_MAH_TEST_OBJECT_FILTERS 4)
+(sssetfirst nil (TA_MAH_TEST_BOUNDARIES))
+TAHB
+0
+1
+1
+(TA_MAH_TEST_NEW_HATCHES 1)
+_.U
+(TA_MAH_TEST_NEW_HATCHES 0)
+(princ "\nOBJECT FILTER TESTS FINISHED\n")
+_.QUIT
+_Y

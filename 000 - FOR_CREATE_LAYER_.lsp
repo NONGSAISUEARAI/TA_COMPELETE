@@ -3472,3 +3472,23 @@
   (princ)
 )
 
+
+
+(list
+  (list "MAIN_COLOR_1" "MAIN_COLOR_2" "MAIN_COLOR_3" "MAIN_COLOR_4"
+    '(Color . 1)
+    '(Linetype . "Continuous")
+    '(Lineweight . 25)
+    '(Transparency . 0)
+    '(Plottable . T)
+  )
+  (list "HIDDEN_"
+    '(Color . 251)
+    '(Linetype . "HIDDEN")
+    '(Lineweight . 13)
+  )
+  (list "DEF_SUB"
+    '(Color . 250)
+    '(Plottable . nil)
+  )
+)

@@ -1,0 +1,8 @@
+(setvar "SECURELOAD" 0)
+(load "C:/TA/TA_COMPELETE/GPT CODE/AUTOLISP LAYER IMPORT EXPORT CREATE FILTER TREE/LayerFilterTools/TA_FILTER_FROM_OBJECT/TA_FILTER_FROM_OBJECT.lsp")
+(setq TA-FFO:tried-paths nil)
+(princ (strcat "\nTA-FFO-FOUND: " (TA-FFO:dll-path-in-root (car *TA-FFO-SEARCH-ROOTS*))))
+(princ (list 'TA-FFO-NETLOAD (TA-FFO:try-load-dll (TA-FFO:dll-path-in-root (car *TA-FFO-SEARCH-ROOTS*)))))
+(princ (list 'TA-FFO-READY (TA-FFO:net-api-ready-p) TA-FFO:last-load-error))
+_.QUIT
+_Y

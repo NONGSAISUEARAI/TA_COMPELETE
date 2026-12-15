@@ -4,7 +4,9 @@
 ;;; Commands:
 ;;;   TAHB / TAHATCHBOUNDARY - create associative hatch from closed boundaries
 ;;;   TAHATCHPRESETS         - list annotation-scale presets and config path
-;;;   TA_match-hatch_MAH     - prepare existing Hatch conversion (steps 1-3)
+;;;   TAHATCHFILTERTREE      - inspect Layer Filter Tree as a read-only List
+;;;   TAHATCHLAYERCHECK      - inspect source object's filters/HATCH candidates
+;;;   TA_match-hatch_MAH     - apply preset to existing Hatches
 
 (vl-load-com)
 
@@ -48,10 +50,10 @@
 )
 
 ;;; Only this DLL version is valid for the API used by this LISP.
-(setq *TA-HB-DLL-NAME* "TA_HATCH_FROM_BOUNDARY_v7.dll")
+(setq *TA-HB-DLL-NAME* "TA_HATCH_FROM_BOUNDARY_v11.dll")
 
 ;;; ================================================================
-;;; MAH PRESETTING - steps 1-3 only; edit then APPLOAD again.
+;;; MAH PRESETTING - edit then APPLOAD again.
 ;;; Layer menu: 0 = Keep Layer, 1 = User Input, 2+ = this list.
 ;;; User Input reads Current Layer Filter, including child filters.
 ;;; ================================================================
@@ -69,7 +71,7 @@
 (setq *TA-HBC-DEFAULT-PRESET-INDEX* 0)
 
 ;;; These presets specify scale/annotation only: original Pattern and Angle
-;;; are preserved. Values are examples for the future conversion step.
+;;; are preserved.
 ;;; SCALES items: (name paper-units drawing-units).
 (setq *TA-HBC-PRESETS*
   (list
@@ -126,13 +128,12 @@
 ;;; One preset may contain more than one annotation scale.
 ;;; ================================================================
 
-;;; PRESET 0 - Uses the Layer Filter folder currently selected in Layer
-;;; Properties Manager. It does not search for an existing Hatch. Pattern,
-;;; annotation scales and color come from this preset; only Layer is resolved
-;;; automatically from the Current Filter.
+;;; PRESET 0 - Find the selected object's Layer Filter, then use its HATCH
+;;; layer. Resolve each source layer independently; do not use Current Layer
+;;; or the currently selected Filter. Pattern/scale/color remain preset values.
 (setq *TA-HB-CURRENT-FILTER-PRESET*
-  '("CURRENT FILTER - ANSI35"
-    (SOURCE . "CURRENT-FILTER")
+  '("OBJECT FILTER - ANSI35"
+    (SOURCE . "OBJECT-FILTER")
     (ANNOTATIVE . T)
     (SCALES
       ("1:1"  1.0 1.0)
@@ -143,6 +144,7 @@
       ("1:15" 1.0 15.0)
       ("1:20" 1.0 20.0)
       ("1:25" 1.0 25.0)
+      ("1:30" 1.0 30.0)
       ("1:40" 1.0 40.0)
       ("1:50" 1.0 50.0)
       ("1:75" 1.0 75.0)
@@ -153,11 +155,11 @@
       ("DOTS0.5" "PreDefined" "DOTS" 0.5 0.0)
       ("DOTS1" "PreDefined" "DOTS" 1 0.0)
       ("ANSI31 x10" "PreDefined" "ANSI31" 0.10 0.0)
-      ("ANSI32 x10" "PreDefined" "ANSI31" 0.10 0.0)
+      ("ANSI32 x10" "PreDefined" "ANSI32" 0.20 0.0)
       ("C06 CUSTOM x1" "CustomDefined" "000_C06" 1.0 0.0)
       ("SOLID x1" "PreDefined" "SOLID" 1.0 0.0)
     )
-    (LAYER . "CURRENT-FILTER")
+    (LAYER . "OBJECT-FILTER")
     (COLOR . "BYLAYER")
   )
 )
@@ -399,7 +401,7 @@
       " | Pattern presets: "
         (itoa (length (TA-HB:get 'PATTERN-PRESETS *TA-HB-CURRENT-FILTER-PRESET*)))
       " | Last: " *TA-HB-LAST-FILTER-PATTERN*
-      " | Layer: CURRENT-FILTER"
+      " | Layer: OBJECT-FILTER"
       " | Color: " (TA-HB:get 'COLOR *TA-HB-CURRENT-FILTER-PRESET*)))
   (setq index 1)
   (foreach preset *TA-HB-PRESETS*
@@ -420,7 +422,7 @@
       " | Pattern presets: "
         (itoa (length (TA-HB:get 'PATTERN-PRESETS *TA-HB-CURRENT-FILTER-PRESET*)))
       " | Last: " *TA-HB-LAST-FILTER-PATTERN*
-      " | Layer: CURRENT-FILTER"
+      " | Layer: OBJECT-FILTER"
       " | Color: " (TA-HB:get 'COLOR *TA-HB-CURRENT-FILTER-PRESET*)))
   (setq index 1)
   (foreach preset *TA-HB-PRESETS*
@@ -452,7 +454,7 @@
 
 (defun TA-HB:send-preset (preset / result)
   (setq result
-    (TA_HATCH_SET_LISP_PRESET_V7
+    (TA_HATCH_SET_LISP_PRESET_V11
       (car preset)
       (TA-HB:pattern-name preset)
       (TA-HB:get 'PATTERN-TYPE preset)
@@ -468,7 +470,7 @@
 (defun TA-HB:send-current-filter-preset (pattern-item / preset result)
   (setq preset *TA-HB-CURRENT-FILTER-PRESET*)
   (setq result
-    (TA_HATCH_SET_FILTER_PRESET_V7
+    (TA_HATCH_SET_FILTER_PRESET_V11
       (car preset)
       (TA-HB:get 'COLOR preset)
       (if (TA-HB:get 'ANNOTATIVE preset) 1 0)
@@ -480,7 +482,7 @@
 
 (defun TA-HB:remember-last-pattern (/ result)
   (setq result
-    (vl-catch-all-apply 'TA_HATCH_GET_LAST_PATTERN_V7 '()))
+    (vl-catch-all-apply 'TA_HATCH_GET_LAST_PATTERN_V11 '()))
   (if (and (not (vl-catch-all-error-p result))
            (eq (type result) 'STR))
     (progn
@@ -512,23 +514,24 @@
     (progn
       (setq clean (vl-string-right-trim "\\/" root)
             found
-              (or
-                (findfile (strcat clean "\\bin\\" *TA-HB-DLL-NAME*))
-                (findfile (strcat clean "\\" *TA-HB-DLL-NAME*))
-                (TA:FindFileInFolder_ clean *TA-HB-DLL-NAME*)))
+              (cond
+                ((findfile (strcat clean "\\bin\\" *TA-HB-DLL-NAME*)))
+                ((findfile (strcat clean "\\" *TA-HB-DLL-NAME*)))
+                (T (TA:FindFileInFolder_ clean *TA-HB-DLL-NAME*))))
       found)
     nil)
 )
 
 (defun TA-HB:net-api-ready-p (/ result)
-  ;; An older DLL may expose an earlier command but not the v7 command and
+  ;; An older DLL may expose an earlier command but not the v11 commands and
   ;; its matching LispFunction entry points.
   (and
-    (getcname "TAHATCHBOUNDARYNET7")
+    (getcname "TAHATCHBOUNDARYNET11")
+    (getcname "TAHATCHMATCHNET11")
     (not
       (vl-catch-all-error-p
         (setq result
-          (vl-catch-all-apply 'TA_HATCH_CLEAR_LISP_PRESET_V7 '()))))
+          (vl-catch-all-apply 'TA_HATCH_CLEAR_LISP_PRESET_V11 '()))))
     result
   )
 )
@@ -587,7 +590,11 @@
     ((TA-HB:net-api-ready-p) T)
     (T
       (setq old-dll-loaded
-        (or (getcname "TAHATCHBOUNDARYNET6")
+        (or (getcname "TAHATCHBOUNDARYNET10")
+            (getcname "TAHATCHBOUNDARYNET9")
+            (getcname "TAHATCHBOUNDARYNET8")
+            (getcname "TAHATCHBOUNDARYNET7")
+            (getcname "TAHATCHBOUNDARYNET6")
             (getcname "TAHATCHBOUNDARYNET5")
             (getcname "TAHATCHBOUNDARYNET4")
             (getcname "TAHATCHBOUNDARYNET3")
@@ -664,10 +671,11 @@
 )
 
 (defun c:TAHATCHBOUNDARY (/ preset boundary-selection pattern-item)
+  (setq *TA-HB-FILTER-TREE* nil)
   (if (setq boundary-selection (TA-HB:select-boundaries))
     (if (TA-HB:ensure-net)
       (progn
-        (TA_HATCH_CLEAR_LISP_PRESET_V7)
+        (TA_HATCH_CLEAR_LISP_PRESET_V11)
         (if (setq preset (TA-HB:choose-preset))
           (cond
             ((eq preset 'CURRENT-FILTER)
@@ -675,11 +683,12 @@
                 (if (TA-HB:send-current-filter-preset pattern-item)
                   (progn
                     (sssetfirst nil boundary-selection)
-                    (vl-cmdf "_.TAHATCHBOUNDARYNET7")
-                    (TA-HB:remember-last-pattern)))))
+                    (vl-cmdf "_.TAHATCHBOUNDARYNET11")
+                    (TA-HB:remember-last-pattern)
+                    (setq *TA-HB-FILTER-TREE* (TA_HATCH_GET_LAST_FILTER_TREE_V11))))))
             ((TA-HB:send-preset preset)
               (sssetfirst nil boundary-selection)
-              (vl-cmdf "_.TAHATCHBOUNDARYNET7"))
+              (vl-cmdf "_.TAHATCHBOUNDARYNET11"))
           )
         )
       )
@@ -697,6 +706,61 @@
   (princ)
 )
 
+;;; A detached, read-only list of the actual DWG Layer Filter Tree.
+(defun TA-HB:refresh-filter-tree ()
+  (setq *TA-HB-FILTER-TREE* nil)
+  (if (TA-HB:ensure-net)
+    (setq *TA-HB-FILTER-TREE* (TA_HATCH_GET_FILTER_TREE_V11)))
+  *TA-HB-FILTER-TREE*
+)
+
+(defun TA-HB:print-filter-tree (node indent / child)
+  (if (or (= indent "") (= (cadr (assoc "SYSTEM" node)) "NO"))
+    (princ
+      (strcat "\n" indent (cadr (assoc "NAME" node))
+        " [" (cadr (assoc "TYPE" node)) "]"
+        " | Layers: " (itoa (length (cdr (assoc "LAYERS" node))))
+        " | HATCH: " (TA-HB:join (cdr (assoc "HATCH-LAYERS" node)) ", ")
+        " | Sibling HATCH: " (TA-HB:join (cdr (assoc "SIBLING-HATCH-LAYERS" node)) ", ")
+        " | Blocked: " (TA-HB:join (cdr (assoc "BLOCKED-HATCH-LAYERS" node)) ", "))))
+  (foreach child (cdr (assoc "CHILDREN" node))
+    (TA-HB:print-filter-tree child (strcat indent "  ")))
+)
+
+(defun TA-HB:filter-nodes-for-layer (tree layer / result child)
+  (if (and (= (cadr (assoc "SYSTEM" tree)) "NO")
+           (member (strcase layer)
+             (mapcar 'strcase (cdr (assoc "MEMBER-LAYERS" tree)))))
+    (setq result (list tree)))
+  (foreach child (cdr (assoc "CHILDREN" tree))
+    (setq result (append result (TA-HB:filter-nodes-for-layer child layer))))
+  result
+)
+
+(defun c:TAHATCHFILTERTREE ()
+  (if (TA-HB:refresh-filter-tree)
+    (progn
+      (TA-HB:print-filter-tree *TA-HB-FILTER-TREE* "")
+      (princ "\nFilter Tree saved in *TA-HB-FILTER-TREE*. No objects changed.")))
+  (princ)
+)
+
+(defun c:TAHATCHLAYERCHECK (/ entity layer nodes node)
+  (if (setq entity (car (entsel "\nSelect object to inspect its Layer Filter/HATCH layers: ")))
+    (if (TA-HB:refresh-filter-tree)
+      (progn
+        (setq layer (cdr (assoc 8 (entget entity))))
+        (setq nodes (TA-HB:filter-nodes-for-layer *TA-HB-FILTER-TREE* layer))
+        (princ (strcat "\nSource Layer: " layer))
+        (foreach node nodes
+          (princ (strcat "\n  Filter: " (cadr (assoc "PATH" node))
+            " | HATCH: " (TA-HB:join (cdr (assoc "HATCH-LAYERS" node)) ", ")
+            " | Sibling HATCH: " (TA-HB:join (cdr (assoc "SIBLING-HATCH-LAYERS" node)) ", ")
+            " | Blocked: " (TA-HB:join (cdr (assoc "BLOCKED-HATCH-LAYERS" node)) ", "))))
+        (if (not nodes) (princ "\nNo custom Layer Filter contains this Layer.")))))
+  (princ)
+)
+
 (defun TA-HBC:select-hatches (/ selection)
   (setq selection (ssget "_I" (list (cons 0 "HATCH"))))
   (if (not selection)
@@ -710,7 +774,7 @@
   (if (TA-HB:ensure-net)
     (progn
       (setq result
-        (vl-catch-all-apply 'TA_HATCH_GET_FILTER_LAYERS_V7 (list)))
+        (vl-catch-all-apply 'TA_HATCH_GET_FILTER_LAYERS_V11 (list)))
       (if (eq (type result) 'STR)
         (setq result (list result)))
       (if (vl-catch-all-error-p result)
@@ -766,8 +830,7 @@
               (setq *TA-HBC-LAST-USER-LAYER* target done T)))
           (princ "\nMAH: No matching HATCH layers returned. Choose another Layer option.")))
       (T
-        ;; Preset layer names may be absent in the DWG. This preparation
-        ;; stage records the target name without creating a new layer.
+        ;; Missing preset layers are created later by the Apply transaction.
         (setq target (nth (- index 2) *TA-HBC-LAYER-OPTIONS*) done T))))
   (setq *TA-HBC-LAST-LAYER-INDEX* index)
   (list (cons 'MODE (if (= index 0) "KEEP" "MATCH"))
@@ -861,10 +924,45 @@
     (cons 'TARGET layer))
 )
 
+(defun TA-HBC:apply-request
+  (request / selection layer-choice preset full target accepted result)
+  (setq *TA-HB-FILTER-TREE* nil)
+  (if (TA-HB:ensure-net)
+    (progn
+      (setq selection (cdr (assoc 'HATCHES request)))
+      (setq layer-choice (cdr (assoc 'LAYER request)))
+      (setq preset (cdr (assoc 'PRESET request)))
+      (setq full (= (cdr (assoc 'PRESET-SOURCE request)) "TAHB"))
+      (setq target
+        (if (= (cdr (assoc 'MODE layer-choice)) "KEEP")
+          ""
+          (cdr (assoc 'TARGET layer-choice))))
+      (setq accepted
+        (TA_HATCH_SET_MATCH_PRESET_V11
+          selection
+          (if full 1 0)
+          target
+          (if full (TA-HB:get 'PATTERN-TYPE preset) "PreDefined")
+          (if full (TA-HB:get 'PATTERN preset) "")
+          (TA-HB:get 'PATTERN-SCALE preset)
+          (if full (TA-HB:get 'PATTERN-ANGLE preset) 0.0)
+          (if full (TA-HB:get 'COLOR preset) "BYLAYER")
+          (if (TA-HB:get 'ANNOTATIVE preset) 1 0)
+          (TA-HB:pack-scales preset)
+          (car preset)))
+      (if accepted
+        (progn
+          (vl-cmdf "_.TAHATCHMATCHNET11")
+          (setq result (TA_HATCH_GET_MATCH_RESULT_V11))
+          (setq *TA-HB-FILTER-TREE* (TA_HATCH_GET_LAST_FILTER_TREE_V11))))))
+  result
+)
+
 (defun c:TA_match-hatch_MAH
   (/ *error* selection layer-choice preset-index preset-label preset source)
   (defun *error* (message)
     (setq *TA-HBC-LAST-REQUEST* nil)
+    (vl-catch-all-apply 'TA_HATCH_CLEAR_LISP_PRESET_V11 '())
     (if (and message
              (not (wcmatch (strcase message) "*CANCEL*,*QUIT*,*BREAK*")))
       (princ (strcat "\nMAH: " message)))
@@ -901,13 +999,9 @@
                       (cons 'LAYER layer-choice)
                       (cons 'PRESET-SOURCE (if source source "MAH"))
                       (cons 'PRESET preset)))
-            (princ
-              (strcat "\nMAH prepared: " (itoa (sslength selection))
-                " hatch(es) | Layer: "
-                (if (= (cdr (assoc 'MODE layer-choice)) "KEEP")
-                  "Keep Layer" (cdr (assoc 'TARGET layer-choice)))
-                " | Preset: " preset-label))
-            (princ "\nSteps 1-3 complete. No Hatch properties have been changed."))))))
+            (if (not (TA-HBC:apply-request *TA-HBC-LAST-REQUEST*))
+              (princ "\nMAH: No Hatch changes were applied."))
+            (setq *TA-HBC-LAST-REQUEST* nil))))))
   (princ)
 )
 
@@ -918,5 +1012,9 @@
   (princ "\nTA Hatch DLL/API ready.")
   (princ "\nTA Hatch DLL/API not ready; TAHB will retry when invoked."))
 
-(princ "\nTA Hatch loaded. TAHB creates hatch; TA_match-hatch_MAH prepares conversion (steps 1-3). TAHATCHPRESETS lists presets.")
+(princ "\nTA Hatch loaded. TAHB creates hatch; TA_match-hatch_MAH updates Hatches. TAHATCHFILTERTREE / TAHATCHLAYERCHECK inspect layer routing.")
 (princ)
+
+
+
+

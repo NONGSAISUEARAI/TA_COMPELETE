@@ -20,6 +20,18 @@ namespace TA.HatchFromBoundary
         private const string PresetFileName = "TA_HATCH_PRESETS.json";
         private static LispHatchPreset _pendingLispPreset;
         private static string _lastFilterPatternLabel = string.Empty;
+        private static MatchRequest _pendingMatch;
+        private static int? _lastMatchCount;
+        private static FilterTreeNode _lastFilterTree;
+        private static Database _lastFilterTreeDatabase;
+
+        private sealed class MatchRequest
+        {
+            public Database Database { get; set; }
+            public ObjectId[] HatchIds { get; set; }
+            public bool FullPreset { get; set; }
+            public LispHatchPreset Preset { get; set; }
+        }
 
         private sealed class PresetFile
         {
@@ -103,7 +115,7 @@ namespace TA.HatchFromBoundary
         // command. Arguments:
         // name, pattern, pattern-type, pattern-scale, angle-degrees,
         // layer, color, annotative(0/1), packed scales.
-        [LispFunction("TA_HATCH_SET_LISP_PRESET_V7")]
+        [LispFunction("TA_HATCH_SET_LISP_PRESET_V11")]
         public static ResultBuffer SetLispPreset(ResultBuffer arguments)
         {
             try
@@ -113,7 +125,7 @@ namespace TA.HatchFromBoundary
                     : arguments.AsArray();
                 if (values.Length < 9)
                     throw new ArgumentException(
-                        "TA_HATCH_SET_LISP_PRESET_V7 requires 9 arguments.");
+                        "TA_HATCH_SET_LISP_PRESET_V11 requires 9 arguments.");
 
                 string patternTypeText = TextValue(values[2]);
                 string layerName = TextValue(values[5]);
@@ -165,7 +177,7 @@ namespace TA.HatchFromBoundary
             }
         }
 
-        [LispFunction("TA_HATCH_SET_FILTER_PRESET_V7")]
+        [LispFunction("TA_HATCH_SET_FILTER_PRESET_V11")]
         public static ResultBuffer SetFilterPreset(ResultBuffer arguments)
         {
             try
@@ -175,7 +187,7 @@ namespace TA.HatchFromBoundary
                     : arguments.AsArray();
                 if (values.Length < 6)
                     throw new ArgumentException(
-                        "TA_HATCH_SET_FILTER_PRESET_V7 requires 6 arguments.");
+                        "TA_HATCH_SET_FILTER_PRESET_V11 requires 6 arguments.");
 
                 string name = TextValue(values[0]);
                 bool annotative = IntValue(values[2]) != 0;
@@ -199,7 +211,7 @@ namespace TA.HatchFromBoundary
                 {
                     Name = name,
                     UseCurrentFilterSource = true,
-                    LayerName = "CURRENT-FILTER",
+                    LayerName = "OBJECT-FILTER",
                     ColorSpec = TextValue(values[1]),
                     Annotation = annotation,
                     PatternChoices = choices,
@@ -216,14 +228,206 @@ namespace TA.HatchFromBoundary
             }
         }
 
-        [LispFunction("TA_HATCH_CLEAR_LISP_PRESET_V7")]
+        [LispFunction("TA_HATCH_CLEAR_LISP_PRESET_V11")]
         public static ResultBuffer ClearLispPreset(ResultBuffer arguments)
         {
             _pendingLispPreset = null;
+            _pendingMatch = null;
+            _lastMatchCount = null;
             return new ResultBuffer(new TypedValue((int)LispDataType.T_atom));
         }
 
-        [LispFunction("TA_HATCH_GET_LAST_PATTERN_V7")]
+        // selection, full-preset, layer (empty = keep), pattern type/name,
+        // scale, angle degrees, color, annotative, packed scales, label.
+        [LispFunction("TA_HATCH_SET_MATCH_PRESET_V11")]
+        public static ResultBuffer SetMatchPreset(ResultBuffer arguments)
+        {
+            _pendingMatch = null;
+            _lastMatchCount = null;
+            Document document = Application.DocumentManager.MdiActiveDocument;
+            try
+            {
+                if (document == null) throw new InvalidOperationException("No active drawing.");
+                TypedValue[] values = arguments?.AsArray() ?? Array.Empty<TypedValue>();
+                if (values.Length != 11)
+                    throw new ArgumentException("MAH requires 11 preset arguments.");
+                SelectionSet selection = values[0].Value as SelectionSet;
+                if (selection == null || selection.Count == 0)
+                    throw new ArgumentException("Select at least one Hatch.");
+                bool full = IntValue(values[1]) != 0;
+                HatchPatternType patternType = HatchPatternType.PreDefined;
+                if (full && (!Enum.TryParse(TextValue(values[3]), true, out patternType) ||
+                    !Enum.IsDefined(typeof(HatchPatternType), patternType)))
+                    throw new ArgumentException("Invalid Hatch pattern type.");
+                bool annotative = IntValue(values[8]) != 0;
+                var preset = new LispHatchPreset
+                {
+                    Name = TextValue(values[10]),
+                    LayerName = TextValue(values[2]),
+                    PatternType = patternType,
+                    PatternName = TextValue(values[4]),
+                    PatternScale = PositiveDouble(values[5], "pattern scale"),
+                    PatternAngleRadians = DoubleValue(values[6]) * Math.PI / 180.0,
+                    ColorSpec = TextValue(values[7]),
+                    Annotation = new AnnotationPreset
+                    {
+                        Annotative = annotative,
+                        Scales = annotative ? ParsePackedScales(TextValue(values[9]))
+                            : new List<ScalePreset>()
+                    }
+                };
+                if (full && string.IsNullOrWhiteSpace(preset.PatternName))
+                    throw new ArgumentException("Hatch pattern cannot be empty.");
+                if (annotative && preset.Annotation.Scales.Count == 0)
+                    throw new ArgumentException("Annotative preset requires at least one scale.");
+                _pendingMatch = new MatchRequest
+                {
+                    Database = document.Database,
+                    HatchIds = selection.GetObjectIds().Distinct().ToArray(),
+                    FullPreset = full,
+                    Preset = preset
+                };
+                return new ResultBuffer(new TypedValue((int)LispDataType.T_atom));
+            }
+            catch (System.Exception exception)
+            {
+                document?.Editor.WriteMessage("\nMAH preset error: {0}", exception.Message);
+                return null;
+            }
+        }
+
+        [LispFunction("TA_HATCH_GET_MATCH_RESULT_V11")]
+        public static object GetMatchResult(ResultBuffer arguments)
+        {
+            return _lastMatchCount.HasValue
+                ? (object)_lastMatchCount.Value
+                : null;
+        }
+
+        // A native command provides one AutoCAD undo group. The transaction
+        // commits the complete selection or rolls back all Hatch edits.
+        [CommandMethod("TAHATCHMATCHNET11", CommandFlags.Modal)]
+        public static void MatchHatches()
+        {
+            _lastFilterTree = null;
+            MatchRequest request = _pendingMatch;
+            _pendingMatch = null;
+            _lastMatchCount = null;
+            Document document = Application.DocumentManager.MdiActiveDocument;
+            if (document == null) return;
+            try
+            {
+                if (request == null || request.Database != document.Database)
+                    throw new InvalidOperationException("No MAH request for this drawing.");
+                Database database = document.Database;
+                Editor editor = document.Editor;
+                LispHatchPreset preset = request.Preset;
+                string layerName = preset.LayerName;
+                bool useObjectFilter = layerName.Equals("OBJECT-FILTER", StringComparison.OrdinalIgnoreCase);
+                if (layerName.Equals("CURRENT-FILTER", StringComparison.OrdinalIgnoreCase))
+                {
+                    LayerFilter filter = database.LayerFilters.Current;
+                    if (filter == null) throw new InvalidOperationException("No Current Layer Filter.");
+                    layerName = ResolveLayerNameFromCurrentFilter(database, filter, editor);
+                }
+
+                using (Transaction transaction = database.TransactionManager.StartTransaction())
+                {
+                    // Validate every source before changing any Hatch.
+                    foreach (ObjectId id in request.HatchIds)
+                    {
+                        Hatch hatch = transaction.GetObject(id, OpenMode.ForRead) as Hatch;
+                        if (hatch == null || hatch.OwnerId != database.CurrentSpaceId)
+                            throw new InvalidOperationException("All selected objects must be Hatches in the current space.");
+                        LayerTableRecord layer = (LayerTableRecord)transaction.GetObject(
+                            hatch.LayerId, OpenMode.ForRead);
+                        if (layer.IsLocked || layer.IsDependent)
+                            throw new InvalidOperationException("Source layer is locked or dependent: " + layer.Name);
+                        if (hatch.IsGradient)
+                            throw new InvalidOperationException("Gradient Hatch is not supported by MAH.");
+                    }
+
+                    ObjectId targetLayer = ObjectId.Null;
+                    if (!useObjectFilter && !string.IsNullOrWhiteSpace(layerName))
+                    {
+                        targetLayer = EnsureLayer(database, transaction, layerName);
+                        LayerTableRecord layer = (LayerTableRecord)transaction.GetObject(
+                            targetLayer, OpenMode.ForRead);
+                        if (layer.IsLocked || layer.IsDependent)
+                            throw new InvalidOperationException("Target layer is locked or dependent: " + layer.Name);
+                    }
+                    var targetLayers = new Dictionary<ObjectId, ObjectId>();
+                    FilterTreeNode filterTree = useObjectFilter ? BuildFilterTree(database, transaction) : null;
+                    if (useObjectFilter)
+                        foreach (ObjectId id in request.HatchIds)
+                        {
+                            var source = (Hatch)transaction.GetObject(id, OpenMode.ForRead);
+                            ResolveHatchLayerFromObject(database, transaction, editor,
+                                source.LayerId, targetLayers, filterTree);
+                        }
+                    Color color = request.FullPreset ? ParseColor(preset.ColorSpec) : null;
+                    ObjectContextCollection collection = database.ObjectContextManager
+                        .GetContextCollection(AnnotationScaleCollection);
+                    List<AnnotationScale> contexts = new List<AnnotationScale>();
+                    if (preset.Annotation.Annotative)
+                    {
+                        foreach (ScalePreset scale in preset.Annotation.Scales)
+                            contexts.Add(EnsureAnnotationScale(collection, scale, editor));
+                    }
+
+                    foreach (ObjectId id in request.HatchIds)
+                    {
+                        Hatch hatch = (Hatch)transaction.GetObject(id, OpenMode.ForWrite);
+                        double originalAngle = hatch.PatternAngle;
+                        if (useObjectFilter) hatch.LayerId = targetLayers[hatch.LayerId];
+                        else if (!targetLayer.IsNull) hatch.LayerId = targetLayer;
+                        if (request.FullPreset) hatch.Color = color;
+
+                        if (preset.Annotation.Annotative)
+                        {
+                            hatch.Annotative = AnnotativeStates.True;
+                            foreach (AnnotationScale context in contexts)
+                                if (!hatch.HasContext(context)) hatch.AddContext(context);
+                            // Keep exactly the requested annotation contexts.
+                            foreach (ObjectContext context in collection)
+                                if (hatch.HasContext(context) &&
+                                    !contexts.Any(wanted => wanted.Name == context.Name))
+                                    hatch.RemoveContext(context);
+                        }
+                        else
+                        {
+                            hatch.Annotative = AnnotativeStates.False;
+                        }
+
+                        // Set scale after annotation conversion, which can
+                        // otherwise adjust the pattern's effective scale.
+                        if (request.FullPreset)
+                            ApplyPattern(hatch, preset.PatternType, preset.PatternName,
+                                preset.PatternScale, preset.PatternAngleRadians);
+                        else
+                        {
+                            if (hatch.PatternType == HatchPatternType.UserDefined)
+                                hatch.PatternSpace = preset.PatternScale;
+                            else
+                                hatch.PatternScale = preset.PatternScale;
+                            hatch.PatternAngle = originalAngle;
+                        }
+                        // Do not recreate the Hatch or replace its boundary loops.
+                        hatch.EvaluateHatch(true);
+                    }
+                    transaction.Commit();
+                }
+                _lastMatchCount = request.HatchIds.Length;
+                editor.WriteMessage("\nMAH applied: {0} hatch(es) | Preset: {1}",
+                    _lastMatchCount.Value, preset.Name);
+            }
+            catch (System.Exception exception)
+            {
+                document.Editor.WriteMessage("\nMAH failed; Hatch edits rolled back: {0}", exception.Message);
+            }
+        }
+
+        [LispFunction("TA_HATCH_GET_LAST_PATTERN_V11")]
         public static ResultBuffer GetLastPattern(ResultBuffer arguments)
         {
             if (string.IsNullOrWhiteSpace(_lastFilterPatternLabel))
@@ -232,10 +436,11 @@ namespace TA.HatchFromBoundary
                 (int)LispDataType.Text, _lastFilterPatternLabel));
         }
 
-        [CommandMethod("TAHATCHBOUNDARYNET7",
+        [CommandMethod("TAHATCHBOUNDARYNET11",
             CommandFlags.Modal | CommandFlags.UsePickSet)]
         public static void CreateHatchFromBoundary()
         {
+            _lastFilterTree = null;
             Document document = Application.DocumentManager.MdiActiveDocument;
             if (document == null) return;
 
@@ -269,6 +474,12 @@ namespace TA.HatchFromBoundary
                             ? string.Join(", ", lispPreset.Annotation.Scales.Select(scale => scale.Name))
                             : "Non-annotative");
                 }
+                else if (useCurrentFilterPreset)
+                {
+                    annotationPreset = lispPreset.Annotation;
+                    sourceDescription = "selected objects' Layer Filters / LISP preset '" + lispPreset.Name + "'";
+                    editor.WriteMessage("\nTAHB: resolve HATCH layer from each selected object's Layer Filter.");
+                }
                 else
                 {
                     currentFilter = database.LayerFilters.Current;
@@ -278,27 +489,6 @@ namespace TA.HatchFromBoundary
                         return;
                     }
 
-                    if (useCurrentFilterPreset)
-                    {
-                        // Preset 0 does not depend on an existing Hatch. Only
-                        // its destination layer is resolved from the selected
-                        // Layer Filter folder.
-                        lispPreset.LayerName = ResolveLayerNameFromCurrentFilter(
-                            database, currentFilter, editor);
-                        annotationPreset = lispPreset.Annotation;
-                        sourceDescription = "Current Filter '" + currentFilter.Name +
-                            "' / LISP preset '" + lispPreset.Name + "'";
-                        editor.WriteMessage(
-                            "\nTAHB Filter preset: {0} | Pattern presets: {1} | Layer: {2} | Color: {3} | Scales: {4}",
-                            lispPreset.Name,
-                            lispPreset.PatternChoices.Count,
-                            lispPreset.LayerName,
-                            lispPreset.ColorSpec,
-                            annotationPreset.Annotative
-                                ? string.Join(", ", annotationPreset.Scales.Select(scale => scale.Name))
-                                : "Non-annotative");
-                    }
-                    else
                     {
                         List<HatchItem> items = FindHatchesInCurrentFilter(database, currentFilter);
                         if (items.Count == 0)
@@ -435,7 +625,7 @@ namespace TA.HatchFromBoundary
             }
         }
 
-        [CommandMethod("TAHATCHPRESETSNET7", CommandFlags.Modal)]
+        [CommandMethod("TAHATCHPRESETSNET11", CommandFlags.Modal)]
         public static void ListPresets()
         {
             Document document = Application.DocumentManager.MdiActiveDocument;
@@ -524,15 +714,257 @@ namespace TA.HatchFromBoundary
         private static bool FilterTreeMatchesLayer(
             LayerFilter filter, LayerTableRecord layer)
         {
-            if (filter.Filter(layer)) return true;
+            if (filter is LayerGroup group
+                ? group.LayerIds.Contains(layer.ObjectId)
+                : filter.Filter(layer)) return true;
             foreach (LayerFilter child in filter.NestedFilters)
                 if (FilterTreeMatchesLayer(child, layer)) return true;
             return false;
         }
 
-        // Read-only support for steps 1-3 of TA_match-hatch_MAH.
+        private sealed class ObjectFilterChoice
+        {
+            public FilterTreeNode Node { get; set; }
+            public string Kind { get; set; }
+            public string Path { get; set; }
+            public int Depth { get; set; }
+            public List<LayerSnapshot> Targets { get; set; }
+        }
+
+        private sealed class LayerSnapshot
+        {
+            public ObjectId ObjectId { get; set; }
+            public string Name { get; set; }
+            public bool Locked { get; set; }
+            public bool Dependent { get; set; }
+        }
+
+        private sealed class FilterTreeNode
+        {
+            public FilterTreeNode Parent { get; set; }
+            public string Name { get; set; }
+            public string Path { get; set; }
+            public string Kind { get; set; }
+            public int Depth { get; set; }
+            public bool System { get; set; }
+            public List<LayerSnapshot> Layers { get; set; } = new List<LayerSnapshot>();
+            public Dictionary<ObjectId, LayerSnapshot> Members { get; set; } = new Dictionary<ObjectId, LayerSnapshot>();
+            public List<LayerSnapshot> HatchLayers { get; set; } = new List<LayerSnapshot>();
+            public List<FilterTreeNode> Children { get; set; } = new List<FilterTreeNode>();
+        }
+
+        // Build a detached snapshot once, before resolving any source object.
+        // No DBObject or LayerFilter wrappers escape the transaction.
+        private static FilterTreeNode BuildFilterTree(Database database, Transaction transaction)
+        {
+            _lastFilterTree = null;
+            _lastFilterTreeDatabase = database;
+            var table = (LayerTable)transaction.GetObject(database.LayerTableId, OpenMode.ForRead);
+            var layers = new List<LayerTableRecord>();
+            foreach (ObjectId id in table)
+                layers.Add((LayerTableRecord)transaction.GetObject(id, OpenMode.ForRead));
+            LayerFilter root = database.LayerFilters.Root;
+            if (root == null) throw new InvalidOperationException("No Layer Filter Tree in this drawing.");
+            _lastFilterTree = BuildFilterTreeNode(root, root.Name, 0, layers);
+            return _lastFilterTree;
+        }
+
+        private static FilterTreeNode BuildFilterTreeNode(
+            LayerFilter filter, string path, int depth, List<LayerTableRecord> layers)
+        {
+            var node = new FilterTreeNode
+            {
+                Name = filter.Name, Path = path, Depth = depth,
+                Kind = filter is LayerGroup ? "GROUP" : "PROPERTY",
+                System = depth == 0 || !filter.AllowDelete
+            };
+            foreach (LayerTableRecord layer in layers)
+                if (filter is LayerGroup group ? group.LayerIds.Contains(layer.ObjectId) : filter.Filter(layer))
+                {
+                    var info = new LayerSnapshot
+                    {
+                        ObjectId = layer.ObjectId, Name = layer.Name,
+                        Locked = layer.IsLocked, Dependent = layer.IsDependent
+                    };
+                    node.Layers.Add(info);
+                    node.Members[info.ObjectId] = info;
+                }
+            foreach (LayerFilter child in filter.NestedFilters)
+            {
+                FilterTreeNode nested = BuildFilterTreeNode(child, path + "/" + child.Name, depth + 1, layers);
+                nested.Parent = node;
+                node.Children.Add(nested);
+                foreach (var member in nested.Members) node.Members[member.Key] = member.Value;
+            }
+            node.Layers = node.Layers.OrderBy(layer => layer.Name, StringComparer.OrdinalIgnoreCase).ToList();
+            node.HatchLayers = node.Members.Values.Where(layer => !layer.Locked && !layer.Dependent &&
+                layer.Name.IndexOf("HATCH", StringComparison.OrdinalIgnoreCase) >= 0)
+                .OrderBy(layer => layer.Name, StringComparer.OrdinalIgnoreCase).ToList();
+            return node;
+        }
+
+        [LispFunction("TA_HATCH_GET_FILTER_TREE_V11")]
+        public static ResultBuffer GetFilterTree(ResultBuffer arguments)
+        {
+            Document document = Application.DocumentManager.MdiActiveDocument;
+            if (document == null) return null;
+            try
+            {
+                using (Transaction transaction = document.Database.TransactionManager.StartTransaction())
+                    BuildFilterTree(document.Database, transaction);
+                return ExportFilterTree(_lastFilterTree);
+            }
+            catch (System.Exception exception)
+            {
+                _lastFilterTree = null;
+                document.Editor.WriteMessage("\nTAHB Filter Tree: {0}", exception.Message);
+                return null;
+            }
+        }
+
+        [LispFunction("TA_HATCH_GET_LAST_FILTER_TREE_V11")]
+        public static ResultBuffer GetLastFilterTree(ResultBuffer arguments)
+        {
+            return Application.DocumentManager.MdiActiveDocument?.Database == _lastFilterTreeDatabase
+                ? ExportFilterTree(_lastFilterTree) : null;
+        }
+
+        private static ResultBuffer ExportFilterTree(FilterTreeNode root)
+        {
+            if (root == null) return null;
+            var values = new List<TypedValue>();
+            WriteFilterTreeNode(values, root, false);
+            return new ResultBuffer(values.ToArray());
+        }
+
+        private static void WriteTreeField(List<TypedValue> values, string name, IEnumerable<string> items)
+        {
+            values.Add(new TypedValue((int)LispDataType.ListBegin));
+            values.Add(new TypedValue((int)LispDataType.Text, name));
+            foreach (string item in items) values.Add(new TypedValue((int)LispDataType.Text, item));
+            values.Add(new TypedValue((int)LispDataType.ListEnd));
+        }
+
+        private static void WriteFilterTreeNode(List<TypedValue> values, FilterTreeNode node, bool wrap)
+        {
+            if (wrap) values.Add(new TypedValue((int)LispDataType.ListBegin));
+            WriteTreeField(values, "NAME", new[] { node.Name });
+            WriteTreeField(values, "PATH", new[] { node.Path });
+            WriteTreeField(values, "PARENT-PATH", node.Parent == null ? Array.Empty<string>() : new[] { node.Parent.Path });
+            WriteTreeField(values, "TYPE", new[] { node.Kind });
+            WriteTreeField(values, "SYSTEM", new[] { node.System ? "YES" : "NO" });
+            WriteTreeField(values, "LAYERS", node.Layers.Select(layer => layer.Name));
+            WriteTreeField(values, "MEMBER-LAYERS", node.Members.Values.OrderBy(layer => layer.Name,
+                StringComparer.OrdinalIgnoreCase).Select(layer => layer.Name));
+            WriteTreeField(values, "HATCH-LAYERS", node.HatchLayers.Select(layer => layer.Name));
+            WriteTreeField(values, "SIBLING-HATCH-LAYERS", SiblingHatchLayers(node)
+                .Where(layer => !layer.Locked && !layer.Dependent).Select(layer => layer.Name));
+            WriteTreeField(values, "BLOCKED-HATCH-LAYERS", node.Members.Values.Where(layer =>
+                (layer.Locked || layer.Dependent) && layer.Name.IndexOf("HATCH", StringComparison.OrdinalIgnoreCase) >= 0)
+                .OrderBy(layer => layer.Name, StringComparer.OrdinalIgnoreCase).Select(layer => layer.Name));
+            values.Add(new TypedValue((int)LispDataType.ListBegin));
+            values.Add(new TypedValue((int)LispDataType.Text, "CHILDREN"));
+            foreach (FilterTreeNode child in node.Children) WriteFilterTreeNode(values, child, true);
+            values.Add(new TypedValue((int)LispDataType.ListEnd));
+            if (wrap) values.Add(new TypedValue((int)LispDataType.ListEnd));
+        }
+
+        private static ObjectId ResolveHatchLayerFromObject(
+            Database database, Transaction transaction, Editor editor,
+            ObjectId sourceLayerId, Dictionary<ObjectId, ObjectId> cache, FilterTreeNode tree)
+        {
+            if (cache.TryGetValue(sourceLayerId, out ObjectId cached)) return cached;
+            var source = (LayerTableRecord)transaction.GetObject(sourceLayerId, OpenMode.ForRead);
+            var choices = new List<ObjectFilterChoice>();
+            if (tree != null)
+                foreach (FilterTreeNode child in tree.Children)
+                    CollectObjectFilterChoices(child, sourceLayerId, choices);
+            if (choices.Count == 0)
+                throw new InvalidOperationException("No Layer Filter containing source layer '" +
+                    source.Name + "' has an unlocked, local HATCH layer. Select/create the appropriate filter group.");
+
+            // Explicit groups are more specific than broad property filters.
+            if (choices.Any(choice => choice.Kind == "GROUP"))
+                choices = choices.Where(choice => choice.Kind == "GROUP").ToList();
+            int depth = choices.Max(choice => choice.Depth);
+            choices = choices.Where(choice => choice.Depth == depth)
+                .Select(ResolveSiblingHatchChoice)
+                .GroupBy(choice => choice.Path, StringComparer.OrdinalIgnoreCase)
+                .Select(group => group.First())
+                .OrderBy(choice => choice.Path, StringComparer.OrdinalIgnoreCase).ToList();
+            int filterIndex = 0;
+            if (choices.Count > 1)
+            {
+                editor.WriteMessage("\nLayer '{0}' belongs to multiple matching Layer Filters:", source.Name);
+                for (int i = 0; i < choices.Count; i++)
+                    editor.WriteMessage("\n  {0} = {1}", i + 1, choices[i].Path);
+                filterIndex = PromptForIndex(editor, "\nSelect object's Layer Filter", choices.Count, 1);
+                if (filterIndex < 0) throw new OperationCanceledException("Layer Filter selection cancelled.");
+            }
+            ObjectFilterChoice selected = choices[filterIndex];
+            if (selected.Targets.Count == 0)
+                throw new InvalidOperationException("Layer Filter '" + selected.Path +
+                    "' for source '" + source.Name + "' has no unlocked, local HATCH layer.");
+            int layerIndex = 0;
+            if (selected.Targets.Count > 1)
+            {
+                editor.WriteMessage("\nHATCH layers in '{0}' for source '{1}':", selected.Path, source.Name);
+                for (int i = 0; i < selected.Targets.Count; i++)
+                    editor.WriteMessage("\n  {0} = {1}", i + 1, selected.Targets[i].Name);
+                layerIndex = PromptForIndex(editor, "\nSelect destination HATCH layer", selected.Targets.Count, 1);
+                if (layerIndex < 0) throw new OperationCanceledException("HATCH layer selection cancelled.");
+            }
+            LayerSnapshot target = selected.Targets[layerIndex];
+            cache[sourceLayerId] = target.ObjectId;
+            editor.WriteMessage("\nLayer {0} -> Filter {1} -> {2}", source.Name, selected.Path, target.Name);
+            return target.ObjectId;
+        }
+
+        private static void CollectObjectFilterChoices(
+            FilterTreeNode node, ObjectId sourceLayerId, List<ObjectFilterChoice> choices)
+        {
+            if (!node.System && node.Members.ContainsKey(sourceLayerId))
+            {
+                choices.Add(new ObjectFilterChoice
+                {
+                    Node = node, Kind = node.Kind, Path = node.Path, Depth = node.Depth, Targets = node.HatchLayers
+                });
+            }
+            foreach (FilterTreeNode child in node.Children)
+                CollectObjectFilterChoices(child, sourceLayerId, choices);
+        }
+
+        private static List<LayerSnapshot> SiblingHatchLayers(FilterTreeNode node)
+        {
+            if (node.Parent == null || node.Parent.System) return new List<LayerSnapshot>();
+            // A role leaf such as CUT_COLOR_1 must use its sibling HATCH role,
+            // not another product family elsewhere under a broad ancestor.
+            return node.Parent.Children.Where(child => child != node && !child.System &&
+                    child.Name.IndexOf("HATCH", StringComparison.OrdinalIgnoreCase) >= 0)
+                .SelectMany(child => child.Members.Values)
+                .Where(layer => layer.Name.IndexOf("HATCH", StringComparison.OrdinalIgnoreCase) >= 0)
+                .GroupBy(layer => layer.ObjectId).Select(group => group.First())
+                .OrderBy(layer => layer.Name, StringComparer.OrdinalIgnoreCase).ToList();
+        }
+
+        private static ObjectFilterChoice ResolveSiblingHatchChoice(ObjectFilterChoice choice)
+        {
+            if (choice.Targets.Count > 0 || choice.Node.Members.Values.Any(layer =>
+                    layer.Name.IndexOf("HATCH", StringComparison.OrdinalIgnoreCase) >= 0))
+                return choice;
+            List<LayerSnapshot> siblings = SiblingHatchLayers(choice.Node);
+            if (siblings.Count == 0) return choice;
+            FilterTreeNode parent = choice.Node.Parent;
+            return new ObjectFilterChoice
+            {
+                Node = parent, Kind = parent.Kind, Path = parent.Path, Depth = parent.Depth,
+                Targets = siblings.Where(layer => !layer.Locked && !layer.Dependent).ToList()
+            };
+        }
+
+        // Read-only layer discovery for TA_match-hatch_MAH's layer menu.
         // Current filter plus descendants; never creates or changes a layer.
-        [LispFunction("TA_HATCH_GET_FILTER_LAYERS_V7")]
+        [LispFunction("TA_HATCH_GET_FILTER_LAYERS_V11")]
         public static ResultBuffer GetFilterLayersForMatch(ResultBuffer arguments)
         {
             Document document = Application.DocumentManager.MdiActiveDocument;
@@ -704,7 +1136,18 @@ namespace TA.HatchFromBoundary
             int created = 0;
             using (Transaction transaction = database.TransactionManager.StartTransaction())
             {
-                ObjectId layerId = EnsureLayer(database, transaction, preset.LayerName);
+                bool useObjectFilter = preset.LayerName.Equals("OBJECT-FILTER", StringComparison.OrdinalIgnoreCase);
+                ObjectId layerId = useObjectFilter ? ObjectId.Null
+                    : EnsureLayer(database, transaction, preset.LayerName);
+                var targetLayers = new Dictionary<ObjectId, ObjectId>();
+                FilterTreeNode filterTree = useObjectFilter ? BuildFilterTree(database, transaction) : null;
+                if (useObjectFilter)
+                    foreach (ObjectId boundaryId in boundaryIds)
+                    {
+                        var boundary = (Entity)transaction.GetObject(boundaryId, OpenMode.ForRead);
+                        ResolveHatchLayerFromObject(database, transaction, editor,
+                            boundary.LayerId, targetLayers, filterTree);
+                    }
                 Color color = ParseColor(preset.ColorSpec);
                 BlockTableRecord space = (BlockTableRecord)transaction.GetObject(
                     database.CurrentSpaceId, OpenMode.ForWrite);
@@ -725,7 +1168,8 @@ namespace TA.HatchFromBoundary
                     space.AppendEntity(hatch);
                     transaction.AddNewlyCreatedDBObject(hatch, true);
 
-                    hatch.LayerId = layerId;
+                    var sourceBoundary = (Entity)transaction.GetObject(boundaryId, OpenMode.ForRead);
+                    hatch.LayerId = useObjectFilter ? targetLayers[sourceBoundary.LayerId] : layerId;
                     hatch.Color = color;
                     hatch.HatchStyle = HatchStyle.Normal;
                     ApplyPattern(hatch, preset.PatternType, preset.PatternName,

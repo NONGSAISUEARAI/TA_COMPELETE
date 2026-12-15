@@ -1,0 +1,38 @@
+PASS: tree is a nested association list"\nPASS: tree is a nested association list"
+PASS: tree includes source layer in correct nested group"\nPASS: tree includes source layer in correct nested group"
+PASS: tree shows eligible HATCH in same group"\nPASS: tree shows eligible HATCH in same group"
+PASS: system filters are excluded from source lookup"\nPASS: system filters are excluded from source lookup"
+PASS: no new Hatches remain
+PASS: tree inspection does not create Hatches"\nPASS: tree inspection does not create Hatches"
+Layer MAH_SOURCE -> Filter All/PROJECT/PP18 -> PP18-HATCH
+Layer MAH_SECOND -> Filter All/PROJECT/PP19 -> PP19-HATCH
+PASS: TAHB routes each boundary to its own group HATCH layerT
+PASS: TAHB exports the exact snapshot used for routing"\nPASS: TAHB exports the exact snapshot used for routing"
+PASS: no literal OBJECT-FILTER layer created"\nPASS: no literal OBJECT-FILTER layer created"
+PASS: no new Hatches remainT
+Layer MAH_SOURCE -> Filter All/PROJECT/PP18 -> PP18-HATCH
+Layer MAH_SECOND -> Filter All/PROJECT/PP19 -> PP19-HATCH
+PASS: MAH object group apply result"\nPASS: MAH object group apply result"
+PASS: MAH uses source groups despite wrong current filter and CLAYER(T)
+PASS: Undo restores original source layers after group match(T)
+PASS: fresh tree reflects removed HATCH membership"\nPASS: fresh tree reflects removed HATCH membership"
+MAH failed; Hatch edits rolled back: Layer Filter 'All/PROJECT/PP18' for source 'MAH_SOURCE' has no unlocked, local HATCH layer.
+PASS: missing HATCH in source group stops MAH"\nPASS: missing HATCH in source group stops MAH"
+PASS: missing group target leaves batch unchanged(T)
+TAHB error: Layer Filter 'All/PROJECT/PP18' for source 'MAH_SOURCE' has no unlocked, local HATCH layer.
+PASS: no new Hatches remainT
+PASS: locked HATCH is listed separately for diagnosis"\nPASS: locked HATCH is listed separately for diagnosis"
+MAH failed; Hatch edits rolled back: Layer Filter 'All/PROJECT/PP18' for source 'MAH_SOURCE' has no unlocked, local HATCH layer.
+PASS: locked HATCH target stops MAH"\nPASS: locked HATCH target stops MAH"
+PASS: locked target leaves batch unchanged(T)
+Layer MAH_SOURCE -> Filter All/PROJECT/PP18 -> PP18-HATCH
+Layer MAH_SECOND -> Filter All/PROJECT/PP19 -> PP19-HATCH
+PASS: TAHB routes each boundary to its own group HATCH layerT
+PASS: no new Hatches remainT
+Layer MAH_SOURCE -> Filter All/PROJECT/PP18 -> PP18-HATCH
+Layer MAH_SECOND -> Filter All/PROJECT/PP19 -> PP19-HATCH
+PASS: TAHB routes each boundary to its own group HATCH layerT
+PASS: no new Hatches remainT
+Command: (princ "\nOBJECT FILTER TESTS FINISHED\n")
+OBJECT FILTER TESTS FINISHED
+"\nOBJECT FILTER TESTS FINISHED\n"
