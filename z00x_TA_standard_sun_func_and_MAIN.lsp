@@ -2294,15 +2294,18 @@
     (setq filtertree
       (TA:GetLayerFilterTree)
     )
-    (cadr 
-      (nth 6 
-          (setq layer-family (TA:FindLayerFamily 
-                                "(FL-OBJECT-APSG-DOOR)_(DOOR_FRAME)_CUT_COLOR_1"
-                                filtertree
-                              )
-          )
+    (defun TA:filtertree_DEMO ()
+      (cadr 
+        (nth 6 
+            (setq layer-family (TA:FindLayerFamily 
+                                  "(CKST-OBJECT)_(STEEL-BEAMM)_CUT_COLOR_4"
+                                  filtertree
+                                )
+            )
+        )
       )
     )
+    
 
 
   ;
@@ -70684,3 +70687,151 @@
     ;
   )
 
+
+
+
+
+    (defun c:BLKparameter-edit-length ()
+      ;selection_set_for_fillter_blk_name
+        (if  ;pre_select_ssget_or_post_select_ssget
+          (=
+            (setq ss_pre_filter_set_xx_ (ssget "i"
+                                              (list
+                                                (cons 0 "INSERT") ;type of object
+                                                ; (cons 8 "000 - GRID")   ;kind of layer
+                                                ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                                ; (cons 62 1)           ;kind of color call sign with color code index
+                                                (cons 66 1)           ;kind of color call sign with color code index
+                                              )
+                                        )
+            )
+            nil
+          )
+          (progn
+            (setq ss_pre_filter_set_xx_ (ssget
+                                              (list
+                                                (cons 0 "INSERT") ;type of object
+                                                ; (cons 8 "000 - GRID")   ;kind of layer
+                                                ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                                ; (cons 62 1)           ;kind of color call sign with color code index
+                                                (cons 66 1)
+                                              )
+                                        )
+            )
+          )
+          (sslength ss_pre_filter_set_xx_)
+        )
+        (setq ss_pre_filter_set_xx_sorted (TA:standard_list_croodinate_sorting ss_pre_filter_set_xx_ "Y"))
+      ;
+      ;
+      (setq sorting-finder_mode
+        (TA:choose_list_v4
+          (setq sortinglist_ (list "left to right" "top to below" "custom"))
+          "select sorting mode"
+          sorting-finder_mode
+        )
+      )
+      (cond
+        ( (= sorting-finder_mode "top to below" )
+          (progn
+            (setq ss_pre_filter_set_xx_sorted_ (TA:TBsort_ ss_pre_filter_set_xx_sorted 5 ))
+          )
+          
+        )
+        ( (= sorting-finder_mode "left to right" )
+          (progn
+            (setq ss_pre_filter_set_xx_sorted_ (TA:LRsort_ ss_pre_filter_set_xx_sorted 5 ))
+          )
+          
+        )
+        ( (= sorting-finder_mode "custom" )
+          (progn
+            ;while selection process
+              (setq ERR_ nil)
+              (setq ss_pre_filter_set_xx_sorted_ ())pse
+              (setq custom-list_ename_ nil)
+              (while ;for keep insertion point and dist. fix length one side
+                (and
+                  (= (vl-catch-all-error-p ERR_) nil)
+                  (/= custom-list_ename_ "PASS")
+                )
+                (setq ERR_
+                  (vl-catch-all-apply
+                    (function
+                      (lambda ()
+                        (setvar "selectionpreview" 3)
+                        (setq temp-ssblk (ssadd))
+                        (setq custom-list_ename_ (car (entsel "specify Object to list")))
+                        (setq custom-list_ename_vlains (list custom-list_ename_ (list 0 0 0)))
+                        (if (/= custom-list_ename_ nil)
+                          (progn
+                            (setq ss_pre_filter_set_xx_sorted_ (cons custom-list_ename_vlains ss_pre_filter_set_xx_sorted_) )
+                            (setq temp-ssblk (ssadd custom-list_ename_ temp-ssblk))
+                            (command "pselect"  temp-ssblk "" )
+                          )
+
+                          (setq custom-list_ename_ "PASS")
+                        )
+                        
+                      )
+                    )
+                  )
+                )
+              )
+              (setvar "selectionpreview" 0)
+              (setq ss_pre_filter_set_xx_sorted_ (reverse ss_pre_filter_set_xx_sorted_ ))
+            ;
+          )
+          
+        
+        )
+      )
+      ;make_dyn-parameter_list 
+        (setvar "selectionpreview" 3)
+        (setq dynamicblk_ename_ (car (entsel "specify dynamic block Object")))
+        (setvar "selectionpreview" 1)
+        (setq dynamicblk_obj_ (vlax-ename->vla-object dynamicblk_ename_))
+        (setq dynamicblk_obj_result_ (vl-remove-if '(lambda (x) (member (car x) '("Origin" "view"))) (LM:getdynprops dynamicblk_obj_) ) )
+      
+        ;preloop_and_while
+          (setq vallist_i 0)
+          (setq val_list_frominput_ ())
+          (while (< vallist_i 1)
+            (setq line_no_ 0)
+            (setq val_list_input_
+              (cond
+                ((getint
+                  (strcat
+                    (apply 'strcat (mapcar '(lambda (x) (strcat "\n" (itoa (setq line_no_ (1+ line_no_))) " = " (vl-prin1-to-string x) ) ) dynamicblk_obj_result_ ) )
+                    "\n\nspecify dynamic parameter value "
+                    "Daydream"
+                    "\n<"
+                    (rtos (setq val_list_input_ (cond (val_list_input_) (1.0) ) ) )
+                    "> : "
+                  )
+                )
+                )
+                (val_list_input_) 
+              )
+            )
+            (setq vallist_i (+ vallist_i 1))
+          )
+        ;
+      ;
+      (setq val_result_ (cond ( (getreal (strcat "\nspecify angle<" (rtos (setq val_result_ (cond (val_result_) (1.2) ) ) ) "> : " ) ) ) (val_result_) ) )
+      ;preloop_and_while
+        (setq ss_pre_filter_set_xx_sorted_i 0)
+        (while (< ss_pre_filter_set_xx_sorted_i (length ss_pre_filter_set_xx_sorted_))
+          (setq ss_pre_filter_set_xx_sorted_ename_ (car (nth ss_pre_filter_set_xx_sorted_i ss_pre_filter_set_xx_sorted_ )))
+          (setq ss_pre_filter_set_xx_sorted_obj_ (vlax-ename->vla-object  ss_pre_filter_set_xx_sorted_ename_))
+          (LM:Setdynpropvalue ss_pre_filter_set_xx_sorted_obj_ 
+            (car (nth (fix (- val_list_input_ 1)) dynamicblk_obj_result_))
+            (+ (LM:getdynpropvalue ss_pre_filter_set_xx_sorted_obj_ (car (nth (fix (- val_list_input_ 1)) dynamicblk_obj_result_))) val_result_ )
+          )
+          ; (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ (strcat prefix-str_sort_mode BLKATTsort_start_num_i)) ;มีไว้ใช้ Fameline TTB
+          ; (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ "TTL_PJ_SHEET_NO" BLKATTsort_start_num_i) ;มีไว้ใช้ Fameline TTB
+          ; (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ "TTL_PJ_TOTAL_NO" (TA:prefix_value_000 (length ss_pre_filter_set_xx_sorted_))) ;มีไว้ใช้ Fameline TTB
+          (setq ss_pre_filter_set_xx_sorted_i (+ ss_pre_filter_set_xx_sorted_i 1))
+        )
+      ;
+    )

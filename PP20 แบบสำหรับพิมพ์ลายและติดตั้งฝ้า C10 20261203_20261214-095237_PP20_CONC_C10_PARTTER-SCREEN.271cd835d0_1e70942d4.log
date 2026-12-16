@@ -1,0 +1,18 @@
+[ AutoCAD - Wed Dec 16 16:24:37 2026  ]----------------------------------------
+
+**** System Variable Changed ****
+4 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: _.ExtractFileMetaData 
+Input a DWG file:"C:\Users\tawan.t\AppData\Roaming\Autodesk\AutoCAD 2026\R25.1\enu\RecentBlocks\PP20 \U+0E41\U+0E1A\U+0E1A\U+0E2A\U+0E33\U+0E2B\U+0E23\U+0E31\U+0E1A\U+0E1E\U+0E34\U+0E21\U+0E1E\U+0E4C\U+0E25\U+0E32\U+0E22\U+0E41\U+0E25\U+0E30\U+0E15\U+0E34\U+0E14\U+0E15\U+0E31\U+0E49\U+0E07\U+0E1D\U+0E49\U+0E32 C10 20261203_20261214-095237_PP20_CONC_C10_PARTTER-SCREEN.271cd835d0.dwg"
+
+Metadata parameters:{"DPI":96,"Width":64,"Height":64,"Theme":0,"ForFileSnapshot":1}
+
+Output dir:"C:\Users\tawan.t\AppData\Roaming\Autodesk\AutoCAD 2026\R25.1\enu\RecentBlocks\.blocksMetadata\"
+

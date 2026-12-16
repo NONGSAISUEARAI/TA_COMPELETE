@@ -1,0 +1,18 @@
+[ AutoCAD - Wed Dec 16 15:35:40 2026  ]----------------------------------------
+
+**** System Variable Changed ****
+4 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: _.ExtractFileMetaData 
+Input a DWG file:"C:\Users\tawan.t\AppData\Roaming\Autodesk\AutoCAD 2026\R25.1\enu\RecentBlocks\000 - DYNAMIC_VIEW_ASSCESSORIES_PHILLIPS_HEAD_SELF_DRILLING_SCREW_No.8x25mm._SIDE_VIEW.5a765da127.dwg"
+
+Metadata parameters:{"DPI":96,"Width":64,"Height":64,"Theme":0,"ForFileSnapshot":1}
+
+Output dir:"C:\Users\tawan.t\AppData\Roaming\Autodesk\AutoCAD 2026\R25.1\enu\RecentBlocks\.blocksMetadata\"
+

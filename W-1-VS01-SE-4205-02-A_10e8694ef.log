@@ -1,0 +1,98 @@
+[ AutoCAD - Wed Dec 16 16:56:44 2026  ]----------------------------------------
+Substituting [simplex.shx] for [cordia2.shx].
+Substituting [simplex.shx] for [te-cordia.shx].
+Regenerating layout.
+Regenerating model.
+
+
+AutoCAD menu utilities loaded.z
+e
+
+Command: 
+
+Non Autodesk DWG.  This DWG file was saved by a software application that was not developed or licensed by Autodesk.  Autodesk cannot guarantee the application compatibility or integrity of this file.
+
+Command: 
+
+Command: 
+Command:  
+
+Command: 
+Command: *Cancel*
+
+Command:  
+Command: 
+Command: Regenerating model.
+Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: _copybase 
+Specify base point: 2 found
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:   <Switching to: Model>
+Regenerating model - caching viewports.
+
+Command: '_.zoom 
+Specify corner of window, enter a scale factor (nX or nXP), or 
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _e 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: L
+LINE 
+Specify first point: 
+Specify next point or [Undo]: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: L
+LINE 
+Specify first point: 
+Specify next point or [Undo]: *Cancel*
+
+Command:  LINE
+
+Specify first point: 
+Specify next point or [Undo]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\W-1-VS01-SE-4205-02-A_1_30188_cdcac003.sv$ ...
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: _quit 
+Command: 

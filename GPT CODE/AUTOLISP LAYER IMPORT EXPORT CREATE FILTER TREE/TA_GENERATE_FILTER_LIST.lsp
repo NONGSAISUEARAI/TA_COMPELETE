@@ -13,7 +13,8 @@
 ;;; Last result/error: TA-LG:LastResult / TA-LG:LastError.
 
 
-;presetting  
+;presetting 
+  
   (defun TA:generate_filter_list_tester ()
 
     (setq components:FL-SYMBOL
@@ -44,6 +45,16 @@
         "DOOR_FRAME"
         "FASTERN"
         "ACESSORIES"
+      )
+    )
+    (setq components:CKST-RC
+      '(
+        "FASTERN"
+        "BEAM"
+        "FLOOR"
+        "COL"
+        "FINISH"
+        "PRECAST"
       )
     )
 
@@ -99,10 +110,75 @@
       TA:layer-settings-preset
       T
     )
+    (TA:generate_filter_list "PPLINE-FAMELINE" "CKST-RC-OBJECT"
+      components:CKST-RC
+      TA:layer-settings-preset
+      T
+    )
 
     (princ)
   )
 
+;
+
+;Lisp code preload
+  ;; Findfile - Modified from Lee Mac
+  ;; fnm - [str] File name
+  ;; dir - [str/list] Root directory or list of root directories
+  ;; Returns: Full filename if found, otherwise nil.
+
+  (defun LM:findfile ( fnm dir )
+    (setq dir (vl-string-right-trim "\\" (vl-string-translate "/" "\\" dir)))
+    (cond
+        (   (findfile (strcat dir "\\" fnm)))
+        (   (vl-some '(lambda ( x ) (LM:findfile fnm (strcat dir "\\" x)))
+                (vl-remove "." (vl-remove ".." (vl-directory-files dir nil -1)))
+            )
+        )
+    )
+  )
+  (defun LM:multifindfile ( fnm dir )
+    (cond
+      ;; Multiple directories
+      ((listp dir)
+        (vl-some
+          '(lambda ( x )
+            (LM:findfile fnm x)
+          )
+          dir
+        )
+      )
+
+      ;; Single directory
+      ((= (type dir) 'STR)
+        (setq dir
+          (vl-string-right-trim "\\"
+            (vl-string-translate "/" "\\" dir)
+          )
+        )
+        (cond
+          ((not (vl-file-directory-p dir)) nil)
+
+          ((findfile (strcat dir "\\" fnm)))
+
+          ((vl-some
+            '(lambda ( x )
+              (LM:findfile fnm (strcat dir "\\" x))
+            )
+            (vl-remove "." 
+              (vl-remove ".." 
+                (vl-directory-files dir nil -1)
+              )
+            )
+          ))
+        )
+      )
+    )
+  )
+  (load (LM:multifindfile "TA_LAYER_FILTER_TREE.lsp" 
+         (list "C:\\Users\\tawan.t\\Documents\\GitHub\\TA_COMPELETE\\GPT CODE")
+        )
+  )
 ;
 ;CORE_FUNCTION
 

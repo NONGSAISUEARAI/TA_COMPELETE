@@ -244,6 +244,12 @@ Preset `0` เริ่มต้นใส่ Annotation Scale `1:1`, `1:2`, `1:5
 ถ้าใช้ Custom PAT ให้เพิ่มโฟลเดอร์ที่เก็บ `.pat` ใน AutoCAD Support File Search Path
 เพื่อให้ AutoCAD สร้าง Hatch ใหม่จาก Pattern นั้นได้
 
+ลายผสม Metric `TA_ARCONC_ANSI31_GAP004` คงพิกัด PAT ตั้งต้นซึ่งมีระยะ
+เส้นทแยง `39.6875` แล้วใช้ Preset Hatch Scale `0.00100787401574803`
+(`0.04 / 39.6875`) ทำให้ระยะจริงเหลือ `0.04` และย่อทุกส่วนของ AR-CONC
+พร้อมกัน ไฟล์อยู่โฟลเดอร์เดียวกับ LISP และต้องเพิ่มโฟลเดอร์นี้ใน
+AutoCAD Support File Search Path ก่อนใช้
+
 ## V11: กลุ่ม role พี่น้องจาก Tree งานจริง
 
 หาก Layer ต้นทางอยู่ในกลุ่ม CUT/MAIN/SUB ที่ไม่มี HATCH ให้เลือก HATCH

@@ -17,6 +17,7 @@ description: Maintain the AutoCAD 2026 TA Hatch From Boundary LISP/C# project, i
 - DLL ต้องประกาศ `CommandFlags.UsePickSet`, อ่าน `Editor.SelectImplied()` และตรวจว่า Boundary ปิดและอยู่ใน Current Space ก่อนสร้าง
 - รายการ Pattern ของ Preset `0` อยู่ใน `PATTERN-PRESETS` รูปแบบ `("ชื่อแสดง" "PatternType" "PatternName" Scale AngleDegrees)` เช่น `("ANSI35 x25" "PreDefined" "ANSI35" 25.0 0.0)` ค่าตัวแรกเป็นเพียงชื่อรายการ ไม่ใช่ชื่อ Hatch จริง
 - Pattern, Scale และ Angle เป็นข้อมูลชุดเดียวกัน ห้ามแยก Scale ออกจากรายการ Pattern จนทำให้เลือกสลับกันได้
+- Custom Pattern `TA_ARCONC_ANSI31_GAP004` คงพิกัด PAT ตั้งต้นและระยะเส้นทแยง `39.6875`; Preset ต้องใช้ Hatch Scale `0.00100787401574803` ซึ่งเท่ากับ `0.04 / 39.6875` เพื่อย่อทุกส่วนพร้อมกันและให้ระยะจริง `0.04`; รักษาชื่อไฟล์, ชื่อ Pattern และ `PATTERN-PRESETS` ให้ตรงกัน และต้องเพิ่มโฟลเดอร์โปรเจกต์ใน AutoCAD Support File Search Path
 - LISP แสดงหมายเลข Hatch และใช้ Global `run_no` จำหมายเลขล่าสุดใน session การกด Enter ต้องใช้ `run_no` เดิม
 - `*TA-HB-LAST-FILTER-PATTERN*` จำชื่อรายการ Pattern และเก็บข้ามการเปิด AutoCAD ด้วย ENV ที่กำหนดใน `*TA-HB-PATTERN-MEMORY-ENV*`
 - `*TA-HB-LAST-PRESET-INDEX*` จำหมายเลข Preset หลัก โดยยังอัปเดต `exchoice` เพื่อรองรับโค้ดเดิม และเก็บข้าม session ผ่าน `*TA-HB-PRESET-MEMORY-ENV*`
