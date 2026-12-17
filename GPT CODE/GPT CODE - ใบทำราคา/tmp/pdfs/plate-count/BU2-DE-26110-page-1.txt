@@ -1,0 +1,45 @@
+เลขท่ีใบขอ BU2-DE-26110
+3. ในกรณจี า้ งขา้ งนอกผลติ จะตอ้ งใหแ้ นบรายระเอยี ดใหค้ รบถว้ น (ตามรายละเอยี ดแนบ) JO PJ25-031
+4. กรุณาแนบแบบเพอื่ ผลติ ทสี่ ามารถผลติ ได ้ / ประกอบได ้ / ตดิ ตงั้ ได ้ ทกุ ครงั้ 11 12 2026 NCCS
+วสั ดพุ ิเศษ/ความหนาพิเศษ ดา้ นท่ีตอ้ ง ราคาตน้ ทนุ
+edoc
+ความหนา ไดข้ อ้ มลู จากจดั ซือ้ (FL) กวา้ ง สงู ยาว CC SP PC Coat. ACP Coat. Other รหสั สเี ทียบ or RAL ชนิดของสี ย่ีหอ้ การพน่ สี ตอ่ หนว่ ย
+วสั ดพุ ิเศษ/ความหนาพิเศษ Coat.Other ดา้ นท่ีตอ้ ง ราคาตน้ ทนุ
+edoc
+ใบขอราคาวัสดุสนิ ค้าส่ังทาำ พเิ ศษ เพอื่ เสนอราคา
+ช่ือโครงการ MRT PURPLE LINE 4 STATION (PP17 - PP20) 1. กรุณากรอกขอ้ มูลตามรายละเอยี ดใหค้ รบถว้ น เพอื่ ผลติ
+ช่ือลกู คา้ CKST 2. สพี เิ ศษจะตอ้ งมพี นื้ ทพี่ น่ สขี นั้ ตา่ำ 1,000 ตร.ม. กาำ หนดการใช้งานวันที่
+สินค้าพิเศษ
+ลาำ ดบั วสั ดุ ขนาดชิน้ งาน (mm.) รหสั ของสมี าตรฐาน สที ่ีไมไ่ ชม่ าตรฐานตอ้ งการเทียบ
+รายการ / รหสั ชิน้ งาน จาำ นวน หนว่ ย หมายเหตุ
+ท่ี ช่ือวสั ดุ
+1 BK-07 7 Galv.steel sheet 1,050 ชิน้ PP18 PANEL
+2 BK-08 7 Galv.steel sheet 1,050 ชิน้ PP18 PANEL
+3 CLAMP-LOCK 7 Galv.steel sheet 3,808 ชิน้ PP18 PANEL
+4 CLAMP-RAIL-length-350 7 Galv.steel sheet 350 1,904 ชิน้ PP18 PANEL
+5 EXPANSION BOLT 04 (EB-04) 1,234 ชิน้ PP18 PANEL + BORDER
+6 HEX BOLT M6x50 25 Stainess 304 1,050 ชิน้ PP18 PANEL
+7 HEX NUT M6 25 Stainess 304 5,250 ชิน้ PP18 PANEL
+8 RIVET 4-4 5,280 ชิน้ PP18 PANEL + BORDER
+9 SPRING M6 3,150 ชิน้ PP18 PANEL
+10 SPRING WASHER M6 3,150 ชิน้ PP18 PANEL
+11 HOT-DIP GALVANIZED STEEL 25X25 7 Galv.steel sheet 25 25 6000 166 ชิน้ PP18 PANEL
+12 STUD M6 L=3000 3000 1,050 ชิน้ PP18 PANEL
+13 SELF-DRILLING No8 3/4 (PH-ST # 8 x 3/4) 1,104 ชิน้ PP18 UPPER/LOWER BORDER
+14 HOT-DIP GALVANIZED STEEL 25X50 7 Galv.steel sheet 2 6000 189 ชิน้ PP18 UPPER/LOWER BORDER
+15 STEEL-BK-50x50 7 Galv.steel sheet 2 50 50 50 184 ชิน้ PP18 UPPER/LOWER BORDER
+16 AL.2.0mm.thk.Sheet 870x1088mm. (PJ25-031-PP18-al.Upper-Border-RC-01) 1 Alu.sheet, MF 2.0 870 1088 S2300V PE or PC AKZO NOBEL 1 ดา้ น 4 ชิน้ PP18 UPPER BORDER
+17 AL.2.0mm.thk.Sheet 870x1407mm. (PJ25-031-PP18-al.Upper-Border-RC-02) 1 Alu.sheet, MF 2.0 870 1407 S2300V PE or PC AKZO NOBEL 1 ดา้ น 1 ชิน้ PP18 UPPER BORDER
+18 AL.2.0mm.thk.Sheet 870x1443mm. (PJ25-031-PP18-al.Upper-Border-RC-03) 1 Alu.sheet, MF 2.0 870 1443 S2300V PE or PC AKZO NOBEL 1 ดา้ น 1 ชิน้ PP18 UPPER BORDER
+19 AL.2.0mm.thk.Sheet 870x1575mm. (PJ25-031-PP18-al.Upper-Border-RC-04) 1 Alu.sheet, MF 2.0 870 1575 S2300V PE or PC AKZO NOBEL 1 ดา้ น 2 ชิน้ PP18 UPPER BORDER
+20 AL.2.0mm.thk.Sheet 870x1088mm. (PJ25-031-PP18-al.Upper-Border-LC-01) 1 Alu.sheet, MF 2.0 870 1088 S2300V PE or PC AKZO NOBEL 1 ดา้ น 4 ชิน้ PP18 UPPER BORDER
+Aluminium Extrusion , Steel Tube Or Steel Profile
+ลาำ ดบั วสั ดุ ขนาดชิน้ งาน (mm.) รหสั ของสมี าตรฐาน สที ่ีไมไ่ ชม่ าตรฐานตอ้ งการเทียบ
+รายการ / รหสั ชิน้ งาน จาำ นวน หนว่ ย หมายเหตุ
+ท่ี ช่ือวสั ดุ ความหนา ไดข้ อ้ มลู จากจดั ซือ้ (FL) กวา้ ง สงู ยาว Alu/Steel/Other SP PC Coat. Other รหสั สเี ทียบ or RAL ชนิดของสี ย่ีหอ้ การพน่ สี ตอ่ หนว่ ย
+1 MEGA-BRACKET-CLIP-LENGTH-300 5 Alu.extruded, MF 300 1,904 ชิน้ PP18 PANEL
+2 Alu Bracket for PANEL (TYPE-A) (MN-U2862A) 5 Alu.extruded, MF 1.5 32 26 50 368 ชิน้ PP18 UPPER/LOWER BORDER
+3 Alu Bracket for PANEL (TYPE-B) (MN-U2865A) 5 Alu.extruded, MF 1.5 24 27 50 368 ชิน้ PP18 UPPER/LOWER BORDER
+ผขู้ อราคา ตะวนั ผตู้ รวจสอบ / อนมุ ตั ิ การตดิ ตงั้ วิธีการประกอบและตดิ ตงั้ ฝ้าเพดาน แผงบงั แดด ผนังหมุ้ อาคาร อนื่ ๆ ผใู้ หร้ าคา กาำ หนดเสรจ็
+วนั ท่ี 04/12/26 วนั ท่ี ตาำ แหนง่ ท่ีตดิ ตงั้ ภายในอาคาร ภายนอกอาคาร วนั ท่ี วนั เสรจ็ จรงิ
+FM-DE-CE-04 Rev.00 (10/10/60) แผน่ ท่ี 1/8

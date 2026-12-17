@@ -2298,7 +2298,7 @@
       (cadr 
         (nth 6 
             (setq layer-family (TA:FindLayerFamily 
-                                  "(CKST-OBJECT)_(STEEL-BEAMM)_CUT_COLOR_4"
+                                    "(CKST-OBJECT)_(STEEL-BEAMM)_CUT_COLOR_4"
                                   filtertree
                                 )
             )
@@ -65133,7 +65133,7 @@
   (setq ssss_obj_ (vlax-ename->vla-object ssss_ename_))
   (setq ssss_obj_ins_ (vlax-safearray->list (vlax-variant-value (vla-get-insertionpoint ssss_obj_))))
   (setq ssss_obj_ins_ucs (if (= (getvar "worlducs") 0)(progn (trans ssss_obj_ins_ 0 1)) ssss_obj_ins_ ))
-  (LM:vl-setattributevalue ssss_obj_ "LV_NAME_3" (strcat "EL +" (rtos (/ (cadr ssss_obj_ins_ucs) 1000) 2 3 ) ""))
+  (LM:vl-setattributevalue ssss_obj_ "LV_NAME_3" (strcat "EL +" (rtos (/ (cadr ssss_obj_ins_ucs) 1000) 2 2 ) " m"))
   ; (LM:vl-setattributevalue ssss_obj_ "LV_NAME_3" (strcat "FFL +" (rtos (/ (cadr ssss_obj_ins_ucs) 1000) 2 3 ) " m."))
 )
 

@@ -1,0 +1,42 @@
+เลขท่ีใบขอ BU2-DE-26109
+3. ในกรณจี า้ งขา้ งนอกผลติ จะตอ้ งใหแ้ นบรายระเอยี ดใหค้ รบถว้ น (ตามรายละเอยี ดแนบ) JO PJ25-031
+4. กรุณาแนบแบบเพอื่ ผลติ ทสี่ ามารถผลติ ได ้ / ประกอบได ้ / ตดิ ตงั้ ได ้ ทกุ ครงั้ 10 12 2026 NCCS
+วสั ดพุ ิเศษ/ความหนาพิเศษ ดา้ นท่ีตอ้ ง ราคาตน้ ทนุ
+edoc
+ความหนา ไดข้ อ้ มลู จากจดั ซือ้ (FL) กวา้ ง สงู ยาว CC SP PC Coat. ACP Coat. Other รหสั สเี ทียบ or RAL ชนิดของสี ย่ีหอ้ การพน่ สี ตอ่ หนว่ ย
+วสั ดพุ ิเศษ/ความหนาพิเศษ Coat.Other ดา้ นท่ีตอ้ ง ราคาตน้ ทนุ
+edoc
+ใบขอราคาวัสดุสนิ ค้าส่ังทาำ พเิ ศษ เพอื่ เสนอราคา
+ช่ือโครงการ MRT PURPLE LINE 4 STATION (PP17 - PP20) 1. กรุณากรอกขอ้ มูลตามรายละเอยี ดใหค้ รบถว้ น เพอื่ ผลติ
+ช่ือลกู คา้ CKST 2. สพี เิ ศษจะตอ้ งมพี นื้ ทพี่ น่ สขี นั้ ตา่ำ 1,000 ตร.ม. กาำ หนดการใช้งานวันที่
+สินค้าพิเศษ
+ลาำ ดบั วสั ดุ ขนาดชิน้ งาน (mm.) รหสั ของสมี าตรฐาน สที ่ีไมไ่ ชม่ าตรฐานตอ้ งการเทียบ
+รายการ / รหสั ชิน้ งาน จาำ นวน หนว่ ย หมายเหตุ
+ท่ี ช่ือวสั ดุ
+21 STEEL-BK-50x50 7 Galv.steel sheet 2 50 50 50 428 ชิน้ PP19 UPPER/LOWER BORDER
+22 AL.2.0mm.thk.Sheet 671x1155mm. (PJ25-031-PP19-al.Upper-Border-LC-01) 1 Alu.sheet, MF 2.0 671 1155 SA-50611 WET-P or SP THAI PAINT 1 ดา้ น 12 ชิน้ PP19 UPPER BORDER
+23 AL.2.0mm.thk.Sheet 671x1366mm. (PJ25-031-PP19-al.Upper-Border-LC-02) 1 Alu.sheet, MF 2.0 671 1366 SA-50611 WET-P or SP THAI PAINT 1 ดา้ น 1 ชิน้ PP19 UPPER BORDER
+24 AL.2.0mm.thk.Sheet 671x1381mm. (PJ25-031-PP19-al.Upper-Border-LC-03) 1 Alu.sheet, MF 2.0 671 1381 SA-50611 WET-P or SP THAI PAINT 1 ดา้ น 1 ชิน้ PP19 UPPER BORDER
+25 AL.2.0mm.thk.Sheet 671x2031mm. (PJ25-031-PP19-al.Upper-Border-LC-04) 1 Alu.sheet, MF 2.0 671 2031 SA-50611 WET-P or SP THAI PAINT 1 ดา้ น 10 ชิน้ PP19 UPPER BORDER
+26 AL.2.0mm.thk.Sheet 671x1155mm. (PJ25-031-PP19-al.Upper-Border-RC-01) 1 Alu.sheet, MF 2.0 671 1155 SA-50611 WET-P or SP THAI PAINT 1 ดา้ น 12 ชิน้ PP19 UPPER BORDER
+27 AL.2.0mm.thk.Sheet 671x1366mm. (PJ25-031-PP19-al.Upper-Border-RC-02) 1 Alu.sheet, MF 2.0 671 1366 SA-50611 WET-P or SP THAI PAINT 1 ดา้ น 1 ชิน้ PP19 UPPER BORDER
+28 AL.2.0mm.thk.Sheet 671x1381mm. (PJ25-031-PP19-al.Upper-Border-RC-03) 1 Alu.sheet, MF 2.0 671 1381 SA-50611 WET-P or SP THAI PAINT 1 ดา้ น 1 ชิน้ PP19 UPPER BORDER
+29 AL.2.0mm.thk.Sheet 671x2031mm. (PJ25-031-PP19-al.Upper-Border-RC-04) 1 Alu.sheet, MF 2.0 671 2031 SA-50611 WET-P or SP THAI PAINT 1 ดา้ น 10 ชิน้ PP19 UPPER BORDER
+30 AL.2.0mm.thk.Sheet 671x1149mm. (PJ25-031-PP19-al.Upper-Border-C-01) 1 Alu.sheet, MF 2.0 671 1149 SA-50611 WET-P or SP THAI PAINT 1 ดา้ น 36 ชิน้ PP19 UPPER BORDER
+31 AL.2.0mm.thk.Sheet 671x1200mm. (PJ25-031-PP19-al.Upper-Border-C-02) 1 Alu.sheet, MF 2.0 671 1200 SA-50611 WET-P or SP THAI PAINT 1 ดา้ น 4 ชิน้ PP19 UPPER BORDER
+32 AL.2.0mm.thk.Sheet 671x2400mm. (PJ25-031-PP19-al.Upper-Border-C-03) 1 Alu.sheet, MF 2.0 671 2400 SA-50611 WET-P or SP THAI PAINT 1 ดา้ น 18 ชิน้ PP19 UPPER BORDER
+33 AL.2.0mm.thk.Sheet 200x1149mm. (PJ25-031-pp19-Al.Lower-Border-RC-01) 1 Alu.sheet, MF 2.0 200 1149 NS-1S-E0114 PE or PC CORNEL 1 ดา้ น 12 ชิน้ PP19 LOWER BORDER
+34 AL.2.0mm.thk.Sheet 200x1460mm. (PJ25-031-pp19-Al.Lower-Border-RC-02) 1 Alu.sheet, MF 2.0 200 1460 NS-1S-E0114 PE or PC CORNEL 1 ดา้ น 1 ชิน้ PP19 LOWER BORDER
+35 AL.2.0mm.thk.Sheet 200x1475mm. (PJ25-031-pp19-Al.Lower-Border-RC-03) 1 Alu.sheet, MF 2.0 200 1475 NS-1S-E0114 PE or PC CORNEL 1 ดา้ น 1 ชิน้ PP19 LOWER BORDER
+36 AL.2.0mm.thk.Sheet 200x2125mm. (PJ25-031-pp19-Al.Lower-Border-RC-04) 1 Alu.sheet, MF 2.0 200 2125 NS-1S-E0114 PE or PC CORNEL 1 ดา้ น 10 ชิน้ PP19 LOWER BORDER
+37 AL.2.0mm.thk.Sheet 200x1149mm. (PJ25-031-pp19-Al.Lower-Border-LC-01) 1 Alu.sheet, MF 2.0 200 1149 NS-1S-E0114 PE or PC CORNEL 1 ดา้ น 12 ชิน้ PP19 LOWER BORDER
+38 AL.2.0mm.thk.Sheet 200x1460mm. (PJ25-031-pp19-Al.Lower-Border-LC-02) 1 Alu.sheet, MF 2.0 200 1460 NS-1S-E0114 PE or PC CORNEL 1 ดา้ น 1 ชิน้ PP19 LOWER BORDER
+39 AL.2.0mm.thk.Sheet 200x1475mm. (PJ25-031-pp19-Al.Lower-Border-LC-03) 1 Alu.sheet, MF 2.0 200 1475 NS-1S-E0114 PE or PC CORNEL 1 ดา้ น 1 ชิน้ PP19 LOWER BORDER
+40 AL.2.0mm.thk.Sheet 200x2125mm. (PJ25-031-pp19-Al.Lower-Border-LC-04) 1 Alu.sheet, MF 2.0 200 2125 NS-1S-E0114 PE or PC CORNEL 1 ดา้ น 10 ชิน้ PP19 LOWER BORDER
+Aluminium Extrusion , Steel Tube Or Steel Profile
+ลาำ ดบั วสั ดุ ขนาดชิน้ งาน (mm.) รหสั ของสมี าตรฐาน สที ่ีไมไ่ ชม่ าตรฐานตอ้ งการเทียบ
+รายการ / รหสั ชิน้ งาน จาำ นวน หนว่ ย หมายเหตุ
+ท่ี ช่ือวสั ดุ ความหนา ไดข้ อ้ มลู จากจดั ซือ้ (FL) กวา้ ง สงู ยาว Alu/Steel/Other SP PC Coat. Other รหสั สเี ทียบ or RAL ชนิดของสี ย่ีหอ้ การพน่ สี ตอ่ หนว่ ย
+ผขู้ อราคา ตะวนั ผตู้ รวจสอบ / อนมุ ตั ิ การตดิ ตงั้ วิธีการประกอบและตดิ ตงั้ ฝ้าเพดาน แผงบงั แดด ผนังหมุ้ อาคาร อนื่ ๆ ผใู้ หร้ าคา กาำ หนดเสรจ็
+วนั ท่ี 30/11/26 วนั ท่ี ตาำ แหนง่ ท่ีตดิ ตงั้ ภายในอาคาร ภายนอกอาคาร วนั ท่ี วนั เสรจ็ จรงิ
+FM-DE-CE-04 Rev.00 (10/10/60) แผน่ ท่ี 2/3

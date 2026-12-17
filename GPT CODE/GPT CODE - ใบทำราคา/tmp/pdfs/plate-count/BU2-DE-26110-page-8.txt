@@ -1,0 +1,39 @@
+เลขท่ีใบขอ BU2-DE-26110
+3. ในกรณจี า้ งขา้ งนอกผลติ จะตอ้ งใหแ้ นบรายระเอยี ดใหค้ รบถว้ น (ตามรายละเอยี ดแนบ) JO PJ25-031
+4. กรุณาแนบแบบเพอื่ ผลติ ทสี่ ามารถผลติ ได ้ / ประกอบได ้ / ตดิ ตงั้ ได ้ ทกุ ครงั้ 11 12 2026 NCCS
+วสั ดพุ ิเศษ/ความหนาพิเศษ ดา้ นท่ีตอ้ ง ราคาตน้ ทนุ
+edoc
+ความหนา ไดข้ อ้ มลู จากจดั ซือ้ (FL) กวา้ ง สงู ยาว CC SP PC Coat. ACP Coat. Other รหสั สเี ทียบ or RAL ชนิดของสี ย่ีหอ้ การพน่ สี ตอ่ หนว่ ย
+วสั ดพุ ิเศษ/ความหนาพิเศษ Coat.Other ดา้ นท่ีตอ้ ง ราคาตน้ ทนุ
+edoc
+ใบขอราคาวัสดุสนิ ค้าส่ังทาำ พเิ ศษ เพอื่ เสนอราคา
+ช่ือโครงการ MRT PURPLE LINE 4 STATION (PP17 - PP20) 1. กรุณากรอกขอ้ มูลตามรายละเอยี ดใหค้ รบถว้ น เพอื่ ผลติ
+ช่ือลกู คา้ CKST 2. สพี เิ ศษจะตอ้ งมพี นื้ ทพี่ น่ สขี นั้ ตา่ำ 1,000 ตร.ม. กาำ หนดการใช้งานวันที่
+สินค้าพิเศษ
+ลาำ ดบั วสั ดุ ขนาดชิน้ งาน (mm.) รหสั ของสมี าตรฐาน สที ่ีไมไ่ ชม่ าตรฐานตอ้ งการเทียบ
+รายการ / รหสั ชิน้ งาน จาำ นวน หนว่ ย หมายเหตุ
+ท่ี ช่ือวสั ดุ
+141 AL.1.2mm.thk.Sheet 300x128.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-006) 1 Alu.sheet, MF 1.2 300 128.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 8 ชิน้ PP18 HOOK ON
+142 AL.1.2mm.thk.Sheet 300x118.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-005) 1 Alu.sheet, MF 1.2 300 118.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 2 ชิน้ PP18 HOOK ON
+143 AL.1.2mm.thk.Sheet 300x108.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-004) 1 Alu.sheet, MF 1.2 300 108.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 6 ชิน้ PP18 HOOK ON
+144 AL.1.2mm.thk.Sheet 300x98.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-003) 1 Alu.sheet, MF 1.2 300 98.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 6 ชิน้ PP18 HOOK ON
+145 AL.1.2mm.thk.Sheet 300x78.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-002) 1 Alu.sheet, MF 1.2 300 78.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 16 ชิน้ PP18 HOOK ON
+146 AL.1.2mm.thk.Sheet 300x68.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-001) 1 Alu.sheet, MF 1.2 300 68.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 6 ชิน้ PP18 HOOK ON
+147 AL.2.0mm.thk.Sheet 331x1900mm. (PJ25-031-Al-plate-12) 1 Alu.sheet, MF 2.0 331 1900 S2300V PE or PC AKZO NOBEL 1 ดา้ น 0 ชิน้ PP18 UPPER BORDER
+148 AL.2.0mm.thk.Sheet 331x1900mm. (PJ25-031-Al-plate-11) 1 Alu.sheet, MF 2.0 331 1900 S2300V PE or PC AKZO NOBEL 1 ดา้ น 0 ชิน้ PP18 UPPER BORDER
+149 AL.2.0mm.thk.Sheet 312x1900mm. (PJ25-031-Al-plate-10) 1 Alu.sheet, MF 2.0 312 1900 S2300V PE or PC AKZO NOBEL 1 ดา้ น 0 ชิน้ PP18 UPPER BORDER
+150 AL.2.0mm.thk.Sheet 300x1900mm. (PJ25-031-PP18-Al.PANEL-SET-A-001) 1 Alu.sheet, MF 2.0 300 1900 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 0 ชิน้ PP18 UPPER BORDER
+151 AL.2.0mm.thk.Sheet 300x1900mm. (PJ25-031-PP18-Al.PANEL-SET-C-001) 1 Alu.sheet, MF 2.0 300 1900 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 0 ชิน้ PP18 UPPER BORDER
+152 AL.2.0mm.thk.Sheet 300x1900mm. (PJ25-031-PP18-Al.PANEL-SET-B-001) 1 Alu.sheet, MF 2.0 300 1900 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น ชิน้ PP18 UPPER BORDER
+153 AL.2.0mm.thk.Sheet 80x127mm. (PJ25-031-Al-plate-09) 1 Alu.sheet, MF 2.0 80 127 S2300V PE or PC AKZO NOBEL 1 ดา้ น 0 ชิน้ PP18 UPPER BORDER
+154 AL.2.0mm.thk.Sheet 80x143mm. (PJ25-031-Al-plate-08) 1 Alu.sheet, MF 2.0 80 143 S2300V PE or PC AKZO NOBEL 1 ดา้ น 0 ชิน้ PP18 UPPER BORDER
+155 AL.2.0mm.thk.Sheet 50x90mm. (PJ25-031-Al-plate-07) 1 Alu.sheet, MF 2.0 50 90 S2300V PE or PC AKZO NOBEL 1 ดา้ น 0 ชิน้ PP18 UPPER BORDER
+156 AL.2.0mm.thk.Sheet 90x90mm. (PJ25-031-Al-plate-06) 1 Alu.sheet, MF 2.0 90 90 S2300V PE or PC AKZO NOBEL 1 ดา้ น 0 ชิน้ PP18 UPPER BORDER
+157 AL.2.0mm.thk.Sheet 140x140mm. (PJ25-031-Al-plate-05) 1 Alu.sheet, MF 2.0 140 140 S2300V PE or PC AKZO NOBEL 1 ดา้ น 0 ชิน้ PP18 UPPER BORDER
+Aluminium Extrusion , Steel Tube Or Steel Profile
+ลาำ ดบั วสั ดุ ขนาดชิน้ งาน (mm.) รหสั ของสมี าตรฐาน สที ่ีไมไ่ ชม่ าตรฐานตอ้ งการเทียบ
+รายการ / รหสั ชิน้ งาน จาำ นวน หนว่ ย หมายเหตุ
+ท่ี ช่ือวสั ดุ ความหนา ไดข้ อ้ มลู จากจดั ซือ้ (FL) กวา้ ง สงู ยาว Alu/Steel/Other SP PC Coat. Other รหสั สเี ทียบ or RAL ชนิดของสี ย่ีหอ้ การพน่ สี ตอ่ หนว่ ย
+ผขู้ อราคา ตะวนั ผตู้ รวจสอบ / อนมุ ตั ิ การตดิ ตงั้ วิธีการประกอบและตดิ ตงั้ ฝ้าเพดาน แผงบงั แดด ผนังหมุ้ อาคาร อนื่ ๆ ผใู้ หร้ าคา กาำ หนดเสรจ็
+วนั ท่ี 04/12/26 วนั ท่ี ตาำ แหนง่ ท่ีตดิ ตงั้ ภายในอาคาร ภายนอกอาคาร วนั ท่ี วนั เสรจ็ จรงิ
+FM-DE-CE-04 Rev.00 (10/10/60) แผน่ ท่ี 8/8

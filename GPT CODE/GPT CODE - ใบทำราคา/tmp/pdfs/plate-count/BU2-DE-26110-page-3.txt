@@ -1,0 +1,42 @@
+เลขท่ีใบขอ BU2-DE-26110
+3. ในกรณจี า้ งขา้ งนอกผลติ จะตอ้ งใหแ้ นบรายระเอยี ดใหค้ รบถว้ น (ตามรายละเอยี ดแนบ) JO PJ25-031
+4. กรุณาแนบแบบเพอื่ ผลติ ทสี่ ามารถผลติ ได ้ / ประกอบได ้ / ตดิ ตงั้ ได ้ ทกุ ครงั้ 11 12 2026 NCCS
+วสั ดพุ ิเศษ/ความหนาพิเศษ ดา้ นท่ีตอ้ ง ราคาตน้ ทนุ
+edoc
+ความหนา ไดข้ อ้ มลู จากจดั ซือ้ (FL) กวา้ ง สงู ยาว CC SP PC Coat. ACP Coat. Other รหสั สเี ทียบ or RAL ชนิดของสี ย่ีหอ้ การพน่ สี ตอ่ หนว่ ย
+วสั ดพุ ิเศษ/ความหนาพิเศษ Coat.Other ดา้ นท่ีตอ้ ง ราคาตน้ ทนุ
+edoc
+ใบขอราคาวัสดุสนิ ค้าส่ังทาำ พเิ ศษ เพอื่ เสนอราคา
+ช่ือโครงการ MRT PURPLE LINE 4 STATION (PP17 - PP20) 1. กรุณากรอกขอ้ มูลตามรายละเอยี ดใหค้ รบถว้ น เพอื่ ผลติ
+ช่ือลกู คา้ CKST 2. สพี เิ ศษจะตอ้ งมพี นื้ ทพี่ น่ สขี นั้ ตา่ำ 1,000 ตร.ม. กาำ หนดการใช้งานวันที่
+สินค้าพิเศษ
+ลาำ ดบั วสั ดุ ขนาดชิน้ งาน (mm.) รหสั ของสมี าตรฐาน สที ่ีไมไ่ ชม่ าตรฐานตอ้ งการเทียบ
+รายการ / รหสั ชิน้ งาน จาำ นวน หนว่ ย หมายเหตุ
+ท่ี ช่ือวสั ดุ
+41 AL.2.0mm.thk.Sheet 200x2278mm. (PJ25-031-PP18-Al.Lower-Border-C-05) 1 Alu.sheet, MF 2.0 200 2278 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 2 ชิน้ PP18 LOWER BORDER
+42 AL.1.2mm.thk.Sheet 300x2218.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-105) 1 Alu.sheet, MF 1.2 300 2218.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 4 ชิน้ PP18 HOOK ON
+43 AL.1.2mm.thk.Sheet 300x2008.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-104) 1 Alu.sheet, MF 1.2 300 2008.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 4 ชิน้ PP18 HOOK ON
+44 AL.1.2mm.thk.Sheet 300x1568.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-091) 1 Alu.sheet, MF 1.2 300 1568.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 4 ชิน้ PP18 HOOK ON
+45 AL.1.2mm.thk.Sheet 300x1968.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-103) 1 Alu.sheet, MF 1.2 300 1968.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 4 ชิน้ PP18 HOOK ON
+46 AL.1.2mm.thk.Sheet 300x1888.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-102) 1 Alu.sheet, MF 1.2 300 1888.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 2 ชิน้ PP18 HOOK ON
+47 AL.1.2mm.thk.Sheet 300x1878.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-101) 1 Alu.sheet, MF 1.2 300 1878.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 10 ชิน้ PP18 HOOK ON
+48 AL.1.2mm.thk.Sheet 300x1808.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-100) 1 Alu.sheet, MF 1.2 300 1808.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 6 ชิน้ PP18 HOOK ON
+49 AL.1.2mm.thk.Sheet 300x1798.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-099) 1 Alu.sheet, MF 1.2 300 1798.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 8 ชิน้ PP18 HOOK ON
+50 AL.1.2mm.thk.Sheet 300x1768.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-098) 1 Alu.sheet, MF 1.2 300 1768.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 2 ชิน้ PP18 HOOK ON
+51 AL.1.2mm.thk.Sheet 300x1738.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-097) 1 Alu.sheet, MF 1.2 300 1738.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 2 ชิน้ PP18 HOOK ON
+52 AL.1.2mm.thk.Sheet 300x1728.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-096) 1 Alu.sheet, MF 1.2 300 1728.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 2 ชิน้ PP18 HOOK ON
+53 AL.1.2mm.thk.Sheet 300x1708.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-095) 1 Alu.sheet, MF 1.2 300 1708.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 4 ชิน้ PP18 HOOK ON
+54 AL.1.2mm.thk.Sheet 300x1658.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-094) 1 Alu.sheet, MF 1.2 300 1658.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 4 ชิน้ PP18 HOOK ON
+55 AL.1.2mm.thk.Sheet 300x1648.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-093) 1 Alu.sheet, MF 1.2 300 1648.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 8 ชิน้ PP18 HOOK ON
+56 AL.1.2mm.thk.Sheet 300x1588.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-092) 1 Alu.sheet, MF 1.2 300 1588.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 2 ชิน้ PP18 HOOK ON
+57 AL.1.2mm.thk.Sheet 300x1548.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-090) 1 Alu.sheet, MF 1.2 300 1548.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 4 ชิน้ PP18 HOOK ON
+58 AL.1.2mm.thk.Sheet 300x1538.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-089) 1 Alu.sheet, MF 1.2 300 1538.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 2 ชิน้ PP18 HOOK ON
+59 AL.1.2mm.thk.Sheet 300x1508.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-088) 1 Alu.sheet, MF 1.2 300 1508.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 6 ชิน้ PP18 HOOK ON
+60 AL.1.2mm.thk.Sheet 300x1488.5mm. (PJ25-031-PP18-Al.PANEL-SET-D-087) 1 Alu.sheet, MF 1.2 300 1488.5 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 2 ชิน้ PP18 HOOK ON
+Aluminium Extrusion , Steel Tube Or Steel Profile
+ลาำ ดบั วสั ดุ ขนาดชิน้ งาน (mm.) รหสั ของสมี าตรฐาน สที ่ีไมไ่ ชม่ าตรฐานตอ้ งการเทียบ
+รายการ / รหสั ชิน้ งาน จาำ นวน หนว่ ย หมายเหตุ
+ท่ี ช่ือวสั ดุ ความหนา ไดข้ อ้ มลู จากจดั ซือ้ (FL) กวา้ ง สงู ยาว Alu/Steel/Other SP PC Coat. Other รหสั สเี ทียบ or RAL ชนิดของสี ย่ีหอ้ การพน่ สี ตอ่ หนว่ ย
+ผขู้ อราคา ตะวนั ผตู้ รวจสอบ / อนมุ ตั ิ การตดิ ตงั้ วิธีการประกอบและตดิ ตงั้ ฝ้าเพดาน แผงบงั แดด ผนังหมุ้ อาคาร อนื่ ๆ ผใู้ หร้ าคา กาำ หนดเสรจ็
+วนั ท่ี 04/12/26 วนั ท่ี ตาำ แหนง่ ท่ีตดิ ตงั้ ภายในอาคาร ภายนอกอาคาร วนั ท่ี วนั เสรจ็ จรงิ
+FM-DE-CE-04 Rev.00 (10/10/60) แผน่ ท่ี 3/8

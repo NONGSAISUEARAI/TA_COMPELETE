@@ -1,0 +1,44 @@
+เลขท่ีใบขอ BU2-DE-26109
+3. ในกรณจี า้ งขา้ งนอกผลติ จะตอ้ งใหแ้ นบรายระเอยี ดใหค้ รบถว้ น (ตามรายละเอยี ดแนบ) JO PJ25-031
+4. กรุณาแนบแบบเพอื่ ผลติ ทสี่ ามารถผลติ ได ้ / ประกอบได ้ / ตดิ ตงั้ ได ้ ทกุ ครงั้ 10 12 2026 NCCS
+วสั ดพุ ิเศษ/ความหนาพิเศษ ดา้ นท่ีตอ้ ง ราคาตน้ ทนุ
+edoc
+ความหนา ไดข้ อ้ มลู จากจดั ซือ้ (FL) กวา้ ง สงู ยาว CC SP PC Coat. ACP Coat. Other รหสั สเี ทียบ or RAL ชนิดของสี ย่ีหอ้ การพน่ สี ตอ่ หนว่ ย
+วสั ดพุ ิเศษ/ความหนาพิเศษ Coat.Other ดา้ นท่ีตอ้ ง ราคาตน้ ทนุ
+edoc
+ใบขอราคาวัสดุสนิ ค้าส่ังทาำ พเิ ศษ เพอื่ เสนอราคา
+ช่ือโครงการ MRT PURPLE LINE 4 STATION (PP17 - PP20) 1. กรุณากรอกขอ้ มูลตามรายละเอยี ดใหค้ รบถว้ น เพอื่ ผลติ
+ช่ือลกู คา้ CKST 2. สพี เิ ศษจะตอ้ งมพี นื้ ทพี่ น่ สขี นั้ ตา่ำ 1,000 ตร.ม. กาำ หนดการใช้งานวันที่
+สินค้าพิเศษ
+ลาำ ดบั วสั ดุ ขนาดชิน้ งาน (mm.) รหสั ของสมี าตรฐาน สที ่ีไมไ่ ชม่ าตรฐานตอ้ งการเทียบ
+รายการ / รหสั ชิน้ งาน จาำ นวน หนว่ ย หมายเหตุ
+ท่ี ช่ือวสั ดุ
+1 BK-07 7 Galv.steel sheet 150 ชิน้ PP19 PANEL
+2 BK-08 7 Galv.steel sheet 150 ชิน้ PP19 PANEL
+3 CC-01 7 Galv.steel sheet 4400 30 ชิน้ PP19 PANEL
+4 EXPANSION BOLT 04 (EB-04) 364 ชิน้ PP19 PANEL + BORDER
+5 HEX BOLT M6x50 25 Stainess 304 150 ชิน้ PP19 PANEL
+6 HEX NUT M6 25 Stainess 304 750 ชิน้ PP19 PANEL
+7 HR-09 7 Galv.steel sheet 4640 6 ชิน้ PP19 PANEL
+8 HR-09 7 Galv.steel sheet 7674 12 ชิน้ PP19 PANEL
+9 HR-A 7 Galv.steel sheet 4640 6 ชิน้ PP19 PANEL
+10 HR-A 7 Galv.steel sheet 7674 12 ชิน้ PP19 PANEL
+11 LK-01 7 Galv.steel sheet 390 ชิน้ PP19 PANEL
+12 LK-04 7 Galv.steel sheet 780 ชิน้ PP19 PANEL
+13 RIVET 4-4 2,844 ชิน้ PP19 PANEL + BORDER
+14 SPRING M6 450 ชิน้ PP19 PANEL
+15 SPRING WASHER M6 450 ชิน้ PP19 PANEL
+16 STUD M6 L=3000 3000 150 ชิน้ PP19 PANEL
+17 U-HOOK 7 Galv.steel sheet 390 ชิน้ PP19 PANEL
+18 V-HOOK 7 Galv.steel sheet 390 ชิน้ PP19 PANEL
+19 SELF-DRILLING No8 3/4 (PH-ST # 8 x 3/4) 321 ชิน้ PP19 UPPER/LOWER BORDER
+20 HOT-DIP GALVANIZED STEEL 25X50 7 Galv.steel sheet 2 6000 134 ชิน้ PP19 UPPER/LOWER BORDER
+Aluminium Extrusion , Steel Tube Or Steel Profile
+ลาำ ดบั วสั ดุ ขนาดชิน้ งาน (mm.) รหสั ของสมี าตรฐาน สที ่ีไมไ่ ชม่ าตรฐานตอ้ งการเทียบ
+รายการ / รหสั ชิน้ งาน จาำ นวน หนว่ ย หมายเหตุ
+ท่ี ช่ือวสั ดุ ความหนา ไดข้ อ้ มลู จากจดั ซือ้ (FL) กวา้ ง สงู ยาว Alu/Steel/Other SP PC Coat. Other รหสั สเี ทียบ or RAL ชนิดของสี ย่ีหอ้ การพน่ สี ตอ่ หนว่ ย
+1 Alu Bracket for PANEL (TYPE-A) (MN-U2862A) 5 Alu.extruded, MF 1.5 32 26 50 321 ชิน้ PP19 UPPER/LOWER BORDER
+2 Alu Bracket for PANEL (TYPE-B) (MN-U2865A) 5 Alu.extruded, MF 1.5 24 27 50 321 ชิน้ PP19 UPPER/LOWER BORDER
+ผขู้ อราคา ตะวนั ผตู้ รวจสอบ / อนมุ ตั ิ การตดิ ตงั้ วิธีการประกอบและตดิ ตงั้ ฝ้าเพดาน แผงบงั แดด ผนังหมุ้ อาคาร อนื่ ๆ ผใู้ หร้ าคา กาำ หนดเสรจ็
+วนั ท่ี 30/11/26 วนั ท่ี ตาำ แหนง่ ท่ีตดิ ตงั้ ภายในอาคาร ภายนอกอาคาร วนั ท่ี วนั เสรจ็ จรงิ
+FM-DE-CE-04 Rev.00 (10/10/60) แผน่ ท่ี 1/3

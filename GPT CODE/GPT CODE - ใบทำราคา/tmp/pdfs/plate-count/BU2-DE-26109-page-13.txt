@@ -1,0 +1,82 @@
+900
+FAMELINE PRODUCTS CO., LTD.
+35/11 Kanchanaphisek Road,
+Dokmai, Prawet, Bangkok 10250
+Thailand
+T +662 365 5899
+F +662 365 5890
+info@fameline.com
+fameline.com
+PART CODE :
+PART NAME : Alu.hook on Panel
+MATERIAL : Aluminium
+SPEC : 3003H14
+THICKNESS : 1.2mm.
+FINISH :
+SYMBOL : Special Check
+SC
+Paint
+Direction of Painted
+REV. DESCRIPTION DATE
+Toralance
+REV. 1 14/01/26
+Toralance
+REV. 2 23/01/26
+DRAWN BY B.VUDHICHAI
+CHECKED BY
+CDE/DSM
+PROJECT MGR.
++0.0
+300.0
+-1.0
+REV.
+DATE : 23/01/26
+2
+CROSS SECTION
+SCALE 1:4
+5.0±0.05 5.0±0.05
+BOTTOM VIEW
+SCALE 1:10
+LONG SECTION
+SCALE 1:10
++0.0 +0.0
+15.0 15.0
+-1.0 -1.0
+2.7
+2.7
+Ø
+3
+.
+5
+Ø
+3
+. 5
+SC
+8.0 284.0±0.1 8.0
+0.0+
+0.003
+0.1-
+SC
+SC
+5.0±3.15 5.0±3.15
++0.0 +0.0
+14.0 14.0
+-1.0 -1.0
+5.0±0.05
+1900.0
+3001900HK-A-PF-S-ACOUS
+NS-1S-P0070 (PE or PC)
+CORNEL
+ONE SIDE PAINT
+SC SC
+ISOMATRIC VIEW
++0.0
+1900.0
+-1.0
+PART DWG. No. :
+SHEET No.
+010
+PJ25-031-PART-PP19-C10-010
+TOTAL
+REMARK : ขนาดที่ไม่ได้กำหนดพิกัดความเผื่อไว้ให้ใช้ค่า ± 0.5mm. 010
+FM-BU1-02-05 Rev.00(18/08/25)

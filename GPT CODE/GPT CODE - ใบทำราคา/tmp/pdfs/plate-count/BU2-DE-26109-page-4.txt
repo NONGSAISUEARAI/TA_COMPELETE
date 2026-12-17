@@ -1,0 +1,85 @@
+FAMELINE PRODUCTS CO., LTD.
+35/11 Kanchanaphisek Road,
+Dokmai, Prawet, Bangkok 10250
+Thailand
+T +662 365 5899
+F +662 365 5890
+info@fameline.com
+fameline.com
+PJ25-031
+MRT PURPLE LINE 4
+STATION (PP17 - PP20)
+PART CODE : [see part list]
+PART NAME : [see part list]
+MATERIAL : ALUMINIUM
+SPEC : 1100 H14
+THICKNESS : 2.00 mm.
+FINISH : [see part list]
+SYMBOL : SC Special Check
+Paint
+Direction of Painted
+REV. DESCRIPTION DATE
+DRAWN BY TAWAN.T
+CHECKED BY MONGKOL
+CDE/DSM -
+PROJECT MGR. MONGKOL
+PART
+REV.
+DATE : 2026-07-13
+0
+PART DWG. No. :
+SHEET No.
+001
+PJ25-031-PART-PP19-
+TOTAL
+C10-001
+:
+REMARK ให้วัดรัศมีโค้งของการแผ่นทุกคั้รงก่อนทำการดัดโค้ง
+010
+FM-BU1-02-05 Rev.00(18/08/25)
+176
+811
+355
+LENGTH 1 585
+LENGTH 1 / 2 LENGTH 1 / 2 475
+86
+176
+811
+355
+LENGTH 1
+LENGTH 1 / 2 LENGTH 1 / 2
+68
+110
+585
+011
+574
+PART CODE / NAME QTY LENGTH 1 FINISH
+PJ25-031-PP19- 36 1149mm. SA-50611 (WET-P or SP)
+al.Upper-Border-C-01
+THAI PAINT
+AL.2.0mm.thk.Sheet 1 ด้าน
+671x1149mm.
+PJ25-031-PP19- 4 1200mm. SA-50611 (WET-P or SP)
+al.Upper-Border-C-02
+THAI PAINT
+AL.2.0mm.thk.Sheet 1 ด้าน
+671x1200mm.
+PJ25-031-PP19- 18 2400mm. SA-50611 (WET-P or SP)
+al.Upper-Border-C-03
+THAI PAINT
+Paint
+AL.2.0mm.thk.Sheet 1 ด้าน
+671x2400mm.
+SC
+1
+Paint
+Paint
+2
+VIEW 1
+VIEW 1
+SCALE 1:15
+SCALE 1:15
+AAALLL...SSSTTTIIIFFFFFFEEENNNEEERRR
+222 ttthhhkkk...
+VIEW 2 ISOMETRIC VIEW 1
+SCALE 1:15 SCALE 1:15

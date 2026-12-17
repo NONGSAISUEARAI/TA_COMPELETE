@@ -1,0 +1,99 @@
+3
+FAMELINE PRODUCTS CO., LTD.
+35/11 Kanchanaphisek Road,
+Dokmai, Prawet, Bangkok 10250
+Thailand
+T +662 365 5899
+F +662 365 5890 Paint
+info@fameline.com
+fameline.com
+PJ25-031
+2 4
+Paint Paint
+MRT PURPLE LINE 4
+STATION (PP17 - PP20)
+PART CODE : [see part list]
+Paint
+PART NAME : [see part list]
+MATERIAL : ALUMINIUM
+TOP-VIEW -
+1
+SPEC : 1100 H14
+SCALE 1:10
+THICKNESS : 2.00 mm.
+FINISH : [see part list]
+SYMBOL : SC Special Check
+Paint
+Direction of Painted
+REV. DESCRIPTION DATE
+DRAWN BY TAWAN.T
+CHECKED BY MONGKOL
+CDE/DSM -
+PROJECT MGR. MONGKOL
+PART
+REV.
+DATE : 46216
+0
+PART DWG. No. :
+SHEET No.
+005
+PJ25-031-PART-PP19-
+TOTAL
+C10-005
+:
+REMARK ให้วัดรัศมีโค้งของการแผ่นทุกคั้รงก่อนทำการดัดโค้ง
+010
+FM-BU1-02-05 Rev.00(18/08/25)
+002
+0022
+006611
+0022
+LENGTH 1
+001
+05
+05
+200 VARIES
+LENGTH 1
+200 LENGTH 2
+001
+05
+05
+LENGTH 1
+05
+001
+200
+20 160 20
+001
+05
+PJ25-031-pp19- 12 1149mm. NS-1S-E0114 (PE or PC)
+Al.Lower-Border-LC-01
+CORNEL
+AL.2.0mm.thk.Sheet 1 ด้าน
+200x1149mm.
+PJ25-031-pp19- 1 1460mm. NS-1S-E0114 (PE or PC)
+Al.Lower-Border-LC-02
+CORNEL
+AL.2.0mm.thk.Sheet 1 ด้าน
+200x1460mm.
+PJ25-031-pp19- 1 1475mm. NS-1S-E0114 (PE or PC)
+Al.Lower-Border-LC-03
+CORNEL
+AL.2.0mm.thk.Sheet 1 ด้าน
+200x1475mm.
+PJ25-031-pp19- 10 2125mm. NS-1S-E0114 (PE or PC)
+Al.Lower-Border-LC-04
+CORNEL
+AL.2.0mm.thk.Sheet 1 ด้าน
+200x2125mm.
+1 3
+5
+.0
+°
+ISOMATIC VIEW 1
+SCALE 1:10
+VIEW 1 VIEW 2
+SCALE 1:10 SCALE 1:10
+200
+20 160 20
+VIEW 3 VIEW 4
+SCALE 1:10 SCALE 1:10

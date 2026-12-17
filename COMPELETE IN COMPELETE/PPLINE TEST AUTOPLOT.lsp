@@ -10632,58 +10632,60 @@
 
 
 (defun TA:preset_plotter_mode_3-2 ( / adoc lyout styleSheet cfgName paperName )
-  (vl-load-com)
+  ;
+    (vl-load-com)
 
-  ;; Fixed settings
-  (setq styleSheet "FAMELINE-CKST.ctb")
-  (setq cfgName "AutoCAD PDF (High Quality Print).pc3")
-  (setq paperName "ISO_full_bleed_A4_(297.00_x_210.00_MM)")
+    ;; Fixed settings
+    (setq styleSheet "FAMELINE-CKST.ctb")
+    (setq cfgName "AutoCAD PDF (High Quality Print).pc3")
+    (setq paperName "ISO_full_bleed_A4_(297.00_x_210.00_MM)")
 
-  (setq adoc
-    (vla-get-ActiveDocument
-      (vlax-get-acad-object)
+    (setq adoc
+      (vla-get-ActiveDocument
+        (vlax-get-acad-object)
+      )
     )
-  )
 
-  (setq lyout
-    (vla-get-ActiveLayout adoc)
-  )
+    (setq lyout
+      (vla-get-ActiveLayout adoc)
+    )
 
-  ;; Plotter
-  (vla-put-ConfigName lyout cfgName)
-  (vla-RefreshPlotDeviceInfo lyout)
+    ;; Plotter
+    (vla-put-ConfigName lyout cfgName)
+    (vla-RefreshPlotDeviceInfo lyout)
 
-  ;; Paper
-  (vla-put-CanonicalMediaName lyout paperName)
-  (vla-put-PaperUnits lyout 1)     ; acMillimeters
-  (vla-put-PlotRotation lyout 0)   ; ac90degrees
+    ;; Paper
+    (vla-put-CanonicalMediaName lyout paperName)
+    (vla-put-PaperUnits lyout 1)     ; acMillimeters
+    (vla-put-PlotRotation lyout 0)   ; ac90degrees
 
-  ;; Plot area
-  (vla-put-PlotType lyout 4)       ; acWindow
+    ;; Plot area
+    (vla-put-PlotType lyout 4)       ; acWindow
 
-  ;; Scale / Center
-  (vla-put-UseStandardScale lyout :vlax-true)
-  (vla-put-StandardScale lyout 0)  ; acScaleToFit
-  (vla-put-CenterPlot lyout :vlax-true)
+    ;; Scale / Center
+    (vla-put-UseStandardScale lyout :vlax-true)
+    (vla-put-StandardScale lyout 0)  ; acScaleToFit
+    (vla-put-CenterPlot lyout :vlax-true)
 
-  ;; Style / Lineweights
-  (vla-put-PlotWithLineweights lyout :vlax-true)
-  (vla-put-PlotWithPlotStyles lyout :vlax-true)
-  (vla-put-StyleSheet lyout styleSheet)
-  (vla-put-PlotHidden lyout :vlax-false)
+    ;; Style / Lineweights
+    (vla-put-PlotWithLineweights lyout :vlax-true)
+    (vla-put-PlotWithPlotStyles lyout :vlax-true)
+    (vla-put-StyleSheet lyout styleSheet)
+    (vla-put-PlotHidden lyout :vlax-false)
 
-  (if (= (vla-get-ModelType lyout) :vlax-false)
-    (vla-put-ScaleLineweights lyout :vlax-true)
-  )
+    (if (= (vla-get-ModelType lyout) :vlax-false)
+      (vla-put-ScaleLineweights lyout :vlax-true)
+    )
 
-  ;; Transparency
-  (setvar "PLOTTRANSPARENCYOVERRIDE" 2)
+    ;; Transparency
+    (setvar "PLOTTRANSPARENCYOVERRIDE" 2)
 
-  ;; nth 0 = Document
-  ;; nth 1 = Layout
-  ;; nth 2 = Plotter name
-  ;; nth 3 = Plot style
-  (list adoc lyout cfgName styleSheet)
+    ;; nth 0 = Document
+    ;; nth 1 = Layout
+    ;; nth 2 = Plotter name
+    ;; nth 3 = Plot style
+    (list adoc lyout cfgName styleSheet)
+  ;
 )
 
 (defun TA:PlotWindowPDF (box filename / preset doc lay points lower upper old-background result)
@@ -10867,7 +10869,7 @@
                                           (list
                                             (cons 0 "INSERT") ;type of object
                                             ; (cons 8 "000 - GRID")   ;kind of layer
-                                            (cons 2 "D5HU_FAKE")       ;kind of nameblock
+                                            (cons 2 "D5HU_FAKE,FAMELINE_MUST HAVE ATT AND DYN BLOCK")       ;kind of nameblock
                                             ; (cons 62 1)           ;kind of color call sign with color code index
                                           )
                                     )
@@ -10879,7 +10881,7 @@
                                           (list
                                             (cons 0 "INSERT") ;type of object
                                             ; (cons 8 "000 - GRID")   ;kind of layer
-                                            (cons 2 "D5HU_FAKE")       ;kind of nameblock
+                                            (cons 2 "D5HU_FAKE,FAMELINE_MUST HAVE ATT AND DYN BLOCK")       ;kind of nameblock
                                             ; (cons 62 1)           ;kind of color call sign with color code index
                                           )
                                     )
@@ -10887,6 +10889,7 @@
       )
       (sslength ss_pre_filter_set_xx_)
     )
+  ;
     ;preloop_and_while
       (setq ss_pre_filter_set_xx_i 0)
       (while (< ss_pre_filter_set_xx_i (sslength ss_pre_filter_set_xx_))
@@ -10903,7 +10906,8 @@
                         (LM:StringSubst "" "\\P" (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "DWG-NO")) 
                         " "
                         "[" 
-                        (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "TTL_HIDDEN_PREFIXNAME")
+                        ; (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "TTL_HIDDEN_PREFIXNAME")
+                        (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "TTL_PJ_PART-CODE")
                         "]"
                       ) 
                        ".pdf" 

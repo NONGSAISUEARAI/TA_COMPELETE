@@ -1,0 +1,42 @@
+เลขท่ีใบขอ BU2-DE-26110
+3. ในกรณจี า้ งขา้ งนอกผลติ จะตอ้ งใหแ้ นบรายระเอยี ดใหค้ รบถว้ น (ตามรายละเอยี ดแนบ) JO PJ25-031
+4. กรุณาแนบแบบเพอื่ ผลติ ทสี่ ามารถผลติ ได ้ / ประกอบได ้ / ตดิ ตงั้ ได ้ ทกุ ครงั้ 11 12 2026 NCCS
+วสั ดพุ ิเศษ/ความหนาพิเศษ ดา้ นท่ีตอ้ ง ราคาตน้ ทนุ
+edoc
+ความหนา ไดข้ อ้ มลู จากจดั ซือ้ (FL) กวา้ ง สงู ยาว CC SP PC Coat. ACP Coat. Other รหสั สเี ทียบ or RAL ชนิดของสี ย่ีหอ้ การพน่ สี ตอ่ หนว่ ย
+วสั ดพุ ิเศษ/ความหนาพิเศษ Coat.Other ดา้ นท่ีตอ้ ง ราคาตน้ ทนุ
+edoc
+ใบขอราคาวัสดุสนิ ค้าส่ังทาำ พเิ ศษ เพอื่ เสนอราคา
+ช่ือโครงการ MRT PURPLE LINE 4 STATION (PP17 - PP20) 1. กรุณากรอกขอ้ มูลตามรายละเอยี ดใหค้ รบถว้ น เพอื่ ผลติ
+ช่ือลกู คา้ CKST 2. สพี เิ ศษจะตอ้ งมพี นื้ ทพี่ น่ สขี นั้ ตา่ำ 1,000 ตร.ม. กาำ หนดการใช้งานวันที่
+สินค้าพิเศษ
+ลาำ ดบั วสั ดุ ขนาดชิน้ งาน (mm.) รหสั ของสมี าตรฐาน สที ่ีไมไ่ ชม่ าตรฐานตอ้ งการเทียบ
+รายการ / รหสั ชิน้ งาน จาำ นวน หนว่ ย หมายเหตุ
+ท่ี ช่ือวสั ดุ
+21 AL.2.0mm.thk.Sheet 870x1407mm. (PJ25-031-PP18-al.Upper-Border-LC-02) 1 Alu.sheet, MF 2.0 870 1407 S2300V PE or PC AKZO NOBEL 1 ดา้ น 1 ชิน้ PP18 UPPER BORDER
+22 AL.2.0mm.thk.Sheet 870x1443mm. (PJ25-031-PP18-al.Upper-Border-LC-03) 1 Alu.sheet, MF 2.0 870 1443 S2300V PE or PC AKZO NOBEL 1 ดา้ น 1 ชิน้ PP18 UPPER BORDER
+23 AL.2.0mm.thk.Sheet 870x1575mm. (PJ25-031-PP18-al.Upper-Border-LC-04) 1 Alu.sheet, MF 2.0 870 1575 S2300V PE or PC AKZO NOBEL 1 ดา้ น 2 ชิน้ PP18 UPPER BORDER
+24 AL.2.0mm.thk.Sheet 870x1138mm. (PJ25-031-PP18-al.Upper-Border-C-01) 1 Alu.sheet, MF 2.0 870 1138 S2300V PE or PC AKZO NOBEL 1 ดา้ น 4 ชิน้ PP18 UPPER BORDER
+25 AL.2.0mm.thk.Sheet 870x1162mm. (PJ25-031-PP18-al.Upper-Border-C-02) 1 Alu.sheet, MF 2.0 870 1162 S2300V PE or PC AKZO NOBEL 1 ดา้ น 12 ชิน้ PP18 UPPER BORDER
+26 AL.2.0mm.thk.Sheet 870x1786mm. (PJ25-031-PP18-al.Upper-Border-C-03) 1 Alu.sheet, MF 2.0 870 1786 S2300V PE or PC AKZO NOBEL 1 ดา้ น 32 ชิน้ PP18 UPPER BORDER
+27 AL.2.0mm.thk.Sheet 870x1882mm. (PJ25-031-PP18-al.Upper-Border-C-04) 1 Alu.sheet, MF 2.0 870 1882 S2300V PE or PC AKZO NOBEL 1 ดา้ น 20 ชิน้ PP18 UPPER BORDER
+28 AL.2.0mm.thk.Sheet 870x2278mm. (PJ25-031-PP18-al.Upper-Border-C-05) 1 Alu.sheet, MF 2.0 870 2278 S2300V PE or PC AKZO NOBEL 1 ดา้ น 8 ชิน้ PP18 UPPER BORDER
+29 AL.2.0mm.thk.Sheet 200x1162mm. (PJ25-031-PP18-Al.Lower-Border-RC-01) 1 Alu.sheet, MF 2.0 200 1162 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 4 ชิน้ PP18 LOWER BORDER
+30 AL.2.0mm.thk.Sheet 200x1481mm. (PJ25-031-PP18-Al.Lower-Border-RC-02) 1 Alu.sheet, MF 2.0 200 1481 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 1 ชิน้ PP18 LOWER BORDER
+31 AL.2.0mm.thk.Sheet 200x1517mm. (PJ25-031-PP18-Al.Lower-Border-RC-03) 1 Alu.sheet, MF 2.0 200 1517 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 1 ชิน้ PP18 LOWER BORDER
+32 AL.2.0mm.thk.Sheet 200x1650mm. (PJ25-031-PP18-Al.Lower-Border-RC-04) 1 Alu.sheet, MF 2.0 200 1650 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 2 ชิน้ PP18 LOWER BORDER
+33 AL.2.0mm.thk.Sheet 200x1162mm. (PJ25-031-PP18-Al.Lower-Border-LC-01) 1 Alu.sheet, MF 2.0 200 1162 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 4 ชิน้ PP18 LOWER BORDER
+34 AL.2.0mm.thk.Sheet 200x1481mm. (PJ25-031-PP18-Al.Lower-Border-LC-02) 1 Alu.sheet, MF 2.0 200 1481 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 1 ชิน้ PP18 LOWER BORDER
+35 AL.2.0mm.thk.Sheet 200x1517mm. (PJ25-031-PP18-Al.Lower-Border-LC-03) 1 Alu.sheet, MF 2.0 200 1517 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 1 ชิน้ PP18 LOWER BORDER
+36 AL.2.0mm.thk.Sheet 200x1650mm. (PJ25-031-PP18-Al.Lower-Border-LC-04) 1 Alu.sheet, MF 2.0 200 1650 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 2 ชิน้ PP18 LOWER BORDER
+37 AL.2.0mm.thk.Sheet 200x1138mm. (PJ25-031-PP18-Al.Lower-Border-C-01) 1 Alu.sheet, MF 2.0 200 1138 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 4 ชิน้ PP18 LOWER BORDER
+38 AL.2.0mm.thk.Sheet 200x1162mm. (PJ25-031-PP18-Al.Lower-Border-C-02) 1 Alu.sheet, MF 2.0 200 1162 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 12 ชิน้ PP18 LOWER BORDER
+39 AL.2.0mm.thk.Sheet 200x1786mm. (PJ25-031-PP18-Al.Lower-Border-C-03) 1 Alu.sheet, MF 2.0 200 1786 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 32 ชิน้ PP18 LOWER BORDER
+40 AL.2.0mm.thk.Sheet 200x1882mm. (PJ25-031-PP18-Al.Lower-Border-C-04) 1 Alu.sheet, MF 2.0 200 1882 SA-05611 WET-P or SP THAI PAINT 1 ดา้ น 20 ชิน้ PP18 LOWER BORDER
+Aluminium Extrusion , Steel Tube Or Steel Profile
+ลาำ ดบั วสั ดุ ขนาดชิน้ งาน (mm.) รหสั ของสมี าตรฐาน สที ่ีไมไ่ ชม่ าตรฐานตอ้ งการเทียบ
+รายการ / รหสั ชิน้ งาน จาำ นวน หนว่ ย หมายเหตุ
+ท่ี ช่ือวสั ดุ ความหนา ไดข้ อ้ มลู จากจดั ซือ้ (FL) กวา้ ง สงู ยาว Alu/Steel/Other SP PC Coat. Other รหสั สเี ทียบ or RAL ชนิดของสี ย่ีหอ้ การพน่ สี ตอ่ หนว่ ย
+ผขู้ อราคา ตะวนั ผตู้ รวจสอบ / อนมุ ตั ิ การตดิ ตงั้ วิธีการประกอบและตดิ ตงั้ ฝ้าเพดาน แผงบงั แดด ผนังหมุ้ อาคาร อนื่ ๆ ผใู้ หร้ าคา กาำ หนดเสรจ็
+วนั ท่ี 04/12/26 วนั ท่ี ตาำ แหนง่ ท่ีตดิ ตงั้ ภายในอาคาร ภายนอกอาคาร วนั ท่ี วนั เสรจ็ จรงิ
+FM-DE-CE-04 Rev.00 (10/10/60) แผน่ ท่ี 2/8
