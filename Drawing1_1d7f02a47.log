@@ -1,0 +1,41 @@
+[ AutoCAD - Fri Dec 18 11:08:15 2026  ]----------------------------------------
+Regenerating model.
+Drawing created using acadiso.dwt from AutoCAD profile: <<Unnamed Profile>>
+**** System Variable Changed ****
+2 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: (setq ct:secure (getvar "SECURELOAD"))
+0
+
+Command: (setvar "SECURELOAD" 0)
+0
+
+Command: _.NETLOAD
+Assembly file name: "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/CountTableAttributeBoxTests.dll"
+
+Command: COUNTATTBOXTEST
+
+TRACE disposing exploded
+TRACE disposed exploded
+TRACE disposed snapshot
+ATTBOX TEST ERROR: System.InvalidOperationException: Table contains no text to convert to Attributes.
+   at CountTableAttributeBox.Convert(Table table, Point3d destination, Transaction tr, Int32& attributes)
+   at TableAttributeBoxTests.Run()
+
+Command: (setvar "SECURELOAD" ct:secure)
+0
+
+Command: _.QUIT
+_Yes
+Really want to discard all changes to drawing? <N> _Yes
+
+Command: 
+.QUIT
+
+Command: 

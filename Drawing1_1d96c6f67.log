@@ -1,0 +1,41 @@
+[ AutoCAD - Fri Dec 18 14:00:46 2026  ]----------------------------------------
+Regenerating model.
+Drawing created using acadiso.dwt from AutoCAD profile: <<Unnamed Profile>>
+**** System Variable Changed ****
+2 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: (setq ct:secure (getvar "SECURELOAD"))
+0
+
+Command: (setvar "SECURELOAD" 0)
+0
+
+Command: (load "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/count-core-generated.lsp")
+C:TA:TABLE-ATTBOX
+
+Command: (princ (strcat "\nATTBOX_PRODUCTION_LOADER: " (if (count:loadattbox) "PASS" "FAIL")))
+_.NETLOAD Assembly file name: C:\Users\tawan.t\Documents\GitHub\TA_COMPELETE\LEE MAC Autolisp REF\CountTableAttributeBox.dll 
+Command: 
+ATTBOX_PRODUCTION_LOADER: PASS"\nATTBOX_PRODUCTION_LOADER: PASS"
+
+Command: (princ (strcat "\nATTBOX_SECOND_LOAD: " (if (count:loadattbox) "PASS" "FAIL")))
+
+ATTBOX_SECOND_LOAD: PASS"\nATTBOX_SECOND_LOAD: PASS"
+
+Command: (setvar "SECURELOAD" ct:secure)
+0
+
+Command: _.QUIT
+_Yes
+Really want to discard all changes to drawing? <N> _Yes
+
+Command: 
+.QUIT
+
+Command: 

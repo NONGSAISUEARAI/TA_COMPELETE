@@ -1,0 +1,532 @@
+[ AutoCAD - Fri Dec 18 14:25:22 2026  ]----------------------------------------
+Regenerating model.
+Drawing created using acadiso.dwt from AutoCAD profile: <<Unnamed Profile>>
+**** System Variable Changed ****
+2 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: (setq ct:root "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/")
+"C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/"
+
+Command: (setq ct:savepath (vl-filename-mktemp "count-lookup-" ct:root ""))
+"C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests\\count00q"
+
+Command: (vl-mkdir ct:savepath)
+T
+
+Command: (setq ct:secure (getvar "SECURELOAD"))
+0
+
+Command: (setq ct:olderror *error*)
+#<SUBR @000002347b475ca0 *ERROR*>
+
+Command: (defun *error* (msg) (setvar "SECURELOAD" ct:secure) (princ (strcat "\nTEST ERROR: " msg)) (princ))
+*ERROR*
+
+Command: (setvar "SECURELOAD" 0)
+0
+
+Command: (load (strcat ct:root "count-core-generated.lsp"))
+C:TA:TABLE-TRANSPOSE
+
+Command: (load (strcat ct:root "count-lookup-tests.lsp"))
+
+PASS exact literal wildcard value
+PASS case insensitive value
+PASS numeric value
+PASS typed value
+PASS value union
+PASS one property across block names
+PASS merge allowed values
+PASS all summary
+PASS integer summary
+PASS legacy preferences upgraded
+PASS legacy value upgraded
+TEST select second property; reject 99; choose value 1.
+--- Lookup properties ---
+  0 = Back
+  1 = Size
+  2 = Other
+Select Lookup number <1>: 99
+
+Enter a number from 0 to 2.
+Select Lookup number <1>: 2
+
+--- Other values ---
+  0 = All (separate row per used value)
+  1 = "X"
+Select Lookup value number <0>: 1
+
+PASS numbered property/value
+PASS saved identity
+TEST Enter twice should recall Other / X after reorder.
+--- Lookup properties ---
+  0 = Back
+  1 = Other
+  2 = Size
+Select Lookup number <1>: 
+
+--- Other values ---
+  0 = All (separate row per used value)
+  1 = "X"
+Select Lookup value number <1>: 
+
+PASS reordered default
+TEST accept remembered property and choose All.
+--- Lookup properties ---
+  0 = Back
+  1 = Other
+  2 = Size
+Select Lookup number <1>: 
+
+--- Other values ---
+  0 = All (separate row per used value)
+  1 = "X"
+Select Lookup value number <1>: 0
+
+PASS all selection
+PASS all saved
+TEST Back returns no filter.
+--- Lookup properties ---
+  0 = Back
+  1 = Other
+  2 = Size
+Select Lookup number <1>: 0
+
+PASS back
+PASS specific value match
+PASS specific value reject
+PASS All requires selected property
+PASS All includes any value
+PASS empty text value exists
+PASS per-name rendering fixture has 5 rows
+PASS total counts all 6 across block names
+PASS rendering fixture covers repeated values under different names
+PASS same name and value combine
+PASS representative preview is actual record
+PASS distinct values have distinct previews
+PASS CSV/text includes Name Lookup Count
+PASS specific Lookup value combines two block names
+PASS original Block count mode preserved
+PASS sort tied quantities retains rows
+PASS all names discovered
+PASS include multiple names
+PASS exclude names
+PASS case insensitive exact name
+PASS all names
+PASS old wildcard names
+Filter result: 4 of 6 block(s).
+PASS multiple names AND Lookup
+PASS initial selection retains all names
+Filter result: 1 of 6 block(s).
+PASS Lookup AND Name works in reverse order
+PASS filtered lookup report Name
+PASS name filter description
+PASS mixed-name preselection accepted
+TEST manual ssget accepts All mixed-name inserts, then Enter.
+Select blocks of any names; add/remove freely, then Enter <all>: 
+Select objects: _All
+6 found
+
+Select objects: 
+
+PASS manual mixed-name selection
+PASS manual selection retains three names
+TEST Name Include 1 and 3, then Enter.
+Name filter [Include/Exclude/All] <Include>: Include
+
+--- INCLUDE block names ---
+  0 = All names
+  1 [ ] CT-A
+  2 [ ] CT-B
+  3 [ ] CT-C
+Toggle name number; repeat for multiple names <Done>: 1
+
+--- INCLUDE block names ---
+  0 = All names
+  1 [X] CT-A
+  2 [ ] CT-B
+  3 [ ] CT-C
+Toggle name number; repeat for multiple names <Done>: 3
+
+--- INCLUDE block names ---
+  0 = All names
+  1 [X] CT-A
+  2 [ ] CT-B
+  3 [X] CT-C
+Toggle name number; repeat for multiple names <Done>: 
+
+PASS numbered multi-name menu
+TEST Name Exclude 2, then Enter.
+Name filter [Include/Exclude/All] <Include>: Exclude
+
+--- EXCLUDE block names ---
+  0 = All names
+  1 [ ] CT-A
+  2 [ ] CT-B
+  3 [ ] CT-C
+Toggle name number; repeat for multiple names <Done>: 2
+
+--- EXCLUDE block names ---
+  0 = All names
+  1 [ ] CT-A
+  2 [X] CT-B
+  3 [ ] CT-C
+Toggle name number; repeat for multiple names <Done>: 
+
+PASS numbered exclude menu
+TEST toggle same number twice leaves no included names.
+Name filter [Include/Exclude/All] <Include>: Include
+
+--- INCLUDE block names ---
+  0 = All names
+  1 [ ] CT-A
+  2 [ ] CT-B
+  3 [ ] CT-C
+Toggle name number; repeat for multiple names <Done>: 1
+
+--- INCLUDE block names ---
+  0 = All names
+  1 [X] CT-A
+  2 [ ] CT-B
+  3 [ ] CT-C
+Toggle name number; repeat for multiple names <Done>: 1
+
+--- INCLUDE block names ---
+  0 = All names
+  1 [ ] CT-A
+  2 [ ] CT-B
+  3 [ ] CT-C
+Toggle name number; repeat for multiple names <Done>: 
+
+PASS toggle removes name
+PASS no included names matches none
+TEST 0 restores All names.
+Name filter [Include/Exclude/All] <Include>: Include
+
+--- INCLUDE block names ---
+  0 = All names
+  1 [X] CT-A
+  2 [ ] CT-B
+  3 [ ] CT-C
+Toggle name number; repeat for multiple names <Done>: 0
+
+PASS zero restores all
+PASS Block first then Lookup ascending
+PASS Block first then Lookup descending
+PASS quantity sort for other outputs preserved
+PASS equal sort keys keep every row
+PASS merge names with title keeps header separate
+PASS merge names without title keeps header separate
+PASS merge preset disabled
+PASS single row never merges
+PASS empty report never merges
+PASS descending names handle trailing multirow group
+PASS separated equal names never merge across other blocks
+TEST Dynamic Distance, choose value 200.
+--- Dynamic Parameter properties ---
+  0 = Back
+  1 = Distance
+  2 = Flip state
+Select Dynamic Parameter number <1>: 1
+
+--- Distance values ---
+  0 = All (separate row per used value)
+  1 = 100
+  2 = 200
+Values include AllowedValues and current values from the selected blocks.
+Select Dynamic Parameter value number <0>: 2
+
+PASS Dynamic numbered property and numeric value
+PASS Dynamic preference saved
+PASS Lookup preference remains independent
+TEST Dynamic Enter twice recalls property and value after both lists reorder.
+--- Dynamic Parameter properties ---
+  0 = Back
+  1 = Flip state
+  2 = Distance
+Select Dynamic Parameter number <2>: 
+
+--- Distance values ---
+  0 = All (separate row per used value)
+  1 = 200
+  2 = 100
+Values include AllowedValues and current values from the selected blocks.
+Select Dynamic Parameter value number <1>: 
+
+PASS Dynamic remembers identity after reordering
+TEST Dynamic Flip state All.
+--- Dynamic Parameter properties ---
+  0 = Back
+  1 = Flip state
+  2 = Distance
+Select Dynamic Parameter number <2>: 1
+
+--- Flip state values ---
+  0 = All (separate row per used value)
+  1 = 0
+  2 = 1
+Values include AllowedValues and current values from the selected blocks.
+Select Dynamic Parameter value number <0>: 0
+
+PASS Dynamic All selection
+PASS Dynamic filter summary
+Filter result: 4 of 6 block(s).
+PASS Dynamic filters numeric values across names
+Filter result: 1 of 6 block(s).
+PASS Name Lookup Dynamic combine with AND
+PASS Dynamic All groups by selected value only
+PASS Dynamic All keeps total quantity
+PASS Dynamic numeric cell value
+PASS Dynamic report heading
+PASS combined report retains distinct parameter combinations
+PASS combined report quantity
+PASS combined report keeps separate typed values
+PASS combined report separate headings
+PASS tuple values distinguish numeric from text
+PASS Dynamic disabled retains legacy report
+PASS Attribute catalog discovers all Tags
+PASS Attribute values union across block names
+PASS Attribute catalog includes empty value
+PASS Attribute catalog empty selection
+TEST Attribute Tag CODE, choose literal A*.
+--- Attribute Tag properties ---
+  0 = Back
+  1 = CODE
+  2 = NOTE
+  3 = MATERIAL
+Select Attribute Tag number <1>: 1
+
+--- CODE values ---
+  0 = All (any value; Tag must exist)
+  1 = "A*"
+  2 = "A1"
+Select Attribute Tag value number <0>: 1
+
+PASS Attribute numbered Tag and value
+PASS Attribute saved value
+TEST Attribute Enter twice recalls CODE / A*.
+--- Attribute Tag properties ---
+  0 = Back
+  1 = CODE
+  2 = NOTE
+  3 = MATERIAL
+Select Attribute Tag number <1>: 
+
+--- CODE values ---
+  0 = All (any value; Tag must exist)
+  1 = "A*"
+  2 = "A1"
+Select Attribute Tag value number <1>: 
+
+PASS Attribute recalls selection
+TEST Attribute NOTE choose empty string value.
+--- Attribute Tag properties ---
+  0 = Back
+  1 = CODE
+  2 = NOTE
+  3 = MATERIAL
+Select Attribute Tag number <1>: 2
+
+--- NOTE values ---
+  0 = All (any value; Tag must exist)
+  1 = ""
+Select Attribute Tag value number <0>: 1
+
+PASS Attribute empty value selectable
+TEST Attribute CODE All.
+--- Attribute Tag properties ---
+  0 = Back
+  1 = CODE
+  2 = NOTE
+  3 = MATERIAL
+Select Attribute Tag number <2>: 1
+
+--- CODE values ---
+  0 = All (any value; Tag must exist)
+  1 = "A*"
+  2 = "A1"
+Select Attribute Tag value number <1>: 0
+
+PASS Attribute All selectable
+TEST Attribute Back.
+--- Attribute Tag properties ---
+  0 = Back
+  1 = CODE
+  2 = NOTE
+  3 = MATERIAL
+Select Attribute Tag number <1>: 0
+
+PASS Attribute Back returns no change
+PASS Attribute preferences isolated from Lookup
+PASS Attribute preferences isolated from Dynamic
+PASS Attribute All filter summary
+PASS Attribute matching treats asterisk literally
+PASS Attribute All requires selected Tag
+PASS Attribute case-insensitive Tag and value
+Filter result: 2 of 6 block(s).
+PASS Attribute filters exact selected value
+Filter result: 4 of 6 block(s).
+PASS Attribute All excludes blocks without Tag
+Filter result: 1 of 6 block(s).
+PASS Attribute Name Lookup Dynamic combine with AND
+PASS category columns have fixed order
+PASS three category table headings
+PASS three category report total
+PASS three category report distinct rows
+PASS three categories produce separate text cells
+PASS table columns equal text cells plus Preview
+PASS table value cells exclude Name and Preview
+PASS file headings also keep separate categories
+PASS Attribute-only report has own column
+PASS Attribute-only All counts refs with selected Tag
+PASS Attribute-only value shown
+PASS unselected categories do not add columns
+PASS legacy headings unchanged
+PASS legacy optional columns unchanged
+PASS literal separator in value remains one cell
+PASS different Attribute value splits otherwise identical rows
+PASS splitting Attribute preserves total quantity
+PASS empty Attribute cells still count all refs
+PASS empty Attribute stays a real blank cell
+PASS sort multi-column report Block first
+PASS numeric Dynamic cells sort numerically
+PASS merge ranges still apply only to Name
+PASS real Preview retains representative source reference
+PASS source reference preserved when quantities combine
+PASS 1:1 Preview 1900 mm plus margins
+PASS 1:10 Preview 190 mm plus margins
+PASS non-uniform source size kept in cell sizing
+PASS Preview scale 1:1 accepted
+PASS Preview scale 1:10 accepted
+PASS nil restores legacy auto-fit
+PASS zero Preview scale disables Preview
+Invalid count:preview_scale; using 1.0. Use 0 to hide, nil for auto-fit, or a positive scale.
+PASS invalid Preview scale falls back to 1:1
+PASS nil table scale follows 1:10 Preview
+PASS nil table scale follows enlarged Preview
+PASS nil table scale follows 1:1 Preview
+PASS both nil avoid circular scale dependency
+PASS explicit table scale remains independent
+Invalid count:table-scale; using 1.0. Use nil to follow Preview or a positive number.
+PASS invalid explicit table scale falls back safely
+PASS Preview rotation T preserves source mode
+PASS Preview rotation zero is explicit horizontal angle
+PASS Preview rotation accepts negative degrees
+PASS 90 degrees converts to radians
+PASS negative degrees normalize clockwise
+PASS full revolutions normalize
+Invalid count:preview_rotation; using T. Use T for source angle or a number in degrees.
+PASS invalid rotation setting falls back to source
+PASS round numeric Dynamic values before comparison
+PASS different rounded values remain distinct
+PASS round positive decimal values
+PASS round negative decimal values
+PASS numeric output matches grouping precision
+PASS fractional output rounds without extra zeros
+PASS rounded negative zero displays as zero
+PASS menu catalog collapses numeric noise
+PASS text numeric Attribute identities unchanged
+PASS text decimal Attribute identities unchanged
+PASS large values round without FIX overflow
+Filter result: 6 of 6 block(s).
+PASS rounded Dynamic filter includes all six refs
+PASS rounded report combines noisy lengths across all names
+PASS rounded report count preserved
+PASS rounded report outputs canonical length and quantity
+PASS remembered raw numeric choice matches new precision
+PASS changing precision changes numeric comparison
+PASS zero decimal places supported
+PASS nil restores exact numeric comparison
+PASS nil report preserves distinct original values
+PASS invalid precision safely uses two decimals
+PASS zero overrides visible Preview column
+PASS zero works with a hidden Preview setting
+PASS nil table scale with disabled Preview uses 1:1
+PASS no Preview filtered table keeps parameter columns
+PASS no Preview legacy table retains name and quantity
+PASS explicit table scale works with disabled Preview
+PASS nil Preview scale still enables auto-fit column
+PASS positive Preview scale still shows Preview
+PASS Name preset zero hides Name
+PASS Name hidden disables leading column and Name merging
+PASS Name hidden keeps Preview and separate category headings
+PASS Name and Preview both hidden keep only data columns
+PASS Name hidden text row has only separate values and Count
+PASS Name hidden table header and cell counts align
+PASS legacy Block Name also hides
+PASS legacy Name and Preview hidden leaves Count
+PASS legacy rows hide block name text
+PASS hiding Name preserves underlying group names
+PASS Name preset one restores Name
+PASS Name preset one restores all headings
+PASS Lookup only combines matching values across block names
+PASS Lookup ignores unselected differing Dynamic values
+PASS Lookup grouped source names retained as metadata
+PASS legacy Lookup entry point also combines names
+PASS Dynamic only ignores unselected Lookup values and names
+PASS Dynamic value 100 counts four refs across two names
+PASS Dynamic representative Preview and source remain available
+PASS Attribute only combines all six refs into one row
+PASS Attribute only ignores unselected names Lookup Dynamic and other Tags
+PASS Attribute combined Name lists all contributing names
+PASS two selected fields group by that tuple only
+PASS two selected fields preserve total Count
+PASS Attribute plus Dynamic ignores unselected Lookup
+PASS three selected fields retain distinct tuples
+Filter result: 4 of 6 block(s).
+PASS Name filter limits input without splitting Attribute Count
+PASS hidden Name and Preview do not change selected grouping
+PASS shown Name and Preview do not change selected grouping
+PASS no selected field retains ordinary per-block counting
+PASS number preset one enables No column
+PASS number header is first before Name and Preview
+PASS numbers begin at one after sorting
+PASS numbers run through final row
+PASS number is not Count
+PASS descending sort starts numbering at one
+PASS Name merge index moves past No
+PASS Preview index moves past No and Name
+PASS table body cells do not duplicate number
+PASS numbered table headers and text cells align
+PASS No remains visible when Name and Preview are hidden
+PASS Preview index with hidden Name stays after No
+PASS legacy Count-only report includes sequence
+PASS number preset zero disables No column
+PASS Preview without No and Name returns to first column
+PASS number setting does not change grouped counts
+PASS width kinds match visible column order
+PASS width helper body has Preview placeholder in correct position
+PASS width helper headers and cells have same length
+PASS independent widths applied in semantic order
+PASS explicit widths do not multiply with table text scale
+PASS width kinds track hidden Name and Preview
+PASS hidden columns do not shift Attribute or Count widths
+PASS normal Block Name reports use Name width preset
+PASS automatic width returns one width per visible column
+PASS automatic width uses individual text lengths
+PASS automatic Preview gets practical image space
+PASS manual and automatic widths mix
+Invalid column width for ATTRIBUTE; using automatic width.
+PASS zero column width falls back to auto instead of hiding
+COUNT_LOOKUP_TESTS: 232 passed, 0 failed.
+
+Command: (setvar "SECURELOAD" ct:secure)
+0
+
+Command: (setq *error* ct:olderror)
+#<SUBR @000002347b475ca0 *ERROR*>
+
+Command: _.QUIT
+_Yes
+Really want to discard all changes to drawing? <N> _Yes
+
+Command: 
+.QUIT
+
+Command: 

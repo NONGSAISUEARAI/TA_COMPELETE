@@ -1,0 +1,9 @@
+(setq ct:secure (getvar "SECURELOAD"))
+(setvar "SECURELOAD" 0)
+(load "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/count-core-generated.lsp")
+(princ (strcat "\nROW_ATTBOX_PRODUCTION_LOADER: " (if (count:loadrowattbox) "PASS" "FAIL")))
+(princ (strcat "\nROW_ATTBOX_SECOND_LOAD: " (if (count:loadrowattbox) "PASS" "FAIL")))
+(setvar "SECURELOAD" ct:secure)
+_.QUIT
+_Yes
+

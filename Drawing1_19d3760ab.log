@@ -1,0 +1,38 @@
+[ AutoCAD - Fri Dec 18 10:47:38 2026  ]----------------------------------------
+Regenerating model.
+Drawing created using acadiso.dwt from AutoCAD profile: <<Unnamed Profile>>
+**** System Variable Changed ****
+2 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: (setq ct:secure (getvar "SECURELOAD"))
+0
+
+Command: (setvar "SECURELOAD" 0)
+0
+
+Command: _.NETLOAD
+Assembly file name: "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/CountTableTranspose.dll"
+
+Command: COUNTTABLETRANSPOSETEST
+
+COUNT_TABLE_TRANSPOSE_TESTS: 36 passed, 0 failed
+
+Command: (setvar "SECURELOAD" ct:secure)
+0
+
+Command: _.QUIT
+_Yes
+Really want to discard all changes to drawing? <N> _Yes
+
+Command: 
+.QUIT
+
+Command: 
+**** System Variable Changed ****
+1 of the monitored system variables has changed from the preferred value. Use SYSVARMONITOR command to view changes.

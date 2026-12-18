@@ -1,0 +1,104 @@
+[ AutoCAD - Fri Dec 18 13:54:32 2026  ]----------------------------------------
+Regenerating model.
+Drawing created using acadiso.dwt from AutoCAD profile: <<Unnamed Profile>>
+**** System Variable Changed ****
+2 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: (setq ct:secure (getvar "SECURELOAD"))
+0
+
+Command: (setvar "SECURELOAD" 0)
+0
+
+Command: _.NETLOAD
+Assembly file name: "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/CountTableAttributeBoxTests.dll"
+
+Command: COUNTATTCELLTEST
+
+COUNT_ATTCELL_TESTS: 199 passed, 0 failed
+
+Command: (load "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/count-core-generated.lsp")
+C:TA:TABLE-ATTBOX
+
+Command: (setq count:attbox-header nil)
+nil
+
+Command: COUNTATTCELLFIXTURE
+
+Command: _.UCS
+
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: _Origin
+
+Specify new origin point <0,0,0>: 100,200,0
+
+Command: (setq ct:table (entlast))
+<Entity name: 2133eadfd30>
+
+Command: (setq ct:picks (list (list ct:table (trans '(100 -30 0) 0 1)) (list ct:table (trans '(100 -50 0) 0 1)) (list ct:table (trans '(100 -70 0) 0 1))))
+((<Entity name: 2133eadfd30> (0.0 -230.0 0.0)) (<Entity name: 2133eadfd30> (0.0 -250.0 0.0)) (<Entity name: 2133eadfd30> (0.0 -270.0 0.0)))
+
+Command: (defun count:pickattboxcell (/ pick) (setq pick (car ct:picks) ct:picks (cdr ct:picks)) pick)
+COUNT:PICKATTBOXCELL
+
+Command: TA:table-attbox
+
+Cell R2 C1 = PANEL_CODE
+1 = ATT Header / 0 = ATT Value <1>: 2
+
+Enter 1 for Header or 0 for Value.
+1 = ATT Header / 0 = ATT Value <1>: 1
+
+Header base Tag <PANEL_CODE>: 
+
+Place the first cell box (following boxes keep the cell layout): 1000,1000,0
+
+Selected HEADER_PANEL_CODE (1 cells).
+Cell R3 C1 = 001.50
+1 = ATT Header / 0 = ATT Value <0>: 0
+
+Value base Tag <PANEL_CODE>: 
+
+Selected PANEL_CODE (2 cells).
+Cell R4 C1 = MEGA
+1 = ATT Header / 0 = ATT Value <0>: 0
+
+Value base Tag <PANEL_CODE>: 
+
+Selected PANEL_CODE (3 cells).TA:table-attbox-cell-core 
+Created 3 Attribute cell boxes. Use EATTEDIT to edit; U to undo this set.
+Command: 
+
+Command: COUNTATTCELLVERIFY
+
+ATTCELL_WORKFLOW: PASS
+
+Command: _.UNDO
+Current settings: Auto = On, Control = All, Combine = Yes, Layer = Yes
+Enter the number of operations to undo or [Auto/Control/BEgin/End/Mark/Back] <1>: 1
+TA:TABLE-ATTBOX 
+Command: COUNTATTCELLUNDOVERIFY
+
+ATTCELL_ONE_UNDO: PASS
+
+Command: (princ (strcat "\nATTCELL_MEMORY: " (if (= count:attbox-header "PANEL_CODE") "PASS" "FAIL")))
+
+ATTCELL_MEMORY: PASS"\nATTCELL_MEMORY: PASS"
+
+Command: (setvar "SECURELOAD" ct:secure)
+0
+
+Command: _.QUIT
+_Yes
+Really want to discard all changes to drawing? <N> _Yes
+
+Command: 
+.QUIT
+
+Command: 

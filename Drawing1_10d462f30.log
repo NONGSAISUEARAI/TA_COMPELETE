@@ -1,0 +1,72 @@
+[ AutoCAD - Fri Dec 18 10:53:34 2026  ]----------------------------------------
+Regenerating model.
+Drawing created using acadiso.dwt from AutoCAD profile: <<Unnamed Profile>>
+**** System Variable Changed ****
+2 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: (setq ct:secure (getvar "SECURELOAD"))
+0
+
+Command: (setvar "SECURELOAD" 0)
+0
+
+Command: _.NETLOAD
+Assembly file name: "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/CountTableTransposeTests.dll"
+
+Command: COUNTTABLETRANSPOSETEST
+
+COUNT_TABLE_TRANSPOSE_TESTS: 42 passed, 0 failed
+
+Command: (load "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/count-core-generated.lsp")
+C:TA:TABLE-TRANSPOSE
+
+Command: (princ (list "TRANSPOSE_FUNCTION_TYPE" (type TA-COUNT-TRANSPOSE)))
+(TRANSPOSE_FUNCTION_TYPE EXRXSUBR)("TRANSPOSE_FUNCTION_TYPE" EXRXSUBR)
+
+Command: (princ (strcat "\nTRANSPOSE_LOADER: " (if (count:loadtranspose) "PASS" "FAIL")))
+
+TRANSPOSE_LOADER: PASS"\nTRANSPOSE_LOADER: PASS"
+
+Command: COUNTTRANSPOSEFIXTURE
+
+Command: TA:table-transpose
+_.UNDO Current settings: Auto = On, Control = All, Combine = Yes, Layer = Yes
+Enter the number of operations to undo or [Auto/Control/BEgin/End/Mark/Back] <1>: _Begin 
+Select table to transpose: _Last
+Regenerating model.
+
+Table transposed. Run again to switch back; UNDO restores the previous table._.UNDO Current settings: Auto = On, Control = All, Combine = Yes, Layer = Yes
+Enter the number of operations to undo or [Auto/Control/BEgin/End/Mark/Back] <1>: _End 
+Command: 
+Command: COUNTTRANSPOSEVERIFY
+
+TRANSPOSE_WRAPPER_EDIT: PASS
+
+Command: _.UNDO
+Current settings: Auto = On, Control = All, Combine = Yes, Layer = Yes
+Enter the number of operations to undo or [Auto/Control/BEgin/End/Mark/Back] <1>: 1
+
+Start of Group encountered.
+Must enter UNDO END to go back further.
+
+Command: COUNTTRANSPOSEUNDOVERIFY
+
+TRANSPOSE_WRAPPER_UNDO: FAIL
+
+Command: (setvar "SECURELOAD" ct:secure)
+0
+
+Command: _.QUIT
+_Yes
+Really want to discard all changes to drawing? <N> _Yes
+
+Command: 
+.QUIT
+
+Command: 

@@ -1,0 +1,29 @@
+[ AutoCAD - Fri Dec 18 10:48:49 2026  ]----------------------------------------
+Regenerating model.
+Drawing created using acadiso.dwt from AutoCAD profile: <<Unnamed Profile>>
+**** System Variable Changed ****
+2 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: (setq ct:secure (getvar "SECURELOAD"))
+0
+
+Command: (setvar "SECURELOAD" 0)
+0
+
+Command: _.NETLOAD
+Assembly file name: "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/CountTableTranspose.dll"
+Cannot load assembly. Error details: System.BadImageFormatException: Bad IL format. The format of the file 'C:\Users\tawan.t\Documents\GitHub\TA_COMPELETE\LEE MAC Autolisp REF\CountTableTranspose.dll' is invalid.
+   at System.Runtime.Loader.AssemblyLoadContext.LoadFromAssemblyPath(String assemblyPath)
+   at System.Reflection.Assembly.LoadFrom(String assemblyFile)
+   at Autodesk.AutoCAD.Runtime.ExtensionLoader.Load(String fileName)
+   at Autodesk.AutoCAD.ApplicationServices.ExtensionLoader.Load(String fileName)
+   at loadmgd()
+Command: COUNTTABLETRANSPOSETEST
+Unknown command "COUNTTABLETRANSPOSETEST".  Press F1 for help.
+

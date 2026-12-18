@@ -1,0 +1,118 @@
+[ AutoCAD - Fri Dec 18 11:06:39 2026  ]----------------------------------------
+Regenerating model.
+Drawing created using acadiso.dwt from AutoCAD profile: <<Unnamed Profile>>
+**** System Variable Changed ****
+2 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: (setq ct:secure (getvar "SECURELOAD"))
+0
+
+Command: (setvar "SECURELOAD" 0)
+0
+
+Command: _.NETLOAD
+Assembly file name: "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/CountTableAttributeBoxTests.dll"
+
+Command: COUNTATTBOXTEST
+
+TRACE before MText R001_C001
+TRACE before assignment
+TRACE assigned
+TRACE disposed copy
+TRACE before MText R002_C001
+TRACE before assignment
+TRACE assigned
+TRACE disposed copy
+TRACE before MText R002_C002
+TRACE before assignment
+TRACE assigned
+TRACE disposed copy
+TRACE before MText R002_C003
+TRACE before assignment
+TRACE assigned
+TRACE disposed copy
+TRACE before MText R002_C004
+TRACE before assignment
+TRACE assigned
+TRACE disposed copy
+TRACE before MText R003_C001
+TRACE before assignment
+TRACE assigned
+TRACE disposed copy
+TRACE before MText R003_C003
+TRACE before assignment
+TRACE assigned
+TRACE disposed copy
+TRACE before MText R003_C004
+TRACE before assignment
+TRACE assigned
+TRACE disposed copy
+TRACE before MText R004_C003
+TRACE before assignment
+TRACE assigned
+TRACE disposed copy
+TRACE before MText R004_C004
+TRACE before assignment
+TRACE assigned
+TRACE disposed copy
+TRACE before MText R005_C001
+TRACE before assignment
+TRACE assigned
+TRACE disposed copy
+TRACE before MText R005_C003
+TRACE before assignment
+TRACE assigned
+TRACE disposed copy
+TRACE disposing exploded
+TRACE disposed exploded
+TRACE disposed snapshot
+TRACE new reference
+TRACE ref props
+TRACE reference R001_C001
+TRACE reference R002_C001
+TRACE reference R002_C002
+TRACE reference R002_C003
+TRACE reference R002_C004
+TRACE reference R003_C001
+TRACE reference R003_C003
+TRACE reference R003_C004
+TRACE reference R004_C003
+TRACE reference R004_C004
+TRACE reference R005_C001
+TRACE reference R005_C003
+EXPECTED Block Data (3400,1975,0)
+ACTUAL R001_C001 Block Data (3400,1981,0)
+ACTUAL R002_C001 Name (3100,1929.5,0)
+ACTUAL R002_C002 Preview (3300,1929.5,0)
+ACTUAL R002_C003 Attribute (3500,1929.5,0)
+ACTUAL R002_C004 Count (3700,1929.5,0)
+ACTUAL R003_C001 BLOCK A (3100,1903,0)
+ACTUAL R003_C003 001.50 (3500,1904.5,0)
+ACTUAL R003_C004 340 (3700,1903,0)
+ACTUAL R004_C003 RED
+Line 2 (3500,1850.334936490539,0)
+ACTUAL R004_C004 0 (3700,1850.334936490539,0)
+ACTUAL R005_C001 \U+0E20\U+0E32\U+0E29\U+0E32\U+0E44\U+0E17\U+0E22 (3100,1800.334936490539,0)
+ACTUAL R005_C003 LINE A
+LINE B (3500,1800.334936490539,0)
+ATTBOX TEST ERROR: System.InvalidOperationException: text position
+   at TableAttributeBoxTests.Check(Boolean ok, String label, Int32& passed)
+   at TableAttributeBoxTests.Run()
+
+Command: (setvar "SECURELOAD" ct:secure)
+0
+
+Command: _.QUIT
+_Yes
+Really want to discard all changes to drawing? <N> _Yes
+
+Command: 
+.QUIT
+
+Command: 

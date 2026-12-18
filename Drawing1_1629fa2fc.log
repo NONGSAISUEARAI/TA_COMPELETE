@@ -1,0 +1,84 @@
+[ AutoCAD - Fri Dec 18 14:44:12 2026  ]----------------------------------------
+Regenerating model.
+Drawing created using acadiso.dwt from AutoCAD profile: <<Unnamed Profile>>
+**** System Variable Changed ****
+2 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: (setq ct:secure (getvar "SECURELOAD"))
+0
+
+Command: (setvar "SECURELOAD" 0)
+0
+
+Command: _.NETLOAD
+Assembly file name: "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/CountTableRowAttributeBoxTests.dll"
+
+Command: ROWATTBOXTEST
+
+ROW_ATTBOX_TESTS: 284 passed, 0 failed
+
+Command: (load "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/count-core-generated.lsp")
+C:TA:TABLE-ATTBOX
+
+Command: (setq count:attbox-header-tags '("HEADER_NO_VAL" "HEADER_PART_CODE" "HEADER_COUNT") count:attbox-value-tags '("VAL_NO" "VAL_PART_CODE" "VAL_COUNT") count:attbox-header-row nil count:attbox-first-value-row nil count:attbox-row-gap 0.0)
+0.0
+
+Command: ROWATTBOXFIXTURE
+
+Command: _.UCS
+
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: _Origin
+
+Specify new origin point <0,0,0>: 100,200,0
+
+Command: (setq ct:table (entlast))
+<Entity name: 2d2aaac4ef0>
+
+Command: (defun count:rowattbox-select () (list ct:table '(0 0 0)))
+COUNT:ROWATTBOX-SELECT
+
+Command: TA:table-attbox
+
+1: ASSEMBLY PART TABLE |  | 
+2: No. | PANEL_CODE | Count
+3: 1 | 001.50 | 340
+4: 2 | \U+0E20\U+0E32\U+0E29\U+0E32\U+0E44\U+0E17\U+0E22  LINE 2 | 34
+5: 3 | RIVET 4-4 | 0
+Header row <2>: 2
+
+Place first row ATT box (original Table is kept): 1000,1000,0
+TA:table-row-attbox-core Regenerating model.
+
+Created 3 row blocks with matching Header/Value Tags. Original table kept. U = undo this conversion.
+Command: 
+
+Command: ROWATTBOXVERIFY
+
+ROW_ATTBOX_WORKFLOW: PASS
+
+Command: _.UNDO
+Current settings: Auto = On, Control = All, Combine = Yes, Layer = Yes
+Enter the number of operations to undo or [Auto/Control/BEgin/End/Mark/Back] <1>: 1
+TA:TABLE-ATTBOX 
+Command: ROWATTBOXUNDOVERIFY
+
+ROW_ATTBOX_ONE_UNDO: PASS
+
+Command: (setvar "SECURELOAD" ct:secure)
+0
+
+Command: _.QUIT
+_Yes
+Really want to discard all changes to drawing? <N> _Yes
+
+Command: 
+.QUIT
+
+Command: 

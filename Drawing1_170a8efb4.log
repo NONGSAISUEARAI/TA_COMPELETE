@@ -1,0 +1,83 @@
+[ AutoCAD - Fri Dec 18 15:14:28 2026  ]----------------------------------------
+Regenerating model.
+Drawing created using acadiso.dwt from AutoCAD profile: <<Unnamed Profile>>
+**** System Variable Changed ****
+2 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: (setq tx:secure (getvar "SECURELOAD") tx:pickfirst (getvar "PICKFIRST"))
+1
+
+Command: (setvar "SECURELOAD" 0)
+0
+
+Command: (setvar "PICKFIRST" 1)
+1
+
+Command: _.NETLOAD
+Assembly file name: "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/TextSelectionAttributeBoxV2Tests.dll"
+
+Command: TEXTATTBOXTEST
+
+TEXT ATTBOX TEST ERROR: Autodesk.AutoCAD.Runtime.Exception: eInvalidKey
+   at Autodesk.AutoCAD.Runtime.Interop.ThrowExceptionForErrorStatus(Int32 errorStatus)
+   at Autodesk.AutoCAD.Colors.Transparency.get_Alpha()
+   at TextSelectionAttributeBox.Appearance(Entity e)
+   at TextSelectionAttributeBox.Signature(Entity e)
+   at TextSelectionAttributeBox.Matches(BlockTableRecord existing, BlockTableRecord candidate, Transaction tr)
+   at TextSelectionAttributeBox.Create(ObjectId[] ids, String[] tags, Matrix3d ucs, Double tolerance, Boolean replace, Transaction tr, String blockName)
+   at TextSelectionAttributeBoxTests.ReuseTests(Database db, Int32& pass)
+   at TextSelectionAttributeBoxTests.Run()
+
+Command: (load "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/TA_TextAttBox.lsp")
+
+TA:text-attbox - preselected TEXT/MTEXT + Polyline -> Attribute block.
+
+Command: TEXTATTBOXFIXTURE
+
+Command: (sssetfirst nil (ssget "_X" '((0 . "TEXT,MTEXT,LWPOLYLINE,POLYLINE"))))
+(nil <Selection set: 2>)
+
+Command: TA:text-attbox
+
+1. HEADER_NO_VAL = No.
+2. HEADER_PART_CODE = PANEL_CODE
+3. HEADER_COUNT = Count
+4. VAL_NO = 001.50
+5. VAL_PART_CODE = MEGA
+6. VAL_COUNT = 340  LINE 2TA:text-attbox-core-v2 
+ATT Block: TA_ATTBOXRegenerating model.
+
+Created one ATT block. EATTEDIT = edit values; U = undo.
+Command: 
+Command: TEXTATTBOXVERIFY
+
+TEXT_ATTBOX_SSGI: PASS
+
+Command: _.UNDO
+Current settings: Auto = On, Control = All, Combine = Yes, Layer = Yes
+Enter the number of operations to undo or [Auto/Control/BEgin/End/Mark/Back] <1>: 1
+TA:TEXT-ATTBOX 
+Command: TEXTATTBOXUNDOVERIFY
+
+TEXT_ATTBOX_ONE_UNDO: PASS
+
+Command: (setvar "SECURELOAD" tx:secure)
+0
+
+Command: (setvar "PICKFIRST" tx:pickfirst)
+1
+
+Command: _.QUIT
+_Yes
+Really want to discard all changes to drawing? <N> _Yes
+
+Command: 
+.QUIT
+
+Command: 

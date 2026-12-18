@@ -1,0 +1,56 @@
+[ AutoCAD - Fri Dec 18 10:57:22 2026  ]----------------------------------------
+Regenerating model.
+Drawing created using acadiso.dwt from AutoCAD profile: <<Unnamed Profile>>
+**** System Variable Changed ****
+2 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: (setq ct:secure (getvar "SECURELOAD"))
+1
+
+Command: (setvar "SECURELOAD" 0)
+0
+
+Command: _.NETLOAD
+Assembly file name: "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/CountTableTransposeTests.dll"
+
+Command: COUNTTABLETRANSPOSETEST
+
+COUNT_TABLE_TRANSPOSE_TESTS: 42 passed, 0 failed
+
+Command: (load "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/count-core-generated.lsp")
+C:TA:TABLE-TRANSPOSE
+
+Command: (princ (strcat "\nTRANSPOSE_LOADER: " (if (count:loadtranspose) "PASS" "FAIL")))
+
+TRANSPOSE_LOADER: PASS"\nTRANSPOSE_LOADER: PASS"
+
+Command: COUNTTRANSPOSEFIXTURE
+
+Command: TA:table-transpose
+TA:table-transpose-core 
+Select table to transpose: _Last
+Regenerating model.
+
+Table transposed. Run again to switch back; UNDO restores the previous table.
+Command: COUNTTRANSPOSEVERIFY
+
+TRANSPOSE_WRAPPER_EDIT: PASS
+
+Command: _.UNDO
+Current settings: Auto = On, Control = All, Combine = Yes, Layer = Yes
+Enter the number of operations to undo or [Auto/Control/BEgin/End/Mark/Back] <1>: 1
+TA:TABLE-TRANSPOSE 
+Command: COUNTTRANSPOSEUNDOVERIFY
+
+TRANSPOSE_WRAPPER_UNDO: PASS
+
+Command: (setvar "SECURELOAD" ct:secure)
+LISP command is not available.
+
+Command: 

@@ -1,0 +1,8 @@
+(setq tx:secure (getvar "SECURELOAD"))
+(setvar "SECURELOAD" 0)
+(load "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/TA_TextAttBox.lsp")
+(princ (strcat "\nTEXT_ATTBOX_LOADER: " (if (ta:text-attbox-load) "PASS" "FAIL")))
+(setvar "SECURELOAD" tx:secure)
+_.QUIT
+_Yes
+

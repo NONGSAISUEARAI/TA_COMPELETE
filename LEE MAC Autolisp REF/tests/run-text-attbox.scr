@@ -1,0 +1,19 @@
+(setq tx:secure (getvar "SECURELOAD") tx:pickfirst (getvar "PICKFIRST"))
+(setvar "SECURELOAD" 0)
+(setvar "PICKFIRST" 1)
+_.NETLOAD
+"C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/TextSelectionAttributeBoxV3Tests.dll"
+TEXTATTBOXTEST
+(load "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/TA_TextAttBox.lsp")
+TEXTATTBOXFIXTURE
+(sssetfirst nil (ssget "_X" '((0 . "TEXT,MTEXT,LWPOLYLINE,POLYLINE"))))
+TA:text-attbox
+TEXTATTBOXVERIFY
+_.UNDO
+1
+TEXTATTBOXUNDOVERIFY
+(setvar "SECURELOAD" tx:secure)
+(setvar "PICKFIRST" tx:pickfirst)
+_.QUIT
+_Yes
+

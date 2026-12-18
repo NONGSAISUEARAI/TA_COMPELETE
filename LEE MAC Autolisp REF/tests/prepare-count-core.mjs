@@ -22,6 +22,6 @@ for (let i = 0; i < source.length; i++) {
   }
 }
 if (depth || quoted) throw new Error('Unclosed form/string');
-const functions = forms.filter(f => /^\(defun count:/i.test(f));
+const functions = forms.filter(f => /^\(defun (?:count:|c:TA:table-(?:transpose|attbox)\b)/i.test(f));
 fs.writeFileSync(path.join(dir, 'count-core-generated.lsp'), functions.join('\n\n') + '\n');
 console.log(`Syntax balanced; extracted ${functions.length} production functions for Core Console.`);

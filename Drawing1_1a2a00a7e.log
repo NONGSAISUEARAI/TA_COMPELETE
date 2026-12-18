@@ -1,0 +1,57 @@
+[ AutoCAD - Fri Dec 18 13:46:00 2026  ]----------------------------------------
+Regenerating model.
+Drawing created using acadiso.dwt from AutoCAD profile: <<Unnamed Profile>>
+**** System Variable Changed ****
+2 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: (setq ct:secure (getvar "SECURELOAD"))
+0
+
+Command: (setvar "SECURELOAD" 0)
+0
+
+Command: _.NETLOAD
+Assembly file name: "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/CountTableAttributeBoxTests.dll"
+
+Command: COUNTATTCELLTEST
+
+ATTCELL TEST ERROR: System.InvalidOperationException: merged slave maps to anchor
+   at TableAttributeCellTests.Check(Boolean ok, String label, Int32& passed)
+   at TableAttributeCellTests.Run()
+
+Command: (load "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/count-core-generated.lsp")
+C:TA:TABLE-ATTBOX
+
+Command: (setq count:attbox-header nil)
+nil
+
+Command: COUNTATTCELLFIXTURE
+
+Command: _.ZOOM
+
+Specify corner of window, enter a scale factor (nX or nXP), or 
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _Extents
+
+Command: _.UCS
+
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: _Origin
+
+Specify new origin point <0,0,0>: 100,200,0
+
+Command: TA:table-attbox
+
+Click a Table cell <Enter to finish>: 0,-230,0
+
+Created 0 Attribute cell boxes.
+
+Command: 
+Command: 2
+Unknown command "2".  Press F1 for help.
+

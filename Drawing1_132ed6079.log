@@ -1,0 +1,42 @@
+[ AutoCAD - Fri Dec 18 11:11:31 2026  ]----------------------------------------
+Regenerating model.
+Drawing created using acadiso.dwt from AutoCAD profile: <<Unnamed Profile>>
+**** System Variable Changed ****
+2 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: (setq ct:secure (getvar "SECURELOAD"))
+0
+
+Command: (setvar "SECURELOAD" 0)
+0
+
+Command: _.NETLOAD
+Assembly file name: "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/CountTableAttributeBoxTests.dll"
+
+Command: COUNTATTBOXTEST
+
+COUNT_ATTBOX_TESTS: 504 passed, 0 failed
+
+Command: (load "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/count-core-generated.lsp")
+C:TA:TABLE-ATTBOX
+
+Command: COUNTATTBOXFIXTURE
+
+Command: TA:table-attbox
+TA:table-attbox-core 
+Select table to convert to Attribute box: _Last
+
+Pick insertion point for the Attribute box (original table is kept): 1000,1000,0
+Regenerating model.
+
+Created one Attribute box with 5 editable attributes. Original table kept. Use EATTEDIT to edit; U to undo.
+Command: (princ "\nATTBOX_LISP_AFTER_EXPORT_OK")
+LISP command is not available.
+
+Command: 

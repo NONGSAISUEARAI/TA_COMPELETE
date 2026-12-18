@@ -1,0 +1,1 @@
+งาน Table -> บรรทัดละ Block พร้อม Header/VAL Tags ถูกพักตามคำสั่งผู้ใช้ เก็บ source/preset/tests ในสถานะปัจจุบันไว้ ยังไม่ใช่งานที่กำลังส่งมอบ งานที่ทำต่อคือ TA_TextAttBox.lsp / TextSelectionAttributeBox.cs ซึ่งรับ ssget _I สำหรับ TEXT/MTEXT/Polyline แยกจาก Table converter

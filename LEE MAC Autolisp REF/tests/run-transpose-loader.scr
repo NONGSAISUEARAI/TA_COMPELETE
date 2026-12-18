@@ -1,0 +1,9 @@
+(setq ct:secure (getvar "SECURELOAD"))
+(setvar "SECURELOAD" 0)
+(load "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/count-core-generated.lsp")
+(princ (strcat "\nTRANSPOSE_PRODUCTION_LOADER: " (if (count:loadtranspose) "PASS" "FAIL")))
+(princ (strcat "\nTRANSPOSE_SECOND_LOAD: " (if (count:loadtranspose) "PASS" "FAIL")))
+(setvar "SECURELOAD" ct:secure)
+_.QUIT
+_Yes
+

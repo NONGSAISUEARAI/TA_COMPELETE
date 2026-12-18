@@ -59,6 +59,18 @@
     )
 )
 
+; 9. Table -> row ATT boxes. Header + Value Tags in EVERY output row block.
+; Lists map to table columns from left to right. Extra columns use HEADER_n / VAL_n.
+; Values come from the selected table; these lists define Tags only.
+(setq count:attbox-header-tags '("HEADER_NO_VAL" "HEADER_PART_CODE" "HEADER_COUNT"))
+(setq count:attbox-value-tags  '("VAL_NO" "VAL_PART_CODE" "VAL_COUNT"))
+; nil = show row previews and ask for the Header row (1-based).
+(setq count:attbox-header-row nil)
+; nil = first data row immediately after the Header row.
+(setq count:attbox-first-value-row nil)
+; Final drawing units between row blocks; no extra table-scale multiplication.
+(setq count:attbox-row-gap 0.0)
+
 ; Default settings for Count V1.6.
 ; Existing saved settings (.cfg / BLKCOUNTSETTINGS) take priority.
 ; Selected Lookup, Dynamic, and Attribute fields each use their own column.
@@ -1868,6 +1880,146 @@
 
 ;;----------------------------------------------------------------------;;
 
+;; Transpose an EXISTING table; no selection/filter/count presets are changed.
+;; Keep CountTableTranspose.dll beside this LISP (AutoCAD 2026 / .NET 8).
+(defun count:loadtranspose (/ dll source saved result)
+    (cond
+        ((member (type TA-COUNT-TRANSPOSE-READY) '(SUBR USUBR EXRXSUBR)) T)
+        (T
+            (setq source (findfile "CountV1-6.lsp")
+                  saved  (getenv "TA_COUNT_TRANSPOSE_DLL")
+            )
+            (cond
+                ((setq dll (findfile "CountTableTranspose.dll")))
+                ((and source (setq dll (findfile (strcat (vl-filename-directory source) "/CountTableTranspose.dll")))))
+                ((and saved (setq dll (findfile saved))))
+                ((and (getenv "USERPROFILE")
+                    (setq dll (findfile (strcat (getenv "USERPROFILE")
+                        "/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/CountTableTranspose.dll")))))
+                ((setq dll (getfiled "Locate CountTableTranspose.dll (AutoCAD 2026)" "CountTableTranspose.dll" "dll" 0)))
+            )
+            (if dll
+                (progn
+                    (setq result (vl-catch-all-apply 'vl-cmdf (list "_.NETLOAD" dll)))
+                    (if (member (type TA-COUNT-TRANSPOSE-READY) '(SUBR USUBR EXRXSUBR))
+                        (progn (setenv "TA_COUNT_TRANSPOSE_DLL" dll) T)
+                        (progn (princ "\nCannot load CountTableTranspose.dll. Check the AutoCAD version and load security prompt.") nil)
+                    )
+                )
+            )
+        )
+    )
+)
+
+(defun c:TA:table-transpose (/ chosen)
+    (if (count:loadtranspose)
+        (progn
+            (while
+                (and
+                    (setq chosen (entsel "\nSelect table to transpose: "))
+                    (/= "ACAD_TABLE" (cdr (assoc 0 (entget (car chosen)))))
+                )
+                (princ "\nSelect an AutoCAD Table.")
+            )
+            (if chosen (command "TA:table-transpose-core" (car chosen)))
+        )
+    )
+    (princ)
+)
+
+;; Bulk conversion: one data row per block, matching Header/Value Tag schema.
+(defun count:loadrowattbox (/ dll source saved)
+    (cond
+        ((member (type TA-ROW-ATTBOX-PREPARE) '(SUBR USUBR EXRXSUBR)) T)
+        (T
+            (setq source (findfile "CountV1-6.lsp") saved (getenv "TA_ROW_ATTBOX_DLL"))
+            (cond
+                ((setq dll (findfile "CountTableRowAttributeBox.dll")))
+                ((and source (setq dll (findfile (strcat (vl-filename-directory source) "/CountTableRowAttributeBox.dll")))))
+                ((and saved (setq dll (findfile saved))))
+                ((and (getenv "USERPROFILE") (setq dll (findfile (strcat (getenv "USERPROFILE")
+                    "/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/CountTableRowAttributeBox.dll")))))
+                ((setq dll (getfiled "Locate CountTableRowAttributeBox.dll (AutoCAD 2026)" "CountTableRowAttributeBox.dll" "dll" 0)))
+            )
+            (if dll
+                (progn
+                    (vl-catch-all-apply 'vl-cmdf (list "_.NETLOAD" dll))
+                    (if (member (type TA-ROW-ATTBOX-PREPARE) '(SUBR USUBR EXRXSUBR))
+                        (progn (setenv "TA_ROW_ATTBOX_DLL" dll) T)
+                        (progn (princ "\nCannot load CountTableRowAttributeBox.dll. Check the AutoCAD version and load security prompt.") nil))
+                )
+            )
+        )
+    )
+)
+
+(defun count:rowattbox-tags (tags / result tag)
+    (foreach tag tags
+        (if (/= 'STR (type tag)) (progn (princ "\nATT Tag preset lists must contain strings.") (exit)))
+        (setq result (if result (strcat result "\n" tag) tag))
+    )
+    (if result result "")
+)
+
+(defun count:rowattbox-select ()
+    (entsel "\nSelect Table to convert to row ATT boxes: ")
+)
+
+(defun c:TA:table-attbox (/ *error* chosen info header first point valid line)
+    (defun *error* (message)
+        (if (and message (not (wcmatch (strcase message) "*CANCEL*,*QUIT*,*EXIT*")))
+            (princ (strcat "\nRow ATT box: " message)))
+        (princ)
+    )
+    (if (count:loadrowattbox)
+        (progn
+            (while (and (setq chosen (count:rowattbox-select))
+                (/= "ACAD_TABLE" (cdr (assoc 0 (entget (car chosen))))))
+                (princ "\nSelect an AutoCAD Table."))
+            (if (and chosen (setq info (TA-ROW-ATTBOX-INFO (car chosen))))
+                (if (< (car info) 2)
+                    (princ "\nTable needs a Header row and at least one Value row.")
+                    (progn
+                        (foreach line (nth 3 info) (princ (strcat "\n" line)))
+                        (setq header count:attbox-header-row)
+                        (if (null header)
+                            (while
+                                (not
+                                    (and
+                                        (progn
+                                            (initget 6)
+                                            (setq header (getint (strcat "\nHeader row <" (itoa (nth 2 info)) ">: ")))
+                                            (if (null header) (setq header (nth 2 info)))
+                                            header
+                                        )
+                                        (< header (car info))
+                                    )
+                                )
+                                (princ "\nHeader must be before the last row.")
+                            )
+                        )
+                        (setq first (if count:attbox-first-value-row count:attbox-first-value-row (1+ header))
+                              valid (and (= 'INT (type header)) (>= header 1) (< header (car info))
+                                  (= 'INT (type first)) (> first header) (<= first (car info))))
+                        (if (not valid)
+                            (princ "\nCheck Header / first Value row presets (1-based row numbers).")
+                            (if (setq point (getpoint "\nPlace first row ATT box (original Table is kept): "))
+                                (if (= 1 (TA-ROW-ATTBOX-PREPARE (car chosen) (1- header) (1- first)
+                                    (count:rowattbox-tags count:attbox-header-tags)
+                                    (count:rowattbox-tags count:attbox-value-tags)
+                                    (trans point 1 0) count:attbox-row-gap))
+                                    (command "TA:table-row-attbox-core")
+                                )
+                            )
+                        )
+                    )
+                )
+            )
+        )
+    )
+    (princ)
+)
+
 (vl-load-com)
 (princ
     (strcat
@@ -1878,6 +2030,8 @@
         " www.lee-mac.com ::"
         "\n:: \"TA:blk-count\" - Filtered Count | \"blkcount\" - Original Count ::"
         "\n:: \"blkcountsettings\" - Output Settings ::"
+        "\n:: \"TA:table-transpose\" - Transpose Existing Table ::"
+        "\n:: \"TA:table-attbox\" - One Row Block: Header + Value ATT Presets ::"
     )
 )
 (princ)

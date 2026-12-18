@@ -1,0 +1,24 @@
+(setq ct:secure (getvar "SECURELOAD"))
+(setvar "SECURELOAD" 0)
+_.NETLOAD
+"C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/CountTableRowAttributeBoxTests.dll"
+ROWATTBOXTEST
+(load "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/count-core-generated.lsp")
+(setq count:attbox-header-tags '("HEADER_NO_VAL" "HEADER_PART_CODE" "HEADER_COUNT") count:attbox-value-tags '("VAL_NO" "VAL_PART_CODE" "VAL_COUNT") count:attbox-header-row nil count:attbox-first-value-row nil count:attbox-row-gap 0.0)
+ROWATTBOXFIXTURE
+_.UCS
+_Origin
+100,200,0
+(setq ct:table (entlast))
+(defun count:rowattbox-select () (list ct:table '(0 0 0)))
+TA:table-attbox
+2
+1000,1000,0
+ROWATTBOXVERIFY
+_.UNDO
+1
+ROWATTBOXUNDOVERIFY
+(setvar "SECURELOAD" ct:secure)
+_.QUIT
+_Yes
+

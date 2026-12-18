@@ -1,0 +1,25 @@
+[ AutoCAD - Fri Dec 18 16:51:50 2026  ]----------------------------------------
+
+**** System Variable Changed ****
+4 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: _ExtractBlockPreview
+
+Input block names [ Array of JSON string contains block preview information]:"[{"BlockName":"FAMELINE_MUST HAVE ATT AND DYN BLOCK"}]"
+
+Input preview result folder:"C:\Users\tawan.t\AppData\Local\Temp\.das.local.jobsroot\BlockPreviews\42380"
+
+Generating thumbnail for block: FAMELINE_MUST HAVE ATT AND DYN BLOCK
+Thumbnail generated: C:\Users\tawan.t\AppData\Local\Temp\.das.local.jobsroot\BlockPreviews\42380\82E6779D-5D06-4C47-9F3B-E93EC95821EC.png
+JSON file created: C:\Users\tawan.t\AppData\Local\Temp\.das.local.jobsroot\BlockPreviews\42380\results\95C921FC-0638-42D9-AB33-99AF9BFA6D71.json!ACESAPI:onOutputReady(BlockPreviewPartialJsonStrResult,C:\Users\tawan.t\AppData\Local\Temp\.das.local.jobsroot\BlockPreviews\42380\results\95C921FC-0638-42D9-AB33-99AF9BFA6D71.json,True)
+
+Continued from serverContinue.
+
+Continue token:Continue.
+Count of block thumbnails generated: 1

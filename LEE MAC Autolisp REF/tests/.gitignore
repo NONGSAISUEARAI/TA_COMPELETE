@@ -1,3 +1,8 @@
 count-core-generated.lsp
 count[0-9]*/
 CountPreviewGeometry.dll
+CountTableTransposeTests.dll
+CountTableRowAttributeBoxTests.dll
+TextSelectionAttributeBoxTests.dll
+TextSelectionAttributeBoxV2Tests.dll
+TextSelectionAttributeBoxV3Tests.dll

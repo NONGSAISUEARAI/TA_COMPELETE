@@ -136,6 +136,14 @@ P = ระยะขอบแนวนอนของเซลล์ × 2
 
 ## ตรวจและส่งมอบการแก้ไข
 
+### Table เดิมแบบแนวนอน
+
+`TA:table-transpose` ใน LISP รับ `entsel` ก่อนส่ง ename เข้า native command `TA:table-transpose-core` จาก `CountTableTranspose.dll` เพื่อให้ AutoCAD สร้าง Undo marker ตามคำสั่งปกติ อย่าใช้ command/pause วนรับ input จาก native prompt และอย่าเปลี่ยนไปแก้ฐานข้อมูลผ่าน LispFunction โดยตรง เพราะจะไม่ได้ undo marker แยกจากคำสั่งก่อนหน้า
+
+ใช้ `CountTableTranspose.cs` เป็น implementation เดียว ทั้ง production และ native tests สลับเซลล์/รูปแบบ/Merge ใน Table เดิมผ่าน snapshot ก่อน CopyFrom กลับ คง Handle/ตำแหน่ง จัดขนาดช่องใหม่ และปฏิเสธสูตร/Data Link ก่อนแก้ไข รายละเอียดการติดตั้ง/ข้อจำกัดอยู่ใน `../../CountTableTranspose.md` ต้องแนบ DLL คู่ LISP (AutoCAD 2026 / .NET 8) ตรวจด้วย `tests/build-transpose.ps1 -IncludeTests`, `tests/run-table-transpose.scr` และ `tests/run-transpose-loader.scr` โดยเตรียม core-generated ด้วย script เดิมก่อน
+
+### ชุดตรวจเดิม
+
 เลือกตรวจตามส่วนที่เปลี่ยน ใช้ชุดเดิมใน repository แทนการสร้างตัวนับหรือ renderer สำเนาอีกระบบ
 
 - Syntax/เตรียม native tests: `node "LEE MAC Autolisp REF/tests/prepare-count-core.mjs"`

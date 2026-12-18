@@ -6934,6 +6934,7 @@
                            "E2_PL_(xx)_SINGLE BLANK"
                            "FL-PJ26-008-PL1065V-\\PLOT-4-PART-(xxx)"
                            "FL-PJ26-008-PL2065V-\\PLOT-4-PART-(xxx)"
+                           "ASSEMBLY PART TALBE LIST\\PPJ25-031-PP18-al.Upper-Border-RC-(xx)"
                          )
       )
       (setq prefix-str_sort_mode
@@ -70835,3 +70836,4 @@
         )
       ;
     )
+

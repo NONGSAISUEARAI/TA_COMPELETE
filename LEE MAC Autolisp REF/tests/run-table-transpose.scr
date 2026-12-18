@@ -1,0 +1,18 @@
+(setq ct:secure (getvar "SECURELOAD"))
+(setvar "SECURELOAD" 0)
+_.NETLOAD
+"C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/CountTableTransposeTests.dll"
+COUNTTABLETRANSPOSETEST
+(load "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/LEE MAC Autolisp REF/tests/count-core-generated.lsp")
+(princ (strcat "\nTRANSPOSE_LOADER: " (if (count:loadtranspose) "PASS" "FAIL")))
+COUNTTRANSPOSEFIXTURE
+TA:table-transpose
+_Last
+COUNTTRANSPOSEVERIFY
+_.UNDO
+1
+COUNTTRANSPOSEUNDOVERIFY
+(setvar "SECURELOAD" ct:secure)
+_.QUIT
+_Yes
+
