@@ -6921,6 +6921,7 @@
       )
       (setq prefix-str_list (list 
                            "user input"
+                           "on block"
                            "only number 0"
                            "only number 00"
                            "only number 000"
@@ -6947,6 +6948,7 @@
       (setq BLKATTsort_start_num (cond ( (getint (strcat "\nspecify BLKATTsort_start_num\n<" (rtos (setq BLKATTsort_start_num (cond (BLKATTsort_start_num) (1.0) ) ) ) "> : " ) ) ) (BLKATTsort_start_num) ) )
       (setq BLKATTsort_start_num_i (TA:prefix_value_000 BLKATTsort_start_num))
       ;
+      
       ;preloop_and_while
         (setq ss_pre_filter_set_xx_sorted_i 0)
         (while (< ss_pre_filter_set_xx_sorted_i (length ss_pre_filter_set_xx_sorted_))
@@ -6984,10 +6986,51 @@
               )
             )
             ( (and 
-                  (= (wcmatch prefix-str_sort_mode "*user*") T)
+                  (= (wcmatch prefix-str_sort_mode "*on block*") T)
                 )
               (progn
-                (LM:vl-setattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ BLKATTsort_start_num_i)
+                (defun BLKATTsort:xxx_renumber_ (target-string target-number)
+                  (cond
+                    ( (wcmatch (strcase target-string) "*(X)*")
+                      (progn
+                        (LM:StringSubst 
+                          (TA:prefix_value_000 BLKATTsort_start_num) 
+                          "(X)" 
+                          (LM:vl-getattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ )
+                        ) 
+                      )
+                    )
+                    ( (wcmatch (strcase target-string) "*(XX)*")
+                      (progn
+                        (LM:StringSubst 
+                          (TA:prefix_value_000 BLKATTsort_start_num) 
+                          "(XX)" 
+                          (LM:vl-getattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ )
+                        ) 
+                      )
+                    )
+                    ( (wcmatch (strcase target-string) "*(XXX)*")
+                      (progn
+                        (LM:StringSubst 
+                          (TA:prefix_value_000 BLKATTsort_start_num) 
+                          "(XXX)" 
+                          (LM:vl-getattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ )
+                        ) 
+                      )
+                    )
+                  )
+                )
+                (if (/=  (BLKATTsort:xxx_renumber_ (LM:vl-getattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ ) BLKATTsort_start_num ) nil)
+                  (progn 
+                    (LM:vl-setattributevalue 
+                      ss_pre_filter_set_xx_sorted_obj_
+                      tag-target_sort_obj_tagname_
+                      (BLKATTsort:xxx_renumber_ (LM:vl-getattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ ) BLKATTsort_start_num )
+                    )
+                  )
+                )
+                
+                
               )
               
             )
