@@ -10903,11 +10903,22 @@
           (setq filename 
               (strcat (getvar "DWGPREFIX") 
                       (strcat 
-                        (LM:StringSubst "" "\\P" (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "DWG-NO")) 
+                        (if (= (wcmatch (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "DWG-NO") "*\\P*") T)
+                          (progn
+                            (LM:StringSubst "" "\\P" (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "DWG-NO"))
+                          )
+                          (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "DWG-NO")
+                        )
+                         
                         " "
                         "[" 
                         ; (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "TTL_HIDDEN_PREFIXNAME")
-                        (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "TTL_PJ_PART-CODE")
+                        (if (= (wcmatch (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "TTL_PJ_PART-CODE") "*\\P*") T)
+                          (progn
+                            (LM:StringSubst "" "\\P" (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "TTL_PJ_PART-CODE"))
+                          )
+                          (LM:vl-getattributevalue ss_pre_filter_set_xx_obj_ "TTL_PJ_PART-CODE")
+                        )
                         "]"
                       ) 
                        ".pdf" 

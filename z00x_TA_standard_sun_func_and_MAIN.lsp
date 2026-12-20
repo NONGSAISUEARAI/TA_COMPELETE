@@ -6852,6 +6852,7 @@
         )
         (setq ss_pre_filter_set_xx_sorted (TA:standard_list_croodinate_sorting ss_pre_filter_set_xx_ "Y"))
       ;
+      (_StartUndo doc )
       (setq tag-target_sort_ename_ (car (nentsel "specify TAG Object")))
       (setq tag-target_sort_obj_ (vlax-ename->vla-object tag-target_sort_ename_))
       (setq tag-target_sort_obj_tagname_ (vla-get-tagstring tag-target_sort_obj_ ))
@@ -6989,12 +6990,14 @@
                   (= (wcmatch prefix-str_sort_mode "*on block*") T)
                 )
               (progn
+                ; (setq target-string (LM:vl-getattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ ))
+                ; (setq target-number 1)
                 (defun BLKATTsort:xxx_renumber_ (target-string target-number)
                   (cond
                     ( (wcmatch (strcase target-string) "*(X)*")
                       (progn
                         (LM:StringSubst 
-                          (TA:prefix_value_000 BLKATTsort_start_num) 
+                          (rtos BLKATTsort_start_num 2 0) 
                           "(X)" 
                           (LM:vl-getattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ )
                         ) 
@@ -7003,7 +7006,7 @@
                     ( (wcmatch (strcase target-string) "*(XX)*")
                       (progn
                         (LM:StringSubst 
-                          (TA:prefix_value_000 BLKATTsort_start_num) 
+                          (TA:prefix_value_00 BLKATTsort_start_num) 
                           "(XX)" 
                           (LM:vl-getattributevalue ss_pre_filter_set_xx_sorted_obj_ tag-target_sort_obj_tagname_ )
                         ) 
@@ -7109,6 +7112,7 @@
           (setq ss_pre_filter_set_xx_sorted_i (+ ss_pre_filter_set_xx_sorted_i 1))
         )
       ;
+      (_EndUndo doc)
     )
     (defun c:BLKattdynamic ()
       ;selection_set_for_fillter_blk_name
@@ -13822,7 +13826,7 @@
               (=
                 (setq ss_pre_filter_set_xx_ (ssget "i"
                                                   (list
-                                                    (cons 0 "INSERT") ;type of object
+                                                    (cons 0 "circle") ;type of object
                                                     ; (cons 8 "000 - GRID")   ;kind of layer
                                                     ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
                                                     ; (cons 62 1)           ;kind of color call sign with color code index
@@ -13834,7 +13838,7 @@
               (progn
                 (setq ss_pre_filter_set_xx_ (ssget "CP" pl_entget_list_vtx_pt_
                                                   (list
-                                                    (cons 0 "INSERT") ;type of object
+                                                    (cons 0 "circle") ;type of object
                                                     ; (cons 8 "000 - GRID")   ;kind of layer
                                                     ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
                                                     ; (cons 62 1)           ;kind of color call sign with color code index
