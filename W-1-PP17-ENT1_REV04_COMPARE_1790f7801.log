@@ -1,0 +1,32 @@
+[ AutoCAD - Mon Dec 21 19:04:47 2026  ]----------------------------------------
+
+**** System Variable Changed ****
+4 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: Enter BACKSPACE to interrupt script.
+
+
+Command: 
+Command: _THUMBSAVE 
+Enter new value for THUMBSAVE <0>: 0
+
+Command: _.-wblock Current settings: Object conversion=Delete
+Enter name of output file: "C:\Users\tawan.t\AppData\Roaming\Autodesk\AutoCAD 2026\R25.1\enu\RecentBlocks\010 - ASPG_FLASHING - CUT VIEW - C2_REV01.d458cd85bc.dwg" 
+Enter name of existing block or 
+[= (block=output file)/* (whole drawing)] <define new drawing>: 
+Enter name of existing block or 
+[= (block=output file)/* (whole drawing)] <define new drawing>: "010 - ASPG_FLASHING - CUT VIEW - C2_REV01"
+Loading AEC Renovation...
+Loading AEC DACH Migrator...
+
+Command: _.ExtractFileMetaData
+
+Input a DWG file: "C:\Users\tawan.t\AppData\Roaming\Autodesk\AutoCAD 2026\R25.1\enu\RecentBlocks\010 - ASPG_FLASHING - CUT VIEW - C2_REV01.d458cd85bc.dwg"
+
+Metadata parameters:{"DPI":96,"Width":0,"Height":0,"Theme":0,"ForFileSnapshot":1}
+
+Output dir:"C:\Users\tawan.t\AppData\Roaming\Autodesk\AutoCAD 2026\R25.1\enu\RecentBlocks\.blocksMetadata\"
+

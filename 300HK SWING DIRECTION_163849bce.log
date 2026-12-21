@@ -1,0 +1,108 @@
+[ AutoCAD - Mon Dec 21 16:53:54 2026  ]----------------------------------------
+
+Opening an AutoCAD 2018 format file.
+Regenerating model.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+
+Autodesk DWG.  This file is a TrustedDWG last saved by an Autodesk application or Autodesk licensed application.
+
+Command: 
+
+Command: 
+Command: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _plot 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: _copyclip 2 found
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _pasteclip Specify insertion point: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 2 found
+
+Command: 
+Command: 
+Command: _pasteclip Specify insertion point: 
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: SFF_FRONT
+
+AI_DRAWORDER
+F Playback of action macro complete
+
+
+Command: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _plot 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _plot 
+Specify window for printing
+Specify first corner: Specify opposite corner: Effective plotting area:  182.12 wide by 420.00 high
+
+Plotting viewport 2.
+
+Command: 
+Command: 
+Command: _plot 
+Press ESC or ENTER to exit, or right-click to display shortcut menu.
+
+Press ESC or ENTER to exit, or right-click to display shortcut menu.
+Effective plotting area:  182.12 wide by 420.00 high
+
+Plotting viewport 2.
+
+Command: 
+Command: 
+Command: _qsave 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:  
+Command: 

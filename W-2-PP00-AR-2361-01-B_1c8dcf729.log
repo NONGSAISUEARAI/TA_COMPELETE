@@ -1,0 +1,1316 @@
+[ AutoCAD - Mon Dec 21 16:26:16 2026  ]----------------------------------------
+
+Opening an AutoCAD 2018 format file.
+Substituting [simplex.shx] for [cordia2.shx].
+Regenerating layout.
+Regenerating model.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+
+Autodesk DWG.  This file is a TrustedDWG last saved by an Autodesk application or Autodesk licensed application.
+
+Command: 
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:   <Switching to: Model>
+Regenerating model - caching viewports.
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: CC
+COPY 13 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: _copybase 
+Specify base point: 11 found
+
+Command: 
+Command: 
+Command: _pasteblock Duplicate definition of block _ArchTick  ignored.
+Substituting [simplex.shx] for [cordia2.shx].
+Specify insertion point: 
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+Command: 
+Command: _-bedit Regenerating model.
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: _BParameter Polar
+Specify base point or [Name/Label/Chain/Description/Palette/Value set]: 
+Specify endpoint: 
+Specify label location: 
+Command: 
+Command: _.BACTION 
+Enter action type [Array/Move/Scale/sTretch/Polar stretch]: T
+
+Specify parameter point to associate with action or enter [sTart point/Second point] <Start>: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 1 found
+
+Command: *Cancel*
+
+Command: _BParameter Linear
+Specify start point or [Name/Label/Chain/Description/Base/Palette/Value set]: 
+Specify endpoint: 
+Specify label location: 
+Command: *Cancel*
+
+Command: 
+Command: _.BACTION 
+Enter action type [Array/Move/Scale/sTretch]: A
+
+Specify selection set for action
+Select objects: Specify opposite corner: 2 found
+
+Select objects: Specify opposite corner: 1 found, 3 total
+
+Select objects:  
+Enter the distance between columns (|||): 
+Specify opposite corner: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: 
+Command: _bactiontool 
+Enter action type [Array/Lookup/Flip/Move/Rotate/Scale/sTretch/Polar stretch]: _stretch 
+Select parameter: 
+Specify parameter point to associate with action or enter [sTart point/Second point] <Second>: 
+Specify first corner of stretch frame or [CPolygon]: 
+Specify opposite corner: 
+Specify objects to stretch
+Select objects: Specify opposite corner: 3 found
+
+Select objects:  
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _BCLOSE Regenerating model.
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: _u INTELLIPAN 
+Command: _u Grip Edit 
+Command: 
+Command: 
+Command: 
+Command: _-bedit Regenerating model.
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: _bactionset 
+Specify selection set for action object [New/Modify] <New>: _m
+
+Specify first corner of stretch frame or [CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: _bactionset 
+Specify selection set for action object [New/Modify] <New>: _m
+
+
+Select object to add to action set or [Remove]:  
+Command: *Cancel*
+
+Command: _bactionset 
+Specify selection set for action object [New/Modify] <New>: _m
+
+
+Select object to add to action set or [Remove]: Specify opposite corner: 
+
+
+Select object to add to action set or [Remove]:  
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _BCLOSE Regenerating model.
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: _u Grip Edit 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+2 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 1 found
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: REC
+RECTANG 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: @500,500
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+** STRETCH **
+Specify stretch point:150
+
+Command: 
+** STRETCH **
+Specify stretch point:100
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 1 found
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: _copybase 
+Specify base point: 2 found
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _pasteblock Duplicate definition of block _ArchTick  ignored.
+Duplicate definition of block HR-01  ignored.
+Duplicate definition of block A$C081A5579  ignored.
+Duplicate definition of block HK-SET  ignored.
+Duplicate definition of block A$C10E4244A  ignored.
+Duplicate definition of block ER  ignored.
+Duplicate definition of block D999  ignored.
+Duplicate definition of block 3KI  ignored.
+Substituting [simplex.shx] for [cordia2.shx].
+Specify insertion point: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: 
+Command: M
+MOVE 2 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: _refedit 
+Use REFCLOSE or the Refedit toolbar to end reference editing session.
+
+Command: *Cancel*
+
+Command: 
+Command: X
+EXPLODE 1 found
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: S
+STRETCH 
+Stretching selected objects by last window...3 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: C
+CIRCLE 
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: 
+Specify radius of circle or [Diameter]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _refclose 
+Enter option [Save/Discard reference changes] <Save>: _sav 
+Regenerating model.
+12 objects added to A$Cb4b55a79
+1 object removed from A$Cb4b55a79
+1 block instance updated
+
+A$Cb4b55a79 redefined.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _-bedit Regenerating model.
+
+Command: *Cancel*
+
+Command: _BParameter Rotation
+Specify base point or [Name/Label/Chain/Description/Palette/Value set]: 
+Specify radius of parameter: 
+Specify default rotation angle or [Base angle] <0>: 
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command: _.BACTION 
+Specify selection set for action
+Select objects: 1 found
+
+Select objects: Specify opposite corner: 3 found, 4 total
+
+Select objects: Specify opposite corner: 12 found (4 duplicate), 12 total
+
+Select objects:  
+Command: 
+Command: 
+Command: _BCLOSE Regenerating model.
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _-bedit Regenerating model.
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: X
+EXPLODE 1 found
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: X
+EXPLODE 1 found
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: _.textedit 
+Current settings: Edit mode = Multiple
+
+Select an annotation object or [Undo/Mode]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: _.BACTION 
+Specify selection set for action
+Select objects: Specify opposite corner: 2 found
+
+Select objects: Specify opposite corner: 10 found (2 duplicate), 10 total
+
+Select objects: Specify opposite corner: 11 found, 21 total
+
+Select objects:  
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: VS
+VSCURRENT 
+Enter an option [2dwireframe/Wireframe/Hidden/Realistic/Conceptual/Shaded/shaded with Edges/shades of Gray/SKetchy/X-ray/Other] <2dwireframe>: *Cancel*
+
+Command: *Cancel*
+
+Command: ADD_VISIBILITY_MULTI-MODE_ADVSM_
+BPARAMETER 
+Enter parameter type [Alignment/Base/pOint/Linear/Polar/Xy/Rotation/Flip/Visibility/looKup]: v 
+Specify parameter location or [Name/Label/Description/Palette]: L 
+Enter visibility property label <Visibility1>: view 
+Specify parameter location or [Name/Label/Description/Palette]: 
+Enter number of grips [0/1] <1>: 1 
+Command: -Bvstate 
+Current visibility state: VisibilityState0
+Enter an option [New/Set/Delete] <New>: s 
+Enter visibility state name to make current or [?]: VisibilityState0 
+Command: 1 = screw_mode
+2 = front_top_side_cut_mode
+3 = number_mode
+4 = AL.EXTR-U-Profile_mode
+6 = Hex bolt 
+7 = Cutting Plan 
+<1.00000000> : 3
+visibility_mode_case_3-Bvstate 
+Current visibility state: VisibilityState0
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 1_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 1_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 2_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 2_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 3_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 3_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 4_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 4_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 5_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 5_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 6_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 6_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 7_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 7_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 8_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 8_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 9_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 9_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 10_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 10_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 11_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 11_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 12_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 12_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 13_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 13_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 14_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 14_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 15_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 15_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 16_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 16_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 17_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 17_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 18_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 18_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 19_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 19_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 20_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 20_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 21_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 21_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 22_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 22_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 23_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 23_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 24_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 24_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 25_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 25_
+Enter an option [New/Set/Delete] <New>: n 
+Enter name of new visibility state: 26_ 
+Enter object visibility for new state [Hide all/Show all/Current visibility] <Current visibility>: c 
+Command: -Bvstate 
+Current visibility state: 26_
+Enter an option [New/Set/Delete] <New>: s 
+Enter visibility state name to make current or [?]: VisibilityState0 
+Command: BVHIDE 
+Select objects to hide: 
+Select objects:   327 found
+248 were not in current space.
+
+Select objects: 
+Hide for current state or all visibility states [Current/All] <Current>: A 
+Command: BVSHOW 
+Select objects to make visible: 
+Select objects:   327 found
+248 were not in current space.
+
+Select objects: 
+Make visible for current state or all visibility states [Current/All] <Current>: C 
+Command: nil
+
+Command: _-BVSTATE_s1_
+Command: _-BVSTATE 
+Current visibility state: VisibilityState0
+Enter an option [New/Set/Delete] <New>: _s 
+Enter visibility state name to make current or [?]: 1_
+
+Command: 
+Command: 
+Command: _bvmode 
+Enter new value for BVMODE <1>: 0 
+Command: 
+Command: 
+Command: _bvmode 
+Enter new value for BVMODE <0>: 1 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _BVSHOW 
+Make visible for current state or all visibility states [Current/All] <Current>: _C
+
+Command: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: X
+EXPLODE 1 found
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _BVSHOW 
+Make visible for current state or all visibility states [Current/All] <Current>: _C
+
+Command: 
+Command: 
+Command: _bvmode 
+Enter new value for BVMODE <1>: 0 
+Command: 
+Command: 
+Command: _bvmode 
+Enter new value for BVMODE <0>: 1 
+Command: 
+Command: _BVSHOW 
+Make visible for current state or all visibility states [Current/All] <Current>: _C
+
+Command: *Cancel*
+
+Command: 
+Command: _.textedit 
+Current settings: Edit mode = Multiple
+
+Select an annotation object or [Undo/Mode]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _.textedit 
+Current settings: Edit mode = Multiple
+
+Select an annotation object or [Undo/Mode]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _BCLOSE Regenerating model.
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: _-bedit Regenerating model.
+
+Command: *Cancel*
+
+Command: _-BVSTATE_s1_
+Command: _-BVSTATE 
+Current visibility state: VisibilityState0
+Enter an option [New/Set/Delete] <New>: _s 
+Enter visibility state name to make current or [?]: 1_
+
+Command: 
+Command: 
+Command: _bvmode 
+Enter new value for BVMODE <1>: 0 
+Command: 
+Command: 
+Command: _bvmode 
+Enter new value for BVMODE <0>: 1 
+Command: 
+Command: 
+Command: _bvmode 
+Enter new value for BVMODE <1>: 0 
+Command: *Cancel*
+
+Command: 
+Command: _.BACTION 
+Specify selection set for action
+Select objects: Specify opposite corner: 10 found
+
+Select objects: Specify opposite corner: 6 found (3 duplicate), 13 total
+
+Select objects: Specify opposite corner: 10 found (3 duplicate), 20 total
+
+Select objects:  
+Command: 
+Command: 
+Command: _BCLOSE Regenerating model.
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: 
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: 
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\W-2-PP00-AR-2361-01-B_1_11477_319e298c.sv$ ...
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: *Cancel*
+
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: *Cancel*
+
+Command: 
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: CC
+COPY 2 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _-bedit Regenerating model.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: _bactionset 
+Specify selection set for action object [New/Modify] <New>: _m
+
+
+Select object to add to action set or [Remove]: *Cancel*
+
+Command: *Cancel*
+
+Command: _BParameter Linear
+Specify start point or [Name/Label/Chain/Description/Base/Palette/Value set]: 
+Specify endpoint: 
+Specify label location: 
+Command: 
+Command: _.BACTION 
+Enter action type [Array/Move/Scale/sTretch]: A
+
+Specify selection set for action
+Select objects: *Cancel*
+
+Command: 
+Command: _.BACTION 
+Enter action type [Array/Move/Scale/sTretch]: M
+
+Specify parameter point to associate with action or enter [sTart point/Second point] <Second>: 
+Specify selection set for action
+Select objects: 1 found
+
+Select objects: Specify opposite corner: 10 found (1 duplicate), 10 total
+
+Select objects: Specify opposite corner: 13 found (3 duplicate), 20 total
+
+Select objects:  
+Command: 
+Command: 
+Command: _BCLOSE Regenerating model.
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: _u INTELLIZOOM 
+Command: _u 
+Command: 
+Command: _u 
+Command: _u INTELLIPAN INTELLIZOOM 
+Command: _u Grip Edit 
+Command: 
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: *Cancel*
+
+Command: 
+Specify point location or [Base point/Undo/eXit]: *Cancel*
+
+Command: 
+Command: 
+Command: _-bedit Regenerating model.
+
+Command: _BParameter Linear
+Specify start point or [Name/Label/Chain/Description/Base/Palette/Value set]: 
+Specify endpoint: *Cancel*
+
+Command: *Cancel*
+
+Command: _BParameter Rotation
+Specify base point or [Name/Label/Chain/Description/Palette/Value set]: 
+Specify radius of parameter: 
+Specify default rotation angle or [Base angle] <0>: 
+Command: 
+Command: _.BACTION 
+Specify selection set for action
+Select objects: Specify opposite corner: 4 found
+
+Select objects: Specify opposite corner: 10 found (2 duplicate), 12 total
+
+Select objects: Specify opposite corner: 10 found, 22 total
+
+Select objects: Specify opposite corner: 10 found (10 duplicate), 22 total
+
+Select objects:  
+Command: *Cancel*
+
+Command: _bactionset 
+Specify selection set for action object [New/Modify] <New>: _m
+
+
+Select object to add to action set or [Remove]: 
+
+
+Select object to add to action set or [Remove]:  
+Command: 
+Command: 
+Command: _BCLOSE Regenerating model.
+
+Command: 
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: _u ERASE 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: CC
+COPY 2 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: COPY_SAME_PLACE_COPS
+pselect 
+Select objects:   1 found
+
+Select objects: 
+Command: nil
+
+Command: ROTATE_CLOCKWISE_RCW
+
+Keep Existing point with object? [Yes/No] <N>: 
+rotation_case_1
+1
+
+Command: 
+Command: 
+ROTATE_CLOCKWISE_RCW
+
+Keep Existing point with object? [Yes/No] <N>: 
+rotation_case_1
+1
+
+Command: 
+Command: 
+ROTATE_CLOCKWISE_RCW
+
+Keep Existing point with object? [Yes/No] <N>: 
+rotation_case_1
+1
+
+Command: 
+Command: 
+ROTATE_CLOCKWISE_RCW
+
+Keep Existing point with object? [Yes/No] <N>: 
+rotation_case_1
+1
+
+Command: 
+Command: ROTATE_CLOCKWISE_RCW
+
+Keep Existing point with object? [Yes/No] <N>: *Cancel*
+nil
+
+Command: 
+Command: XLINE_INTERSECT_BLOCK_XL2_
+0 found
+
+Select objects: *Cancel*
+; error: Function cancelled
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: RESETBLOCK
+1 block reset.
+
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: C
+CIRCLE 
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: 
+Specify radius of circle or [Diameter] <0.59999999>: *Cancel*
+
+Command: 
+Command: COPY_SAME_PLACE_COPS
+pselect 
+Select objects:   1 found
+
+Select objects: 
+Command: nil
+
+Command: RESETBLOCK
+1 block reset.
+
+Command: *Cancel*
+
+Command: C
+CIRCLE 
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: 
+Specify radius of circle or [Diameter] <0.59999999>: 
+Command: L
+LINE 
+Specify first point: 
+Specify next point or [Undo]: 
+Specify next point or [Undo]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: XL
+XLINE 
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: v
+
+Specify through point: 
+Specify through point: *Cancel*
+
+Command: 
+Command: TR
+TRIM 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...1 found
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: 
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: Specify opposite corner: 
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command:  .ERASE
+
+Select objects: xl
+
+
+*Invalid selection*
+Expects a point or Window/Last/Crossing/BOX/ALL/Fence/WPolygon/CPolygon/Group/Add/Remove/Multiple/Previous/Undo/AUto/SIngle/SUbobject/Object
+
+Select objects: h
+
+
+*Invalid selection*
+Expects a point or Window/Last/Crossing/BOX/ALL/Fence/WPolygon/CPolygon/Group/Add/Remove/Multiple/Previous/Undo/AUto/SIngle/SUbobject/Object
+
+Select objects: *Cancel*
+
+Command: *Cancel*
+
+Command: XL
+XLINE 
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: h
+
+Specify through point: 
+Specify through point: *Cancel*
+
+Command: 
+Command: TR
+TRIM 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...1 found
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: 
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: Specify opposite corner: 
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 1 found
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: MATCHING_DYNAMIC_PROPERTIES_MADYNPROP
+
+Select objects: 
+
+Select objects: 1 found
+
+Select objects:  matching object 0/100% (0/1)
+
+Select objects: *Cancel*
+nil
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: RED
+2
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: RESETBLOCK
+1 block reset.
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: 45
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: *Cancel*
+
+Command: *Cancel*
+
+Command: _u INTELLIZOOM 
+Command: _u 
+Command: _u Grip Edit 
+Command: 
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: 
+Command: _u Grip Edit 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _u INTELLIZOOM INTELLIZOOM 
+Command: 
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: 
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _.erase 2 found
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: SFF_FRONT
+
+AI_DRAWORDER
+F Playback of action macro complete
+
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _-bedit Regenerating model.
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: REC
+RECTANG 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: *Cancel*
+
+Command: _u 
+Command: _u INTELLIZOOM 
+Command: _u 
+Command: _u INTELLIPAN 
+Command: _u Block Editor GROUP Regenerating model.
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: _copyclip 4 found
+
+Command: *Cancel*
+
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\W-2-PP00-AR-2361-01-B_1_11477_319e298c.sv$ ...
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: _quit 
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:  
+Command: 

@@ -1,0 +1,26 @@
+[ AutoCAD - Mon Dec 21 20:20:52 2026  ]----------------------------------------
+
+**** System Variable Changed ****
+4 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: Enter BACKSPACE to interrupt script.
+
+
+Command: 
+Command: _ExtractBlockPreview
+
+Input block names [ Array of JSON string contains block preview information]:"[{"BlockName":"W-1-PP17-ENT1_REV02_20260417-021153_PP17_ENT1_ASPG_ELE1","width":128,"height":128}]"
+
+Input preview result folder:"C:\Users\tawan.t\AppData\Local\Temp\.das.local.jobsroot\BlockPreviews\31516"
+
+Generating thumbnail for block: W-1-PP17-ENT1_REV02_20260417-021153_PP17_ENT1_ASPG_ELE1
+Thumbnail generated: C:\Users\tawan.t\AppData\Local\Temp\.das.local.jobsroot\BlockPreviews\31516\D1B8C9CF-6C0C-4A63-AE77-229AEDF8F95D.png
+JSON file created: C:\Users\tawan.t\AppData\Local\Temp\.das.local.jobsroot\BlockPreviews\31516\results\F31CD411-6E5A-4D44-9ED0-C7DED64E2469.json!ACESAPI:onOutputReady(BlockPreviewPartialJsonStrResult,C:\Users\tawan.t\AppData\Local\Temp\.das.local.jobsroot\BlockPreviews\31516\results\F31CD411-6E5A-4D44-9ED0-C7DED64E2469.json,True)
+
+Continued from serverContinue.
+
+Continue token:Continue.
+Count of block thumbnails generated: 1

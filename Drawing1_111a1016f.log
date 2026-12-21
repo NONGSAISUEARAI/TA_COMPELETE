@@ -1,0 +1,528 @@
+[ AutoCAD - Mon Dec 21 16:46:50 2026  ]----------------------------------------
+Regenerating model.
+Drawing created using acadiso.dwt from AutoCAD profile: <<Unnamed Profile>>
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: 
+Command: 
+Command: _pasteclip Specify insertion point: 
+
+Command: L
+LINE 
+Specify first point: 
+Specify next point or [Undo]: 
+Specify next point or [Undo]: *Cancel*
+
+Command: ARC
+
+Specify start point of arc or [Center]: 
+Specify second point of arc or [Center/End]: 
+Specify end point of arc: *Cancel*
+
+Command: ARC
+
+Specify start point of arc or [Center]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _arc 
+Specify start point of arc or [Center]: 
+Specify second point of arc or [Center/End]: 
+Specify end point of arc: *Cancel*
+
+Command: 
+Command: 
+Command: _arc 
+Specify start point of arc or [Center]: 
+Specify second point of arc or [Center/End]: _c 
+Specify center point of arc: 
+Specify end point of arc (hold Ctrl to switch direction) or [Angle/chord Length]: _l 
+Specify length of chord (hold Ctrl to switch direction): *Cancel*
+
+Command:  ARC
+
+Specify start point of arc or [Center]: 
+Specify second point of arc or [Center/End]: 
+Specify end point of arc: *Cancel*
+
+Command: 
+Command: 
+Command: _arc 
+Specify start point of arc or [Center]: _c 
+Specify center point of arc: 
+Specify start point of arc: 
+Specify end point of arc (hold Ctrl to switch direction) or [Angle/chord Length]: _a 
+Specify included angle (hold Ctrl to switch direction): *Cancel*
+
+Command:  ARC
+
+Specify start point of arc or [Center]: 
+Specify second point of arc or [Center/End]: 
+Specify end point of arc: *Cancel*
+
+Command: 
+Command: 
+Command: _arc 
+Specify start point of arc or [Center]: _c 
+Specify center point of arc: 
+Specify start point of arc: 
+Specify end point of arc (hold Ctrl to switch direction) or [Angle/chord Length]: _a 
+Specify included angle (hold Ctrl to switch direction): *Cancel*
+
+Command:  ARC
+
+Specify start point of arc or [Center]: 
+Specify second point of arc or [Center/End]: 
+Specify end point of arc: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _arc 
+Specify start point of arc or [Center]: _c 
+Specify center point of arc: 
+Specify start point of arc: 
+Specify end point of arc (hold Ctrl to switch direction) or [Angle/chord Length]: _a 
+Specify included angle (hold Ctrl to switch direction): *Cancel*
+
+Command:  ARC
+
+Specify start point of arc or [Center]: 
+Specify second point of arc or [Center/End]: 
+Specify end point of arc: *Cancel*
+
+Command: C
+CIRCLE 
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _arc 
+Specify start point of arc or [Center]: _c 
+Specify center point of arc: 
+Specify start point of arc: 
+Specify end point of arc (hold Ctrl to switch direction) or [Angle/chord Length]: _l 
+Specify length of chord (hold Ctrl to switch direction): *Cancel*
+
+Command:  ARC
+
+Specify start point of arc or [Center]: 
+Specify second point of arc or [Center/End]: 
+Specify end point of arc: *Cancel*
+
+Command:  ARC
+
+Specify start point of arc or [Center]: 
+Specify second point of arc or [Center/End]: 
+Specify end point of arc: *Cancel*
+
+Command:  ARC
+
+Specify start point of arc or [Center]: 
+Specify second point of arc or [Center/End]: 
+Specify end point of arc: *Cancel*
+
+Command: 
+Command: 
+Command: _arc 
+Specify start point of arc or [Center]: _c 
+Specify center point of arc: 
+Specify start point of arc: 
+Specify end point of arc (hold Ctrl to switch direction) or [Angle/chord Length]: _l 
+Specify length of chord (hold Ctrl to switch direction): *Cancel*
+
+Command:  ARC
+
+Specify start point of arc or [Center]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _arc 
+Specify start point of arc or [Center]: _c 
+Specify center point of arc: 
+Specify start point of arc: 
+Specify end point of arc (hold Ctrl to switch direction) or [Angle/chord Length]: _l 
+Specify length of chord (hold Ctrl to switch direction): 
+Command: *Cancel*
+
+Command: 
+Command: 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]:*Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+** RADIUS **
+Specify radius:
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: XL
+XLINE 
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: h
+
+Specify through point: 
+Specify through point: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command:  XLINE
+
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: 
+Specify through point: 
+Specify through point: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 1 found
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: TR
+TRIM 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...1 found
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: 
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 1 found
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]:
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: CC
+COPY 1 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: *Cancel*
+
+Command: 
+Command: CC
+COPY 1 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: RESETBLOCK
+1 block reset.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: R
+REDRAW 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: TR
+TRIM 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...2 found
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: 
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: CC
+COPY 2 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: ;
+Unknown command ";".  Press F1 for help.
+
+Command: *Cancel*
+
+Command: L
+LINE 
+Specify first point: 
+Specify next point or [Undo]: 
+Specify next point or [Undo]: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: EX
+EXTEND 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select boundary edges ... 1 found
+
+Select object to extend or shift-select to trim or
+ [Boundary edges/Fence/Crossing/mOde/Project/Edge]: 
+
+Select object to extend or shift-select to trim or
+ [Boundary edges/Fence/Crossing/mOde/Project/Edge/Undo]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: R
+REDRAW 
+Command: 
+Command: TR
+TRIM 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...3 found
+1 was not a valid edge or selection method.
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: 
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 1 found
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command: _.erase 1 found
+
+Command: L
+LINE 
+Specify first point: 
+Specify next point or [Undo]: 
+Specify next point or [Undo]: 
+Specify next point or [Close/Undo]: *Cancel*
+
+Command:  LINE
+
+Specify first point: 
+Specify next point or [Undo]: 
+Specify next point or [Undo]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: EX
+EXTEND 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select boundary edges ... 1 found
+
+Select object to extend or shift-select to trim or
+ [Boundary edges/Fence/Crossing/mOde/Project/Edge]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: EX
+EXTEND 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select boundary edges ... 1 found
+
+Select object to extend or shift-select to trim or
+ [Boundary edges/Fence/Crossing/mOde/Project/Edge]: 
+
+Select object to extend or shift-select to trim or
+ [Boundary edges/Fence/Crossing/mOde/Project/Edge/Undo]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 2 found
+
+Command: 
+Command: TR
+TRIM 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...1 found
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: 
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _qsave Save drawing as <C:\TA\PPLINE CKST\C1-C2_Finishes-Reflected Ceiling Plan\Generic\NEW SUM C1\C1 C10\CAD\Drawing1.dwg>: *Cancel*
+
+Command: *Cancel*
+
+Command: finelise
+Unknown command "FINELISE".  Press F1 for help.
+
+Command: FILEDIA
+
+Enter new value for FILEDIA <0>: 
+
+Command: 
+FILEDIA
+
+Enter new value for FILEDIA <0>: 1
+
+**** No System Variable Changed ****
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: RED
+2
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _pasteclip 
+Specify insertion point: *Cancel*
+
+Command: 
+Command: _copyclip 
+Select objects: Specify opposite corner: 0 found
+Select objects: *Cancel*
+
+Command: 
+Command: _pasteclip 
+Specify insertion point: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _pasteclip 
+Specify insertion point: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+Command: 
+Command: 
+Command: _mtedit 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _mtedit 
+Command: 
+Command: 
+Command: _qsave 

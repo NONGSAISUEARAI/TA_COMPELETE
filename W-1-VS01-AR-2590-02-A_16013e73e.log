@@ -1,0 +1,79 @@
+[ AutoCAD - Mon Dec 21 19:26:06 2026  ]----------------------------------------
+
+Opening an AutoCAD 2018 format file.
+Substituting [simplex.shx] for [te-cordia.shx].
+Substituting [simplex.shx] for [OpenSans-Regular.ttf].
+Substituting [simplex.shx] for [OpenSansCondensed-Light.ttf].
+Regenerating layout.
+Regenerating model.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+
+Autodesk DWG.  This file is a TrustedDWG last saved by an Autodesk application or Autodesk licensed application.
+
+Command: 
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: Regenerating model.
+Regenerating model.
+Regenerating model.
+Regenerating model.
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: Specify opposite corner: 1 found
+
+Select objects:  target_val_ has been duplicate in 1
+<Selection set: 138e>-plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout2>: Layout2 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <-0.000000,0.000000>: Enter upper right corner of window <841.000000,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\Users\tawan.t\Downloads\W-1-VS01-AR-2590-02-A-Layout2.pdf>: C:\Users\tawan.t\Downloads\W-1-VS01-AR-2590-02-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  430.06 wide by 334.01 high
+
+Plotting viewport 13.
+Effective plotting area:  149.99 wide by 149.94 high
+
+Plotting viewport 16.
+
+Plotting viewport 1.
+
+Command: 1
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _qsave 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:  
+Command: 

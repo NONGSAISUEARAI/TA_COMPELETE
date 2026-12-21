@@ -3,10 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light">
+  <meta name="color-scheme" content="light dark">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' blob:; worker-src blob:; style-src 'unsafe-inline'; img-src data: blob:; font-src blob: data:; connect-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>PDF Merger — รวมไฟล์ PDF</title>
+  <script>
+    (() => {
+      try {
+        const savedTheme = localStorage.getItem("pdf-merger-theme");
+        const systemTheme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = savedTheme === "dark" || savedTheme === "light" ? savedTheme : systemTheme;
+      } catch (_) {
+        document.documentElement.dataset.theme = "light";
+      }
+    })();
+  </script>
   <style>
     :root {
       color-scheme: light;
@@ -692,7 +703,7 @@
     .brand-mark { width: 26px; height: 30px; border-radius: 6px; box-shadow: none; }
     .brand-mark::before { bottom: 4px; font-size: 8px; }
     .brand-mark::after { width: 9px; height: 9px; border-radius: 0 6px 0 4px; }
-    .masthead > div:last-child { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .masthead-copy { display: flex; align-items: center; gap: 12px; min-width: 0; }
     .masthead h1 { flex: 0 0 auto; margin: 0; font-size: 20px; line-height: 1.3; white-space: nowrap; }
     .masthead .subtitle { overflow: hidden; font-size: 12px; text-overflow: ellipsis; white-space: nowrap; }
     .preview-panel { display: flex; flex-direction: column; height: calc(100dvh - 64px); }
@@ -711,6 +722,86 @@
     .table-wrap::-webkit-scrollbar { width: 12px; height: 10px; }
     .table-wrap::-webkit-scrollbar-track { background: #edf2f8; }
     .table-wrap::-webkit-scrollbar-thumb { border: 2px solid #edf2f8; border-radius: 8px; background: #889bb5; }
+
+    /* ปุ่มสลับธีม */
+    .theme-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 36px;
+      margin-left: auto;
+      padding: 7px 11px;
+      color: var(--ink);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--surface);
+      box-shadow: 0 5px 15px rgba(18, 35, 63, .09);
+      font-size: 12px;
+      font-weight: 750;
+      white-space: nowrap;
+      transition: color .18s ease, background .18s ease, border-color .18s ease, transform .18s ease;
+    }
+    .theme-toggle:hover { transform: translateY(-1px); border-color: var(--blue); }
+    .theme-icon { width: 1.2em; font-size: 16px; line-height: 1; text-align: center; }
+
+    /* ชุดสีดาร์กโหมด */
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #09111e;
+      --surface: #111c2d;
+      --surface-soft: #162337;
+      --ink: #e7eef8;
+      --muted: #9cadc3;
+      --line: #2b3d55;
+      --blue: #63a0ff;
+      --blue-dark: #9dc4ff;
+      --blue-soft: #1a355a;
+      --green: #61d3a1;
+      --green-soft: #12382c;
+      --red: #ff9187;
+      --red-soft: #452221;
+      --amber: #f3c56e;
+      --amber-soft: #443617;
+      --shadow: 0 22px 60px rgba(0, 0, 0, .34);
+    }
+
+    html[data-theme="dark"] body {
+      background:
+        radial-gradient(circle at 10% 2%, rgba(61, 125, 219, .18), transparent 30rem),
+        radial-gradient(circle at 92% 90%, rgba(50, 153, 122, .13), transparent 28rem),
+        var(--bg);
+    }
+    html[data-theme="dark"] .card { border-color: var(--line); background: rgba(17, 28, 45, .97); }
+    html[data-theme="dark"] .privacy { color: #b7cbe2; border-color: var(--line); background: #13243a; }
+    html[data-theme="dark"] .drop-zone { border-color: #49617f; }
+    html[data-theme="dark"] .button-secondary,
+    html[data-theme="dark"] .text-input,
+    html[data-theme="dark"] .quality-field select,
+    html[data-theme="dark"] .page-range,
+    html[data-theme="dark"] #duplicateDialog { color: var(--ink); border-color: var(--line); background: var(--surface); }
+    html[data-theme="dark"] .button-secondary:not(:disabled):hover { background: #1b2c43; }
+    html[data-theme="dark"] .section-head { background: rgba(17, 28, 45, .96); }
+    html[data-theme="dark"] .table-wrap { background: var(--surface); }
+    html[data-theme="dark"] .file-table th { color: #bccce0; background: #18263a; }
+    html[data-theme="dark"] .file-table td { border-bottom-color: #26374d; }
+    html[data-theme="dark"] .file-row { background: var(--surface); }
+    html[data-theme="dark"] .file-row:hover { background: #16253a; }
+    html[data-theme="dark"] .icon-button { color: #bed0e6; background: #1b2a40; }
+    html[data-theme="dark"] .preview-body { background: #09121f; }
+    html[data-theme="dark"] .preview-body canvas { box-shadow: 0 5px 20px rgba(0, 0, 0, .55); }
+    html[data-theme="dark"] .status.success { color: #8ce6bd; border-color: #28654d; }
+    html[data-theme="dark"] .status.error { color: #ffaaa2; border-color: #79403c; }
+    html[data-theme="dark"] summary { color: #bdcde1; }
+    html[data-theme="dark"] .footer-note { color: #8699b2; }
+    html[data-theme="dark"] .table-wrap { scrollbar-color: #60758f #111c2d; }
+    html[data-theme="dark"] .table-wrap::-webkit-scrollbar-track { background: #111c2d; }
+    html[data-theme="dark"] .table-wrap::-webkit-scrollbar-thumb { border-color: #111c2d; background: #60758f; }
+    html[data-theme="dark"] #duplicateDialog::backdrop { background: #0009; }
+
+    @media (max-width: 520px) {
+      .theme-label { display: none; }
+      .theme-toggle { padding-inline: 9px; }
+    }
     @media (max-width: 1000px) { .preview-panel { height: 75vh; min-height: 360px; } }
   </style>
 </head>
@@ -718,11 +809,41 @@
   <main class="page-shell">
     <header class="masthead">
       <div class="brand-mark" aria-hidden="true"></div>
-      <div>
+      <div class="masthead-copy">
         <h1>รวมไฟล์ PDF</h1>
         <p class="subtitle">เลือกและจัดลำดับไฟล์ เพื่อรวมเป็น PDF เดียว</p>
       </div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" title="สลับโหมดสี">
+        <span class="theme-icon" aria-hidden="true">☾</span>
+        <span class="theme-label">ดาร์กโหมด</span>
+      </button>
     </header>
+
+    <script>
+      (() => {
+        const button = document.getElementById("themeToggle");
+        const icon = button.querySelector(".theme-icon");
+        const label = button.querySelector(".theme-label");
+
+        function updateButton() {
+          const dark = document.documentElement.dataset.theme === "dark";
+          button.setAttribute("aria-pressed", String(dark));
+          button.setAttribute("aria-label", dark ? "เปลี่ยนเป็นไลต์โหมด" : "เปลี่ยนเป็นดาร์กโหมด");
+          button.title = dark ? "เปลี่ยนเป็นไลต์โหมด" : "เปลี่ยนเป็นดาร์กโหมด";
+          icon.textContent = dark ? "☀" : "☾";
+          label.textContent = dark ? "ไลต์โหมด" : "ดาร์กโหมด";
+        }
+
+        button.addEventListener("click", () => {
+          const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+          document.documentElement.dataset.theme = nextTheme;
+          try { localStorage.setItem("pdf-merger-theme", nextTheme); } catch (_) {}
+          updateButton();
+        });
+
+        updateButton();
+      })();
+    </script>
 
     <div class="workspace-grid">
     <section class="card" id="app" aria-busy="false">
