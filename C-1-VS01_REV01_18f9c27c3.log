@@ -1,0 +1,6771 @@
+[ AutoCAD - Mon Dec 21 10:53:55 2026  ]----------------------------------------
+
+Opening an AutoCAD 2018 format file.
+Substituting [simplex.shx] for [te-cordia.shx].
+Regenerating layout.
+Regenerating model.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+
+Autodesk DWG.  This file is a TrustedDWG last saved by an Autodesk application or Autodesk licensed application.
+
+Command: 
+
+Command: 
+Command: Regenerating model.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _-bedit Regenerating model - caching viewports.
+Regenerating model.
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _pasteclip Duplicate definition of block _ARCHTICK  ignored.
+Substituting [simplex.shx] for [te-cordia.shx].
+Specify insertion point: *Cancel*
+
+Command: 
+Command: 
+Command: _pasteblock Specify insertion point: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: \U+0E1E\U+0E19
+Unknown command "\U+0E1E\U+0E19".  Press F1 for help.
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: \U+0E1E\U+0E19
+Unknown command "\U+0E1E\U+0E19".  Press F1 for help.
+
+Command: RO
+ROTATE 
+Current positive angle in UCS:  ANGDIR=counterclockwise  ANGBASE=0.00000000
+1 found
+
+Specify base point: 
+Specify rotation angle or [Copy/Reference] <0.00000000>: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: RE
+REGEN Regenerating model.
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: M
+MOVE 2 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+** STRETCH **
+Specify stretch point:
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: L
+LINE 
+Specify first point: 
+Specify next point or [Undo]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: _bactionset 
+Specify selection set for action object [New/Modify] <New>: _m
+
+
+Select object to add to action set or [Remove]: 
+
+
+Select object to add to action set or [Remove]:  
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Checking 780 intersections... 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: S
+STRETCH 
+Stretching selected objects by last window...5 found
+
+Specify base point or [Displacement] <Displacement>: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: L
+LINE 
+Specify first point: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]:
+Command: 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]:
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: \U+0E2B
+Unknown command "\U+0E2B".  Press F1 for help.
+
+Command: S
+STRETCH 
+Stretching selected objects by last window...5 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: S
+STRETCH 
+Stretching selected objects by last window...7 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: S
+STRETCH 
+Stretching selected objects by last window...6 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 7
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: _bactionset 
+Specify selection set for action object [New/Modify] <New>: _m
+
+
+Select object to add to action set or [Remove]: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _-bedit Enter option [Save/Discard changes] <Save>: S
+Regenerating model.
+
+Command: *Cancel*
+
+Command: _BParameter Flip
+Specify base point of reflection line or [Name/Label/Description/Palette]: 
+Specify endpoint of reflection line: 
+Specify label location: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: _.BACTION 
+Specify selection set for action
+Select objects: Specify opposite corner: 2 found
+
+Select objects: Specify opposite corner: 2 found (1 duplicate), 3 total
+
+Select objects:  
+Command: 
+Command: 
+Command: _BCLOSE Regenerating layout.
+Regenerating model - caching viewports.
+
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\C-1-VS01_REV01_1_20851_561508cc.sv$ ...
+
+Command: 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+Regenerating model.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: 
+Command: _-bedit Restoring cached viewports.
+Regenerating 3852 modified entities.
+Regenerating model.
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: \U+0E17
+Unknown command "\U+0E17".  Press F1 for help.
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: \U+0E1E\U+0E33
+Unknown command "\U+0E1E\U+0E33".  Press F1 for help.
+
+Command: *Cancel*
+
+Command: RE
+REGEN Regenerating model.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: ,
+Unknown command ",".  Press F1 for help.
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: L
+LINE 
+Specify first point: 
+Specify next point or [Undo]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: REC
+RECTANG 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 50,100
+
+Specify other corner point or [Area/Dimensions/Rotation]: *Cancel*
+
+Command: ec
+Unknown command "EC".  Press F1 for help.
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: REC
+RECTANG 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: @50,100
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: _-bedit Enter option [Save/Discard changes] <Save>: S
+Regenerating model.
+
+Command: L
+LINE 
+Specify first point: 
+Specify next point or [Undo]: *Cancel*
+
+Command: *Cancel*
+
+Command:  LINE
+
+Specify first point: 
+Specify next point or [Undo]: *Cancel*
+
+Command: *Cancel*
+
+Command: _BParameter Linear
+Specify start point or [Name/Label/Chain/Description/Base/Palette/Value set]: 
+Specify endpoint: 
+Specify label location: 
+Command: 
+Command: _.BACTION 
+Enter action type [Array/Move/Scale/sTretch]: M
+
+Specify parameter point to associate with action or enter [sTart point/Second point] <Start>: 
+Specify selection set for action
+Select objects: Specify opposite corner: 7 found
+
+Select objects: Specify opposite corner: 10 found (7 duplicate), 10 total
+
+Select objects: 1 found, 1 removed, 9 total
+
+Select objects:  
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _BCLOSE Regenerating layout.
+Regenerating model - caching viewports.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: 
+Command: _-bedit Restoring cached viewports.
+Regenerating 3852 modified entities.
+Regenerating model.
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: *Cancel*
+
+Command: *Cancel*
+
+Command: L
+LINE 
+Specify first point: 
+Specify next point or [Undo]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: _u INTELLIPAN INTELLIZOOM 
+Command: _u Grip Edit 
+Command: _u INTELLIPAN INTELLIZOOM INTELLIPAN INTELLIZOOM INTELLIPAN INTELLIZOOM INTELLIPAN INTELLIZOOM 
+Command: _u Grip Edit 
+Command: _u INTELLIZOOM INTELLIPAN 
+Command: _u Grip Edit 
+Command: _u Grip Edit 
+Command: _u LINE 
+Command: _u INTELLIZOOM 
+Command: _u Grip Edit 
+Command: _u INTELLIZOOM INTELLIZOOM INTELLIZOOM INTELLIZOOM INTELLIPAN 
+Command: _u Grip Edit 
+Command: _u Grip Edit 
+Command: _u Grip Edit 
+Command: _u INTELLIPAN INTELLIZOOM INTELLIPAN INTELLIZOOM INTELLIPAN INTELLIPAN INTELLIPAN INTELLIZOOM INTELLIZOOM 
+Command: _u Block Editor GROUP Regenerating layout.
+Regenerating model - caching viewports.
+
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\C-1-VS01_REV01_1_20851_561508cc.sv$ ...
+
+Command: 
+Command: 
+Command: 
+Command: _mredo 
+Enter number of actions or [All/Last]: 1 Nothing to redo
+
+Command: 
+Command: 
+Command: _mredo 
+Enter number of actions or [All/Last]: 1 Nothing to redo
+
+Command: _u INTELLIZOOM INTELLIPAN INTELLIZOOM INTELLIZOOM INTELLIZOOM INTELLIZOOM INTELLIZOOM INTELLIPAN INTELLIZOOM INTELLIZOOM INTELLIZOOM INTELLIPAN INTELLIZOOM INTELLIZOOM INTELLIZOOM 
+Command: 
+Command: 
+Command: _mredo 
+Enter number of actions or [All/Last]: 1 INTELLIZOOM INTELLIZOOM INTELLIZOOM INTELLIPAN INTELLIZOOM INTELLIZOOM INTELLIZOOM INTELLIPAN INTELLIZOOM INTELLIZOOM INTELLIZOOM INTELLIZOOM INTELLIZOOM INTELLIPAN INTELLIZOOM 
+Everything has been redone
+
+Command: 
+Command: 
+Command: _mredo 
+Enter number of actions or [All/Last]: 1 Nothing to redo
+
+Command: 
+Command: 
+Command: _mredo 
+Enter number of actions or [All/Last]: 1 Nothing to redo
+
+Command: 
+Command: 
+Command: _mredo 
+Enter number of actions or [All/Last]: 1 Nothing to redo
+
+Command: 
+Command: 
+Command: _mredo 
+Enter number of actions or [All/Last]: 1 Nothing to redo
+
+Command: 
+Command: 
+Command: 
+Command: _-bedit Regenerating model - caching viewports.
+Regenerating model.
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 1 found
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: \U+0E17
+Unknown command "\U+0E17".  Press F1 for help.
+
+Command: *Cancel*
+
+Command: 
+Command: \U+0E17
+Unknown command "\U+0E17".  Press F1 for help.
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: \U+0E17
+Unknown command "\U+0E17".  Press F1 for help.
+
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: \U+0E2A
+Unknown command "\U+0E2A".  Press F1 for help.
+
+Command: *Cancel*
+
+Command: \U+0E22\U+0E2A
+Unknown command "\U+0E22\U+0E2A".  Press F1 for help.
+
+Command: L
+LINE 
+Specify first point: 
+Specify next point or [Undo]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: \U+0E22\U+0E2A
+Unknown command "\U+0E22\U+0E2A".  Press F1 for help.
+
+Command: ok
+Unknown command "OK".  Press F1 for help.
+
+Command: PL
+PLINE 
+Specify start point: 
+Current line-width is 0.00000000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: 100
+
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: L
+LINE 
+Specify first point: 
+Specify next point or [Undo]: 50
+
+Specify next point or [Undo]: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: O
+OFFSET 
+Current settings: Erase source=No  Layer=Source  OFFSETGAPTYPE=0
+Specify offset distance or [Through/Erase/Layer] <Through>: *Cancel*
+
+Command: 
+Command: 
+Command: J
+JOIN 2 found
+
+0 objects joined, 2 objects discarded from the operation
+Command: 
+Command: *Cancel*
+
+Command: F
+FILLET 
+Current settings: Mode = TRIM, Radius = 0.00000000
+Select first object or [Undo/Polyline/Radius/Trim/Multiple]: 
+Select second object or shift-select to apply corner or [Radius]: 
+Command: 
+Command: O
+OFFSET 
+Current settings: Erase source=No  Layer=Source  OFFSETGAPTYPE=0
+Specify offset distance or [Through/Erase/Layer] <Through>: 2
+
+Specify point on side to offset or [Exit/Multiple/Undo] <Exit>: 
+Select object to offset or [Exit/Undo] <Exit>: *Cancel*
+
+Command: L
+LINE 
+Specify first point: 
+Specify next point or [Undo]: 
+Specify next point or [Undo]: *Cancel*
+
+Command: L
+LINE 
+Specify first point: 
+Specify next point or [Undo]: 
+Specify next point or [Undo]: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: J
+JOIN 4 found
+
+4 segments joined into 1 polyline
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+
+
+
+
+
+Command: 
+
+
+
+
+
+Command: 
+
+
+
+
+
+Command: 
+
+
+
+
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: HATCH_OBJ_METAL_HHM1_
+specify Object.-hatch 
+Current hatch pattern:  ANGLE
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: s 
+Select objects:   1 found
+
+Select objects: 
+Current hatch pattern:  ANGLE
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: c 
+New color [Truecolor/COlorbook/. (for use current)] <4 (cyan)>: 1 
+New background color [Truecolor/COlorbook/. (for none)] <None>: . 
+Current hatch pattern:  ANGLE
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: p 
+Enter a pattern name or [?/Solid/User defined/Gradient] <ANGLE>: ANSI31 
+Specify a scale for the pattern <1.0000>: 30 
+Specify an angle for the pattern <0.00000000>: 0 
+Current hatch pattern:  ANSI31
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: L 
+Specify layer or [. (for use current)] <use current>: 000 - CONCRETE_PRECAST_HATCH_ 
+Current hatch pattern:  ANSI31
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: 
+Command: nil
+
+Command: Specify opposite corner: 
+Command: '_-hatchedit
+1 found
+
+Enter hatch option [DIsassociate/Style/Properties/DRaw order/ADd boundaries/Remove boundaries/recreate Boundary/ASsociate/separate Hatches/Origin/ANnotative/hatch COlor/LAyer/Transparency] <Properties>: _p
+
+Enter a pattern name or [?/Solid/User defined/Gradient] <ANSI31>: ANSI32
+
+Specify a scale for the pattern <30.0000>: 
+
+Specify an angle for the pattern <0.00000000>: 
+
+Command: 
+Command: '_-hatchedit
+1 found
+
+Enter hatch option [DIsassociate/Style/Properties/DRaw order/ADd boundaries/Remove boundaries/recreate Boundary/ASsociate/separate Hatches/Origin/ANnotative/hatch COlor/LAyer/Transparency] <Properties>: _p
+
+Enter a pattern name or [?/Solid/User defined/Gradient] <ANSI32>: ANSI32
+
+Specify a scale for the pattern <30.0000>: 
+
+Specify an angle for the pattern <0.00000000>: 
+
+Command: '_-hatchedit_pANSI32'_-hatchedit_pANSI32'_-hatchedit_pANSI32
+Command: '_-hatchedit
+1 found
+
+Enter hatch option [DIsassociate/Style/Properties/DRaw order/ADd boundaries/Remove boundaries/recreate Boundary/ASsociate/separate Hatches/Origin/ANnotative/hatch COlor/LAyer/Transparency] <Properties>: _p
+
+Enter a pattern name or [?/Solid/User defined/Gradient] <ANSI32>: ANSI32
+
+Specify a scale for the pattern <0.0940>: 
+
+Specify an angle for the pattern <0.00000000>: 
+
+Command: '_-hatchedit_pANSI31'_-hatchedit_pANSI32
+Command: '_-hatchedit
+1 found
+
+Enter hatch option [DIsassociate/Style/Properties/DRaw order/ADd boundaries/Remove boundaries/recreate Boundary/ASsociate/separate Hatches/Origin/ANnotative/hatch COlor/LAyer/Transparency] <Properties>: _p
+
+Enter a pattern name or [?/Solid/User defined/Gradient] <ANSI32>: ANSI32
+
+Specify a scale for the pattern <0.0940>: 
+
+Specify an angle for the pattern <0.00000000>: 
+
+Command: CHANGE_COLOR_BYLAYER_CBY
+1
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _BCLOSE 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+
+Specify insertion point or [Basepoint/Scale/Rotate]: 
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: W1
+specify Object; IAcadLWPolyline: AutoCAD Lightweight Polyline Interface
+; Property values:
+;   Application (RO) = #<VLA-OBJECT IAcadApplication 00007ff64c0a2d80>
+;   Area (RO) = 2.41336e-07
+;   Closed = 0
+;   ConstantWidth = 0.0
+;   Coordinate = ...Indexed contents not shown...
+;   Coordinates = (0.00646055 0.00774907 0.0065 0.00775794 0.007 0.00751159 ... )
+;   Document (RO) = #<VLA-OBJECT IAcadDocument 0000025a40f02f08>
+;   Elevation = 0.0
+;   EntityTransparency = "ByLayer"
+;   Handle (RO) = "EA402"
+;   HasExtensionDictionary (RO) = 0
+;   Hyperlinks (RO) = #<VLA-OBJECT IAcadHyperlinks 0000025b0c16a248>
+;   Layer = "010 - ASPG_ACCESSORIES_SUB_COLOR_3"
+;   Length (RO) = 0.00144291
+;   Linetype = "ByLayer"
+;   LinetypeGeneration = 0
+;   LinetypeScale = 1.0
+;   Lineweight = -1
+;   Material = "ByLayer"
+;   Normal = (0.0 0.0 1.0)
+;   ObjectID (RO) = 104
+;   ObjectName (RO) = "AcDbPolyline"
+;   OwnerID (RO) = 105
+;   PlotStyleName = "ByLayer"
+;   Thickness = 0.0
+;   TrueColor = #<VLA-OBJECT IAcadAcCmColor 0000025b23e29510>
+;   Visible = -1
+
+"AcDbPolyline" 
+"010 - ASPG_ACCESSORIES_SUB_COLOR_3" 
+256 #<%catch-all-apply-error%>
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _BCLOSE Regenerating layout.
+Regenerating model - caching viewports.
+
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\C-1-VS01_REV01_1_20851_561508cc.sv$ ...
+
+Command: 
+Command: 
+Current settings: Object conversion=Delete
+Enter name of output file: 
+
+Enter name of existing block or 
+[= (block=output file)/* (whole drawing)] <define new drawing>: 
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+Regenerating model.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+Regenerating model.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: _.PSPACE 
+Command: Regenerating model.
+Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: 
+Command: 
+Command: 
+Command: _-bedit Restoring cached viewports.
+Regenerating 3852 modified entities.
+Regenerating model.
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Checking 630 intersections... 
+Command: *Cancel*
+
+Command: 
+Command: \U+0E17
+Unknown command "\U+0E17".  Press F1 for help.
+
+Command: \U+0E17
+Unknown command "\U+0E17".  Press F1 for help.
+
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 20
+
+Command: _bactionset 
+Specify selection set for action object [New/Modify] <New>: _m
+
+
+Select object to add to action set or [Remove]: 
+
+
+Select object to add to action set or [Remove]: Specify opposite corner: 
+
+
+Select object to add to action set or [Remove]: Specify opposite corner: 
+
+
+Select object to add to action set or [Remove]: Specify opposite corner: 
+
+
+Select object to add to action set or [Remove]:  
+Command: 
+Command: 
+Command: _BCLOSE Regenerating layout.
+Regenerating model - caching viewports.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: PS
+PSPACE 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: M
+MOVE 5 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 15
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: _u Grip Edit 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: BLKPARAMETER-EDIT-LENGTH
+YYY
+select sorting mode
+1 = left to right
+2 = top to below
+3 = custom
+<1> : 1
+specify dynamic block Object
+1 = ("Distance1" . 34.4372)
+2 = ("Distance2" . 8.41024)
+3 = ("Flip state1" . 1)
+4 = ("Flip state2" . 0)
+
+specify dynamic parameter value Daydream
+<1.00000000> : 1
+
+specify angle<1.20000000> : 15
+5
+
+Command: 
+**** System Variable Changed ****
+1 of the monitored system variables has changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\C-1-VS01_REV01_1_20851_561508cc.sv$ ...
+
+Command: 
+Command: Regenerating model.
+Regenerating model.
+Regenerating model.
+*Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: Regenerating model.
+Regenerating model.
+Regenerating model.
+Regenerating model.
+*Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\C-1-VS01_REV01_1_20851_561508cc.sv$ ...
+
+Command: 
+Command: *Cancel*
+
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: 1 found
+
+Select objects:  target_val_ has been duplicate in 1
+<Selection set: 15bd>-plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout2>: Layout2 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <10982.000002,0.000000>: Enter upper right corner of window <11823.000002,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\VS01\CAD\C-1-VS01_REV01-Layout2.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\VS01\CAD\W-1-VS01-AR-2590-02-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  430.06 wide by 334.01 high
+
+Plotting viewport 13.
+Effective plotting area:  149.99 wide by 149.94 high
+
+Plotting viewport 16.
+
+Plotting viewport 1.
+
+Command: 1
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: 
+Command: _-bedit Restoring cached viewports.
+Regenerating 3852 modified entities.
+Regenerating model.
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: S
+STRETCH 
+Stretching selected objects by last window...8 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 5
+
+Command: *Cancel*
+
+Command: L
+LINE 
+Specify first point: 
+Specify next point or [Undo]: *Cancel*
+
+Command: 
+Command: 
+Command: MI
+MIRROR 1 found
+Specify first point of mirror line: 
+Specify second point of mirror line: 
+Erase source objects? [Yes/No] <No>: y
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: S
+STRETCH 
+Stretching selected objects by last window...9 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 9
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+** LENGTHEN **
+Specify end point of arc:
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: ** Layout switching not allowed while editing a block. **
+
+Command: ** Layout switching not allowed while editing a block. **
+** Layout switching not allowed while editing a block. **
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _BCLOSE 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _BCLOSE Regenerating layout.
+Regenerating model - caching viewports.
+
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\C-1-VS01_REV01_1_20851_561508cc.sv$ ...
+
+Command: 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+Regenerating model.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+Regenerating model.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: 
+Command: _-bedit Restoring cached viewports.
+Regenerating 3852 modified entities.
+Regenerating model.
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _-bedit Enter option [Save/Discard changes] <Save>: S
+Regenerating model.
+
+Command: 
+Command: \U+0E1B
+Unknown command "\U+0E1B".  Press F1 for help.
+
+Command: 
+Command: X
+EXPLODE 1 found
+
+Command: 
+Command: 
+Command: 
+Command: _ai_selall Selecting objects...done.
+
+Command: 
+Command: 
+
+
+
+
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _BCLOSE Regenerating model.
+Regenerating layout.
+Regenerating model - caching viewports.
+
+Command: 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+Regenerating model.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+Regenerating model.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: Regenerating model.
+*Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:   <Switching to: Model>
+Restoring cached viewports.
+Regenerating 3852 modified entities.
+
+Command: Regenerating model.
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: _copybase 
+Specify base point: 3 found
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _pasteblock Duplicate definition of block _Oblique  ignored.
+Duplicate definition of block PZG35-25  ignored.
+Duplicate definition of block PZG35-22  ignored.
+Duplicate definition of block PZG35-19  ignored.
+Duplicate definition of block PZG35-16  ignored.
+Duplicate definition of block PZG35-13  ignored.
+Duplicate definition of block PZG35-9D5  ignored.
+Duplicate definition of block PZG35  ignored.
+Duplicate definition of block BOLT PLAN VIEW  ignored.
+Duplicate definition of block 000_ASPG_TYP_FILES_FRAMING_EXTR_BREAKLINE_  ignored.
+Duplicate definition of block 000_ASPG_TYP_FILES_LOUVER_TOP_VIEW_REV01  ignored.
+Duplicate definition of block 000_ASPG_TYP_FILES_20260218-010703_FRAME_EXTR_  ignored.
+Duplicate definition of block 000_ASPG_TYP_FILES_LOUVER_WITH_C-C_TRIM_TOP_VIEW  ignored.
+Duplicate definition of block _Origin  ignored.
+Duplicate definition of block 000_ASPG_TYP_FILES_LOUVER_WITH_C_TRIM_TOP_VIEW  ignored.
+Duplicate definition of block C-1-VS01_REV00_20260616-005436_LOPF_ASPG  ignored.
+Duplicate definition of block 000_ASPG_TYP_FILES_FRAMING_EXTR_BREAKLINE_TYPE_2  ignored.
+Duplicate definition of block 000_ASPG_TYP_FILES_LOUVER_WITH_C-E_TRIM_TOP_VIEW  ignored.
+Duplicate definition of block 000 - SELF_DRILLING_NO8.  ignored.
+Duplicate definition of block A$C811f3a38  ignored.
+Duplicate definition of block 000_ASPG_TYP_FILES_FRAMING_EXTR_BREAKLINE_TYPE_3  ignored.
+Duplicate definition of block A$C26690fee  ignored.
+Duplicate definition of block A$C71f8473a  ignored.
+Duplicate definition of block EWFEFET  ignored.
+Duplicate definition of block A$C9a0faa75  ignored.
+Substituting [simplex.shx] for [te-cordia.shx].
+Specify insertion point: 
+Command: 
+Command: X
+EXPLODE 1 found
+
+Command: 
+Command: 
+Specify rotation angle or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: RE
+REGEN Regenerating model.
+
+Command: *Cancel*
+
+Command: XL
+XLINE 
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: v
+
+Specify through point: 
+Specify through point: 
+Specify through point: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: RED
+1
+
+Command: 
+Command: MAGENTA_MAG
+1
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: GREEN_GRE
+1
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: REC
+RECTANG 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: *Cancel*
+
+Command: REC
+RECTANG 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: PL
+PLINE 
+Specify start point: 
+Current line-width is 0.00000000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: 
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: 
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: 
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: 
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: 
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: 
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: 
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: CC
+COPY 2 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command: 
+Command: YELLOW_YEL
+2
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: YELLOW_YEL
+2
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command: _.erase 1 found
+
+Command: _u INTELLIZOOM 
+Command: _u ERASE 
+Command: 
+Command: *Cancel*
+
+Command: XL
+XLINE 
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: h
+
+Specify through point: 
+Specify through point: *Cancel*
+
+Command: 
+Command: O
+OFFSET 
+Current settings: Erase source=No  Layer=Source  OFFSETGAPTYPE=0
+Specify offset distance or [Through/Erase/Layer] <2.00000000>: 1000
+
+Specify point on side to offset or [Exit/Multiple/Undo] <Exit>: 
+Select object to offset or [Exit/Undo] <Exit>: *Cancel*
+
+Command: *Cancel*
+
+Command: XL
+XLINE 
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: v
+
+Specify through point: 
+Specify through point: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: XL
+XLINE 
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: v
+
+Specify through point: 
+Specify through point: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: S
+STRETCH 
+Stretching selected objects by last window...18 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: S
+STRETCH 
+Stretching selected objects by last window...11 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: L
+LINE 
+Specify first point: 
+Specify next point or [Undo]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 2 found
+
+Command: XL
+XLINE 
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: v
+
+Specify through point: 
+Specify through point: *Cancel*
+
+Command: 
+Command: 
+Command: _pasteclip Duplicate definition of block _ARCHTICK  ignored.
+Substituting [simplex.shx] for [te-cordia.shx].
+Specify insertion point: *Cancel*
+
+Command: 
+Command: 
+Command: _pasteblock Specify insertion point: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: XL
+XLINE 
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: v
+
+Specify through point: 
+Specify through point: 
+Specify through point: 
+Specify through point: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: MAGENTA_MAG
+2
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+** STRETCH **
+Specify stretch point:
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _.erase 2 found
+
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\C-1-VS01_REV01_1_20851_561508cc.sv$ ...
+
+Command: 
+Command: dsad*Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: XL
+XLINE 
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: v
+
+Specify through point: 
+Specify through point: *Cancel*
+
+Command: 
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _.erase 2 found
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:   <Switching to: Layout2>
+Regenerating layout.
+Regenerating model - caching viewports.
+
+Command: -
+Viewport is view-locked. Switching to Paper space.-
+-
+Switching back to Model space.-
+-
+Viewport is view-locked. Switching to Paper space.-
+-
+Switching back to Model space.-
+-
+Command: -
+Viewport is view-locked. Switching to Paper space.-
+-
+Switching back to Model space.-
+-
+Viewport is view-locked. Switching to Paper space.-
+-
+Switching back to Model space.-
+-
+Command: -
+Viewport is view-locked. Switching to Paper space.-
+-
+Switching back to Model space.-
+-
+Viewport is view-locked. Switching to Paper space.-
+-
+Switching back to Model space.-
+-
+Command: -
+Viewport is view-locked. Switching to Paper space.-
+-
+Switching back to Model space.-
+-
+Viewport is view-locked. Switching to Paper space.-
+-
+Switching back to Model space.-
+-
+Command: -
+Viewport is view-locked. Switching to Paper space.-
+-
+Switching back to Model space.-
+-
+Viewport is view-locked. Switching to Paper space.-
+Regenerating model.-
+-
+Switching back to Model space.-
+-
+Command: Regen terminated-
+-*Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: Regenerating model.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: RE
+REGEN Regenerating model.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: *Cancel*
+
+Command: REC
+RECTANG 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: REC
+RECTANG 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: Specify opposite corner: 0 found
+Select objects: 1 found
+
+Select objects: Specify opposite corner: 0 found
+Select objects: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+; error: Function cancelled
+
+Command: *Cancel*
+
+Command: _.PSPACE 
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: Specify opposite corner: 1 found
+
+Select objects:  target_val_ has been duplicate in 1
+<Selection set: 2da3>-plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout2>: Layout2 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <13307.000003,0.000000>: Enter upper right corner of window <14148.000003,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\VS01\CAD\C-1-VS01_REV01-Layout2.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\VS01\CAD\W-1-VS01-AR-2564-02-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  840.99 wide by 593.98 high
+
+Plotting viewport 3.
+
+Plotting viewport 1.
+
+Command: 1
+
+Command: *Cancel*
+
+Command: REC
+RECTANG 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: REC
+RECTANG 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: 
+Command: SELECTIONSET_WIPEOUT_SSWE
+pselect 
+Select objects: 
+Command: SELECTIONSET_WIPEOUT_SSWE
+Unknown command "SELECTIONSET_WIPEOUT_SSWE".  Press F1 for help.
+
+Command: wipeout Specify first point or [Frames/Polyline] <Polyline>: p 
+Select a closed polyline:   
+Erase polyline? [Yes/No] <No>: n 
+Command: draworder 
+Select objects:   1 found
+
+Select objects: 
+Enter object ordering option [Above objects/Under objects/Front/Back] <Back>: a 
+
+Select reference objects:   1 found
+
+
+Select reference objects: 
+Command: pselect 
+Select objects:   1 found
+
+Select objects: 
+Command: nil
+
+Command: *Cancel*
+
+Command: 
+Command: SFF_FRONT
+
+AI_DRAWORDER
+F Playback of action macro complete
+
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+*Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: 
+Command: SFF_FRONT
+
+AI_DRAWORDER
+F Playback of action macro complete
+
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: Specify opposite corner:  
+Invalid window specification.
+Specify opposite corner: Specify opposite corner: 1 found
+
+Select objects: Specify opposite corner: 1 found (1 duplicate), 1 total
+
+Select objects: *Cancel*
+; error: Function cancelled
+
+Command: *Cancel*
+
+Command: PS
+PSPACE 
+Command: *Cancel*
+
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: Specify opposite corner: 1 found
+
+Select objects:  target_val_ has been duplicate in 1
+<Selection set: 2e50>-plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout2>: Layout2 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <2844.500000,0.000000>: Enter upper right corner of window <3685.500000,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\VS01\CAD\C-1-VS01_REV01-Layout2.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\VS01\CAD\W-1-VS01-AR-2564-02-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  840.99 wide by 593.98 high
+
+Plotting viewport 3.
+
+Plotting viewport 1.
+
+Command: 1
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: 
+Command: 
+Command: 
+Command: _-bedit Restoring cached viewports.
+Regenerating 4 modified entities.
+Regenerating model.
+
+Command: 
+Command: 
+Command: 
+Command: _-bedit Regenerating model.
+Regenerating model.
+
+Command: 
+Command: 
+Command: 
+Command: _ai_selall Selecting objects...done.
+
+Command: 
+
+
+
+
+
+Command: CHANGE_COLOR_BYLAYER_CBY
+; error: lisp value has no coercion to VARIANT with this type:  256
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _ai_selall Selecting objects...done.
+
+Command: CHANGE_COLOR_BYLAYER_CBY
+; error: lisp value has no coercion to VARIANT with this type:  256
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _ai_selall Selecting objects...done.
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _BCLOSE Regenerating model.
+Regenerating layout.
+Regenerating model - caching viewports.
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: Regenerating model.
+*Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: _.PSPACE 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _refedit 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _refedit 
+Use REFCLOSE or the Refedit toolbar to end reference editing session.
+
+Command: 
+Command: _u Edit Block In-place GROUP Regenerating layout.
+
+Command: _u Edit Block In-place GROUP 
+Command: *Cancel*
+
+Command: Regenerating model.
+*Cancel*
+
+Command: Regenerating model.
+*Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: Regenerating model.
+C
+CIRCLE 
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: 
+Specify radius of circle or [Diameter]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: Regenerating model.
+*Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _refedit 
+Use REFCLOSE or the Refedit toolbar to end reference editing session.
+
+Command: 
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: ** Automatic save disabled during reference editing **
+*Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: M
+MOVE 22 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 2
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: M
+MOVE 2 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: 
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: M
+MOVE 3 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: _u MOVE 
+Command: 
+Command: 
+Command: 
+Command: M
+MOVE 2 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: \U+0E17
+Unknown command "\U+0E17".  Press F1 for help.
+
+Command: M
+MOVE 4 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: M
+MOVE 3 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: M
+MOVE 3 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: M
+MOVE 4 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _pasteclip Duplicate definition of block _ARCHTICK  ignored.
+Substituting [simplex.shx] for [te-cordia.shx].
+Substituting [simplex.shx] for [OpenSans-Regular.ttf].
+Substituting [simplex.shx] for [OpenSansCondensed-Light.ttf].
+Specify insertion point: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _pasteclip Duplicate definition of block _ARCHTICK  ignored.
+Substituting [simplex.shx] for [te-cordia.shx].
+Substituting [simplex.shx] for [OpenSans-Regular.ttf].
+Substituting [simplex.shx] for [OpenSansCondensed-Light.ttf].
+Specify insertion point: *Cancel*
+Regenerating model.
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _refclose 
+Enter option [Save/Discard reference changes] <Save>: _sav 
+Regenerating layout.
+Regenerating model.
+4 objects added to A$Cd63aa89d
+15 block instances updated
+
+A$Cd63aa89d redefined.
+
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\C-1-VS01_REV01_1_20851_561508cc.sv$ ...
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _pasteclip Specify insertion point: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: *Cancel*
+
+Command: _.PSPACE 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _pasteblock Specify insertion point: 
+Command: 
+Command: SC
+SCALE 1 found
+
+Specify base point: 
+Specify scale factor or [Copy/Reference]: 
+Command: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Too many objects selected for INTERSECT
+
+Specify second point or <use first point as displacement>: 
+Command: 
+Command: SC
+SCALE 1 found
+
+Specify base point: 
+Specify scale factor or [Copy/Reference]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+**** System Variable Changed ****
+1 of the monitored system variables has changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+Command: 
+Command: 
+Command: _pasteblock Duplicate definition of block _ARCHTICK  ignored.
+Substituting [simplex.shx] for [te-cordia.shx].
+Substituting [simplex.shx] for [OpenSans-Regular.ttf].
+Substituting [simplex.shx] for [OpenSansCondensed-Light.ttf].
+Specify insertion point: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command: 
+Command: _pasteblock Specify insertion point: 
+Command: *Cancel*
+
+Command: 
+Command: SC
+SCALE 1 found
+
+Specify base point: 
+Specify scale factor or [Copy/Reference]: 
+Command: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _refedit 
+Use REFCLOSE or the Refedit toolbar to end reference editing session.
+
+Command: 
+Command: 
+Command: 
+Command: _.erase 2 found
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: _.erase 1 found
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 1 found
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 4 found
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command: CC
+COPY 1 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: TR
+TRIM 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...1 found
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: 
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: *Cancel*
+
+Command: 
+Command: CC
+COPY 1 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]:
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: TR
+TRIM 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...7 found
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: 
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: TR
+TRIM 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...3 found
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: 
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: *Cancel*
+
+Command: 
+Command: CC
+COPY 1 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: 
+** LENGTHEN **
+Specify end point:
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: TR
+TRIM 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...1 found
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: 
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: *Cancel*
+
+Command: *Cancel*
+
+Command: H
+HATCH 
+Pick internal point or [Select objects/remove Boundaries]: Selecting everything...
+Selecting everything visible...
+Analyzing the selected data...
+
+Analyzing internal islands...
+
+Pick internal point or [Select objects/remove Boundaries]: 
+Analyzing internal islands...
+
+Pick internal point or [Select objects/remove Boundaries]: 
+Analyzing internal islands...
+
+Pick internal point or [Select objects/remove Boundaries]: 
+Analyzing internal islands...
+
+Pick internal point or [Select objects/remove Boundaries]: 
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: '_-hatchedit
+4 found
+
+Enter hatch option [DIsassociate/Style/Properties/DRaw order/separate Hatches/Origin/ANnotative/hatch COlor/LAyer/Transparency] <Properties>: _p
+
+Enter a pattern name or [?/Solid/User defined/Gradient] <ANSI32>: ANSI31
+
+Specify a scale for the pattern <0.0940>: 
+
+Specify an angle for the pattern <0.00000000>: 
+
+Command: 
+Command: '_-hatchedit
+4 found
+
+Enter hatch option [DIsassociate/Style/Properties/DRaw order/separate Hatches/Origin/ANnotative/hatch COlor/LAyer/Transparency] <Properties>: _p
+
+Enter a pattern name or [?/Solid/User defined/Gradient] <ANSI31>: ANSI31
+
+Specify a scale for the pattern <0.0940>: 
+
+Specify an angle for the pattern <0.00000000>: 
+
+Command: 
+Command: '_-hatchedit
+4 found
+
+Enter hatch option [DIsassociate/Style/Properties/DRaw order/separate Hatches/Origin/ANnotative/hatch COlor/LAyer/Transparency] <Properties>: _p
+
+Enter a pattern name or [?/Solid/User defined/Gradient] <ANSI31>: 
+
+Specify a scale for the pattern <0.0940>: 
+
+Specify an angle for the pattern <0.00000000>: 90
+
+Command: 
+Command: '_-hatchedit
+4 found
+
+Enter hatch option [DIsassociate/Style/Properties/DRaw order/separate Hatches/Origin/ANnotative/hatch COlor/LAyer/Transparency] <Properties>: _p
+
+Enter a pattern name or [?/Solid/User defined/Gradient] <ANSI31>: 
+
+Specify a scale for the pattern <0.0940>: 
+
+Specify an angle for the pattern <90.00000000>: 135
+
+Command: 
+Command: '_-hatchedit
+4 found
+
+Enter hatch option [DIsassociate/Style/Properties/DRaw order/separate Hatches/Origin/ANnotative/hatch COlor/LAyer/Transparency] <Properties>: _p
+
+Enter a pattern name or [?/Solid/User defined/Gradient] <ANSI31>: 
+
+Specify a scale for the pattern <0.0940>: 
+
+Specify an angle for the pattern <135.00000000>: 45
+
+Command: 251
+4
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: '_-hatchedit_pAR-CONC'_-hatchedit_pAR-RSHKE'_-hatchedit_pANSI32'_-hatchedit_pANSI36'_-hatchedit_pAR-CONC'_-hatchedit_pAR-RSHKE'_-hatchedit_pBRICK'_-hatchedit_pEARTH'_-hatchedit_pDOTS
+Command: '_-hatchedit
+4 found
+
+Enter hatch option [DIsassociate/Style/Properties/DRaw order/separate Hatches/Origin/ANnotative/hatch COlor/LAyer/Transparency] <Properties>: _p
+
+Enter a pattern name or [?/Solid/User defined/Gradient] <ANSI31>: DOTS
+
+Specify a scale for the pattern <0.5000>: 
+
+Specify an angle for the pattern <45.00000000>: 
+
+Command: 
+Command: '_-hatchedit
+4 found
+
+Enter hatch option [DIsassociate/Style/Properties/DRaw order/separate Hatches/Origin/ANnotative/hatch COlor/LAyer/Transparency] <Properties>: _p
+
+Enter a pattern name or [?/Solid/User defined/Gradient] <DOTS>: 
+
+Specify a scale for the pattern <0.5000>: 
+
+Specify an angle for the pattern <45.00000000>: 0
+
+Command: 
+Command: '_-hatchedit
+4 found
+
+Enter hatch option [DIsassociate/Style/Properties/DRaw order/separate Hatches/Origin/ANnotative/hatch COlor/LAyer/Transparency] <Properties>: _p
+
+Enter a pattern name or [?/Solid/User defined/Gradient] <DOTS>: 
+
+Specify a scale for the pattern <0.5000>: 
+
+Specify an angle for the pattern <91.00000000>: 90
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: RED
+2
+
+Command: 
+Command: *Cancel*
+
+Command: H
+HATCH 
+Pick internal point or [Select objects/remove Boundaries]: Selecting everything...
+Selecting everything visible...
+Analyzing the selected data...
+
+Analyzing internal islands...
+
+Pick internal point or [Select objects/remove Boundaries]: 
+Analyzing internal islands...
+
+Pick internal point or [Select objects/remove Boundaries]: 
+Analyzing internal islands...
+
+Pick internal point or [Select objects/remove Boundaries]: 
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: H
+HATCH 
+Pick internal point or [Select objects/remove Boundaries]: *Cancel*
+
+Command: *Cancel*
+
+Command: L
+LINE 
+Specify first point: 
+Specify next point or [Undo]: 
+Specify next point or [Undo]: *Cancel*
+
+Command:  LINE
+
+Specify first point: 
+Specify next point or [Undo]: 
+Specify next point or [Undo]: *Cancel*
+
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: Specify opposite corner: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: *Cancel*
+
+Command: H
+HATCH 
+Pick internal point or [Select objects/remove Boundaries]: Selecting everything...
+Selecting everything visible...
+Analyzing the selected data...
+
+Analyzing internal islands...
+
+Pick internal point or [Select objects/remove Boundaries]: 
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: J
+JOIN 44 found
+
+42 objects converted to 1 polyline, 2 objects discarded from the operation
+Hatch boundary associativity removed.
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: TR
+TRIM 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...3 found
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: 
+
+
+
+Cannot TRIM this object.
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: 
+
+
+
+Cannot TRIM this object.
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: *Cancel*
+
+Command: L
+LINE 
+Specify first point: 
+Specify next point or [Undo]: 
+Specify next point or [Undo]: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: TR
+TRIM 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...4 found
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: 
+
+*Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: J
+JOIN 4 found
+
+3 objects converted to 1 polyline, 1 object discarded from the operation
+Command: 
+Command: TR
+TRIM 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...1 found
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: 
+
+
+
+Cannot TRIM this object.
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: 
+
+
+
+
+Cannot TRIM this object.
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: 
+
+
+
+
+Cannot TRIM this object.
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: 
+
+*Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: _u 
+Command: _u INTELLIZOOM 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: CC
+COPY 2 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: BO
+BOUNDARY 
+Pick internal point: Selecting everything...
+Selecting everything visible...
+Analyzing the selected data...
+
+Analyzing internal islands...
+
+Pick internal point: 
+
+BOUNDARY created 1 polyline
+Command: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: *Cancel*
+
+Command: 
+Command: SELECTIONSET_WIPEOUT_SSWE
+pselect 
+Select objects: 
+Command: SELECTIONSET_WIPEOUT_SSWE
+Unknown command "SELECTIONSET_WIPEOUT_SSWE".  Press F1 for help.
+
+Command: wipeout Specify first point or [Frames/Polyline] <Polyline>: p 
+Select a closed polyline:   
+Erase polyline? [Yes/No] <No>: n 
+Command: draworder 
+Select objects:   1 found
+
+Select objects: 
+Enter object ordering option [Above objects/Under objects/Front/Back] <Back>: a 
+
+Select reference objects:   1 found
+
+
+Select reference objects: 
+Command: pselect 
+Select objects:   1 found
+
+Select objects: 
+Command: nil
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: _.erase 1 found
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: DRAWORDER_SENT_TO_BACK_SBB
+draworder 
+Enter object ordering option [Above objects/Under objects/Front/Back] <Back>: B 
+Command: nil
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: REC
+RECTANG 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: *Cancel*
+
+Command: 
+Command: 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]:*Cancel*
+
+Command: *Cancel*
+
+Command: XL
+XLINE 
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: v
+
+Specify through point: 
+Specify through point: *Cancel*
+
+Command: 
+Command: TR
+TRIM 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...1 found
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: *Cancel*
+
+Command: 
+Command: TR
+TRIM 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...1 found
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: 
+
+Cannot TRIM this object.
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: 
+
+Cannot TRIM this object.
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: 
+
+Cannot TRIM this object.
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: *Cancel*
+
+Command: 
+Command: 
+Command: M
+MOVE 2 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: 
+Command: B
+BLOCK ** BLOCK command not allowed during reference editing **
+
+Command: *Cancel*
+
+Command: 
+Command: BO
+BOUNDARY 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _hatchgenerateboundary 1 found
+
+Command: *Cancel*
+
+Command: 
+Command: TR
+TRIM 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...1 found
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: 
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: Specify opposite corner: 
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: TR
+TRIM 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...1 found
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: 
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: *Cancel*
+
+Command: F
+FILLET 
+Current settings: Mode = TRIM, Radius = 0.00000000
+Select first object or [Undo/Polyline/Radius/Trim/Multiple]: 
+Select second object or shift-select to apply corner or [Radius]: 
+Command: 
+Command: *Cancel*
+
+Command: F
+FILLET 
+Current settings: Mode = TRIM, Radius = 0.00000000
+Select first object or [Undo/Polyline/Radius/Trim/Multiple]: 
+Select second object or shift-select to apply corner or [Radius]: 
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: F
+FILLET 
+Current settings: Mode = TRIM, Radius = 0.00000000
+Select first object or [Undo/Polyline/Radius/Trim/Multiple]: 
+Select second object or shift-select to apply corner or [Radius]: 
+Command: F
+FILLET 
+Current settings: Mode = TRIM, Radius = 0.00000000
+Select first object or [Undo/Polyline/Radius/Trim/Multiple]: 
+Select second object or shift-select to apply corner or [Radius]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 1 found
+
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: H
+HATCH 
+Pick internal point or [Select objects/remove Boundaries]: Selecting everything...
+Selecting everything visible...
+Analyzing the selected data...
+
+Analyzing internal islands...
+
+Pick internal point or [Select objects/remove Boundaries]: 
+
+Command: *Cancel*
+
+Command: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Hatch boundary associativity removed.
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: 
+Command: DRAWORDER_SENT_TO_BACK_SBB
+draworder 
+Enter object ordering option [Above objects/Under objects/Front/Back] <Back>: B 
+Command: nil
+
+Command: *Cancel*
+
+Command: PL
+PLINE 
+Specify start point: 
+Current line-width is 0.00000000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: 
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: 
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: 
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: 
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: *Cancel*
+
+Command: 
+Command: SELECTIONSET_WIPEOUT_SSWE
+pselect 
+Select objects: 
+Command: SELECTIONSET_WIPEOUT_SSWE
+Unknown command "SELECTIONSET_WIPEOUT_SSWE".  Press F1 for help.
+
+Command: wipeout Specify first point or [Frames/Polyline] <Polyline>: p 
+Select a closed polyline:   
+The polyline must be closed and made up of only line segments.
+
+Command: n Unknown command "N".  Press F1 for help.
+
+Command: draworder 
+Select objects:   1 found
+
+Select objects: 
+Enter object ordering option [Above objects/Under objects/Front/Back] <Back>: a 
+
+Select reference objects:   1 found
+
+
+Select reference objects: Cannot use same object.
+
+Select reference objects: pselect 
+
+*Invalid selection*
+Expects a point or Window/Last/Crossing/BOX/ALL/Fence/WPolygon/CPolygon/Group/Add/Remove/Multiple/Previous/Undo/AUto/SIngle
+; error: Function cancelled
+
+
+Select reference objects: *Cancel*
+
+Command: 
+Command: 
+Command: SELECTIONSET_WIPEOUT_SSWE
+pselect 
+Select objects: 
+Command: SELECTIONSET_WIPEOUT_SSWE
+Unknown command "SELECTIONSET_WIPEOUT_SSWE".  Press F1 for help.
+
+Command: wipeout Specify first point or [Frames/Polyline] <Polyline>: p 
+Select a closed polyline:   
+Erase polyline? [Yes/No] <No>: n 
+Command: draworder 
+Select objects:   1 found
+
+Select objects: 
+Enter object ordering option [Above objects/Under objects/Front/Back] <Back>: a 
+
+Select reference objects:   1 found
+
+
+Select reference objects: 
+Command: pselect 
+Select objects:   1 found
+
+Select objects: 
+Command: nil
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: DRAWORDER_SENT_TO_BACK_SBB
+draworder 
+Enter object ordering option [Above objects/Under objects/Front/Back] <Back>: B 
+Command: nil
+
+Command: H
+HATCH 
+Pick internal point or [Select objects/remove Boundaries]: Selecting everything...
+Selecting everything visible...
+Analyzing the selected data...
+
+Analyzing internal islands...
+
+Pick internal point or [Select objects/remove Boundaries]: 
+Analyzing internal islands...
+
+Pick internal point or [Select objects/remove Boundaries]: 
+Analyzing internal islands...
+
+Pick internal point or [Select objects/remove Boundaries]: 
+
+Pick internal point or [Select objects/remove Boundaries]: *Cancel*
+
+Command:  HATCH
+
+Pick internal point or [Select objects/remove Boundaries]: Selecting everything...
+Selecting everything visible...
+Analyzing the selected data...
+
+Analyzing internal islands...
+
+Pick internal point or [Select objects/remove Boundaries]: 
+Analyzing internal islands...
+
+Pick internal point or [Select objects/remove Boundaries]: 
+Analyzing internal islands...
+
+Pick internal point or [Select objects/remove Boundaries]: 
+
+Pick internal point or [Select objects/remove Boundaries]: 
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: H
+HATCH 
+Pick internal point or [Select objects/remove Boundaries]: Selecting everything...
+Selecting everything visible...
+Analyzing the selected data...
+
+Analyzing internal islands...
+
+Pick internal point or [Select objects/remove Boundaries]: 
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 2 found
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _refclose 
+Enter option [Save/Discard reference changes] <Save>: _sav 
+*Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 1 found
+
+Command: *Cancel*
+
+Command: C
+CIRCLE 
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: 
+Specify radius of circle or [Diameter]: 
+Command: *Cancel*
+
+Command: C
+CIRCLE 
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: 
+Specify radius of circle or [Diameter] <44.84516161>: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command: 
+Command: _refclose 
+Enter option [Save/Discard reference changes] <Save>: _sav 
+Regenerating layout.
+Regenerating model.
+22 objects added to A$C797c5ca2
+54 objects removed from A$C797c5ca2
+1 block instance updated
+
+A$C797c5ca2 redefined.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: C
+CIRCLE 
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: 
+Specify radius of circle or [Diameter] <44.84516161>: *Cancel*
+
+Command: C
+CIRCLE 
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: 
+Specify radius of circle or [Diameter] <44.84516161>: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: CC
+COPY 1 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: _refedit 
+Use REFCLOSE or the Refedit toolbar to end reference editing session.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: _u ERASE 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: _.erase 1 found
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _refclose 
+Enter option [Save/Discard reference changes] <Save>: _sav 
+Regenerating layout.
+Regenerating model.
+1 object removed from A$Cd63aa89d
+15 block instances updated
+
+A$Cd63aa89d redefined.
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\C-1-VS01_REV01_1_20851_561508cc.sv$ ...
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: 1 found
+
+Select objects:  target_val_ has been duplicate in 1
+<Selection set: 3f12>-plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout2>: Layout2 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <2844.500000,0.000000>: Enter upper right corner of window <3685.500000,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\VS01\CAD\C-1-VS01_REV01-Layout2.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\VS01\CAD\W-1-VS01-AR-2590-02-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  430.06 wide by 334.01 high
+
+Plotting viewport 13.
+Effective plotting area:  149.99 wide by 149.94 high
+
+Plotting viewport 16.
+
+Plotting viewport 1.
+
+Command: 1
+
+Command: 
+Command: X
+EXPLODE 1 found
+
+Command: 
+Command: _u INTELLIZOOM 
+Command: _u 
+Command: 
+Command: W1
+specify Object; IAcadHatch: AutoCAD Hatch Interface
+; Property values:
+;   Application (RO) = #<VLA-OBJECT IAcadApplication 00007ff64c0a2d80>
+;   Area (RO) = 5629.17
+;   AssociativeHatch = -1
+;   BackgroundColor = #<VLA-OBJECT IAcadAcCmColor 0000025c5913e030>
+;   Document (RO) = #<VLA-OBJECT IAcadDocument 0000025a40f02f08>
+;   Elevation = 0.0
+;   EntityTransparency = "ByLayer"
+;   GradientAngle = 0.0
+;   GradientCentered = -1
+;   GradientColor1 = #<VLA-OBJECT IAcadAcCmColor 0000025c5913e190>
+;   GradientColor2 = #<VLA-OBJECT IAcadAcCmColor 0000025c5913e500>
+;   GradientName = "LINEAR"
+;   Handle (RO) = "1BDF54"
+;   HasExtensionDictionary (RO) = 0
+;   HatchObjectType = 0
+;   HatchStyle = 1
+;   Hyperlinks (RO) = #<VLA-OBJECT IAcadHyperlinks 0000025b21cb4008>
+;   ISOPenWidth = -1
+;   Layer = "000 - CONCRETE_PRECAST_HATCH_"
+;   Linetype = "ByLayer"
+;   LinetypeScale = 1.0
+;   Lineweight = -1
+;   Material = "ByLayer"
+;   Normal = (0.0 0.0 1.0)
+;   NumberOfLoops (RO) = 1
+;   ObjectID (RO) = 650
+;   ObjectName (RO) = "AcDbHatch"
+;   Origin = (0.0 0.0)
+;   OwnerID (RO) = 651
+;   PatternAngle = 1.5708
+;   PatternDouble = 0
+;   PatternName (RO) = "DOTS"
+;   PatternScale = 1.0437
+;   PatternSpace = 1.0437
+;   PatternType (RO) = 1
+;   PlotStyleName = "Color_251"
+;   TrueColor = #<VLA-OBJECT IAcadAcCmColor 0000025c5913e5b0>
+;   Visible = -1
+
+"AcDbHatch" 
+"000 - CONCRETE_PRECAST_HATCH_" 
+251 #<%catch-all-apply-error%>
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+
+
+
+
+
+Command: 
+Command: *Cancel*
+
+Command: W1
+specify Object; IAcadLine: AutoCAD Line Interface
+; Property values:
+;   Angle (RO) = 1.5708
+;   Application (RO) = #<VLA-OBJECT IAcadApplication 00007ff64c0a2d80>
+;   Delta (RO) = (0.0 53.0723 0.0)
+;   Document (RO) = #<VLA-OBJECT IAcadDocument 0000025a40f02f08>
+;   EndPoint = (35.3553 20.4124 0.0)
+;   EntityTransparency = "ByLayer"
+;   Handle (RO) = "1BD6A0"
+;   HasExtensionDictionary (RO) = 0
+;   Hyperlinks (RO) = #<VLA-OBJECT IAcadHyperlinks 0000025d50a972a8>
+;   Layer = "AL_FRAME"
+;   Length (RO) = 53.0723
+;   Linetype = "ByLayer"
+;   LinetypeScale = 1.0
+;   Lineweight = -1
+;   Material = "ByLayer"
+;   Normal = (0.0 0.0 1.0)
+;   ObjectID (RO) = 571
+;   ObjectName (RO) = "AcDbLine"
+;   OwnerID (RO) = 651
+;   PlotStyleName = "ByLayer"
+;   StartPoint = (35.3553 -32.6599 0.0)
+;   Thickness = 0.0
+;   TrueColor = #<VLA-OBJECT IAcadAcCmColor 0000025a72f65d10>
+;   Visible = -1
+
+"AcDbLine" 
+"AL_FRAME" 
+256 #<%catch-all-apply-error%>
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+
+
+
+
+
+Regen terminated
+
+Command: 
+Regen terminated
+
+Command: 
+Regen terminated
+
+Command: 
+Regen terminated
+
+Command: 
+Regen terminated
+
+Command: 
+
+
+
+
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: 
+Command: _-bedit Regenerating model - caching viewports.
+Regenerating model.
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: GREEN_GRE
+3
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: GREEN_GRE
+18
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: GREEN_GRE
+7
+
+Command: 
+Hatch boundary associativity removed.
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _BCLOSE Regenerating model.
+Regenerating layout.
+
+Command: *Cancel*
+
+Command: Regenerating model.
+*Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Regenerating model.
+Regenerating model.
+Regenerating model.
+*Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: CC
+COPY 1 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: _u ERASE 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: 1 found
+
+Select objects:  target_val_ has been duplicate in 1
+<Selection set: 4204>-plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout2>: Layout2 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <13307.000003,0.000000>: Enter upper right corner of window <14148.000003,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\VS01\CAD\C-1-VS01_REV01-Layout2.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\VS01\CAD\W-1-VS01-AR-2590-02-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  430.06 wide by 334.01 high
+
+Plotting viewport 13.
+Effective plotting area:  149.99 wide by 149.94 high
+
+Plotting viewport 16.
+
+Plotting viewport 1.
+
+Command: 1
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: _.erase 1 found
+
+Command: Regenerating model.
+Z
+ZOOM 
+Specify corner of window, enter a scale factor (nX or nXP), or 
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: E
+Regenerating model.
+
+Command: Regenerating model.
+
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\C-1-VS01_REV01_1_20851_561508cc.sv$ ...
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: *Cancel*
+; error: Function cancelled
+
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: 1 found
+
+Select objects:  target_val_ has been duplicate in 1
+<Selection set: 42a4>-plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout2>: Layout2 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <13307.000003,0.000000>: Enter upper right corner of window <14148.000003,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\VS01\CAD\C-1-VS01_REV01-Layout2.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\VS01\CAD\W-1-VS01-AR-2505-09-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  774.95 wide by 443.95 high
+
+Plotting viewport 2.
+
+Plotting viewport 1.
+
+Command: 1
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: 1 found
+
+Select objects:  target_val_ has been duplicate in 1
+<Selection set: 42df>-plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout2>: Layout2 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <-0.000000,0.000000>: Enter upper right corner of window <841.000000,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\VS01\CAD\C-1-VS01_REV01-Layout2.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\VS01\CAD\W-1-VS01-AR-2590-02-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  430.06 wide by 334.01 high
+
+Plotting viewport 13.
+Effective plotting area:  149.99 wide by 149.94 high
+
+Plotting viewport 16.
+
+Plotting viewport 1.
+
+Command: 1
+
+Command: 
+Command: 
+Command: SAVEFILEBYTITTLEBLOCK_SAVTTB_
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+<Selection set: 42f4>2
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: 1 found
+
+Select objects:  target_val_ has been duplicate in 1
+<Selection set: 4307>-plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout2>: Layout2 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <13307.000003,0.000000>: Enter upper right corner of window <14148.000003,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\VS01\CAD\C-1-VS01_REV01-Layout2.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\VS01\CAD\W-1-VS01-AR-2564-02-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  840.99 wide by 593.98 high
+
+Plotting viewport 3.
+
+Plotting viewport 1.
+
+Command: 1
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: savettb
+Unknown command "SAVETTB".  Press F1 for help.
+
+Command: *Cancel*
+
+Command: SAVEFILEBYTITTLEBLOCK_SAVTTB_
+
+Select objects: 1 found
+
+Select objects:  target_val_ has been duplicate in 1
+<Selection set: 432e>1
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: SAVEFILEBYTITTLEBLOCK_SAVTTB_
+target_val_ has been duplicate in 1
+<Selection set: 433d>1
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: 1 found
+
+Select objects:  target_val_ has been duplicate in 1
+<Selection set: 4359>-plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout2>: Layout2 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <2844.500000,0.000000>: Enter upper right corner of window <3685.500000,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\VS01\CAD\C-1-VS01_REV01-Layout2.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\VS01\CAD\W-1-VS01-AR-2564-02-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  840.99 wide by 593.98 high
+
+Plotting viewport 3.
+
+Plotting viewport 1.
+
+Command: 1
+
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\C-1-VS01_REV01_1_20851_561508cc.sv$ ...
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\C-1-VS01_REV01_1_20851_561508cc.sv$ ...
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:  
+Command: 

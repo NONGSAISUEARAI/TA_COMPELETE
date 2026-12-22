@@ -1,0 +1,1735 @@
+[ AutoCAD - Mon Dec 21 09:39:39 2026  ]----------------------------------------
+
+Opening an AutoCAD 2018 format file.
+Substituting [simplex.shx] for [cordia.shx].
+Regenerating model.
+
+
+AutoCAD menu utilities loaded.*Cancel*
+
+Command: 
+
+Autodesk DWG.  This file is a TrustedDWG last saved by an Autodesk application or Autodesk licensed application.
+
+Command: 
+
+Command: 
+Command: Specify opposite corner: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+45 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command:  MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+75 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command:  MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+75 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command:  MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+75 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command:  MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+75 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command:  MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+45 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: M
+MOVE 6 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: SC
+SCALE 6 found
+
+Specify base point: 
+Specify scale factor or [Copy/Reference]: .001
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 6 found
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command: CC
+COPY 1 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Too many objects selected for INTERSECT
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: X
+EXPLODE 1 found
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+43 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command:  MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+42 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command:  MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+1 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command:  .ERASE
+41 found
+
+Command: _u INTELLIZOOM 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+41 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+41 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command:  MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+42 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command:  MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+41 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command:  MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+38 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\1-PP00-AR-[2438-2442]-01_1_30188_1d3515b2.sv$ ...
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: X
+EXPLODE 1 found
+
+Command: 
+Command: X
+EXPLODE 1 found
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: CC
+COPY 1 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: X
+EXPLODE 1 found
+
+Command: 
+Command: X
+EXPLODE 1 found
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: X
+EXPLODE 1 found
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: J
+JOIN 9 found
+
+8 objects converted to 2 polylines, 1 object discarded from the operation
+Command: 
+Command: 
+Command: J
+JOIN 2 found
+
+0 objects joined, 2 objects discarded from the operation
+Command: 
+Command: *Cancel*
+
+Command: F
+FILLET 
+Current settings: Mode = TRIM, Radius = 0.00000000
+Select first object or [Undo/Polyline/Radius/Trim/Multiple]: 
+Select second object or shift-select to apply corner or [Radius]: 
+Cannot fillet between these two entities.
+Command: *Cancel*
+
+Command: F
+FILLET 
+Current settings: Mode = TRIM, Radius = 0.00000000
+Select first object or [Undo/Polyline/Radius/Trim/Multiple]: r
+Specify fillet radius <0.00000000>: 2
+
+Select first object or [Undo/Polyline/Radius/Trim/Multiple]: 
+Select second object or shift-select to apply corner or [Radius]: 
+Cannot fillet between these two entities.
+Command: *Cancel*
+
+Command: 
+Command: Regenerating model.
+*Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: J
+JOIN 2 found
+
+0 objects joined, 2 objects discarded from the operation
+Command: 
+Command: 
+Command: 
+Command: M
+MOVE 3 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: F
+FILLET 
+Current settings: Mode = TRIM, Radius = 2.00000000
+Select first object or [Undo/Polyline/Radius/Trim/Multiple]: 
+Select first object or [Undo/Polyline/Radius/Trim/Multiple]: 
+Select second object or shift-select to apply corner or [Radius]: *Cancel*
+
+Command: F
+FILLET 
+Current settings: Mode = TRIM, Radius = 2.00000000
+Select first object or [Undo/Polyline/Radius/Trim/Multiple]: r
+Specify fillet radius <2.00000000>: 1
+
+Select first object or [Undo/Polyline/Radius/Trim/Multiple]: 
+Select first object or [Undo/Polyline/Radius/Trim/Multiple]: 
+Select second object or shift-select to apply corner or [Radius]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command:  FILLET
+
+Current settings: Mode = TRIM, Radius = 1.00000000
+Select first object or [Undo/Polyline/Radius/Trim/Multiple]: 
+Select second object or shift-select to apply corner or [Radius]: 
+Cannot fillet between these two entities.
+Command: 
+Command: 
+Command: J
+JOIN 2 found
+
+0 objects joined, 2 objects discarded from the operation
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]:
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]:
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: J
+JOIN 2 found
+
+0 objects joined, 2 objects discarded from the operation
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Regenerating model.
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: SFBX1_FINDING_SPECFILY_NAME_BLOCK
+
+Select Block Name to find
+1 = User Input
+2 = All BLOCK
+<1> : 
+specify LM:effectivenamedo not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 0%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 1%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 1%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 2%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 2%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 3%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 3%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 3%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 4%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 4%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 5%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 5%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 5%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 6%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 6%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 7%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 7%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 8%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 8%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 8%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 9%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 9%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 10%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 10%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 11%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 11%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 11%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 12%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 12%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 13%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 14%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 14%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 14%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 15%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 15%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 16%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 18%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 18%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 19%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 19%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 19%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 20%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 20%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 21%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 21%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 22%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 22%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 22%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 23%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 25%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 25%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 26%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 26%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 27%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 27%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 27%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 28%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 28%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 29%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 29%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 30%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 30%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 30%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 31%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 31%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 33%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 34%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 34%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 35%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 35%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 35%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 36%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 36%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 37%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 37%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 38%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 38%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 38%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 41%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 41%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 41%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 42%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 42%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 43%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 43%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 43%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 44%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 44%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 48%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 48%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 49%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 49%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 49%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 50%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 50%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 51%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 51%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 51%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 52%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 52%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 53%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 53%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 54%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 54%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 54%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 55%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 55%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 56%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 56%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 57%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 57%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 57%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 58%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 60%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 60%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 61%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 61%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 62%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 62%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 62%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 63%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 63%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 64%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 64%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 65%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 65%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 67%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 68%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 68%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 68%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 69%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 69%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 70%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 70%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 70%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 71%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 71%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 72%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 74%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 74%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 75%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 75%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 76%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 76%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 76%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 77%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 77%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 78%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 78%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 78%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 79%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 81%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 81%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 82%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 82%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 83%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 83%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 84%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 84%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 84%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 85%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 88%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 89%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 89%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 89%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 90%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 90%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 91%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 91%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 92%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 92%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 92%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 93%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 93%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 94%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 94%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 95%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 95%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 95%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 96%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 96%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 97%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 97%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 97%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 98%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 98%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 99%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 99%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 100%
+<Selection set: 7ab>pselect 
+Select objects:   48 found
+
+Select objects: 
+Command: nil
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: 
+Command: SFBX2_STACKBLK-TO-LIST_
+("000 - MCK__20260804-194028_PP18_C10_LC-LOWER-SOLID_SHEET_BOT_VIEW" "IT3-M3-2026-0061-0069_\U+0E41\U+0E1A\U+0E1A\U+0E02\U+0E2D\U+0E15\U+0E31\U+0E27\U+0E2D\U+0E22\U+0E48\U+0E32\U+0E07\U+0E2A\U+0E34\U+0E19\U+0E04\U+0E49\U+0E32\U+0E2A\U+0E31\U+0E48\U+0E07\U+0E17\U+0E33\U+0E1E\U+0E34\U+0E40\U+0E28\U+0E29 C10 MOCKUP PP18_20260823-001602[PP19][C10][C][LOWER-BORDER][BOT-VIEW]")
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: SFBX1_FINDING_SPECFILY_NAME_BLOCK
+
+Select Block Name to find
+1 = User Input
+2 = All BLOCK
+3 = 000 - MCK__20260804-194028_PP18_C10_LC-LOWER-SOLID_SHEET_BOT_VIEW
+4 = IT3-M3-2026-0061-0069_\U+0E41\U+0E1A\U+0E1A\U+0E02\U+0E2D\U+0E15\U+0E31\U+0E27\U+0E2D\U+0E22\U+0E48\U+0E32\U+0E07\U+0E2A\U+0E34\U+0E19\U+0E04\U+0E49\U+0E32\U+0E2A\U+0E31\U+0E48\U+0E07\U+0E17\U+0E33\U+0E1E\U+0E34\U+0E40\U+0E28\U+0E29 C10 MOCKUP PP18_20260823-001602[PP19][C10][C][LOWER-BORDER][BOT-VIEW]
+<1> : 2
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+target_val_ has been duplicate in 1
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 21%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 22%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 22%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 23%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 24%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 25%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 26%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 27%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 27%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 28%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 29%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 30%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 31%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 32%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 32%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 33%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 34%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 35%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 35%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 37%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 38%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 38%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 40%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 40%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 41%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 41%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 43%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 43%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 43%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 44%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 44%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 45%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 45%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 46%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 47%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 48%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 49%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 50%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 50%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 52%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 52%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 53%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 53%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 55%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 55%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 56%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 56%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 57%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 57%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 57%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 59%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 59%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 60%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 62%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 62%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 62%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 64%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 65%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 65%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 65%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 66%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 66%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 67%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 67%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 68%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 69%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 70%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 70%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 72%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 72%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 73%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 73%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 75%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 75%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 76%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 76%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 76%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 77%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 77%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 78%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 78%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 80%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 80%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 81%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 82%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 83%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 83%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 84%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 85%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 86%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 86%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 86%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 87%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 87%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 88%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 89%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 90%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 90%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 91%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 93%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 93%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 94%
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 95%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 96%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 96%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 97%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 97%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 97%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 98%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 98%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 99%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 99%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 100%
+<Selection set: 7fe>pselect 
+Select objects:   124 found
+
+Select objects: 
+Command: nil
+
+Command: CC
+COPY 124 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+21 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command:  MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+21 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command:  MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+21 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command:  MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+21 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command:  MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+
+Select objects: *Cancel*
+; error: Function cancelled
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command:  MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+21 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command:  MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+19 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\1-PP00-AR-[2438-2442]-01_1_30188_1d3515b2.sv$ ...
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:  
+Command: 

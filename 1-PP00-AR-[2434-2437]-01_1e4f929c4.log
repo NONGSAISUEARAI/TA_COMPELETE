@@ -1,0 +1,189 @@
+[ AutoCAD - Mon Dec 21 09:15:36 2026  ]----------------------------------------
+Loading AEC Base...
+Loading AEC Base Extended...
+Loading AEC Core...
+Loading AEC Project Base...
+Loading AEC Architectural Base...
+Loading AEC Schedule...
+
+Opening an AutoCAD 2018 format file.
+Substituting [simplex.shx] for [cordia.shx].
+Regenerating model.
+
+
+AutoCAD menu utilities loaded.*Cancel*
+
+Command: 
+
+Autodesk DWG.  This file is a TrustedDWG last saved by an Autodesk application or Autodesk licensed application.
+
+Command: 
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+92 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: O
+OFFSET 
+Current settings: Erase source=No  Layer=Source  OFFSETGAPTYPE=0
+Specify offset distance or [Through/Erase/Layer] <Through>: t
+
+Specify through point or [Exit/Multiple/Undo] <Exit>: 
+Select object to offset or [Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: CC
+COPY 1 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: X
+EXPLODE 1 found
+
+Command: 
+Command: X
+EXPLODE 1 found
+
+Command: 
+Command: X
+EXPLODE 1 found
+
+Command: 
+Command: X
+EXPLODE 1 found
+
+Command: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: TR
+TRIM 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...2 found
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: 
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: TR
+TRIM 
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...2 found
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: 
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: 
+
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: CC
+COPY 1 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: X
+EXPLODE 1 found
+
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+1 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: 
+Command:  MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+1 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\1-PP00-AR-[2434-2437]-01_1_14924_22881d69.sv$ ...
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:  
+Command: 

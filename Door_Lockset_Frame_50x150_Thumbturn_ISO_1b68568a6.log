@@ -1,0 +1,137 @@
+[ AutoCAD - Mon Dec 21 15:08:35 2026  ]----------------------------------------
+
+Opening an AutoCAD 2013/LT 2013 DXF file.
+Substituting [simplex.shx] for [OpenSans-Light.ttf].
+Substituting [simplex.shx] for [OpenSans-LightItalic.ttf].
+Substituting [simplex.shx] for [OpenSans-Regular.ttf].
+Substituting [simplex.shx] for [OpenSans-Italic.ttf].
+Substituting [simplex.shx] for [OpenSans-SemiBold.ttf].
+Substituting [simplex.shx] for [OpenSans-SemiBoldItalic.ttf].
+Substituting [simplex.shx] for [OpenSans-Bold.ttf].
+Substituting [simplex.shx] for [OpenSans-BoldItalic.ttf].
+Substituting [simplex.shx] for [OpenSans-ExtraBold.ttf].
+Substituting [simplex.shx] for [OpenSans-ExtraBoldItalic.ttf].
+Substituting [simplex.shx] for [OpenSansCondensed-Bold.ttf].
+Substituting [simplex.shx] for [OpenSansCondensed-Light.ttf].
+Substituting [simplex.shx] for [OpenSansCondensed-LightItalic.ttf].
+Substituting [simplex.shx] for [LiberationSans-Regular.ttf].
+Substituting [simplex.shx] for [LiberationSans-Bold.ttf].
+Substituting [simplex.shx] for [LiberationSans-BoldItalic.ttf].
+Substituting [simplex.shx] for [LiberationSans-Italic.ttf].
+Substituting [simplex.shx] for [LiberationSerif-Regular.ttf].
+Substituting [simplex.shx] for [LiberationSerif-Bold.ttf].
+Substituting [simplex.shx] for [LiberationSerif-BoldItalic.ttf].
+Substituting [simplex.shx] for [LiberationSerif-Italic.ttf].
+Substituting [simplex.shx] for [LiberationMono-Regular.ttf].
+Substituting [simplex.shx] for [LiberationMono-Bold.ttf].
+Substituting [simplex.shx] for [LiberationMono-BoldItalic.ttf].
+Substituting [simplex.shx] for [LiberationMono-Italic.ttf].
+Regenerating model.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+**** System Variable Changed ****
+2 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+Command: 
+Command: 
+Command: _pasteblock Duplicate definition of block _ARCHTICK  ignored.
+Substituting [simplex.shx] for [OpenSans-Light.ttf].
+Substituting [simplex.shx] for [OpenSans-LightItalic.ttf].
+Substituting [simplex.shx] for [OpenSans-Regular.ttf].
+Substituting [simplex.shx] for [OpenSans-Italic.ttf].
+Substituting [simplex.shx] for [OpenSans-SemiBold.ttf].
+Substituting [simplex.shx] for [OpenSans-SemiBoldItalic.ttf].
+Substituting [simplex.shx] for [OpenSans-Bold.ttf].
+Substituting [simplex.shx] for [OpenSans-BoldItalic.ttf].
+Substituting [simplex.shx] for [OpenSans-ExtraBold.ttf].
+Substituting [simplex.shx] for [OpenSans-ExtraBoldItalic.ttf].
+Substituting [simplex.shx] for [OpenSansCondensed-Bold.ttf].
+Substituting [simplex.shx] for [OpenSansCondensed-Light.ttf].
+Substituting [simplex.shx] for [OpenSansCondensed-LightItalic.ttf].
+Substituting [simplex.shx] for [LiberationSans-Regular.ttf].
+Substituting [simplex.shx] for [LiberationSans-Bold.ttf].
+Substituting [simplex.shx] for [LiberationSans-BoldItalic.ttf].
+Substituting [simplex.shx] for [LiberationSans-Italic.ttf].
+Substituting [simplex.shx] for [LiberationSerif-Regular.ttf].
+Substituting [simplex.shx] for [LiberationSerif-Bold.ttf].
+Substituting [simplex.shx] for [LiberationSerif-BoldItalic.ttf].
+Substituting [simplex.shx] for [LiberationSerif-Italic.ttf].
+Substituting [simplex.shx] for [LiberationMono-Regular.ttf].
+Substituting [simplex.shx] for [LiberationMono-Bold.ttf].
+Substituting [simplex.shx] for [LiberationMono-BoldItalic.ttf].
+Substituting [simplex.shx] for [LiberationMono-Italic.ttf].
+Specify insertion point: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _refedit 
+Use REFCLOSE or the Refedit toolbar to end reference editing session.
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: _refset 
+Transfer objects between the RefEdit working set and host drawing...
+Enter an option [Add/Remove] <Add>: _add
+
+35 Added to working set
+
+Command: 
+Command: 
+Command: _refclose 
+Enter option [Save/Discard reference changes] <Save>: _sav 
+Regenerating model.
+35 objects added to A$Cce7926f2
+1 block instance updated
+
+A$Cce7926f2 redefined.
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: 
+Command: X
+EXPLODE 1 found
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: _copybase 
+Specify base point: 865 found
+
+Command: *Cancel*
+
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\Door_Lockset_Frame_50x150_Thumbturn_ISO_1_17578_ae5569b6.sv$ ...
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:  
+Command: 

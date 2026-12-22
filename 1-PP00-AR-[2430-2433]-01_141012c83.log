@@ -1,0 +1,35 @@
+[ AutoCAD - Tue Dec 22 16:32:57 2026  ]----------------------------------------
+
+**** System Variable Changed ****
+4 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: _THUMBSAVE 
+Enter new value for THUMBSAVE <0>: 0
+
+Command: _.-wblock Current settings: Object conversion=Delete
+Enter name of output file: "C:\Users\tawan.t\AppData\Roaming\Autodesk\AutoCAD 2026\R25.1\enu\RecentBlocks\000 - 0_SYM_DWG_HEADING.222db1249b.dwg" 
+Enter name of existing block or 
+[= (block=output file)/* (whole drawing)] <define new drawing>: 
+Enter name of existing block or 
+[= (block=output file)/* (whole drawing)] <define new drawing>: "000 - 0_SYM_DWG_HEADING"
+Loading AEC Base...
+Loading AEC Base Extended...
+Loading AEC Project Base...
+Loading AEC Architectural Base...
+Loading AEC Schedule...
+Loading AEC Core...
+
+Command: _.ExtractFileMetaData
+
+Input a DWG file: "C:\Users\tawan.t\AppData\Roaming\Autodesk\AutoCAD 2026\R25.1\enu\RecentBlocks\000 - 0_SYM_DWG_HEADING.222db1249b.dwg"
+
+Metadata parameters:{"DPI":96,"Width":0,"Height":0,"Theme":0,"ForFileSnapshot":1}
+
+Output dir:"C:\Users\tawan.t\AppData\Roaming\Autodesk\AutoCAD 2026\R25.1\enu\RecentBlocks\.blocksMetadata\"
+

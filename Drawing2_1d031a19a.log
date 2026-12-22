@@ -1,0 +1,192 @@
+[ AutoCAD - Mon Dec 21 16:54:11 2026  ]----------------------------------------
+Regenerating model.
+Drawing created using acadiso.dwt from AutoCAD profile: <<Unnamed Profile>>
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: 
+Command: 
+Command: _pasteclip Specify insertion point: 
+
+Command: 
+Command: 
+Command: _ai_selall Selecting objects...done.
+
+Command: DYEING_LAYER_OBJECT_DYELIST
+
+select block
+1 = USER INPUT LAYER
+2 = 000 - 0_HIDE_OBJ_FRAMING_DEF_SUB
+3 = 000 - 0_HIDE_OBJ_FRAMING_DEF_SUB_1
+4 = 000 - CONCRETE_PRECAST_MAIN_COLOR_1
+5 = 010 - ASPG_FLASHING_MAIN_COLOR_1
+6 = 010 - C10_PANEL_ACCESSORIES_MAIN_COLOR_2
+<1> : 3
+
+Hit [ENTER] to continue...
+; error: Automation Error. Key not found
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+
+
+
+
+
+
+
+Command: 
+
+
+
+
+
+Command: 
+
+
+
+
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _ai_selall Selecting objects...done.
+
+Command: dyerlist
+Unknown command "DYERLIST".  Press F1 for help.
+
+Command: DYEING_LAYER_OBJECT_DYELIST
+
+select block
+1 = USER INPUT LAYER
+2 = 000 - 0_HIDE_OBJ_FRAMING_DEF_SUB
+3 = 000 - 0_HIDE_OBJ_FRAMING_DEF_SUB_1
+4 = 000 - CONCRETE_PRECAST_MAIN_COLOR_1
+5 = 010 - ASPG_FLASHING_MAIN_COLOR_1
+6 = 010 - C10_PANEL_ACCESSORIES_MAIN_COLOR_2
+<3> : 
+
+Hit [ENTER] to continue...
+; error: Automation Error. Key not found
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+
+
+
+
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: DYEING_LAYER_OBJECT_DYELIST
+
+select block
+1 = USER INPUT LAYER
+2 = 000 - 0_HIDE_OBJ_FRAMING_DEF_SUB
+3 = 000 - 0_HIDE_OBJ_FRAMING_DEF_SUB_1
+4 = 000 - CONCRETE_PRECAST_MAIN_COLOR_1
+5 = 010 - ASPG_FLASHING_MAIN_COLOR_1
+6 = 010 - C10_PANEL_ACCESSORIES_MAIN_COLOR_2
+<3> : 
+
+Hit [ENTER] to continue...
+
+update dynamic 0/100% (0/3)
+
+update dynamic 33/100% (1/3)
+
+update dynamic 66/100% (2/3)
+
+update dynamic 0/100% (0/3)
+
+update dynamic 33/100% (1/3)
+
+update dynamic 66/100% (2/3)
+2
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: REN
+RENAME 
+Command: *Cancel*
+
+Command: ATTRIBUTE_SUBFIX3
+
+Select objects: *Cancel*
+; error: Function cancelled
+
+Command: 
+Command: PREFIX-SUBFIX_ALL-BLOCK_
+
+                  |=====================|
+                  | TOTAL BLOCK IN FILE |
+                  |     = 4 block         |
+                  |          set        |
+                  |---------------------|rename Enter object type to rename 
+[Block/dEtailviewstyle/Dimstyle/LAyer/LType/Material/multileadeRstyle/seCtionviewstyle/Style/Tablestyle/Ucs/VIew/VPort]: b 
+Enter old block name: HR-01 
+Enter new block name: HR-01_SUB 
+Command: rename Enter object type to rename 
+[Block/dEtailviewstyle/Dimstyle/LAyer/LType/Material/multileadeRstyle/seCtionviewstyle/Style/Tablestyle/Ucs/VIew/VPort]: b 
+Enter old block name: ER 
+Enter new block name: ER_SUB 
+Command: rename Enter object type to rename 
+[Block/dEtailviewstyle/Dimstyle/LAyer/LType/Material/multileadeRstyle/seCtionviewstyle/Style/Tablestyle/Ucs/VIew/VPort]: b 
+Enter old block name: A$Cb4b55a79 
+Enter new block name: A$Cb4b55a79_SUB 
+Command: rename Enter object type to rename 
+[Block/dEtailviewstyle/Dimstyle/LAyer/LType/Material/multileadeRstyle/seCtionviewstyle/Style/Tablestyle/Ucs/VIew/VPort]: b 
+Enter old block name: A$C081A5579 
+Enter new block name: A$C081A5579_SUB 
+Command: 4
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: _copybase 
+Specify base point: 2 found
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:  
+Command: 

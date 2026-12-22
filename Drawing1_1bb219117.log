@@ -1,0 +1,460 @@
+[ AutoCAD - Tue Dec 22 13:41:29 2026  ]----------------------------------------
+Regenerating model.
+Drawing created using acadiso.dwt from AutoCAD profile: <<Unnamed Profile>>
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: 
+Command: 
+Command: _pasteclip Specify insertion point: 
+
+Command: '_.zoom 
+Specify corner of window, enter a scale factor (nX or nXP), or 
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _e 
+Command: *Cancel*
+
+Command: 
+Command: X
+EXPLODE 1 found
+
+Command: 
+Command: 
+Command: _.erase 2 found
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command:  Regenerating model.
+
+Command: *Cancel*
+
+Command: C
+Command: C
+Command: 
+Command: _ai_selall Selecting objects...done.
+
+Command:  
+Command: *Cancel*
+
+Command:  
+ 
+** ROTATE **
+Specify rotation angle or [Base point/Copy/Undo/Reference/eXit]: 
+Command:  
+Command: *Cancel*
+
+Command:  
+Command: 
+Command: *Cancel*
+
+Command: 
+Command:  
+Command: 
+Command: _.erase 2 found
+
+Hatch boundary associativity removed - no more scales may be added.
+Hatch boundary associativity removed - no more scales may be added.
+Command:  
+Command:  
+Command:  
+Command: 
+Command: _.erase 1 found
+
+Hatch boundary associativity removed - no more scales may be added.
+Command:  
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command:  
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: EXT
+EXTRUDE 
+Current wire frame density:  ISOLINES=4, Closed profiles creation mode = Solid
+3 found
+
+Specify height of extrusion or [Direction/Path/Taper angle/Expression]:  
+Resuming EXTRUDE command.
+
+Specify height of extrusion or [Direction/Path/Taper angle/Expression]: 2000
+
+
+Command: *Cancel*
+
+Command:  
+Command: *Cancel*
+
+Command: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: *Cancel*
+
+Command:  
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command:  
+Command: C
+CIRCLE 
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: 
+Specify radius of circle or [Diameter]: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: CC
+COPY 3 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: ar
+
+Enter number of items to array: 6
+
+Specify second point or [Fit]: 800
+
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: *Cancel*
+
+Command:  
+Command:  
+Command:  
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 6 found
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command:  
+Command: _.erase 1 found
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command: _.erase 1 found
+
+Command:  
+Command:  
+Command:  
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command: _.erase 1 found
+
+Command:  
+Command: _u INTELLIZOOM INTELLIZOOM 
+Command: _u 
+Command: _u ERASE 
+Command: _u ERASE 
+Command: _u INTELLIZOOM INTELLIZOOM INTELLIZOOM 
+Command: _u 
+Command: _u INTELLIZOOM 
+Command: _u 
+Command: _u INTELLIZOOM 
+Command: _u 
+Command: _u ERASE 
+Command: _u INTELLIZOOM 
+Command: _u ERASE 
+Command: _u INTELLIZOOM 
+Command: _u ERASE 
+Command: _u INTELLIZOOM 
+Command: _u 
+Command: _u INTELLIZOOM 
+Command: _u ERASE 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: _.erase 2 found
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command: _.erase 1 found
+
+Command:  
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command:  
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:  
+Command: REC
+RECTANG 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: *Cancel*
+
+Command: XL
+XLINE 
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: v
+
+Specify through point: 
+Specify through point: *Cancel*
+
+Command: XL
+XLINE 
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: h
+
+Specify through point: 
+Specify through point: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 100
+
+Command: CC
+COPY 1 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>:  
+Resuming COPY command.
+
+Specify second point or [Array/Exit/Undo] <Exit>:  
+Resuming COPY command.
+
+Specify second point or [Array/Exit/Undo] <Exit>:  
+Resuming COPY command.
+
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: XL
+XLINE 
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: h
+
+Specify through point: *Cancel*
+
+Command:  
+Command:  
+Command:  
+Command:  
+Command: 
+Command: CC
+COPY 1 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>:  
+Resuming COPY command.
+
+Specify second point or [Array] <use first point as displacement>: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: XL
+XLINE 
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: h
+
+Specify through point:  
+Resuming XLINE command.
+
+Specify through point: 
+Specify through point: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: *Cancel*
+
+Command:  
+Command: 
+Command: _u INTELLIZOOM INTELLIZOOM 
+Command: _u 
+Command: _u Modify Property 
+Command: _u Modify Property 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: _copybase 
+Specify base point:  
+ 
+** ROTATE **
+Specify rotation angle or [Base point/Copy/Undo/Reference/eXit]: *Cancel*
+
+Resuming COPYBASE command.
+
+Specify base point: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 1 found
+
+Command: 
+Command: 
+Command: _pasteblock Duplicate definition of block _Small  ignored.
+Duplicate definition of block _Oblique  ignored.
+Duplicate definition of block _Origin  ignored.
+Duplicate definition of block A$C09BF45C0  ignored.
+Duplicate definition of block 000 - SELF_DRILLING_NO8.  ignored.
+Duplicate definition of block SSS_PLUG  ignored.
+Duplicate definition of block 010 - ASPG_FLASHING - CUT VIEW - C1  ignored.
+Specify insertion point: 
+Command: *Cancel*
+
+Command: _u 
+Command: _u PASTEBLOCK GROUP 
+Command: _u ERASE 
+Command: _u COPYBASE GROUP 
+Command:  
+Command:  
+Command: *Cancel*
+
+Command: 
+Command: CC
+COPY 1 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: *Cancel*
+
+Command: 
+Command: CC
+COPY 1 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command:  
+ 
+** MOVE **
+Specify move point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: _u '.ACGZDRAGACTION 
+Command: 
+Command:  
+Command:  
+ 
+** MOVE **
+Specify move point or [Base point/Copy/Undo/eXit]:  
+Resuming GRIPTOOL_EDIT command.
+
+Specify move point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command:  
+Command:  
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 3 found
+
+Command:  
+Command: 
+Command:  
+ 
+** MOVE **
+Specify move point or [Base point/Copy/Undo/eXit]:  
+Resuming GRIPTOOL_EDIT command.
+
+Specify move point or [Base point/Copy/Undo/eXit]: 
+Command:  
+Command: *Cancel*
+
+Command: 
+Command:  
+ 
+** MOVE **
+Specify move point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:  
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: FLATSHOT
+
+Units: Millimeters   Conversion: 1.00000000
+Specify insertion point or [Basepoint/Scale/X/Y/Z/Rotate/Explode/REpeat]: 
+Enter X scale factor, specify opposite corner, or [Corner/XYZ] <1>: 
+Enter Y scale factor <use X scale factor>: 
+
+Specify rotation angle <0.00000000>: 
+
+Command: *Cancel*
+
+Command:  
+Command:  
+Command:  
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _copyclip 1 found
+
+Command: *Cancel*
+
+Command:  
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\Drawing1_1_14924_8dcc32b8.sv$ ...
+
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command:  
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\Drawing1_1_14924_8dcc32b8.sv$ ...
+
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: _quit 
+Command: 

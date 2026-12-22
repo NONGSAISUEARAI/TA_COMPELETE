@@ -1,0 +1,6414 @@
+[ AutoCAD - Mon Dec 21 10:48:43 2026  ]----------------------------------------
+Loading AEC Area Base...
+Loading MEP Base...
+Loading MEP HVAC Base...
+Loading MEP Pipe Base...
+Loading MEP Electrical Base...
+Loading MEP COLE Base...
+Loading MEP Plumbing Base...
+Loading MEP Tools...
+Substituting [simplex.shx] for [cordia2.shx].
+Substituting [simplex.shx] for [cordia.shx].
+Substituting [simplex.shx] for [angsana.shx].
+Regenerating layout.
+Regenerating model.
+
+
+AutoCAD menu utilities loaded.*Cancel*
+
+Command: 
+
+Non Autodesk DWG.  This DWG file was saved by a software application that was not developed or licensed by Autodesk.  Autodesk cannot guarantee the application compatibility or integrity of this file.
+
+Command: 
+
+Command: 
+Command: Regenerating model.
+Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\W-1-PP18-ST_ENT3_REV03_1_21763_a78730f9.sv$ ...
+
+Command: Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block co
+Done.
+Updating Indexes for block 3
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-V3-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-2 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-4 Sheet
+Done.
+Updating Indexes for block W-1-PP18-ST_ENT3_REV02_20260713-0235514
+Done.
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _pasteclip Duplicate definition of block _Oblique  ignored.
+Duplicate definition of block CEN1  ignored.
+Duplicate definition of block END  ignored.
+Duplicate definition of block _Origin  ignored.
+Substituting [simplex.shx] for [cordia2.shx].
+Substituting [simplex.shx] for [cordia.shx].
+Substituting [simplex.shx] for [angsana.shx].
+Specify insertion point: 
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: LOADLISP
+dimstyle 
+Current dimension style: FAMELINE-CKST_C-E   Annotative: No
+Current dimension overrides:
+ DIMLFAC     50.00000000         
+ DIMSCALE    10.00000000         
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: r 
+Enter a dimension style name, [?] or <select dimension>: FAMELINE-CKST_E-E 
+Current dimension style: FAMELINE-CKST_E-E   Annotative: No
+
+Command: C:BLKPARAMETER-EDIT-LENGTH
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: STARTER_DIM_STDIMSS001
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: specify Objectrotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_1
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: rotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_3
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: pselect 
+Select objects:   2 found
+
+Select objects: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+specify get rotation
+<1.00000000> : *Cancel*
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: nil
+
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: *Cancel*
+
+Command: DIMLSC
+
+Specify Level <1.00000000> : 50
+50.0
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: _.erase 2 found
+
+Command: STARTER_DIM_STDIMSS001
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: specify Objectrotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_1
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: rotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_3
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: pselect 
+Select objects:   2 found
+
+Select objects: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+specify get rotation
+<1.00000000> : *Cancel*
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: nil
+
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: e1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<5.00000000> : 10
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<10.00000000> : 50
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<50.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<50.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<50.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<50.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<50.00000000> : 25
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<25.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<25.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<25.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<25.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<25.00000000> : *Cancel*
+1215
+
+Command: 
+Command:  DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<25.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<25.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<25.00000000> : *Cancel*
+1215
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: RESETBLOCK
+1 block reset.
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: *Cancel*
+
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: STARTER_DIM_STDIMSS001
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: specify Objectrotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_1
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: rotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_3
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: pselect 
+Select objects:   2 found
+
+Select objects: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+specify get rotation
+<1.00000000> : *Cancel*
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: nil
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<25.00000000> : *Cancel*
+1215
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Too many objects selected for INTERSECT
+
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: PS
+PSPACE 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: STARTER_DIM_STDIMSS001
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: specify Objectrotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_1
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: rotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_3
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: pselect 
+Select objects:   2 found
+
+Select objects: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+specify get rotation
+<1.00000000> : *Cancel*
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: nil
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<25.00000000> : 50
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<50.00000000> : 30
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<30.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<30.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<30.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<30.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<30.00000000> : 40
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<40.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<40.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<40.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<40.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<40.00000000> : *Cancel*
+1215
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command:  DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<40.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<40.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<40.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<40.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<40.00000000> : 50
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<50.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<50.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<50.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<50.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<50.00000000> : 20
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<20.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<20.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<20.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<20.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<20.00000000> : *Cancel*
+1215
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<20.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<20.00000000> :  e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<20.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<20.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<20.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<20.00000000> : 15
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<15.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<15.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<15.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<15.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<15.00000000> : *Cancel*
+1215
+
+Command: *Cancel*
+
+Command: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Too many objects selected for INTERSECT
+
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 0
+
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 0
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: STARTER_DIM_STDIMSS001
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: specify Objectrotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_1
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: rotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_3
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: pselect 
+Select objects:   2 found
+
+Select objects: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+specify get rotation
+<1.00000000> : *Cancel*
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: nil
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: STARTER_DIM_STDIMSS001
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: specify Object*Cancel*
+
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: 
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<15.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<15.00000000> : 20
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<20.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<20.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<20.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<20.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<20.00000000> : *Cancel*
+1215
+
+Command: 
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<20.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<20.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<20.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<20.00000000> : *Cancel*
+1215
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: Regenerating model.
+Regenerating model.
+
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 0
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: STARTER_DIM_STDIMSS001
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: specify Objectrotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_3
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: pselect 
+Select objects:   1 found
+
+Select objects: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+specify get rotation
+<1.00000000> : *Cancel*
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: nil
+
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: *Cancel*
+
+Command: Regenerating model.
+*Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<20.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<20.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<20.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<20.00000000> : 10
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<10.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<10.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<10.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<10.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<10.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<10.00000000> : *Cancel*
+1215
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: M
+MOVE 2 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: 
+Command: 
+** RESET TEXT POSITION **
+Pick to reset text to default location:
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<10.00000000> : 20
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<20.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<20.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<20.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<20.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<20.00000000> : *Cancel*
+1215
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+
+
+
+
+
+Command: 
+
+
+
+
+
+Command: 
+
+
+
+
+
+Command: 
+
+
+
+
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: *Cancel*
+
+Command: _u Grip Edit 
+Command: _u ERASE 
+Command: *Cancel*
+
+Command: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\W-1-PP18-ST_ENT3_REV03_1_21763_a78730f9.sv$ ...
+
+Command: Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block co
+Done.
+Updating Indexes for block 3
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-V3-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-2 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-4 Sheet
+Done.
+Updating Indexes for block W-1-PP18-ST_ENT3_REV02_20260713-0235514
+Done.
+Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block co
+Done.
+Updating Indexes for block 3
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-V3-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-2 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-4 Sheet
+Done.
+Updating Indexes for block W-1-PP18-ST_ENT3_REV02_20260713-0235514
+Done.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: STARTER_DIM_STDIMSS001
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: specify Objectrotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_3
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: pselect 
+Select objects:   1 found
+
+Select objects: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+specify get rotation
+<1.00000000> : *Cancel*
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: nil
+
+Command:  STARTER_DIM_STDIMSS001
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: specify Objectrotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_3
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: pselect 
+Select objects:   1 found
+
+Select objects: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+specify get rotation
+<1.00000000> : *Cancel*
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: nil
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: 
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<20.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<20.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<20.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<20.00000000> : *Cancel*
+1215
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: tmxo
+Unknown command "TMXO".  Press F1 for help.
+
+Command: *Cancel*
+
+Command: 
+Command: 
+** RESET TEXT POSITION **
+Pick to reset text to default location:
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<20.00000000> : 1
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<1.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<1.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<1.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<1.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<1.00000000> : 20
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<20.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<20.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<20.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<20.00000000> : 10
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<10.00000000> : 5
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<5.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<5.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<5.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<5.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<5.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<5.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<5.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<5.00000000> : 0
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<0.00000000> : 50
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<50.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<50.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<50.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<50.00000000> : 20
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<20.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<20.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<20.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<20.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<20.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<20.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<20.00000000> : *Cancel*
+1215
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<20.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<20.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<20.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<20.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<20.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<20.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<20.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<20.00000000> : *Cancel*
+1215
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 1 found
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: DIM_TEXTMOVE_TXMO
+specify Object*Cancel*
+
+Command: 
+Command: s001
+S001 ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: specify Objectrotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_3
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: pselect 
+Select objects:   1 found
+
+Select objects: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+specify get rotation
+<1.00000000> : *Cancel*
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: nil
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<20.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<20.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<20.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<20.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<20.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<20.00000000> : 10
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<10.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<10.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<10.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<10.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<10.00000000> : 15
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<15.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<15.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<15.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<15.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<15.00000000> : *Cancel*
+1215
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: STARTER_DIM_STDIMSS001
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: specify Objectrotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_3
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: pselect 
+Select objects:   1 found
+
+Select objects: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+specify get rotation
+<1.00000000> : *Cancel*
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: nil
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<15.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<15.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<15.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<15.00000000> : *Cancel*
+1215
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: M
+MOVE 2 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: CC
+COPY 2 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+** RESET TEXT POSITION **
+Pick to reset text to default location:
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<15.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<15.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<15.00000000> : *Cancel*
+1215
+
+Command: Regenerating model.
+*Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: CC
+COPY 2 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<15.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<15.00000000> : 10
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<10.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<10.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<10.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<10.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<10.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<10.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<10.00000000> : *Cancel*
+1215
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+** RESET TEXT POSITION **
+Pick to reset text to default location:
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<10.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<10.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<10.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<10.00000000> : 15
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<15.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<15.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<15.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<15.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<15.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<15.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<15.00000000> : *Cancel*
+1215
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: M
+MOVE 2 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: CC
+COPY 1 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+** RESET TEXT POSITION **
+Pick to reset text to default location:
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<15.00000000> : 50
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<50.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<50.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<50.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<50.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<50.00000000> : *Cancel*
+1215
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: SFF_FRONT
+
+AI_DRAWORDER
+F Playback of action macro complete
+
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 2 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: M
+MOVE 2 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+** RESET TEXT POSITION **
+Pick to reset text to default location:
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<50.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<50.00000000> : 10
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<10.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<10.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<10.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<10.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<10.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<10.00000000> : *Cancel*
+1215
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 2 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 2 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Regenerating model.
+*Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Regenerating model.
+*Cancel*
+
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: Specify opposite corner: 457 found
+
+Select objects: Specify opposite corner: 48 found, 505 total
+
+Select objects:  
+filter_selection_set_and_sorting is processing 0%
+
+filter_selection_set_and_sorting is processing 0%
+
+filter_selection_set_and_sorting is processing 0%
+
+filter_selection_set_and_sorting is processing 1%
+
+filter_selection_set_and_sorting is processing 1%
+
+filter_selection_set_and_sorting is processing 1%
+
+filter_selection_set_and_sorting is processing 1%
+
+filter_selection_set_and_sorting is processing 1%
+
+filter_selection_set_and_sorting is processing 2%
+
+filter_selection_set_and_sorting is processing 2%
+
+filter_selection_set_and_sorting is processing 2%
+
+filter_selection_set_and_sorting is processing 2%
+
+filter_selection_set_and_sorting is processing 2%
+
+filter_selection_set_and_sorting is processing 3%
+
+filter_selection_set_and_sorting is processing 3%
+
+filter_selection_set_and_sorting is processing 3%
+
+filter_selection_set_and_sorting is processing 3%
+
+filter_selection_set_and_sorting is processing 3%
+
+filter_selection_set_and_sorting is processing 4%
+
+filter_selection_set_and_sorting is processing 4%
+
+filter_selection_set_and_sorting is processing 4%
+
+filter_selection_set_and_sorting is processing 4%
+
+filter_selection_set_and_sorting is processing 4%
+
+filter_selection_set_and_sorting is processing 5%
+
+filter_selection_set_and_sorting is processing 5%
+
+filter_selection_set_and_sorting is processing 5%
+
+filter_selection_set_and_sorting is processing 5%
+
+filter_selection_set_and_sorting is processing 5%
+
+filter_selection_set_and_sorting is processing 6%
+
+filter_selection_set_and_sorting is processing 6%
+
+filter_selection_set_and_sorting is processing 6%
+
+filter_selection_set_and_sorting is processing 6%
+
+filter_selection_set_and_sorting is processing 6%
+
+filter_selection_set_and_sorting is processing 7%
+
+filter_selection_set_and_sorting is processing 7%
+
+filter_selection_set_and_sorting is processing 7%
+
+filter_selection_set_and_sorting is processing 7%
+
+filter_selection_set_and_sorting is processing 7%
+
+filter_selection_set_and_sorting is processing 8%
+
+filter_selection_set_and_sorting is processing 8%
+
+filter_selection_set_and_sorting is processing 8%
+
+filter_selection_set_and_sorting is processing 8%
+
+filter_selection_set_and_sorting is processing 8%
+
+filter_selection_set_and_sorting is processing 9%
+
+filter_selection_set_and_sorting is processing 9%
+
+filter_selection_set_and_sorting is processing 9%
+
+filter_selection_set_and_sorting is processing 9%
+
+filter_selection_set_and_sorting is processing 9%
+
+filter_selection_set_and_sorting is processing 10%
+
+filter_selection_set_and_sorting is processing 10%
+
+filter_selection_set_and_sorting is processing 10%
+
+filter_selection_set_and_sorting is processing 10%
+
+filter_selection_set_and_sorting is processing 10%
+
+filter_selection_set_and_sorting is processing 10%
+
+filter_selection_set_and_sorting is processing 11%
+
+filter_selection_set_and_sorting is processing 11%
+
+filter_selection_set_and_sorting is processing 11%
+
+filter_selection_set_and_sorting is processing 11%
+
+filter_selection_set_and_sorting is processing 11%
+
+filter_selection_set_and_sorting is processing 12%
+
+filter_selection_set_and_sorting is processing 12%
+
+filter_selection_set_and_sorting is processing 12%
+
+filter_selection_set_and_sorting is processing 12%
+
+filter_selection_set_and_sorting is processing 12%
+
+filter_selection_set_and_sorting is processing 13%
+
+filter_selection_set_and_sorting is processing 13%
+
+filter_selection_set_and_sorting is processing 13%
+
+filter_selection_set_and_sorting is processing 13%
+
+filter_selection_set_and_sorting is processing 13%
+
+filter_selection_set_and_sorting is processing 14%
+
+filter_selection_set_and_sorting is processing 14%
+
+filter_selection_set_and_sorting is processing 14%
+
+filter_selection_set_and_sorting is processing 14%
+
+filter_selection_set_and_sorting is processing 14%
+
+filter_selection_set_and_sorting is processing 15%
+
+filter_selection_set_and_sorting is processing 15%
+
+filter_selection_set_and_sorting is processing 15%
+
+filter_selection_set_and_sorting is processing 15%
+
+filter_selection_set_and_sorting is processing 15%
+
+filter_selection_set_and_sorting is processing 16%
+
+filter_selection_set_and_sorting is processing 16%
+
+filter_selection_set_and_sorting is processing 16%
+
+filter_selection_set_and_sorting is processing 16%
+
+filter_selection_set_and_sorting is processing 16%
+
+filter_selection_set_and_sorting is processing 17%
+
+filter_selection_set_and_sorting is processing 17%
+
+filter_selection_set_and_sorting is processing 17%
+
+filter_selection_set_and_sorting is processing 17%
+
+filter_selection_set_and_sorting is processing 17%
+
+filter_selection_set_and_sorting is processing 18%
+
+filter_selection_set_and_sorting is processing 18%
+
+filter_selection_set_and_sorting is processing 18%
+
+filter_selection_set_and_sorting is processing 18%
+
+filter_selection_set_and_sorting is processing 18%
+
+filter_selection_set_and_sorting is processing 19%
+
+filter_selection_set_and_sorting is processing 19%
+
+filter_selection_set_and_sorting is processing 19%
+
+filter_selection_set_and_sorting is processing 19%
+
+filter_selection_set_and_sorting is processing 19%
+
+filter_selection_set_and_sorting is processing 20%
+
+filter_selection_set_and_sorting is processing 20%
+
+filter_selection_set_and_sorting is processing 20%
+
+filter_selection_set_and_sorting is processing 20%
+
+filter_selection_set_and_sorting is processing 20%
+
+filter_selection_set_and_sorting is processing 21%
+
+filter_selection_set_and_sorting is processing 21%
+
+filter_selection_set_and_sorting is processing 21%
+
+filter_selection_set_and_sorting is processing 21%
+
+filter_selection_set_and_sorting is processing 21%
+
+filter_selection_set_and_sorting is processing 22%
+
+filter_selection_set_and_sorting is processing 22%
+
+filter_selection_set_and_sorting is processing 22%
+
+filter_selection_set_and_sorting is processing 22%
+
+filter_selection_set_and_sorting is processing 22%
+
+filter_selection_set_and_sorting is processing 23%
+
+filter_selection_set_and_sorting is processing 23%
+
+filter_selection_set_and_sorting is processing 23%
+
+filter_selection_set_and_sorting is processing 23%
+
+filter_selection_set_and_sorting is processing 23%
+
+filter_selection_set_and_sorting is processing 24%
+
+filter_selection_set_and_sorting is processing 24%
+
+filter_selection_set_and_sorting is processing 24%
+
+filter_selection_set_and_sorting is processing 24%
+
+filter_selection_set_and_sorting is processing 24%
+
+filter_selection_set_and_sorting is processing 25%
+
+filter_selection_set_and_sorting is processing 25%
+
+filter_selection_set_and_sorting is processing 25%
+
+filter_selection_set_and_sorting is processing 25%
+
+filter_selection_set_and_sorting is processing 25%
+
+filter_selection_set_and_sorting is processing 26%
+
+filter_selection_set_and_sorting is processing 26%
+
+filter_selection_set_and_sorting is processing 26%
+
+filter_selection_set_and_sorting is processing 26%
+
+filter_selection_set_and_sorting is processing 26%
+
+filter_selection_set_and_sorting is processing 27%
+
+filter_selection_set_and_sorting is processing 27%
+
+filter_selection_set_and_sorting is processing 27%
+
+filter_selection_set_and_sorting is processing 27%
+
+filter_selection_set_and_sorting is processing 27%
+
+filter_selection_set_and_sorting is processing 28%
+
+filter_selection_set_and_sorting is processing 28%
+
+filter_selection_set_and_sorting is processing 28%
+
+filter_selection_set_and_sorting is processing 28%
+
+filter_selection_set_and_sorting is processing 28%
+
+filter_selection_set_and_sorting is processing 29%
+
+filter_selection_set_and_sorting is processing 29%
+
+filter_selection_set_and_sorting is processing 29%
+
+filter_selection_set_and_sorting is processing 29%
+
+filter_selection_set_and_sorting is processing 29%
+
+filter_selection_set_and_sorting is processing 30%
+
+filter_selection_set_and_sorting is processing 30%
+
+filter_selection_set_and_sorting is processing 30%
+
+filter_selection_set_and_sorting is processing 30%
+
+filter_selection_set_and_sorting is processing 30%
+
+filter_selection_set_and_sorting is processing 30%
+
+filter_selection_set_and_sorting is processing 31%
+
+filter_selection_set_and_sorting is processing 31%
+
+filter_selection_set_and_sorting is processing 31%
+
+filter_selection_set_and_sorting is processing 31%
+
+filter_selection_set_and_sorting is processing 31%
+
+filter_selection_set_and_sorting is processing 32%
+
+filter_selection_set_and_sorting is processing 32%
+
+filter_selection_set_and_sorting is processing 32%
+
+filter_selection_set_and_sorting is processing 32%
+
+filter_selection_set_and_sorting is processing 32%
+
+filter_selection_set_and_sorting is processing 33%
+
+filter_selection_set_and_sorting is processing 33%
+
+filter_selection_set_and_sorting is processing 33%
+
+filter_selection_set_and_sorting is processing 33%
+
+filter_selection_set_and_sorting is processing 33%
+
+filter_selection_set_and_sorting is processing 34%
+
+filter_selection_set_and_sorting is processing 34%
+
+filter_selection_set_and_sorting is processing 34%
+
+filter_selection_set_and_sorting is processing 34%
+
+filter_selection_set_and_sorting is processing 34%
+
+filter_selection_set_and_sorting is processing 35%
+
+filter_selection_set_and_sorting is processing 35%
+
+filter_selection_set_and_sorting is processing 35%
+
+filter_selection_set_and_sorting is processing 35%
+
+filter_selection_set_and_sorting is processing 35%
+
+filter_selection_set_and_sorting is processing 36%
+
+filter_selection_set_and_sorting is processing 36%
+
+filter_selection_set_and_sorting is processing 36%
+
+filter_selection_set_and_sorting is processing 36%
+
+filter_selection_set_and_sorting is processing 36%
+
+filter_selection_set_and_sorting is processing 37%
+
+filter_selection_set_and_sorting is processing 37%
+
+filter_selection_set_and_sorting is processing 37%
+
+filter_selection_set_and_sorting is processing 37%
+
+filter_selection_set_and_sorting is processing 37%
+
+filter_selection_set_and_sorting is processing 38%
+
+filter_selection_set_and_sorting is processing 38%
+
+filter_selection_set_and_sorting is processing 38%
+
+filter_selection_set_and_sorting is processing 38%
+
+filter_selection_set_and_sorting is processing 38%
+
+filter_selection_set_and_sorting is processing 39%
+
+filter_selection_set_and_sorting is processing 39%
+
+filter_selection_set_and_sorting is processing 39%
+
+filter_selection_set_and_sorting is processing 39%
+
+filter_selection_set_and_sorting is processing 39%
+
+filter_selection_set_and_sorting is processing 40%
+
+filter_selection_set_and_sorting is processing 40%
+
+filter_selection_set_and_sorting is processing 40%
+
+filter_selection_set_and_sorting is processing 40%
+
+filter_selection_set_and_sorting is processing 40%
+
+filter_selection_set_and_sorting is processing 41%
+
+filter_selection_set_and_sorting is processing 41%
+
+filter_selection_set_and_sorting is processing 41%
+
+filter_selection_set_and_sorting is processing 41%
+
+filter_selection_set_and_sorting is processing 41%
+
+filter_selection_set_and_sorting is processing 42%
+
+filter_selection_set_and_sorting is processing 42%
+
+filter_selection_set_and_sorting is processing 42%
+
+filter_selection_set_and_sorting is processing 42%
+
+filter_selection_set_and_sorting is processing 42%
+
+filter_selection_set_and_sorting is processing 43%
+
+filter_selection_set_and_sorting is processing 43%
+
+filter_selection_set_and_sorting is processing 43%
+
+filter_selection_set_and_sorting is processing 43%
+
+filter_selection_set_and_sorting is processing 43%
+
+filter_selection_set_and_sorting is processing 44%
+
+filter_selection_set_and_sorting is processing 44%
+
+filter_selection_set_and_sorting is processing 44%
+
+filter_selection_set_and_sorting is processing 44%
+
+filter_selection_set_and_sorting is processing 44%
+
+filter_selection_set_and_sorting is processing 45%
+
+filter_selection_set_and_sorting is processing 45%
+
+filter_selection_set_and_sorting is processing 45%
+
+filter_selection_set_and_sorting is processing 45%
+
+filter_selection_set_and_sorting is processing 45%
+
+filter_selection_set_and_sorting is processing 46%
+
+filter_selection_set_and_sorting is processing 46%
+
+filter_selection_set_and_sorting is processing 46%
+
+filter_selection_set_and_sorting is processing 46%
+
+filter_selection_set_and_sorting is processing 46%
+
+filter_selection_set_and_sorting is processing 47%
+
+filter_selection_set_and_sorting is processing 47%
+
+filter_selection_set_and_sorting is processing 47%
+
+filter_selection_set_and_sorting is processing 47%
+
+filter_selection_set_and_sorting is processing 47%
+
+filter_selection_set_and_sorting is processing 48%
+
+filter_selection_set_and_sorting is processing 48%
+
+filter_selection_set_and_sorting is processing 48%
+
+filter_selection_set_and_sorting is processing 48%
+
+filter_selection_set_and_sorting is processing 48%
+
+filter_selection_set_and_sorting is processing 49%
+
+filter_selection_set_and_sorting is processing 49%
+
+filter_selection_set_and_sorting is processing 49%
+
+filter_selection_set_and_sorting is processing 49%
+
+filter_selection_set_and_sorting is processing 49%
+
+filter_selection_set_and_sorting is processing 50%
+
+filter_selection_set_and_sorting is processing 50%
+
+filter_selection_set_and_sorting is processing 50%
+
+filter_selection_set_and_sorting is processing 50%
+
+filter_selection_set_and_sorting is processing 50%
+
+filter_selection_set_and_sorting is processing 50%
+
+filter_selection_set_and_sorting is processing 51%
+
+filter_selection_set_and_sorting is processing 51%
+
+filter_selection_set_and_sorting is processing 51%
+
+filter_selection_set_and_sorting is processing 51%
+
+filter_selection_set_and_sorting is processing 51%
+
+filter_selection_set_and_sorting is processing 52%
+
+filter_selection_set_and_sorting is processing 52%
+
+filter_selection_set_and_sorting is processing 52%
+
+filter_selection_set_and_sorting is processing 52%
+
+filter_selection_set_and_sorting is processing 52%
+
+filter_selection_set_and_sorting is processing 53%
+
+filter_selection_set_and_sorting is processing 53%
+
+filter_selection_set_and_sorting is processing 53%
+
+filter_selection_set_and_sorting is processing 53%
+
+filter_selection_set_and_sorting is processing 53%
+
+filter_selection_set_and_sorting is processing 54%
+
+filter_selection_set_and_sorting is processing 54%
+
+filter_selection_set_and_sorting is processing 54%
+
+filter_selection_set_and_sorting is processing 54%
+
+filter_selection_set_and_sorting is processing 54%
+
+filter_selection_set_and_sorting is processing 55%
+
+filter_selection_set_and_sorting is processing 55%
+
+filter_selection_set_and_sorting is processing 55%
+
+filter_selection_set_and_sorting is processing 55%
+
+filter_selection_set_and_sorting is processing 55%
+
+filter_selection_set_and_sorting is processing 56%
+
+filter_selection_set_and_sorting is processing 56%
+
+filter_selection_set_and_sorting is processing 56%
+
+filter_selection_set_and_sorting is processing 56%
+
+filter_selection_set_and_sorting is processing 56%
+
+filter_selection_set_and_sorting is processing 57%
+
+filter_selection_set_and_sorting is processing 57%
+
+filter_selection_set_and_sorting is processing 57%
+
+filter_selection_set_and_sorting is processing 57%
+
+filter_selection_set_and_sorting is processing 57%
+
+filter_selection_set_and_sorting is processing 58%
+
+filter_selection_set_and_sorting is processing 58%
+
+filter_selection_set_and_sorting is processing 58%
+
+filter_selection_set_and_sorting is processing 58%
+
+filter_selection_set_and_sorting is processing 58%
+
+filter_selection_set_and_sorting is processing 59%
+
+filter_selection_set_and_sorting is processing 59%
+
+filter_selection_set_and_sorting is processing 59%
+
+filter_selection_set_and_sorting is processing 59%
+
+filter_selection_set_and_sorting is processing 59%
+
+filter_selection_set_and_sorting is processing 60%
+
+filter_selection_set_and_sorting is processing 60%
+
+filter_selection_set_and_sorting is processing 60%
+
+filter_selection_set_and_sorting is processing 60%
+
+filter_selection_set_and_sorting is processing 60%
+
+filter_selection_set_and_sorting is processing 61%
+
+filter_selection_set_and_sorting is processing 61%
+
+filter_selection_set_and_sorting is processing 61%
+
+filter_selection_set_and_sorting is processing 61%
+
+filter_selection_set_and_sorting is processing 61%
+
+filter_selection_set_and_sorting is processing 62%
+
+filter_selection_set_and_sorting is processing 62%
+
+filter_selection_set_and_sorting is processing 62%
+
+filter_selection_set_and_sorting is processing 62%
+
+filter_selection_set_and_sorting is processing 62%
+
+filter_selection_set_and_sorting is processing 63%
+
+filter_selection_set_and_sorting is processing 63%
+
+filter_selection_set_and_sorting is processing 63%
+
+filter_selection_set_and_sorting is processing 63%
+
+filter_selection_set_and_sorting is processing 63%
+
+filter_selection_set_and_sorting is processing 64%
+
+filter_selection_set_and_sorting is processing 64%
+
+filter_selection_set_and_sorting is processing 64%
+
+filter_selection_set_and_sorting is processing 64%
+
+filter_selection_set_and_sorting is processing 64%
+
+filter_selection_set_and_sorting is processing 65%
+
+filter_selection_set_and_sorting is processing 65%
+
+filter_selection_set_and_sorting is processing 65%
+
+filter_selection_set_and_sorting is processing 65%
+
+filter_selection_set_and_sorting is processing 65%
+
+filter_selection_set_and_sorting is processing 66%
+
+filter_selection_set_and_sorting is processing 66%
+
+filter_selection_set_and_sorting is processing 66%
+
+filter_selection_set_and_sorting is processing 66%
+
+filter_selection_set_and_sorting is processing 66%
+
+filter_selection_set_and_sorting is processing 67%
+
+filter_selection_set_and_sorting is processing 67%
+
+filter_selection_set_and_sorting is processing 67%
+
+filter_selection_set_and_sorting is processing 67%
+
+filter_selection_set_and_sorting is processing 67%
+
+filter_selection_set_and_sorting is processing 68%
+
+filter_selection_set_and_sorting is processing 68%
+
+filter_selection_set_and_sorting is processing 68%
+
+filter_selection_set_and_sorting is processing 68%
+
+filter_selection_set_and_sorting is processing 68%
+
+filter_selection_set_and_sorting is processing 69%
+
+filter_selection_set_and_sorting is processing 69%
+
+filter_selection_set_and_sorting is processing 69%
+
+filter_selection_set_and_sorting is processing 69%
+
+filter_selection_set_and_sorting is processing 69%
+
+filter_selection_set_and_sorting is processing 70%
+
+filter_selection_set_and_sorting is processing 70%
+
+filter_selection_set_and_sorting is processing 70%
+
+filter_selection_set_and_sorting is processing 70%
+
+filter_selection_set_and_sorting is processing 70%
+
+filter_selection_set_and_sorting is processing 70%
+
+filter_selection_set_and_sorting is processing 71%
+
+filter_selection_set_and_sorting is processing 71%
+
+filter_selection_set_and_sorting is processing 71%
+
+filter_selection_set_and_sorting is processing 71%
+
+filter_selection_set_and_sorting is processing 71%
+
+filter_selection_set_and_sorting is processing 72%
+
+filter_selection_set_and_sorting is processing 72%
+
+filter_selection_set_and_sorting is processing 72%
+
+filter_selection_set_and_sorting is processing 72%
+
+filter_selection_set_and_sorting is processing 72%
+
+filter_selection_set_and_sorting is processing 73%
+
+filter_selection_set_and_sorting is processing 73%
+
+filter_selection_set_and_sorting is processing 73%
+
+filter_selection_set_and_sorting is processing 73%
+
+filter_selection_set_and_sorting is processing 73%
+
+filter_selection_set_and_sorting is processing 74%
+
+filter_selection_set_and_sorting is processing 74%
+
+filter_selection_set_and_sorting is processing 74%
+
+filter_selection_set_and_sorting is processing 74%
+
+filter_selection_set_and_sorting is processing 74%
+
+filter_selection_set_and_sorting is processing 75%
+
+filter_selection_set_and_sorting is processing 75%
+
+filter_selection_set_and_sorting is processing 75%
+
+filter_selection_set_and_sorting is processing 75%
+
+filter_selection_set_and_sorting is processing 75%
+
+filter_selection_set_and_sorting is processing 76%
+
+filter_selection_set_and_sorting is processing 76%
+
+filter_selection_set_and_sorting is processing 76%
+
+filter_selection_set_and_sorting is processing 76%
+
+filter_selection_set_and_sorting is processing 76%
+
+filter_selection_set_and_sorting is processing 77%
+
+filter_selection_set_and_sorting is processing 77%
+
+filter_selection_set_and_sorting is processing 77%
+
+filter_selection_set_and_sorting is processing 77%
+
+filter_selection_set_and_sorting is processing 77%
+
+filter_selection_set_and_sorting is processing 78%
+
+filter_selection_set_and_sorting is processing 78%
+
+filter_selection_set_and_sorting is processing 78%
+
+filter_selection_set_and_sorting is processing 78%
+
+filter_selection_set_and_sorting is processing 78%
+
+filter_selection_set_and_sorting is processing 79%
+
+filter_selection_set_and_sorting is processing 79%
+
+filter_selection_set_and_sorting is processing 79%
+
+filter_selection_set_and_sorting is processing 79%
+
+filter_selection_set_and_sorting is processing 79%
+
+filter_selection_set_and_sorting is processing 80%
+
+filter_selection_set_and_sorting is processing 80%
+
+filter_selection_set_and_sorting is processing 80%
+
+filter_selection_set_and_sorting is processing 80%
+
+filter_selection_set_and_sorting is processing 80%
+
+filter_selection_set_and_sorting is processing 81%
+
+filter_selection_set_and_sorting is processing 81%
+
+filter_selection_set_and_sorting is processing 81%
+
+filter_selection_set_and_sorting is processing 81%
+
+filter_selection_set_and_sorting is processing 81%
+
+filter_selection_set_and_sorting is processing 82%
+
+filter_selection_set_and_sorting is processing 82%
+
+filter_selection_set_and_sorting is processing 82%
+
+filter_selection_set_and_sorting is processing 82%
+
+filter_selection_set_and_sorting is processing 82%
+
+filter_selection_set_and_sorting is processing 83%
+
+filter_selection_set_and_sorting is processing 83%
+
+filter_selection_set_and_sorting is processing 83%
+
+filter_selection_set_and_sorting is processing 83%
+
+filter_selection_set_and_sorting is processing 83%
+
+filter_selection_set_and_sorting is processing 84%
+
+filter_selection_set_and_sorting is processing 84%
+
+filter_selection_set_and_sorting is processing 84%
+
+filter_selection_set_and_sorting is processing 84%
+
+filter_selection_set_and_sorting is processing 84%
+
+filter_selection_set_and_sorting is processing 85%
+
+filter_selection_set_and_sorting is processing 85%
+
+filter_selection_set_and_sorting is processing 85%
+
+filter_selection_set_and_sorting is processing 85%
+
+filter_selection_set_and_sorting is processing 85%
+
+filter_selection_set_and_sorting is processing 86%
+
+filter_selection_set_and_sorting is processing 86%
+
+filter_selection_set_and_sorting is processing 86%
+
+filter_selection_set_and_sorting is processing 86%
+
+filter_selection_set_and_sorting is processing 86%
+
+filter_selection_set_and_sorting is processing 87%
+
+filter_selection_set_and_sorting is processing 87%
+
+filter_selection_set_and_sorting is processing 87%
+
+filter_selection_set_and_sorting is processing 87%
+
+filter_selection_set_and_sorting is processing 87%
+
+filter_selection_set_and_sorting is processing 88%
+
+filter_selection_set_and_sorting is processing 88%
+
+filter_selection_set_and_sorting is processing 88%
+
+filter_selection_set_and_sorting is processing 88%
+
+filter_selection_set_and_sorting is processing 88%
+
+filter_selection_set_and_sorting is processing 89%
+
+filter_selection_set_and_sorting is processing 89%
+
+filter_selection_set_and_sorting is processing 89%
+
+filter_selection_set_and_sorting is processing 89%
+
+filter_selection_set_and_sorting is processing 89%
+
+filter_selection_set_and_sorting is processing 90%
+
+filter_selection_set_and_sorting is processing 90%
+
+filter_selection_set_and_sorting is processing 91%
+
+filter_selection_set_and_sorting is processing 91%
+
+filter_selection_set_and_sorting is processing 91%
+
+filter_selection_set_and_sorting is processing 91%
+
+filter_selection_set_and_sorting is processing 91%
+
+filter_selection_set_and_sorting is processing 92%
+
+filter_selection_set_and_sorting is processing 92%
+
+filter_selection_set_and_sorting is processing 92%
+
+filter_selection_set_and_sorting is processing 92%
+
+filter_selection_set_and_sorting is processing 92%
+
+filter_selection_set_and_sorting is processing 93%
+
+filter_selection_set_and_sorting is processing 93%
+
+filter_selection_set_and_sorting is processing 93%
+
+filter_selection_set_and_sorting is processing 93%
+
+filter_selection_set_and_sorting is processing 93%
+
+filter_selection_set_and_sorting is processing 94%
+
+filter_selection_set_and_sorting is processing 94%
+
+filter_selection_set_and_sorting is processing 94%
+
+filter_selection_set_and_sorting is processing 94%
+
+filter_selection_set_and_sorting is processing 94%
+
+filter_selection_set_and_sorting is processing 95%
+
+filter_selection_set_and_sorting is processing 95%
+
+filter_selection_set_and_sorting is processing 95%
+
+filter_selection_set_and_sorting is processing 95%
+
+filter_selection_set_and_sorting is processing 95%
+
+filter_selection_set_and_sorting is processing 96%
+
+filter_selection_set_and_sorting is processing 96%
+
+filter_selection_set_and_sorting is processing 96%
+
+filter_selection_set_and_sorting is processing 96%
+
+filter_selection_set_and_sorting is processing 96%
+
+filter_selection_set_and_sorting is processing 97%
+
+filter_selection_set_and_sorting is processing 97%
+
+filter_selection_set_and_sorting is processing 97%
+
+filter_selection_set_and_sorting is processing 97%
+
+filter_selection_set_and_sorting is processing 97%
+
+filter_selection_set_and_sorting is processing 98%
+
+filter_selection_set_and_sorting is processing 98%
+
+filter_selection_set_and_sorting is processing 98%
+
+filter_selection_set_and_sorting is processing 98%
+
+filter_selection_set_and_sorting is processing 98%
+
+filter_selection_set_and_sorting is processing 99%
+
+filter_selection_set_and_sorting is processing 99%
+
+filter_selection_set_and_sorting is processing 99%
+
+filter_selection_set_and_sorting is processing 99%
+
+filter_selection_set_and_sorting is processing 99%
+
+filter_selection_set_and_sorting is processing 100%
+<Selection set: 21f8>-plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout1>: Layout1 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <-2000.000000,-0.000000>: Enter upper right corner of window <-1159.000000,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-ST_ENT3_REV03-Layout1.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-AR-2342-03-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  774.95 wide by 443.95 high
+
+Plotting viewport 5.
+
+Plotting viewport 1.
+
+Command: -plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout1>: Layout1 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <4000.000000,0.000000>: Enter upper right corner of window <4841.000000,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-ST_ENT3_REV03-Layout1.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-AR-2342-04-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  774.95 wide by 443.95 high
+
+Plotting viewport 3.
+
+Plotting viewport 1.
+
+Command: -plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout1>: Layout1 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <3000.000000,0.000000>: Enter upper right corner of window <3841.000000,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-ST_ENT3_REV03-Layout1.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-AR-2342-02-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  774.95 wide by 443.95 high
+
+Plotting viewport 2.
+
+Plotting viewport 1.
+
+Command: -plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout1>: Layout1 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <2000.000000,0.000000>: Enter upper right corner of window <2841.000000,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-ST_ENT3_REV03-Layout1.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-AR-2342-01-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  774.95 wide by 443.95 high
+
+Plotting viewport 4.
+
+Plotting viewport 1.
+
+Command: -plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout1>: Layout1 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <1000.000000,0.000000>: Enter upper right corner of window <1841.000000,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-ST_ENT3_REV03-Layout1.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-AR-2314-04-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  774.95 wide by 443.95 high
+
+Plotting viewport 8.
+
+Plotting viewport 1.
+
+Command: 5
+
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Too many objects selected for INTERSECT
+
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: STARTER_DIM_STDIMSS001
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: specify Object
+Error: bad argument type: lentityp nil
+Command:  STARTER_DIM_STDIMSS001
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: specify Objectrotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_1
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: rotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_3
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: pselect 
+Select objects:   2 found
+
+Select objects: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+specify get rotation
+<1.00000000> : *Cancel*
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: nil
+
+Command: MA
+MATCHPROP 
+Select source object: Nothing selected.
+
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<10.00000000> : *Cancel*
+1215
+
+Command: 
+Command:  DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<10.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<10.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<10.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<10.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<10.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<10.00000000> : *Cancel*
+1215
+
+Command: *Cancel*
+
+Command: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: STARTER_DIM_STDIMSS001
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: specify Objectrotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_1
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: rotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_3
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: pselect 
+Select objects:   2 found
+
+Select objects: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+specify get rotation
+<1.00000000> : *Cancel*
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: nil
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: 
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<10.00000000> : *Cancel*
+1215
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+** RESET TEXT POSITION **
+Pick to reset text to default location:
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<10.00000000> : 5
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<5.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<5.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<5.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<5.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<5.00000000> : *Cancel*
+1215
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<5.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<5.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<5.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<5.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<5.00000000> : 10
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<10.00000000> : *Cancel*
+1215
+
+Command: *Cancel*
+
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\W-1-PP18-ST_ENT3_REV03_1_21763_a78730f9.sv$ ...
+
+Command: Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block co
+Done.
+Updating Indexes for block 3
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-V3-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-2 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-4 Sheet
+Done.
+Updating Indexes for block W-1-PP18-ST_ENT3_REV02_20260713-0235514
+Done.
+Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block co
+Done.
+Updating Indexes for block 3
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-V3-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-2 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-4 Sheet
+Done.
+Updating Indexes for block W-1-PP18-ST_ENT3_REV02_20260713-0235514
+Done.
+
+Command: *Cancel*
+
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: 1 found
+
+Select objects:  <Selection set: 23c4>-plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout1>: Layout1 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <-2000.000000,-0.000000>: Enter upper right corner of window <-1159.000000,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-ST_ENT3_REV03-Layout1.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-AR-2314-04-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  774.95 wide by 443.95 high
+
+Plotting viewport 8.
+
+Plotting viewport 1.
+
+Command: 1
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: 
+Command: W1
+specify Object*Cancel*
+
+Command: 
+Command: fr
+Unknown command "FR".  Press F1 for help.
+
+Command: 
+Command: *Cancel*
+
+Command: OFFLAYER
+specify Object-layer 
+Current layer:  "0"
+Enter an option [?/Make/Set/New/Rename/ON/OFF/Color/Ltype/LWeight/TRansparency/MATerial/Plot/Freeze/Thaw/LOck/Unlock/stAte/Description/rEconcile/Xref]: off 
+Enter name list of layer(s) to turn off or <select objects>: 0 Really want layer "0" (the CURRENT layer) off? <N> Enter an option [?/Make/Set/New/Rename/ON/OFF/Color/Ltype/LWeight/TRansparency/MATerial/Plot/Freeze/Thaw/LOck/Unlock/stAte/Description/rEconcile/Xref]: nil
+Enter an option [?/Make/Set/New/Rename/ON/OFF/Color/Ltype/LWeight/TRansparency/MATerial/Plot/Freeze/Thaw/LOck/Unlock/stAte/Description/rEconcile/Xref]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: CC
+COPY 1 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: OFFLAYER
+specify Object-layer 
+Current layer:  "0"
+Enter an option [?/Make/Set/New/Rename/ON/OFF/Color/Ltype/LWeight/TRansparency/MATerial/Plot/Freeze/Thaw/LOck/Unlock/stAte/Description/rEconcile/Xref]: off 
+Enter name list of layer(s) to turn off or <select objects>: 0 Really want layer "0" (the CURRENT layer) off? <N> Enter an option [?/Make/Set/New/Rename/ON/OFF/Color/Ltype/LWeight/TRansparency/MATerial/Plot/Freeze/Thaw/LOck/Unlock/stAte/Description/rEconcile/Xref]: nil
+Enter an option [?/Make/Set/New/Rename/ON/OFF/Color/Ltype/LWeight/TRansparency/MATerial/Plot/Freeze/Thaw/LOck/Unlock/stAte/Description/rEconcile/Xref]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: OFFLAYER
+specify Object*Cancel*
+
+Command: 
+Command: 
+Command: W1
+specify Object; IAcadWipeout: AutoCAD Interface for an Wipeout Raster Image
+; Property values:
+;   Application (RO) = #<VLA-OBJECT IAcadApplication 00007ff64c0a2d80>
+;   Brightness = 50
+;   ClippingEnabled = -1
+;   Contrast = 50
+;   Document (RO) = #<VLA-OBJECT IAcadDocument 0000025a43e31b08>
+;   EntityTransparency = "ByLayer"
+;   Fade = 0
+;   Handle (RO) = "314818"
+;   HasExtensionDictionary (RO) = 0
+;   Height (RO) = 1.0
+;   Hyperlinks (RO) = #<VLA-OBJECT IAcadHyperlinks 00000262bb9aa758>
+;   ImageFile = AutoCAD.Application: Null object ID
+;   ImageHeight = 3837.1
+;   ImageVisibility = -1
+;   ImageWidth = 3837.1
+;   Layer = "0"
+;   Linetype = "ByLayer"
+;   LinetypeScale = 1.0
+;   Lineweight = -1
+;   Material = "ByLayer"
+;   Name = AutoCAD.Application: Key not found
+;   ObjectID (RO) = 594
+;   ObjectName (RO) = "AcDbWipeout"
+;   Origin = (-964.667 -2884.32 0.0)
+;   OwnerID (RO) = 595
+;   PlotStyleName = "ByLayer"
+;   Rotation = 0.0
+;   ScaleFactor = 1.0
+;   ShowRotation = -1
+;   transparency = 0
+;   TrueColor = #<VLA-OBJECT IAcadAcCmColor 0000025a5d62f140>
+;   Visible = -1
+;   Width (RO) = 1.0
+
+"AcDbWipeout" 
+"0" 
+256 #<%catch-all-apply-error%>
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: _-bedit Regenerating model - caching viewports.
+Regenerating model.
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: Specify opposite corner: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _bvmode 
+Enter new value for BVMODE <0>: 1 
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: Specify opposite corner: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: _u MATCHPROP 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: Specify opposite corner: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _BCLOSE Regenerating model.
+Regenerating layout.
+Regenerating model - caching viewports.
+
+Regen terminated
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: OFFLAYER
+specify Object-layer 
+Current layer:  "0"
+Enter an option [?/Make/Set/New/Rename/ON/OFF/Color/Ltype/LWeight/TRansparency/MATerial/Plot/Freeze/Thaw/LOck/Unlock/stAte/Description/rEconcile/Xref]: off 
+Enter name list of layer(s) to turn off or <select objects>: 000 - ESTIMATE_ASPG_TEXT_COLOR_1 Enter an option [?/Make/Set/New/Rename/ON/OFF/Color/Ltype/LWeight/TRansparency/MATerial/Plot/Freeze/Thaw/LOck/Unlock/stAte/Description/rEconcile/Xref]: 
+Command: nil
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+Regenerating model.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: Regenerating model.
+*Cancel*
+
+Command: _.PSPACE 
+Command: *Cancel*
+
+Command: Regenerating model.
+*Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Checking 741 intersections... 
+Too many objects selected for INTERSECT
+
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 0
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: STARTER_DIM_STDIMSS001
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: specify Objectrotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_1
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: rotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_3
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: pselect 
+Select objects:   2 found
+
+Select objects: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+specify get rotation
+<1.00000000> : *Cancel*
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: nil
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: 
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<10.00000000> : 20
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<20.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<20.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<20.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<20.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<20.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<20.00000000> : 25
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<25.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<25.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<25.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<25.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<25.00000000> : 50
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<50.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<50.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<50.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<50.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<50.00000000> : *Cancel*
+1215
+
+Command:  DIM_TEXTMOVE_TXMO
+specify Objectucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<50.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<50.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<50.00000000> : *Cancel*
+1215
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: Regenerating model.
+Regenerating model.
+Regenerating model.
+TEMP:COPY_FROM_BASEPOINT_CFB_
+
+_copy 1 found
+
+Specify base point or [Displacement/Multiple] <Displacement>: m 
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: nil
+
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: 
+Command: _copyclip 2 found
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 1 found
+
+Command: *Cancel*
+
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: 1 found
+
+Select objects: Specify opposite corner: 14 found (1 duplicate), 14 total
+
+Select objects: Specify opposite corner: 2 found, 16 total
+
+Select objects: Specify opposite corner: 128 found (1 duplicate), 143 total
+
+Select objects:  
+filter_selection_set_and_sorting is processing 0%
+
+filter_selection_set_and_sorting is processing 1%
+
+filter_selection_set_and_sorting is processing 1%
+
+filter_selection_set_and_sorting is processing 2%
+
+filter_selection_set_and_sorting is processing 3%
+
+filter_selection_set_and_sorting is processing 3%
+
+filter_selection_set_and_sorting is processing 4%
+
+filter_selection_set_and_sorting is processing 5%
+
+filter_selection_set_and_sorting is processing 6%
+
+filter_selection_set_and_sorting is processing 6%
+
+filter_selection_set_and_sorting is processing 7%
+
+filter_selection_set_and_sorting is processing 8%
+
+filter_selection_set_and_sorting is processing 8%
+
+filter_selection_set_and_sorting is processing 11%
+
+filter_selection_set_and_sorting is processing 12%
+
+filter_selection_set_and_sorting is processing 13%
+
+filter_selection_set_and_sorting is processing 13%
+
+filter_selection_set_and_sorting is processing 14%
+
+filter_selection_set_and_sorting is processing 15%
+
+filter_selection_set_and_sorting is processing 15%
+
+filter_selection_set_and_sorting is processing 16%
+
+filter_selection_set_and_sorting is processing 17%
+
+filter_selection_set_and_sorting is processing 17%
+
+filter_selection_set_and_sorting is processing 18%
+
+filter_selection_set_and_sorting is processing 19%
+
+filter_selection_set_and_sorting is processing 20%
+
+filter_selection_set_and_sorting is processing 20%
+
+filter_selection_set_and_sorting is processing 21%
+
+filter_selection_set_and_sorting is processing 22%
+
+filter_selection_set_and_sorting is processing 22%
+
+filter_selection_set_and_sorting is processing 23%
+
+filter_selection_set_and_sorting is processing 24%
+
+filter_selection_set_and_sorting is processing 24%
+
+filter_selection_set_and_sorting is processing 25%
+
+filter_selection_set_and_sorting is processing 26%
+
+filter_selection_set_and_sorting is processing 27%
+
+filter_selection_set_and_sorting is processing 27%
+
+filter_selection_set_and_sorting is processing 28%
+
+filter_selection_set_and_sorting is processing 29%
+
+filter_selection_set_and_sorting is processing 29%
+
+filter_selection_set_and_sorting is processing 30%
+
+filter_selection_set_and_sorting is processing 31%
+
+filter_selection_set_and_sorting is processing 31%
+
+filter_selection_set_and_sorting is processing 32%
+
+filter_selection_set_and_sorting is processing 33%
+
+filter_selection_set_and_sorting is processing 34%
+
+filter_selection_set_and_sorting is processing 34%
+
+filter_selection_set_and_sorting is processing 35%
+
+filter_selection_set_and_sorting is processing 36%
+
+filter_selection_set_and_sorting is processing 36%
+
+filter_selection_set_and_sorting is processing 37%
+
+filter_selection_set_and_sorting is processing 38%
+
+filter_selection_set_and_sorting is processing 38%
+
+filter_selection_set_and_sorting is processing 39%
+
+filter_selection_set_and_sorting is processing 40%
+
+filter_selection_set_and_sorting is processing 41%
+
+filter_selection_set_and_sorting is processing 41%
+
+filter_selection_set_and_sorting is processing 42%
+
+filter_selection_set_and_sorting is processing 43%
+
+filter_selection_set_and_sorting is processing 43%
+
+filter_selection_set_and_sorting is processing 44%
+
+filter_selection_set_and_sorting is processing 45%
+
+filter_selection_set_and_sorting is processing 45%
+
+filter_selection_set_and_sorting is processing 46%
+
+filter_selection_set_and_sorting is processing 47%
+
+filter_selection_set_and_sorting is processing 48%
+
+filter_selection_set_and_sorting is processing 48%
+
+filter_selection_set_and_sorting is processing 49%
+
+filter_selection_set_and_sorting is processing 50%
+
+filter_selection_set_and_sorting is processing 50%
+
+filter_selection_set_and_sorting is processing 51%
+
+filter_selection_set_and_sorting is processing 52%
+
+filter_selection_set_and_sorting is processing 52%
+
+filter_selection_set_and_sorting is processing 53%
+
+filter_selection_set_and_sorting is processing 54%
+
+filter_selection_set_and_sorting is processing 55%
+
+filter_selection_set_and_sorting is processing 55%
+
+filter_selection_set_and_sorting is processing 56%
+
+filter_selection_set_and_sorting is processing 57%
+
+filter_selection_set_and_sorting is processing 57%
+
+filter_selection_set_and_sorting is processing 58%
+
+filter_selection_set_and_sorting is processing 59%
+
+filter_selection_set_and_sorting is processing 59%
+
+filter_selection_set_and_sorting is processing 60%
+
+filter_selection_set_and_sorting is processing 61%
+
+filter_selection_set_and_sorting is processing 62%
+
+filter_selection_set_and_sorting is processing 62%
+
+filter_selection_set_and_sorting is processing 63%
+
+filter_selection_set_and_sorting is processing 64%
+
+filter_selection_set_and_sorting is processing 64%
+
+filter_selection_set_and_sorting is processing 65%
+
+filter_selection_set_and_sorting is processing 66%
+
+filter_selection_set_and_sorting is processing 66%
+
+filter_selection_set_and_sorting is processing 67%
+
+filter_selection_set_and_sorting is processing 68%
+
+filter_selection_set_and_sorting is processing 69%
+
+filter_selection_set_and_sorting is processing 69%
+
+filter_selection_set_and_sorting is processing 70%
+
+filter_selection_set_and_sorting is processing 71%
+
+filter_selection_set_and_sorting is processing 71%
+
+filter_selection_set_and_sorting is processing 72%
+
+filter_selection_set_and_sorting is processing 73%
+
+filter_selection_set_and_sorting is processing 73%
+
+filter_selection_set_and_sorting is processing 74%
+
+filter_selection_set_and_sorting is processing 75%
+
+filter_selection_set_and_sorting is processing 76%
+
+filter_selection_set_and_sorting is processing 76%
+
+filter_selection_set_and_sorting is processing 77%
+
+filter_selection_set_and_sorting is processing 78%
+
+filter_selection_set_and_sorting is processing 78%
+
+filter_selection_set_and_sorting is processing 79%
+
+filter_selection_set_and_sorting is processing 80%
+
+filter_selection_set_and_sorting is processing 80%
+
+filter_selection_set_and_sorting is processing 81%
+
+filter_selection_set_and_sorting is processing 82%
+
+filter_selection_set_and_sorting is processing 83%
+
+filter_selection_set_and_sorting is processing 83%
+
+filter_selection_set_and_sorting is processing 84%
+
+filter_selection_set_and_sorting is processing 85%
+
+filter_selection_set_and_sorting is processing 85%
+
+filter_selection_set_and_sorting is processing 86%
+
+filter_selection_set_and_sorting is processing 87%
+
+filter_selection_set_and_sorting is processing 87%
+
+filter_selection_set_and_sorting is processing 88%
+
+filter_selection_set_and_sorting is processing 89%
+
+filter_selection_set_and_sorting is processing 90%
+
+filter_selection_set_and_sorting is processing 90%
+
+filter_selection_set_and_sorting is processing 91%
+
+filter_selection_set_and_sorting is processing 92%
+
+filter_selection_set_and_sorting is processing 92%
+
+filter_selection_set_and_sorting is processing 93%
+
+filter_selection_set_and_sorting is processing 94%
+
+filter_selection_set_and_sorting is processing 94%
+
+filter_selection_set_and_sorting is processing 95%
+
+filter_selection_set_and_sorting is processing 96%
+
+filter_selection_set_and_sorting is processing 97%
+
+filter_selection_set_and_sorting is processing 97%
+<Selection set: 25ec>-plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout1>: Layout1 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <-2000.000000,-0.000000>: Enter upper right corner of window <-1159.000000,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-ST_ENT3_REV03-Layout1.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-AR-2314-04-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  774.95 wide by 443.95 high
+
+Plotting viewport 8.
+
+Plotting viewport 1.
+
+Command: -plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout1>: Layout1 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <-2000.000000,-0.000000>: Enter upper right corner of window <-1159.000000,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-ST_ENT3_REV03-Layout1.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-AR-2342-01-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  774.95 wide by 443.95 high
+
+Plotting viewport 4.
+
+Plotting viewport 1.
+
+Command: -plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout1>: Layout1 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <1000.000000,0.000000>: Enter upper right corner of window <1841.000000,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-ST_ENT3_REV03-Layout1.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-AR-2316-02-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  774.95 wide by 443.95 high
+
+Plotting viewport 6.
+
+Plotting viewport 1.
+
+Command: -plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout1>: Layout1 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <-0.000000,0.000000>: Enter upper right corner of window <841.000000,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-ST_ENT3_REV03-Layout1.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-AR-2342-03-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  774.95 wide by 443.95 high
+
+Plotting viewport 5.
+
+Plotting viewport 1.
+
+Command: -plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout1>: Layout1 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <4000.000000,0.000000>: Enter upper right corner of window <4841.000000,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-ST_ENT3_REV03-Layout1.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-AR-2342-04-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  774.95 wide by 443.95 high
+
+Plotting viewport 3.
+
+Plotting viewport 1.
+
+Command: -plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout1>: Layout1 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <3000.000000,0.000000>: Enter upper right corner of window <3841.000000,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-ST_ENT3_REV03-Layout1.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-AR-2342-02-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  774.95 wide by 443.95 high
+
+Plotting viewport 2.
+
+Plotting viewport 1.
+
+Command: 6
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: 1 found
+
+Select objects:  <Selection set: 2619>-plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout1>: Layout1 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <2000.000000,0.000000>: Enter upper right corner of window <2841.000000,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-ST_ENT3_REV03-Layout1.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-AR-2342-03-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  774.95 wide by 443.95 high
+
+Plotting viewport 5.
+
+Plotting viewport 1.
+
+Command: 1
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:   <Switching to: Layout3>
+Regenerating layout.
+Regenerating model - caching viewports.
+
+Command: Regenerating model.
+Regenerating model.
+
+Command: 
+Command: _pasteclip Duplicate definition of block CEN1  ignored.
+Duplicate definition of block _Oblique  ignored.
+Duplicate definition of block _Origin  ignored.
+Duplicate definition of block 000 - STARTER SYMBOL_REV01  ignored.
+Substituting [simplex.shx] for [cordia2.shx].
+Substituting [simplex.shx] for [cordia.shx].
+Substituting [simplex.shx] for [angsana.shx].
+Specify insertion point: 
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: LASTSELECT_ENTITY_LSE
+pselect 
+Select objects:   1 found
+
+Select objects: 
+Command: nil
+
+Command: TEMP:COPY_FROM_BASEPOINT_MFB_
+
+_move 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: nil
+
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: *Cancel*
+
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: *Cancel*
+
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: *Cancel*
+
+Command: XL
+XLINE 
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: v
+
+Specify through point: 
+Specify through point: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: RESETBLOCK
+1 block reset.
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: RESETBLOCK
+1 block reset.
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: STARTER_DIM_STDIMSS001
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: specify Objectrotation_case_1
+rotation_case_1
+rotation_case_1
+rotation_case_3
+_AIDIMPREC 
+Enter option [0/1/2/3/4/5/6] <4>: 0 
+Select objects:   1 found
+
+Select objects: 
+Command: pselect 
+Select objects:   1 found
+
+Select objects: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+specify get rotation
+<1.00000000> : *Cancel*
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: nil
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: STARTER_DIM_STDIMSS001
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: W 
+Command: specify Object
+Error: ActiveX Server returned the error: unknown name: InsertionPoint
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: 
+Command: DIM_TEXTMOVE_TXMO
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: 
+Specify point on X-axis or <accept>: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>:  Specify second point: 
+Command: ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: z 
+Specify rotation angle about Z axis <90.00000000>: 180 
+Command: e2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<50.00000000> : 25
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<25.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<25.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<25.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<25.00000000> : 
+e3angle_i = 5AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 300.00)
+<25.00000000> : 
+e3angle_i = 1AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 0.00)
+<25.00000000> : 
+e3angle_i = 2AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 60.00)
+<25.00000000> : 
+e3angle_i = 3AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 120.00)
+<25.00000000> : 
+e3angle_i = 4AIDIMTEXTMOVE 
+Enter option [0/1/2] <2>: 1 
+Select objects:   1 found
+
+Select objects: 
+Command: 
+specify get length (angle = 240.00)
+<25.00000000> : *Cancel*
+1215
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+** RESET TEXT POSITION **
+Pick to reset text to default location:
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: 1 found
+
+Select objects:  <Selection set: 27ef>-plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout3>: Layout3 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <-0.000000,-0.000000>: Enter upper right corner of window <841.000000,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-ST_ENT3_REV03-Layout3.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-AR-2322-05-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  774.95 wide by 518.92 high
+
+Plotting viewport 10.
+
+Plotting viewport 1.
+
+Command: 1
+
+Command: 
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\W-1-PP18-ST_ENT3_REV03_1_21763_a78730f9.sv$ ...
+
+Command: Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block *Paper_Space121
+Done.
+Updating Indexes for block co
+Done.
+Updating Indexes for block 3
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-V3-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-2 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-4 Sheet
+Done.
+Updating Indexes for block W-1-PP18-ST_ENT3_REV02_20260713-0235514
+Done.
+Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block *Paper_Space121
+Done.
+Updating Indexes for block co
+Done.
+Updating Indexes for block 3
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-V3-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-2 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-4 Sheet
+Done.
+Updating Indexes for block W-1-PP18-ST_ENT3_REV02_20260713-0235514
+Done.
+
+Command: 
+**** System Variable Changed ****
+1 of the monitored system variables has changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+Command: 
+**** System Variable Changed ****
+1 of the monitored system variables has changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\W-1-PP18-ST_ENT3_REV03_1_21763_a78730f9.sv$ ...
+
+Command: Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block *Paper_Space121
+Done.
+Updating Indexes for block co
+Done.
+Updating Indexes for block 3
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-V3-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-2 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-4 Sheet
+Done.
+Updating Indexes for block W-1-PP18-ST_ENT3_REV02_20260713-0235514
+Done.
+Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block *Paper_Space121
+Done.
+Updating Indexes for block co
+Done.
+Updating Indexes for block 3
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-V3-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-2 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-4 Sheet
+Done.
+Updating Indexes for block W-1-PP18-ST_ENT3_REV02_20260713-0235514
+Done.
+
+Command: 
+Command: 
+Command: 
+Command: _qsave Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block *Paper_Space121
+Done.
+Updating Indexes for block co
+Done.
+Updating Indexes for block 3
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-V3-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-2 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-4 Sheet
+Done.
+Updating Indexes for block W-1-PP18-ST_ENT3_REV02_20260713-0235514
+Done.
+Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block *Paper_Space121
+Done.
+Updating Indexes for block co
+Done.
+Updating Indexes for block 3
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-V3-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-2 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-4 Sheet
+Done.
+Updating Indexes for block W-1-PP18-ST_ENT3_REV02_20260713-0235514
+Done.
+
+Command: 
+Command: *Cancel*
+
+Command: 
+
+
+
+
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:  Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block *Paper_Space121
+Done.
+Updating Indexes for block co
+Done.
+Updating Indexes for block 3
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-V3-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-2 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-4 Sheet
+Done.
+Updating Indexes for block W-1-PP18-ST_ENT3_REV02_20260713-0235514
+Done.
+Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block *Paper_Space121
+Done.
+Updating Indexes for block co
+Done.
+Updating Indexes for block 3
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-V3-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-2 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-4 Sheet
+Done.
+Updating Indexes for block W-1-PP18-ST_ENT3_REV02_20260713-0235514
+Done.
+
+Command: 

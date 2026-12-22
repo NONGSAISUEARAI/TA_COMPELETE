@@ -1,0 +1,1498 @@
+[ AutoCAD - Tue Dec 22 21:01:00 2026  ]----------------------------------------
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: BLKATTSORT
+YYYspecify TAG Object
+select sorting mode
+1 = left to right
+2 = top to below
+3 = custom
+<1> : 
+
+select prefix-str_sort_ mode
+1 = user input
+2 = on block
+3 = only number 0
+4 = only number 00
+5 = only number 000
+6 = MRT PURPLE LINE  4\PSTATION (PP17 - PP20)
+7 = FL-PJ26-008-PL1065V-\PLOT-3-PART-(xxx)
+8 = FL-PJ26-008-PL2065V-\PLOT-3-PART-(xxx)
+9 = PJ25-031-Al-plate-(xx)
+10 = PJ25-031-PART-PP17-\PC10-(xxx)
+11 = PJ25-031-PART-PP18-\PC10-(xxx)
+12 = PJ25-031-PART-PP19-\PC10-(xxx)
+13 = E2_PL_(xx)_SINGLE BLANK
+14 = FL-PJ26-008-PL1065V-\PLOT-4-PART-(xxx)
+15 = FL-PJ26-008-PL2065V-\PLOT-4-PART-(xxx)
+16 = ASSEMBLY PART TALBE LIST\PPJ25-031-PP18-al.Upper-Border-RC-(xx)
+<1> : 2
+
+specify BLKATTsort_start_num
+<1.00000000> : 
+nil
+
+Command: 
+Command:  BLKATTSORT
+YYYspecify TAG Object
+select sorting mode
+1 = left to right
+2 = top to below
+3 = custom
+<1> : 
+
+select prefix-str_sort_ mode
+1 = user input
+2 = on block
+3 = only number 0
+4 = only number 00
+5 = only number 000
+6 = MRT PURPLE LINE  4\PSTATION (PP17 - PP20)
+7 = FL-PJ26-008-PL1065V-\PLOT-3-PART-(xxx)
+8 = FL-PJ26-008-PL2065V-\PLOT-3-PART-(xxx)
+9 = PJ25-031-Al-plate-(xx)
+10 = PJ25-031-PART-PP17-\PC10-(xxx)
+11 = PJ25-031-PART-PP18-\PC10-(xxx)
+12 = PJ25-031-PART-PP19-\PC10-(xxx)
+13 = E2_PL_(xx)_SINGLE BLANK
+14 = FL-PJ26-008-PL1065V-\PLOT-4-PART-(xxx)
+15 = FL-PJ26-008-PL2065V-\PLOT-4-PART-(xxx)
+16 = ASSEMBLY PART TALBE LIST\PPJ25-031-PP18-al.Upper-Border-RC-(xx)
+<2> : 
+
+specify BLKATTsort_start_num
+<4.00000000> : 2
+nil
+
+Command: 
+Command: *Cancel*
+
+Command:  BLKATTSORT
+
+Select objects: 1 found
+
+Select objects: 1 found (1 duplicate), 1 total
+
+Select objects:  YYYspecify TAG Object
+select sorting mode
+1 = left to right
+2 = top to below
+3 = custom
+<1> : 
+
+select prefix-str_sort_ mode
+1 = user input
+2 = on block
+3 = only number 0
+4 = only number 00
+5 = only number 000
+6 = MRT PURPLE LINE  4\PSTATION (PP17 - PP20)
+7 = FL-PJ26-008-PL1065V-\PLOT-3-PART-(xxx)
+8 = FL-PJ26-008-PL2065V-\PLOT-3-PART-(xxx)
+9 = PJ25-031-Al-plate-(xx)
+10 = PJ25-031-PART-PP17-\PC10-(xxx)
+11 = PJ25-031-PART-PP18-\PC10-(xxx)
+12 = PJ25-031-PART-PP19-\PC10-(xxx)
+13 = E2_PL_(xx)_SINGLE BLANK
+14 = FL-PJ26-008-PL1065V-\PLOT-4-PART-(xxx)
+15 = FL-PJ26-008-PL2065V-\PLOT-4-PART-(xxx)
+16 = ASSEMBLY PART TALBE LIST\PPJ25-031-PP18-al.Upper-Border-RC-(xx)
+<2> : 
+
+specify BLKATTsort_start_num
+<5.00000000> : 
+nil
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: W1
+specify Object; IAcadAttributeReference: AutoCAD Attribute Reference Interface
+; Property values:
+;   Alignment = 10
+;   Application (RO) = #<VLA-OBJECT IAcadApplication 00007ff7516a2d80>
+;   Backward = 0
+;   Constant (RO) = 0
+;   Document (RO) = #<VLA-OBJECT IAcadDocument 000001e388ca9a28>
+;   EntityTransparency = "ByLayer"
+;   FieldLength = 0
+;   Handle (RO) = "57B340"
+;   HasExtensionDictionary (RO) = 0
+;   Height = 1.5
+;   Hyperlinks (RO) = #<VLA-OBJECT IAcadHyperlinks 00000224ad5e8268>
+;   InsertionPoint = (-3135.22 561.919 0.0)
+;   Invisible = 0
+;   Layer = "000 - 0_SYM_DWG_TITTLE-BLOCK_MAIN_COLOR_4"
+;   Linetype = "ByLayer"
+;   LinetypeScale = 1.0
+;   Lineweight = -1
+;   LockPosition (RO) = -1
+;   Material = "ByLayer"
+;   MTextAttribute = 0
+;   MTextAttributeContent = ""
+;   MTextBoundaryWidth = 0.0
+;   MTextDrawingDirection = 5
+;   Normal = (0.0 0.0 1.0)
+;   ObjectID (RO) = 348
+;   ObjectName (RO) = "AcDbAttribute"
+;   ObliqueAngle = 0.0
+;   OwnerID (RO) = 84
+;   PlotStyleName = "Color_4"
+;   Rotation = 0.0
+;   ScaleFactor = 1.0
+;   StyleName = "Cetury Gothic"
+;   TagString = "TTL_PJ_SHEET_NO"
+;   TextAlignmentPoint = (-3134.75 562.669 0.0)
+;   TextGenerationFlag = 0
+;   TextString = "x"
+;   Thickness = 0.0
+;   TrueColor = #<VLA-OBJECT IAcadAcCmColor 00000224b8036840>
+;   UpsideDown = 0
+;   Visible = -1
+
+"AcDbAttribute" 
+"000 - 0_SYM_DWG_TITTLE-BLOCK_MAIN_COLOR_4" 
+4 
+"TTL_PJ_SHEET_NO" "TTL_PJ_SHEET_NO"
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: W1
+specify Object; IAcadAttributeReference: AutoCAD Attribute Reference Interface
+; Property values:
+;   Alignment = 10
+;   Application (RO) = #<VLA-OBJECT IAcadApplication 00007ff7516a2d80>
+;   Backward = 0
+;   Constant (RO) = 0
+;   Document (RO) = #<VLA-OBJECT IAcadDocument 000001e388ca9a28>
+;   EntityTransparency = "ByLayer"
+;   FieldLength = 0
+;   Handle (RO) = "57B340"
+;   HasExtensionDictionary (RO) = 0
+;   Height = 1.5
+;   Hyperlinks (RO) = #<VLA-OBJECT IAcadHyperlinks 0000022788a73588>
+;   InsertionPoint = (-3135.22 561.919 0.0)
+;   Invisible = 0
+;   Layer = "000 - 0_SYM_DWG_TITTLE-BLOCK_MAIN_COLOR_4"
+;   Linetype = "ByLayer"
+;   LinetypeScale = 1.0
+;   Lineweight = -1
+;   LockPosition (RO) = -1
+;   Material = "ByLayer"
+;   MTextAttribute = 0
+;   MTextAttributeContent = ""
+;   MTextBoundaryWidth = 0.0
+;   MTextDrawingDirection = 5
+;   Normal = (0.0 0.0 1.0)
+;   ObjectID (RO) = 348
+;   ObjectName (RO) = "AcDbAttribute"
+;   ObliqueAngle = 0.0
+;   OwnerID (RO) = 84
+;   PlotStyleName = "Color_4"
+;   Rotation = 0.0
+;   ScaleFactor = 1.0
+;   StyleName = "Cetury Gothic"
+;   TagString = "TTL_PJ_SHEET_NO"
+;   TextAlignmentPoint = (-3134.75 562.669 0.0)
+;   TextGenerationFlag = 0
+;   TextString = "x"
+;   Thickness = 0.0
+;   TrueColor = #<VLA-OBJECT IAcadAcCmColor 00000224b801be00>
+;   UpsideDown = 0
+;   Visible = -1
+
+"AcDbAttribute" 
+"000 - 0_SYM_DWG_TITTLE-BLOCK_MAIN_COLOR_4" 
+4 
+"TTL_PJ_SHEET_NO" "TTL_PJ_SHEET_NO"
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: FAMELINEPLOT_1
+
+Select objects: Specify opposite corner: 4 found
+
+Select objects:  Effective plotting area:  297.00 wide by 208.51 high
+Effective plotting area:  110.99 wide by 34.41 high
+
+Plotting viewport 20.
+Effective plotting area:  105.77 wide by 38.47 high
+
+Plotting viewport 21.
+
+Plotting viewport 1.
+Effective plotting area:  297.00 wide by 208.51 high
+Effective plotting area:  123.36 wide by 40.67 high
+
+Plotting viewport 6.
+Effective plotting area:  127.43 wide by 44.75 high
+
+Plotting viewport 16.
+Effective plotting area:  62.69 wide by 75.21 high
+
+Plotting viewport 17.
+Effective plotting area:  134.43 wide by 51.77 high
+
+Plotting viewport 19.
+
+Plotting viewport 1.
+Effective plotting area:  297.00 wide by 208.51 high
+Effective plotting area:  72.51 wide by 34.58 high
+
+Plotting viewport 7.
+Effective plotting area:  73.50 wide by 34.58 high
+
+Plotting viewport 12.
+Effective plotting area:  72.51 wide by 54.92 high
+
+Plotting viewport 13.
+
+Plotting viewport 1.
+Effective plotting area:  297.00 wide by 208.51 high
+Effective plotting area:  46.94 wide by 59.48 high
+
+Plotting viewport 23.
+Effective plotting area:  46.94 wide by 59.48 high
+
+Plotting viewport 24.
+Effective plotting area:  85.43 wide by 57.86 high
+
+Plotting viewport 29.
+Effective plotting area:  85.43 wide by 59.48 high
+
+Plotting viewport 30.
+
+Plotting viewport 1.
+4
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+** STRETCH **
+Specify stretch point:
+Command: _u INTELLIZOOM 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+** STRETCH **
+Specify stretch point:
+Command: *Cancel*
+
+Command: _u Grip Edit 
+Command: 
+
+
+
+
+
+Command: 
+
+
+
+
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: _.PSPACE 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: FAMELINEPLOT_1
+
+Select objects: 1 found
+
+Select objects:  Effective plotting area:  297.00 wide by 208.51 high
+Effective plotting area:  46.94 wide by 59.48 high
+
+Plotting viewport 23.
+Effective plotting area:  46.94 wide by 59.48 high
+
+Plotting viewport 24.
+Effective plotting area:  85.43 wide by 57.86 high
+
+Plotting viewport 29.
+Effective plotting area:  85.43 wide by 59.48 high
+
+Plotting viewport 30.
+
+Plotting viewport 1.
+1
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _qsave Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block Xref-LOUVER$0$A$C4e4e93cb
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085527-ENTRANCE 1 - ELEVATION 1
+Done.
+Updating Indexes for block A$C6d15e31b
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-32548638-ENTRANCE 1 - ELEVATION 4
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085403-ENTRANCE 1 - ELEVATION 4
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085645-ENTRANCE 1 - ELEVATION 4
+Done.
+Updating Indexes for block A$C9a10139f
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085527-ENTRANCE 1 - ENLARGE ELEVATION 4 01
+Done.
+Updating Indexes for block *Paper_Space943
+Done.
+Updating Indexes for block W-1-PP17-ENT1_REV03_20260817-115107_UPPER_ROOF_EXPL
+Done.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:   <Switching to: Model>
+Regenerating model - caching viewports.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:   <Switching to: Layout4>
+Restoring cached viewports - Regenerating layout.
+Regenerating 2 modified entities.
+
+Command: 
+Command: 
+Command: _.erase 2 found
+
+Command: FAMELINEPLOT_1
+
+Select objects: 1 found
+
+Select objects:  Effective plotting area:  297.00 wide by 208.51 high
+Effective plotting area:  46.94 wide by 59.48 high
+
+Plotting viewport 23.
+Effective plotting area:  46.94 wide by 59.48 high
+
+Plotting viewport 24.
+Effective plotting area:  85.43 wide by 57.86 high
+
+Plotting viewport 29.
+Effective plotting area:  85.43 wide by 59.48 high
+
+Plotting viewport 30.
+
+Plotting viewport 1.
+1
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: CYAN_CY
+2
+
+Command: 
+Command: SFF_FRONT
+
+AI_DRAWORDER
+F Playback of action macro complete
+
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: _.PSPACE 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: QSELECT
+
+2 item(s) selected.
+
+Command: _.erase 2 found
+
+Command: _u INTELLIPAN 
+Command: _u ERASE Regenerating layout.
+Regenerating model.
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: W1
+specify Object; IAcadWipeout: AutoCAD Interface for an Wipeout Raster Image
+; Property values:
+;   Application (RO) = #<VLA-OBJECT IAcadApplication 00007ff7516a2d80>
+;   Brightness = 50
+;   ClippingEnabled = -1
+;   Contrast = 50
+;   Document (RO) = #<VLA-OBJECT IAcadDocument 000001e388ca9a28>
+;   EntityTransparency = "ByLayer"
+;   Fade = 0
+;   Handle (RO) = "59B682"
+;   HasExtensionDictionary (RO) = 0
+;   Height (RO) = 1.0
+;   Hyperlinks (RO) = #<VLA-OBJECT IAcadHyperlinks 00000225471d89a8>
+;   ImageFile = AutoCAD.Application: Null object ID
+;   ImageHeight = 29.3903
+;   ImageVisibility = -1
+;   ImageWidth = 29.3903
+;   Layer = "000 - 0_SYM_DWG_BREAKER_WIPEOUT_"
+;   Linetype = "ByLayer"
+;   LinetypeScale = 1.0
+;   Lineweight = -1
+;   Material = "ByLayer"
+;   Name = AutoCAD.Application: Key not found
+;   ObjectID (RO) = 349
+;   ObjectName (RO) = "AcDbWipeout"
+;   Origin = (-2.70339 -19.3903 0.0)
+;   OwnerID (RO) = 350
+;   PlotStyleName = "ByLayer"
+;   Rotation = 0.0
+;   ScaleFactor = 1.0
+;   ShowRotation = -1
+;   transparency = 0
+;   TrueColor = #<VLA-OBJECT IAcadAcCmColor 000002279d717330>
+;   Visible = -1
+;   Width (RO) = 1.0
+
+"AcDbWipeout" 
+"000 - 0_SYM_DWG_BREAKER_WIPEOUT_" 
+256 #<%catch-all-apply-error%>
+
+Command: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: _.PSPACE 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _-bedit Regenerating model - caching viewports.
+Regenerating model.
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _BCLOSE Regenerating model.
+Regenerating layout.
+
+Command: *Cancel*
+
+Command: ATTSYNC
+
+Enter an option [?/Name/Select] <Select>: 
+
+Select a block: 
+ATTSYNC block FAMELINE_MUST HAVE ATT AND DYN BLOCK? [Yes/No] <Yes>: 
+
+ATTSYNC complete.
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: FIND
+
+There are no active Model space viewports.
+Regenerating layout.
+
+Command: *Cancel*
+
+Command: FIND
+
+There are no active Model space viewports.
+Regenerating layout.
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: _eattedit 
+Select a block: 88.029201,-35.412973,0.000000 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: FIND
+
+There are no active Model space viewports.
+Regenerating layout.
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Regenerating model.
+*Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: _eattedit 
+Select a block: 91.778555,-30.705739,0.000000 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Regenerating model.
+Regenerating model.
+*Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _eattedit 
+Select a block: 94.637642,-29.730287,0.000000 
+Command: 
+Command: FIND
+
+There are no active Model space viewports.
+
+There are no active Model space viewports.
+
+There are no active Model space viewports.
+Regenerating layout.
+
+Command: Regenerating model.
+Regenerating model.
+*Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: _eattedit 
+Select a block: -457.808428,-36.305701,0.000000 
+Command: Regenerating model.
+
+Command: 
+Command: 
+Command: _eattedit 
+Select a block: -954.720171,-36.985553,0.000000 
+Command: 
+Command: 
+Command: 
+Command: _eattedit 
+Select a block: -956.117734,-470.136817,0.000000 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: FAMELINEPLOT_1
+
+Select objects: Specify opposite corner: 4 found
+
+Select objects:  Effective plotting area:  297.00 wide by 208.51 high
+Effective plotting area:  110.99 wide by 34.41 high
+
+Plotting viewport 20.
+Effective plotting area:  105.77 wide by 38.47 high
+
+Plotting viewport 21.
+
+Plotting viewport 1.
+Effective plotting area:  297.00 wide by 208.51 high
+Effective plotting area:  123.36 wide by 40.67 high
+
+Plotting viewport 6.
+Effective plotting area:  127.43 wide by 44.75 high
+
+Plotting viewport 16.
+Effective plotting area:  62.69 wide by 75.21 high
+
+Plotting viewport 17.
+Effective plotting area:  134.43 wide by 51.77 high
+
+Plotting viewport 19.
+
+Plotting viewport 1.
+Effective plotting area:  297.00 wide by 208.51 high
+Effective plotting area:  72.51 wide by 34.58 high
+
+Plotting viewport 7.
+Effective plotting area:  73.50 wide by 34.58 high
+
+Plotting viewport 12.
+Effective plotting area:  72.51 wide by 54.92 high
+
+Plotting viewport 13.
+
+Plotting viewport 1.
+Effective plotting area:  297.00 wide by 208.51 high
+Effective plotting area:  46.94 wide by 59.48 high
+
+Plotting viewport 23.
+Effective plotting area:  46.94 wide by 59.48 high
+
+Plotting viewport 24.
+Effective plotting area:  85.43 wide by 57.86 high
+
+Plotting viewport 29.
+Effective plotting area:  85.43 wide by 59.48 high
+
+Plotting viewport 30.
+
+Plotting viewport 1.
+4
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: 
+Command: 
+
+
+
+
+
+Command: 
+
+
+
+
+
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: _.PSPACE 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: 
+Command: 
+
+
+
+
+
+
+Command: _.PSPACE 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: 
+Command: 
+
+
+
+
+
+
+Command: _.PSPACE 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: 
+
+
+
+
+
+
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\IT3-M3-2026-0087_\U+0E43\U+0E1A\U+0E02\U+0E2D\U+0E15\U+0E31\U+0E27\U+0E2D\U+0E22\U+0E48\U+0E32\U+0E07\U+0E2A\U+0E34\U+0E19\U+0E04\U+0E49\U+0E32\U+0E2A\U+0E31\U+0E48\U+0E07\U+0E17\U+0E33\U+0E1E\U+0E34\U+0E40\U+0E28\U+0E29 MRT PURPLE LINE 4STATION (PP17 - PP20) - ABOVE GROUND FLASHING_1_20851_d0bed72b.sv$ ...
+
+Command: Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block Xref-LOUVER$0$A$C4e4e93cb
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085527-ENTRANCE 1 - ELEVATION 1
+Done.
+Updating Indexes for block A$C6d15e31b
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-32548638-ENTRANCE 1 - ELEVATION 4
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085403-ENTRANCE 1 - ELEVATION 4
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085645-ENTRANCE 1 - ELEVATION 4
+Done.
+Updating Indexes for block A$C9a10139f
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085527-ENTRANCE 1 - ENLARGE ELEVATION 4 01
+Done.
+Updating Indexes for block *Paper_Space943
+Done.
+Updating Indexes for block W-1-PP17-ENT1_REV03_20260817-115107_UPPER_ROOF_EXPL
+Done.
+
+Command: *Cancel*
+
+Command: _.PSPACE 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: Specify opposite corner: 
+Viewport scale not applied to locked viewports
+Select destination object(s) or [Settings]: 
+Viewport scale not applied to locked viewports
+Select destination object(s) or [Settings]: *Cancel*
+Viewport scale not applied to locked viewports
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: Specify opposite corner: 42 found
+
+Select objects:  do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 0%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 2%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 5%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 7%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 10%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 12%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 14%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 17%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 19%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 21%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 24%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 26%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 29%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 31%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 33%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 36%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 38%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 40%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 43%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 45%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 48%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 50%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 52%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 55%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 57%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 60%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 62%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 64%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 67%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 69%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 71%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 74%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 76%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 79%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 81%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 83%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 86%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 88%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 90%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 93%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 95%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 98%
+<Selection set: 929c>nil
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: FAMELINEPLOT_1
+
+Select objects: Specify opposite corner: 4 found
+
+Select objects:  Effective plotting area:  297.00 wide by 208.51 high
+Effective plotting area:  110.99 wide by 34.41 high
+
+Plotting viewport 20.
+Effective plotting area:  105.77 wide by 38.47 high
+
+Plotting viewport 21.
+
+Plotting viewport 1.
+Effective plotting area:  297.00 wide by 208.51 high
+Effective plotting area:  123.36 wide by 40.67 high
+
+Plotting viewport 6.
+Effective plotting area:  127.43 wide by 44.75 high
+
+Plotting viewport 16.
+Effective plotting area:  62.69 wide by 75.21 high
+
+Plotting viewport 17.
+Effective plotting area:  134.43 wide by 51.77 high
+
+Plotting viewport 19.
+
+Plotting viewport 1.
+Effective plotting area:  297.00 wide by 208.51 high
+Effective plotting area:  72.51 wide by 34.58 high
+
+Plotting viewport 7.
+Effective plotting area:  73.50 wide by 34.58 high
+
+Plotting viewport 12.
+Effective plotting area:  72.51 wide by 54.92 high
+
+Plotting viewport 13.
+
+Plotting viewport 1.
+Effective plotting area:  297.00 wide by 208.51 high
+Effective plotting area:  46.94 wide by 59.48 high
+
+Plotting viewport 23.
+Effective plotting area:  46.94 wide by 59.48 high
+
+Plotting viewport 24.
+Effective plotting area:  85.43 wide by 57.86 high
+
+Plotting viewport 29.
+Effective plotting area:  85.43 wide by 59.48 high
+
+Plotting viewport 30.
+
+Plotting viewport 1.
+4
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command:  <Selection Cycling on> 
+Command: _.erase 1 found
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: _.erase 1 found
+
+Command: _u ERASE Regenerating layout.
+Regenerating model.
+
+Command: *Cancel*
+
+Command:  <Selection Cycling off> 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _vpclip 
+Select clipping object or [Polygonal/Delete] <Polygonal>: d
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _vpclip 
+Select clipping object or [Polygonal/Delete] <Polygonal>: d
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Regenerating model.
+*Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: Regenerating model.
+*Cancel*
+
+Command: *Cancel*
+
+Command: FAMELINEPLOT_1
+
+Select objects: 1 found
+
+Select objects:  Effective plotting area:  297.00 wide by 208.51 high
+Effective plotting area:  46.94 wide by 59.48 high
+
+Plotting viewport 23.
+Effective plotting area:  46.94 wide by 59.48 high
+
+Plotting viewport 24.
+Effective plotting area:  85.43 wide by 57.86 high
+
+Plotting viewport 29.
+Effective plotting area:  85.43 wide by 59.48 high
+
+Plotting viewport 30.
+
+Plotting viewport 1.
+1
+
+Command: 
+Command: Regenerating model.
+*Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Regenerating model.
+Regenerating model.
+*Cancel*
+
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\IT3-M3-2026-0087_\U+0E43\U+0E1A\U+0E02\U+0E2D\U+0E15\U+0E31\U+0E27\U+0E2D\U+0E22\U+0E48\U+0E32\U+0E07\U+0E2A\U+0E34\U+0E19\U+0E04\U+0E49\U+0E32\U+0E2A\U+0E31\U+0E48\U+0E07\U+0E17\U+0E33\U+0E1E\U+0E34\U+0E40\U+0E28\U+0E29 MRT PURPLE LINE 4STATION (PP17 - PP20) - ABOVE GROUND FLASHING_1_20851_d0bed72b.sv$ ...
+
+Command: Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block Xref-LOUVER$0$A$C4e4e93cb
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085527-ENTRANCE 1 - ELEVATION 1
+Done.
+Updating Indexes for block A$C6d15e31b
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-32548638-ENTRANCE 1 - ELEVATION 4
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085403-ENTRANCE 1 - ELEVATION 4
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085645-ENTRANCE 1 - ELEVATION 4
+Done.
+Updating Indexes for block A$C9a10139f
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085527-ENTRANCE 1 - ENLARGE ELEVATION 4 01
+Done.
+Updating Indexes for block *Paper_Space943
+Done.
+Updating Indexes for block W-1-PP17-ENT1_REV03_20260817-115107_UPPER_ROOF_EXPL
+Done.
+Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block Xref-LOUVER$0$A$C4e4e93cb
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085527-ENTRANCE 1 - ELEVATION 1
+Done.
+Updating Indexes for block A$C6d15e31b
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-32548638-ENTRANCE 1 - ELEVATION 4
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085403-ENTRANCE 1 - ELEVATION 4
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085645-ENTRANCE 1 - ELEVATION 4
+Done.
+Updating Indexes for block A$C9a10139f
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085527-ENTRANCE 1 - ENLARGE ELEVATION 4 01
+Done.
+Updating Indexes for block *Paper_Space943
+Done.
+Updating Indexes for block W-1-PP17-ENT1_REV03_20260817-115107_UPPER_ROOF_EXPL
+Done.
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: _quit Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block Xref-LOUVER$0$A$C4e4e93cb
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085527-ENTRANCE 1 - ELEVATION 1
+Done.
+Updating Indexes for block A$C6d15e31b
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-32548638-ENTRANCE 1 - ELEVATION 4
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085403-ENTRANCE 1 - ELEVATION 4
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085645-ENTRANCE 1 - ELEVATION 4
+Done.
+Updating Indexes for block A$C9a10139f
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085527-ENTRANCE 1 - ENLARGE ELEVATION 4 01
+Done.
+Updating Indexes for block *Paper_Space943
+Done.
+Updating Indexes for block W-1-PP17-ENT1_REV03_20260817-115107_UPPER_ROOF_EXPL
+Done.
+Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block Xref-LOUVER$0$A$C4e4e93cb
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085527-ENTRANCE 1 - ELEVATION 1
+Done.
+Updating Indexes for block A$C6d15e31b
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-32548638-ENTRANCE 1 - ELEVATION 4
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085403-ENTRANCE 1 - ELEVATION 4
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085645-ENTRANCE 1 - ELEVATION 4
+Done.
+Updating Indexes for block A$C9a10139f
+Done.
+Updating Indexes for block DPA_Drainage Gutter_Landscape PP17_REV B - DPA_Drainage Gutter_Landscape PP17_REV B-36085527-ENTRANCE 1 - ENLARGE ELEVATION 4 01
+Done.
+Updating Indexes for block *Paper_Space943
+Done.
+Updating Indexes for block W-1-PP17-ENT1_REV03_20260817-115107_UPPER_ROOF_EXPL
+Done.
+
+Command: 

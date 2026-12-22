@@ -1,0 +1,18 @@
+[ AutoCAD - Tue Dec 22 19:55:59 2026  ]----------------------------------------
+
+**** System Variable Changed ****
+4 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: _.ExtractFileMetaData 
+Input a DWG file:"C:\Users\tawan.t\AppData\Roaming\Autodesk\AutoCAD 2026\R25.1\enu\RecentBlocks\000 - 0_SYM_DWG_BREAKER_BREAK-LINE.0aca1d7f5e.dwg"
+
+Metadata parameters:{"DPI":96,"Width":64,"Height":64,"Theme":0,"ForFileSnapshot":1}
+
+Output dir:"C:\Users\tawan.t\AppData\Roaming\Autodesk\AutoCAD 2026\R25.1\enu\RecentBlocks\.blocksMetadata\"
+
