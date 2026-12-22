@@ -17432,7 +17432,8 @@
                                                                 "AL." 
                                                                 ; (rtos (atof (LM:StringSubst "" "mm." (LM:vl-getattributevalue atttar_obj_ "TTL_PJ_THK" ))) 2 1 )
                                                                 "2.0"
-                                                                "mm.thk.Sheet "  
+                                                                "mm.thk." 
+                                                                "Sheet Flashing"
                                                                 (if (= (type dim1_obj_dist) 'STR)
                                                                   (progn
                                                                     dim1_obj_dist

@@ -1,0 +1,25 @@
+[ AutoCAD - Tue Dec 22 16:32:57 2026  ]----------------------------------------
+
+**** System Variable Changed ****
+4 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: _ExtractBlockPreview
+
+Input block names [ Array of JSON string contains block preview information]:"[{"BlockName":"000 - 0_SYM_DWG_HEADING"}]"
+
+Input preview result folder:"C:\Users\tawan.t\AppData\Local\Temp\.das.local.jobsroot\BlockPreviews\49352"
+
+Generating thumbnail for block: 000 - 0_SYM_DWG_HEADING
+Thumbnail generated: C:\Users\tawan.t\AppData\Local\Temp\.das.local.jobsroot\BlockPreviews\49352\99FDC7A7-337E-4B67-AA8B-EA2021F224E1.png
+JSON file created: C:\Users\tawan.t\AppData\Local\Temp\.das.local.jobsroot\BlockPreviews\49352\results\DDB5EFDD-E89D-48BC-8137-DDE64F8DDED5.json!ACESAPI:onOutputReady(BlockPreviewPartialJsonStrResult,C:\Users\tawan.t\AppData\Local\Temp\.das.local.jobsroot\BlockPreviews\49352\results\DDB5EFDD-E89D-48BC-8137-DDE64F8DDED5.json,True)
+
+Continued from serverContinue.
+
+Continue token:Continue.
+Count of block thumbnails generated: 1

@@ -637,9 +637,9 @@
     .check-cell { text-align: center; }
     input[type="checkbox"] { width: 17px; height: 17px; accent-color: var(--blue); cursor: pointer; vertical-align: middle; }
     .row-actions .icon-button { width: auto; min-width: 28px; padding: 0 7px; font-size: 12px; white-space: nowrap; flex-shrink: 0; }
-    .quality-field { grid-column: 1 / -1; }
-    .quality-field select { width: 100%; border: 1px solid #b9c7d9; border-radius: 10px; padding: 9px 12px; color: var(--ink); background: #fff; }
-    .quality-help, .clipboard-help { margin: 7px 0 0; font-size: 12px; color: var(--muted); }
+    .quality-field, .format-field { grid-column: 1 / -1; }
+    .quality-field select, .format-field select { width: 100%; border: 1px solid #b9c7d9; border-radius: 10px; padding: 9px 12px; color: var(--ink); background: #fff; }
+    .quality-help, .format-help, .clipboard-help { margin: 7px 0 0; font-size: 12px; color: var(--muted); }
     .result-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 11px; }
     .result-actions .download-again { margin: 0; }
     .selection-summary { font-size: 13px; color: var(--blue-dark); }
@@ -777,6 +777,7 @@
     html[data-theme="dark"] .button-secondary,
     html[data-theme="dark"] .text-input,
     html[data-theme="dark"] .quality-field select,
+    html[data-theme="dark"] .format-field select,
     html[data-theme="dark"] .page-range,
     html[data-theme="dark"] #duplicateDialog { color: var(--ink); border-color: var(--line); background: var(--surface); }
     html[data-theme="dark"] .button-secondary:not(:disabled):hover { background: #1b2c43; }
@@ -856,10 +857,10 @@
         <div class="drop-zone" id="dropZone">
           <div>
             <div class="upload-icon" aria-hidden="true">＋</div>
-            <p class="drop-title">ลากไฟล์ PDF มาวางที่นี่</p>
-            <p class="drop-help">หรือเลือกหลายไฟล์จากเครื่องของคุณ</p>
-            <input class="file-input" id="fileInput" type="file" accept=".pdf,application/pdf" multiple>
-            <label class="button button-primary" for="fileInput" id="chooseLabel">เลือกไฟล์ PDF</label>
+            <p class="drop-title">ลากไฟล์ PDF, PNG หรือ JPEG มาวางที่นี่</p>
+            <p class="drop-help">สามารถเรียงและรวมเอกสารกับรูปภาพในรายการเดียวกัน</p>
+            <input class="file-input" id="fileInput" type="file" accept=".pdf,.png,.jpg,.jpeg,application/pdf,image/png,image/jpeg" multiple>
+            <label class="button button-primary" for="fileInput" id="chooseLabel">เลือกไฟล์</label>
           </div>
         </div>
 
@@ -903,6 +904,15 @@
         </section>
 
         <div class="output-panel">
+          <div class="format-field">
+            <label class="field-label" for="outputFormat">ประเภทไฟล์ผลลัพธ์</label>
+            <select id="outputFormat">
+              <option value="pdf">PDF — รวมเป็นเอกสารเดียว</option>
+              <option value="png">PNG — รูปภาพคุณภาพสูง</option>
+              <option value="jpeg">JPEG — รูปภาพขนาดเล็กกว่า</option>
+            </select>
+            <p class="format-help" id="outputFormatHelp">PDF, PNG และ JPEG จะถูกรวมตามลำดับในรายการ</p>
+          </div>
           <div class="quality-field">
             <label class="field-label" for="qualityMode">คุณภาพไฟล์ผลลัพธ์</label>
             <select id="qualityMode">
@@ -29237,6 +29247,8 @@ window.pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([JSON
 
       const qualityMode = document.getElementById("qualityMode");
       const qualityHelp = document.getElementById("qualityHelp");
+      const outputFormat = document.getElementById("outputFormat");
+      const outputFormatHelp = document.getElementById("outputFormatHelp");
       const checkAll = document.getElementById("checkAll");
       const checkedSummary = document.getElementById("checkedSummary");
       const undoDelete = document.getElementById("undoDelete");
@@ -29273,7 +29285,8 @@ window.pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([JSON
         sortKey: null,
         sortDirection: 1,
         resultBlob: null,
-        resultName: "merged.pdf"
+        resultName: "merged.pdf",
+        resultPreviewable: false
       };
 
       const LARGE_FILE_WARNING_BYTES = 250 * 1024 * 1024;
@@ -29286,18 +29299,33 @@ window.pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([JSON
         return `${value.toLocaleString("th-TH", { maximumFractionDigits: unitIndex > 1 ? 1 : 0 })} ${units[unitIndex]}`;
       }
 
-      function safeOutputName(rawName) {
+      function safeOutputBase(rawName) {
         let name = String(rawName || "").trim();
         name = name.replace(/[<>:\"/\\|?*\u0000-\u001F]/g, "_");
         name = name.replace(/[. ]+$/g, "").trim();
-        name = name.replace(/\.pdf$/i, "");
+        name = name.replace(/\.(?:pdf|png|jpe?g|zip)$/i, "");
         if (!name) name = "merged";
         if (/^(con|prn|aux|nul|com[1-9]|lpt[1-9])(?:\.|$)/i.test(name)) name = `_${name}`;
-        return `${name.slice(0, 170)}.pdf`;
+        return name.slice(0, 160);
       }
 
-      function isProbablyPdf(file) {
-        return file && (/\.pdf$/i.test(file.name) || file.type === "application/pdf");
+      function safeOutputName(rawName, format = "pdf", multiple = false) {
+        const base = safeOutputBase(rawName);
+        if (format === "pdf") return `${base}.pdf`;
+        if (multiple) return `${base}-images.zip`;
+        return `${base}.${format === "jpeg" ? "jpg" : "png"}`;
+      }
+
+      function fileKind(file) {
+        if (!file) return null;
+        if (/\.pdf$/i.test(file.name) || file.type === "application/pdf") return "pdf";
+        if (/\.png$/i.test(file.name) || file.type === "image/png") return "png";
+        if (/\.jpe?g$/i.test(file.name) || file.type === "image/jpeg") return "jpeg";
+        return null;
+      }
+
+      function isSupportedFile(file) {
+        return !!fileKind(file);
       }
 
       function announce(message, type) {
@@ -29315,6 +29343,7 @@ window.pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([JSON
 
       function invalidateResult() {
         state.resultBlob = null;
+        state.resultPreviewable = false;
         previewResult.disabled = true;
         if (previewId === "result") resetPreview();
         downloadAgain.classList.remove("is-visible");
@@ -29329,9 +29358,10 @@ window.pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([JSON
         outputName.disabled = busy;
         clearButton.disabled = busy;
         qualityMode.disabled = busy;
+        outputFormat.disabled = busy;
         checkAll.disabled = busy;
         mergeButton.disabled = busy || !state.files.some((entry) => entry.checked);
-        previewResult.disabled = busy || !state.resultBlob;
+        previewResult.disabled = busy || !state.resultBlob || !state.resultPreviewable;
         fileList.querySelectorAll("input").forEach((input) => {
           const entry = state.files.find((entry) => entry.id === Number(input.dataset.checkId || input.dataset.rangeId));
           input.disabled = busy || entry?.validation !== "ready";
@@ -29569,7 +29599,101 @@ window.pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([JSON
         if (/memory|allocation|array buffer|out of memory/i.test(message)) {
           return "หน่วยความจำของเบราว์เซอร์ไม่เพียงพอ กรุณาลองรวมไฟล์จำนวนน้อยลงหรือปิดโปรแกรมอื่นก่อน";
         }
-        return `ไม่สามารถอ่าน “${filename}” ได้ ไฟล์อาจเสียหายหรือเป็นรูปแบบ PDF ที่ไม่รองรับ`;
+        return `ไม่สามารถอ่าน “${filename}” ได้ ไฟล์อาจเสียหายหรือเป็นรูปแบบที่ไม่รองรับ`;
+      }
+
+      const ZIP_CRC_TABLE = (() => {
+        const table = new Uint32Array(256);
+        for (let index = 0; index < 256; index++) {
+          let value = index;
+          for (let bit = 0; bit < 8; bit++) value = (value >>> 1) ^ ((value & 1) ? 0xedb88320 : 0);
+          table[index] = value >>> 0;
+        }
+        return table;
+      })();
+
+      function crc32(bytes) {
+        let crc = 0xffffffff;
+        for (const byte of bytes) crc = (crc >>> 8) ^ ZIP_CRC_TABLE[(crc ^ byte) & 0xff];
+        return (crc ^ 0xffffffff) >>> 0;
+      }
+
+      function createZip(files) {
+        const encoder = new TextEncoder();
+        const localParts = [], centralParts = [];
+        const now = new Date();
+        const dosTime = (now.getHours() << 11) | (now.getMinutes() << 5) | (now.getSeconds() >> 1);
+        const dosDate = ((now.getFullYear() - 1980) << 9) | ((now.getMonth() + 1) << 5) | now.getDate();
+        let offset = 0, centralSize = 0;
+
+        for (const file of files) {
+          const name = encoder.encode(file.name);
+          const data = file.data instanceof Uint8Array ? file.data : new Uint8Array(file.data);
+          const crc = crc32(data);
+          const local = new Uint8Array(30 + name.length + data.length);
+          const localView = new DataView(local.buffer);
+          localView.setUint32(0, 0x04034b50, true);
+          localView.setUint16(4, 20, true); localView.setUint16(6, 0x0800, true);
+          localView.setUint16(8, 0, true); localView.setUint16(10, dosTime, true); localView.setUint16(12, dosDate, true);
+          localView.setUint32(14, crc, true); localView.setUint32(18, data.length, true); localView.setUint32(22, data.length, true);
+          localView.setUint16(26, name.length, true); localView.setUint16(28, 0, true);
+          local.set(name, 30); local.set(data, 30 + name.length);
+          localParts.push(local);
+
+          const central = new Uint8Array(46 + name.length);
+          const centralView = new DataView(central.buffer);
+          centralView.setUint32(0, 0x02014b50, true);
+          centralView.setUint16(4, 20, true); centralView.setUint16(6, 20, true); centralView.setUint16(8, 0x0800, true);
+          centralView.setUint16(10, 0, true); centralView.setUint16(12, dosTime, true); centralView.setUint16(14, dosDate, true);
+          centralView.setUint32(16, crc, true); centralView.setUint32(20, data.length, true); centralView.setUint32(24, data.length, true);
+          centralView.setUint16(28, name.length, true); centralView.setUint16(30, 0, true); centralView.setUint16(32, 0, true);
+          centralView.setUint16(34, 0, true); centralView.setUint16(36, 0, true); centralView.setUint32(38, 0, true);
+          centralView.setUint32(42, offset, true); central.set(name, 46);
+          centralParts.push(central);
+          offset += local.length;
+          centralSize += central.length;
+        }
+
+        const end = new Uint8Array(22);
+        const endView = new DataView(end.buffer);
+        endView.setUint32(0, 0x06054b50, true);
+        endView.setUint16(4, 0, true); endView.setUint16(6, 0, true);
+        endView.setUint16(8, files.length, true); endView.setUint16(10, files.length, true);
+        endView.setUint32(12, centralSize, true); endView.setUint32(16, offset, true); endView.setUint16(20, 0, true);
+        return new Blob([...localParts, ...centralParts, end], { type: "application/zip" });
+      }
+
+      async function renderPdfToImages(pdfBytes, format) {
+        const task = loadPdf(pdfBytes);
+        const output = [];
+        try {
+          const pdf = await task.promise;
+          const dpi = qualityMode.value === "high" ? 200 : qualityMode.value === "low" ? 96 : 150;
+          const mime = format === "png" ? "image/png" : "image/jpeg";
+          const quality = qualityMode.value === "low" ? .6 : .92;
+          const digits = Math.max(3, String(pdf.numPages).length);
+          for (let pageNumber = 1; pageNumber <= pdf.numPages; pageNumber++) {
+            progressLabel.textContent = `กำลังสร้างรูปหน้า ${pageNumber}/${pdf.numPages}`;
+            const page = await pdf.getPage(pageNumber);
+            const natural = page.getViewport({ scale: 1 });
+            const scale = Math.min(dpi / 72, Math.sqrt(20000000 / (natural.width * natural.height)), 10000 / Math.max(natural.width, natural.height));
+            const viewport = page.getViewport({ scale });
+            const canvas = document.createElement("canvas");
+            canvas.width = Math.ceil(viewport.width); canvas.height = Math.ceil(viewport.height);
+            try {
+              await page.render({ canvasContext: canvas.getContext("2d"), viewport, background: "rgb(255,255,255)" }).promise;
+              const blob = await new Promise((resolve, reject) => canvas.toBlob((value) => value ? resolve(value) : reject(new Error("IMAGE_ENCODE_FAILED")), mime, quality));
+              output.push({ name: `page-${String(pageNumber).padStart(digits, "0")}.${format === "jpeg" ? "jpg" : "png"}`, data: new Uint8Array(await blob.arrayBuffer()), blob });
+            } finally {
+              canvas.width = canvas.height = 0;
+              page.cleanup();
+            }
+            await new Promise((resolve) => window.setTimeout(resolve, 0));
+          }
+          return output;
+        } finally {
+          await task.destroy();
+        }
       }
 
       async function mergePdfs() {
@@ -29580,7 +29704,7 @@ window.pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([JSON
         }
         const filesToMerge = state.files.filter((entry) => entry.checked && entry.validation === "ready");
         if (!filesToMerge.length) {
-          announce("กรุณาติ๊กเลือกไฟล์ PDF อย่างน้อย 1 ไฟล์", "error");
+          announce("กรุณาติ๊กเลือกไฟล์อย่างน้อย 1 ไฟล์", "error");
           fileInput.focus();
           return;
         }
@@ -29608,18 +29732,19 @@ window.pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([JSON
             progressLabel.textContent = `กำลังรวมไฟล์ ${index + 1} จาก ${filesToMerge.length}: ${entry.file.name}`;
             await new Promise((resolve) => window.setTimeout(resolve, 0));
 
-            if (!entry.file.size || !(await hasPdfHeader(entry.file))) {
-              throw new Error("INVALID_PDF_HEADER");
-            }
-
-            const bytes = await entry.file.arrayBuffer();
-            if (qualityMode.value === "original") {
-              const sourcePdf = await window.PDFLib.PDFDocument.load(bytes, { updateMetadata: false });
-              const copiedPages = await mergedPdf.copyPages(sourcePdf, pageNumbers(entry).map((number) => number - 1));
-              copiedPages.forEach((page) => mergedPdf.addPage(page));
-              totalPages += copiedPages.length;
+            if (entry.kind !== "pdf") {
+              totalPages += await appendImagePage(mergedPdf, entry.file);
             } else {
-              totalPages += await appendRasterPages(mergedPdf, bytes, entry.file.name, pageNumbers(entry));
+              if (!entry.file.size || !(await hasPdfHeader(entry.file))) throw new Error("INVALID_PDF_HEADER");
+              const bytes = await entry.file.arrayBuffer();
+              if (qualityMode.value === "original") {
+                const sourcePdf = await window.PDFLib.PDFDocument.load(bytes, { updateMetadata: false });
+                const copiedPages = await mergedPdf.copyPages(sourcePdf, pageNumbers(entry).map((number) => number - 1));
+                copiedPages.forEach((page) => mergedPdf.addPage(page));
+                totalPages += copiedPages.length;
+              } else {
+                totalPages += await appendRasterPages(mergedPdf, bytes, entry.file.name, pageNumbers(entry));
+              }
             }
             progressBar.value = index + 1;
           }
@@ -29629,15 +29754,30 @@ window.pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([JSON
           progressLabel.textContent = "กำลังสร้างไฟล์สำหรับดาวน์โหลด…";
           await new Promise((resolve) => window.setTimeout(resolve, 0));
           const mergedBytes = await mergedPdf.save({ useObjectStreams: true });
-          const resultName = safeOutputName(outputName.value);
-          const resultBlob = new Blob([mergedBytes], { type: "application/pdf" });
+          const format = outputFormat.value;
+          let resultBlob, resultName;
+          if (format === "pdf") {
+            resultName = safeOutputName(outputName.value, "pdf");
+            resultBlob = new Blob([mergedBytes], { type: "application/pdf" });
+            state.resultPreviewable = true;
+          } else {
+            const images = await renderPdfToImages(mergedBytes, format);
+            if (images.length === 1) {
+              resultName = safeOutputName(outputName.value, format, false);
+              resultBlob = images[0].blob;
+            } else {
+              resultName = safeOutputName(outputName.value, format, true);
+              resultBlob = createZip(images);
+            }
+            state.resultPreviewable = false;
+          }
 
           state.resultBlob = resultBlob;
           state.resultName = resultName;
           outputName.value = resultName;
           triggerDownload(resultBlob, resultName);
           announce(`รวมสำเร็จ ${totalPages.toLocaleString("th-TH")} หน้า ดาวน์โหลด “${resultName}” เริ่มแล้ว`, "success");
-          previewResult.disabled = false;
+          previewResult.disabled = !state.resultPreviewable;
           downloadAgain.disabled = false;
           downloadAgain.classList.add("is-visible");
         } catch (error) {
@@ -29803,9 +29943,34 @@ window.pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([JSON
         return null;
       }
 
+      async function imageDimensions(file) {
+        if ("createImageBitmap" in window) {
+          const bitmap = await createImageBitmap(file);
+          try { return { width: bitmap.width, height: bitmap.height }; }
+          finally { bitmap.close(); }
+        }
+        return new Promise((resolve, reject) => {
+          const url = URL.createObjectURL(file);
+          const image = new Image();
+          image.onload = () => { URL.revokeObjectURL(url); resolve({ width: image.naturalWidth, height: image.naturalHeight }); };
+          image.onerror = () => { URL.revokeObjectURL(url); reject(new Error("INVALID_IMAGE")); };
+          image.src = url;
+        });
+      }
+
       async function inspectEntry(entry, bytes) {
         let task;
         try {
+          if (entry.kind !== "pdf") {
+            const dimensions = await imageDimensions(entry.file);
+            if (!dimensions.width || !dimensions.height) throw Error("INVALID_IMAGE");
+            entry.imageWidth = dimensions.width;
+            entry.imageHeight = dimensions.height;
+            entry.pageCount = 1;
+            entry.validation = "ready";
+            entry.validationMessage = "";
+            return;
+          }
           if (!entry.file.size || !(await hasPdfHeader(entry.file))) throw Error("INVALID_PDF_HEADER");
           const source = await window.PDFLib.PDFDocument.load(bytes, { updateMetadata: false });
           const count = source.getPages().length;
@@ -29827,7 +29992,7 @@ window.pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([JSON
           entry.checked = false;
           entry.validationMessage = /encrypted|password/i.test(String(error))
             ? "มีรหัสผ่าน — ปลดรหัสแล้วเพิ่มไฟล์ใหม่"
-            : "ไฟล์เสียหายหรืออ่านไม่ได้ — ข้ามไฟล์นี้";
+            : entry.kind === "pdf" ? "ไฟล์ PDF เสียหายหรืออ่านไม่ได้ — ข้ามไฟล์นี้" : "ไฟล์รูปเสียหายหรืออ่านไม่ได้ — ข้ามไฟล์นี้";
         } finally {
           if (task) await task.destroy().catch(() => {});
         }
@@ -29837,7 +30002,7 @@ window.pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([JSON
         if (state.busy) return;
         const files = Array.from(fileCollection || []);
         fileInput.value = "";
-        const accepted = files.filter(isProbablyPdf);
+        const accepted = files.filter(isSupportedFile);
         const rejected = files.length - accepted.length;
         let added = 0, skipped = 0;
         clearStatus();
@@ -29854,7 +30019,7 @@ window.pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([JSON
             } catch (error) {
               if (!bytes) bytes = new ArrayBuffer(0);
             }
-            const entry = { id: state.nextId++, file, checked: true, digest, pageCount: 0,
+            const entry = { id: state.nextId++, file, kind: fileKind(file), checked: true, digest, pageCount: 0,
               selectedPages: null, rangeText: "", rangeError: "", validation: "checking", validationMessage: "" };
             state.files.push(entry);
             added++;
@@ -29865,7 +30030,7 @@ window.pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([JSON
           }
           if (added) { state.sortKey = null; updateSortHeaders(); }
           const invalid = state.files.filter((entry) => entry.validation === "error").length;
-          announce(`เพิ่ม ${added} ไฟล์${skipped ? ` · ข้ามไฟล์ซ้ำ ${skipped} ไฟล์` : ""}${rejected ? ` · ข้ามไฟล์ที่ไม่ใช่ PDF ${rejected} ไฟล์` : ""}${invalid ? ` · มี ${invalid} ไฟล์อ่านไม่ได้และจะถูกข้าม` : ""}`, invalid || rejected ? "error" : "success");
+          announce(`เพิ่ม ${added} ไฟล์${skipped ? ` · ข้ามไฟล์ซ้ำ ${skipped} ไฟล์` : ""}${rejected ? ` · ข้ามไฟล์ที่ไม่รองรับ ${rejected} ไฟล์` : ""}${invalid ? ` · มี ${invalid} ไฟล์อ่านไม่ได้และจะถูกข้าม` : ""}`, invalid || rejected ? "error" : "success");
         } catch (error) {
           announce("เพิ่มไฟล์ไม่สำเร็จ กรุณาลองอีกครั้ง", "error");
         } finally {
@@ -29881,6 +30046,23 @@ window.pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([JSON
           useSystemFonts: true, useWasm: false, isOffscreenCanvasSupported: false,
           stopAtErrors: true
         });
+      }
+
+      async function appendImagePage(target, file) {
+        const bytes = await file.arrayBuffer();
+        const image = fileKind(file) === "png" ? await target.embedPng(bytes) : await target.embedJpg(bytes);
+        const scale = Math.min(72 / 96, 2000 / image.width, 2000 / image.height);
+        const width = Math.max(1, image.width * scale);
+        const height = Math.max(1, image.height * scale);
+        const page = target.addPage([width, height]);
+        page.drawImage(image, { x: 0, y: 0, width, height });
+        return 1;
+      }
+
+      async function imageFileToPdfBlob(file) {
+        const pdf = await window.PDFLib.PDFDocument.create();
+        await appendImagePage(pdf, file);
+        return new Blob([await pdf.save({ useObjectStreams: true })], { type: "application/pdf" });
       }
 
       async function appendRasterPages(target, data, filename, pages) {
@@ -29949,7 +30131,8 @@ window.pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([JSON
         previewZoom = 1;
         previewFit = "width";
         try {
-          const bytes = await file.arrayBuffer();
+          const previewFile = fileKind(file) === "pdf" ? file : await imageFileToPdfBlob(file);
+          const bytes = await previewFile.arrayBuffer();
           if (token !== previewToken) return;
           previewTask = loadPdf(bytes);
           const doc = await previewTask.promise;
@@ -30026,9 +30209,29 @@ window.pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([JSON
       qualityMode.addEventListener("change", () => {
         invalidateResult();
         clearStatus();
-        qualityHelp.textContent = qualityMode.value === "original"
-          ? "รวมเฉพาะไฟล์ที่ติ๊กถูก ตามลำดับในรายการ โดยรักษาคุณภาพต้นฉบับ"
-          : "โหมดสูง/ต่ำจะแปลงทุกหน้าเป็นภาพ ข้อความจะค้นหาหรือคัดลอกไม่ได้ และลิงก์/ฟอร์มจะใช้ไม่ได้ ขนาดไฟล์อาจใหญ่กว่าต้นฉบับ โดยเฉพาะเอกสารข้อความ";
+        updateOutputOptions(false);
+      });
+
+      function updateOutputOptions(rename = true) {
+        const format = outputFormat.value;
+        if (rename) outputName.value = safeOutputName(outputName.value, format, false);
+        if (format === "pdf") {
+          outputFormatHelp.textContent = "PDF, PNG และ JPEG จะถูกรวมเป็นเอกสาร PDF เดียวตามลำดับในรายการ";
+          qualityHelp.textContent = qualityMode.value === "original"
+            ? "รักษาคุณภาพและข้อความของ PDF ต้นฉบับ ส่วนรูปภาพจะถูกวางเป็นหน้าเอกสาร"
+            : "โหมดสูง/ต่ำจะแปลงหน้า PDF เป็นภาพ ข้อความและลิงก์ใน PDF จะใช้งานไม่ได้";
+          mergeButton.textContent = "รวมและดาวน์โหลด PDF";
+        } else {
+          outputFormatHelp.textContent = "ถ้ามี 1 หน้า จะดาวน์โหลดเป็นรูปโดยตรง; ถ้ามีหลายหน้า จะดาวน์โหลด ZIP ที่มีรูปทุกหน้า";
+          qualityHelp.textContent = qualityMode.value === "high" ? "สร้างรูปที่ 200 DPI" : qualityMode.value === "low" ? "สร้างรูปที่ 96 DPI เพื่อลดขนาดไฟล์" : "สร้างรูปที่ 150 DPI";
+          mergeButton.textContent = format === "png" ? "สร้างและดาวน์โหลด PNG" : "สร้างและดาวน์โหลด JPEG";
+        }
+      }
+
+      outputFormat.addEventListener("change", () => {
+        invalidateResult();
+        clearStatus();
+        updateOutputOptions(true);
       });
       closePreview.addEventListener("click", resetPreview);
       prevPage.addEventListener("click", () => { if (previewDoc && pageNumber > 1) { pageNumber--; renderPreview(); } });
@@ -30037,7 +30240,7 @@ window.pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([JSON
       fitPage.addEventListener("click", () => { previewFit = "page"; renderPreview(); });
       document.getElementById("zoomIn").addEventListener("click", () => { previewFit = "custom"; previewZoom = Math.min(10, previewZoom * 1.25); renderPreview(); });
       document.getElementById("zoomOut").addEventListener("click", () => { previewFit = "custom"; previewZoom = Math.max(.05, previewZoom / 1.25); renderPreview(); });
-      previewResult.addEventListener("click", () => { if (state.resultBlob) openPreview(state.resultBlob, safeOutputName(outputName.value), "result"); });
+      previewResult.addEventListener("click", () => { if (state.resultBlob && state.resultPreviewable) openPreview(state.resultBlob, state.resultName, "result"); });
       let previewResize;
       window.addEventListener("resize", () => { window.clearTimeout(previewResize); previewResize = window.setTimeout(() => renderPreview(), 150); });
       window.addEventListener("pagehide", () => { resetPreview(); });
@@ -30173,14 +30376,13 @@ window.pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([JSON
 
       downloadAgain.addEventListener("click", () => {
         if (state.resultBlob) {
-          state.resultName = safeOutputName(outputName.value);
-          outputName.value = state.resultName;
           triggerDownload(state.resultBlob, state.resultName);
         }
       });
 
       outputName.addEventListener("change", () => {
-        outputName.value = safeOutputName(outputName.value);
+        const zipped = !!state.resultBlob && state.resultName.endsWith(".zip");
+        outputName.value = safeOutputName(outputName.value, outputFormat.value, zipped);
         if (state.resultBlob) state.resultName = outputName.value;
       });
 
@@ -30196,6 +30398,7 @@ window.pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob([JSON
       });
 
       updateSortHeaders();
+      updateOutputOptions(true);
       renderList();
     })();
   

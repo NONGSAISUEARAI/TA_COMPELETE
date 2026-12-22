@@ -1,0 +1,26 @@
+[ AutoCAD - Tue Dec 22 19:55:45 2026  ]----------------------------------------
+
+**** System Variable Changed ****
+4 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: Enter BACKSPACE to interrupt script.
+
+
+Command: 
+Command: _ExtractBlockPreview
+
+Input block names [ Array of JSON string contains block preview information]:"[{"BlockName":"000 - 0_SYM_DWG_BREAKER_BREAK-LINE"}]"
+
+Input preview result folder:"C:\Users\tawan.t\AppData\Local\Temp\.das.local.jobsroot\BlockPreviews\49352"
+
+Generating thumbnail for block: 000 - 0_SYM_DWG_BREAKER_BREAK-LINE
+Thumbnail generated: C:\Users\tawan.t\AppData\Local\Temp\.das.local.jobsroot\BlockPreviews\49352\820347D6-623A-41E8-8784-DF985F4BED9E.png
+JSON file created: C:\Users\tawan.t\AppData\Local\Temp\.das.local.jobsroot\BlockPreviews\49352\results\EC74BC34-F483-4616-AD3A-C318938EF4E7.json!ACESAPI:onOutputReady(BlockPreviewPartialJsonStrResult,C:\Users\tawan.t\AppData\Local\Temp\.das.local.jobsroot\BlockPreviews\49352\results\EC74BC34-F483-4616-AD3A-C318938EF4E7.json,True)
+
+Continued from serverContinue.
+
+Continue token:Continue.
+Count of block thumbnails generated: 1

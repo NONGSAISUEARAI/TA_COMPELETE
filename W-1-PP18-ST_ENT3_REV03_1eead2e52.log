@@ -1,0 +1,112 @@
+[ AutoCAD - Tue Dec 22 15:14:44 2026  ]----------------------------------------
+Substituting [simplex.shx] for [cordia2.shx].
+Substituting [simplex.shx] for [cordia.shx].
+Substituting [simplex.shx] for [angsana.shx].
+Regenerating layout.
+Regenerating model.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+
+Non Autodesk DWG.  This DWG file was saved by a software application that was not developed or licensed by Autodesk.  Autodesk cannot guarantee the application compatibility or integrity of this file.
+
+Command: 
+
+Command: 
+Command: Regenerating model.
+*Cancel*
+
+Command: *Cancel*
+
+Command:   <Switching to: Layout1>
+Regenerating layout.
+Regenerating model - caching viewports.
+
+Command: Regenerating model.
+*Cancel*
+
+Command: Regenerating model.
+Regenerating model.
+*Cancel*
+
+Command: Regenerating model.
+Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: Specify opposite corner: 1 found
+
+Select objects:  target_val_ has been duplicate in 1
+<Selection set: 1905>-plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout1>: Layout1 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <4000.000000,0.000000>: Enter upper right corner of window <4841.000000,594.000000>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-ST_ENT3_REV03-Layout1.pdf>: C:\TA\PPLINE CKST\C1&C2_0121-1 Update (29.01.26) PPedit\PP18\REV. TA PP18 ENT3 REV04\W-1-PP18-AR-2314-04-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  774.95 wide by 443.95 high
+
+Plotting viewport 8.
+
+Plotting viewport 1.
+
+Command: 1
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:  Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block co
+Done.
+Updating Indexes for block 3
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-V3-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-2 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-4 Sheet
+Done.
+Updating Indexes for block W-1-PP18-ST_ENT3_REV02_20260713-0235514
+Done.
+Updating Indexes for block *Model_Space
+Done.
+Updating Indexes for block co
+Done.
+Updating Indexes for block 3
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-V3-ENT 3 ELE-1 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-2 Sheet
+Done.
+Updating Indexes for block DPA_GM_Tactile Tile Line Base - Decision Tactile-24679764-ENT 3 ELE-4 Sheet
+Done.
+Updating Indexes for block W-1-PP18-ST_ENT3_REV02_20260713-0235514
+Done.
+
+Command: 

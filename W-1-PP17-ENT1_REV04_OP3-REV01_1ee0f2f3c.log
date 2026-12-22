@@ -1,0 +1,347 @@
+[ AutoCAD - Tue Dec 22 13:14:47 2026  ]----------------------------------------
+
+Opening an AutoCAD 2018 format file.
+Substituting [simplex.shx] for [cordia2.shx].
+Substituting [simplex.shx] for [C:\r13\com\fonts\Thai.shx].
+Regenerating layout.
+Regenerating model.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+
+Autodesk DWG.  This file is a TrustedDWG last saved by an Autodesk application or Autodesk licensed application.
+
+Command: 
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: INDEXCTL
+
+Enter new value for INDEXCTL <2>: 
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: LOADLISP
+dimstyle 
+Current dimension style: FAMELINE_E-E   Annotative: No
+Current dimension overrides:
+ DIMSAH      Off                 
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: r 
+Enter a dimension style name, [?] or <select dimension>: FAMELINE-CKST_E-E 
+Current dimension style: FAMELINE-CKST_E-E   Annotative: No
+
+Command: C:BLKPARAMETER-EDIT-LENGTH
+
+Command: DIMPRESET_FAMELINE
+dimstyle 
+Current dimension style: FAMELINE-CKST_E-E   Annotative: No
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: r 
+Enter a dimension style name, [?] or <select dimension>: FAMELINE_C-C 
+Current dimension style: FAMELINE_C-C   Annotative: No
+
+Command: DIMSTYLE 
+Current dimension style: FAMELINE_C-C   Annotative: No
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: AN Create annotative dimension style [Yes/No] <Yes>: N 
+Enter name for new dimension style or [?]: FAMELINE_C-C 
+That name is already in use, redefine it? <N>:Y Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: A 
+Select objects: 
+Command: DIMSTYLE 
+Current dimension style: FAMELINE_C-C   Annotative: No
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: save 
+Enter name for new dimension style or [?]: FAMELINE_C-C 
+That name is already in use, redefine it? <N>:Y 
+Command: dimstyle 
+Current dimension style: FAMELINE_C-C   Annotative: No
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: r 
+Enter a dimension style name, [?] or <select dimension>: FAMELINE_E-E 
+Current dimension style: FAMELINE_E-E   Annotative: No
+
+Command: 
+Error: AutoCAD variable setting rejected: "DIMBLK1" ""
+Command:  
+
+Command: 
+Command:  
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command:  
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: DCC
+
+Keep setting dimension ? 
+Specify Dim Scale Overall [Yes/No] <Y>: 
+pselect 
+Select objects: 
+Command: DCC
+Unknown command "DCC".  Press F1 for help.
+
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+specify get rotation
+<1.00000000> : *Cancel*
+nil
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: DCC
+
+Keep setting dimension ? 
+Specify Dim Scale Overall [Yes/No] <Y>: n
+
+Specify Dim Scale Overall <1.00000000> : 
+
+Specify Level <1.00000000> : 
+
+Specify _AIDIMPREC <0.00000000> : 
+pselect 
+Select objects: 
+Command: DCC
+Unknown command "DCC".  Press F1 for help.
+
+Command: ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+specify get rotation
+<1.00000000> : *Cancel*
+nil
+
+Command:  
+Command: 
+Command:  
+Command: 
+Command:  
+Command: 
+Command:  dimstyle 
+Current dimension style: FAMELINE_E-E   Annotative: No
+Current dimension overrides:
+ DIMSAH      Off                 
+ DIMSCALE    10.00000000         
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: r 
+Enter a dimension style name, [?] or <select dimension>: FAMELINE-CKST_C-C 
+Current dimension style: FAMELINE-CKST_C-C   Annotative: No
+
+Command: DIMSTYLE 
+Current dimension style: FAMELINE-CKST_C-C   Annotative: No
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: AN Create annotative dimension style [Yes/No] <Yes>: N 
+Enter name for new dimension style or [?]: FAMELINE-CKST_C-C 
+That name is already in use, redefine it? <N>:Y Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: A 
+Select objects: 
+Command: DIMSTYLE 
+Current dimension style: FAMELINE-CKST_C-C   Annotative: No
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: save 
+Enter name for new dimension style or [?]: FAMELINE-CKST_C-C 
+That name is already in use, redefine it? <N>:Y 
+Command: 
+Command:  dimstyle 
+Current dimension style: FAMELINE-CKST_C-C   Annotative: No
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: r 
+Enter a dimension style name, [?] or <select dimension>: FAMELINE_C-C 
+Current dimension style: FAMELINE_C-C   Annotative: No
+
+Command: DIMSTYLE 
+Current dimension style: FAMELINE_C-C   Annotative: No
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: AN Create annotative dimension style [Yes/No] <Yes>: N 
+Enter name for new dimension style or [?]: FAMELINE_C-C 
+That name is already in use, redefine it? <N>:Y Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: A 
+Select objects: 
+Command: DIMSTYLE 
+Current dimension style: FAMELINE_C-C   Annotative: No
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: save 
+Enter name for new dimension style or [?]: FAMELINE_C-C 
+That name is already in use, redefine it? <N>:Y 
+Command: 
+Command:  dimstyle 
+Current dimension style: FAMELINE_C-C   Annotative: No
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: r 
+Enter a dimension style name, [?] or <select dimension>: FAMELINE_C-C 
+Current dimension style: FAMELINE_C-C   Annotative: No
+
+Command: DIMSTYLE 
+Current dimension style: FAMELINE_C-C   Annotative: No
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: AN Create annotative dimension style [Yes/No] <Yes>: N 
+Enter name for new dimension style or [?]: FAMELINE_C-C 
+That name is already in use, redefine it? <N>:Y Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: A 
+Select objects: 
+Command: DIMSTYLE 
+Current dimension style: FAMELINE_C-C   Annotative: No
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: save 
+Enter name for new dimension style or [?]: FAMELINE_C-C 
+That name is already in use, redefine it? <N>:Y 
+Command: 
+Command:  dimstyle 
+Current dimension style: FAMELINE_C-C   Annotative: No
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: r 
+Enter a dimension style name, [?] or <select dimension>: FAMELINE_E-C 
+Current dimension style: FAMELINE_E-C   Annotative: No
+
+Command: DIMSTYLE 
+Current dimension style: FAMELINE_E-C   Annotative: No
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: AN Create annotative dimension style [Yes/No] <Yes>: N 
+Enter name for new dimension style or [?]: FAMELINE_E-C 
+That name is already in use, redefine it? <N>:Y Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: A 
+Select objects: 
+Command: DIMSTYLE 
+Current dimension style: FAMELINE_E-C   Annotative: No
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: save 
+Enter name for new dimension style or [?]: FAMELINE_E-C 
+That name is already in use, redefine it? <N>:Y 
+Command: 
+Command:  dimstyle 
+Current dimension style: FAMELINE_E-C   Annotative: No
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: r 
+Enter a dimension style name, [?] or <select dimension>: FAMELINE_C-E 
+Current dimension style: FAMELINE_C-E   Annotative: No
+
+Command: DIMSTYLE 
+Current dimension style: FAMELINE_C-E   Annotative: No
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: AN Create annotative dimension style [Yes/No] <Yes>: N 
+Enter name for new dimension style or [?]: FAMELINE_C-E 
+That name is already in use, redefine it? <N>:Y Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: A 
+Select objects: 
+Command: DIMSTYLE 
+Current dimension style: FAMELINE_C-E   Annotative: No
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: save 
+Enter name for new dimension style or [?]: FAMELINE_C-E 
+That name is already in use, redefine it? <N>:Y 
+Command: 
+Command:  dimstyle 
+Current dimension style: FAMELINE_C-E   Annotative: No
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: r 
+Enter a dimension style name, [?] or <select dimension>: FAMELINE_E-E 
+Current dimension style: FAMELINE_E-E   Annotative: No
+
+Command: 
+Error: AutoCAD variable setting rejected: "DIMBLK1" ""
+
+Command:  
+Command: 
+Command:  
+Command: 
+Command:  
+Command: 
+Command:  
+Error: AutoCAD variable setting rejected: "DIMBLK1" ""
+
+Command: 
+Command:  
+Command: 
+Command:  
+Command: 
+Command:  
+Command: 
+Command:  
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: DIMLIN
+DIMLINEAR 
+Specify first extension line origin or <select object>: 
+Specify second extension line origin: 
+Specify dimension line location or 
+[Mtext/Text/Angle/Horizontal/Vertical/Rotated]: 
+Dimension text = 10.00
+Command: *Cancel*
+
+Command: 
+Command:  
+Error: AutoCAD variable setting rejected: "DIMBLK1" ""
+
+Command: 
+Command:  
+Command: 
+Command:  
+Command: 
+Command:  dimstyle 
+Current dimension style: FAMELINE_E-E   Annotative: No
+Current dimension overrides:
+ DIMSAH      Off                 
+Enter a dimension style option 
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: r 
+Enter a dimension style name, [?] or <select dimension>: FAMELINE_E-C 
+Current dimension style: FAMELINE_E-C   Annotative: No
+
+Command: 
+Command:  
+Command: 
+Command:  
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: X
+EXPLODE 1 found
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: _u 
+Command: _u INTELLIZOOM INTELLIPAN INTELLIZOOM INTELLIPAN INTELLIZOOM INTELLIZOOM 
+Command: _u VLDEBUG 
+Command: _u 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: X
+EXPLODE 1 found
+
+Command: 
+Command:  
+Command: 
+Command:  
+Command: 
+Command:  
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: _quit 
+Command: 
