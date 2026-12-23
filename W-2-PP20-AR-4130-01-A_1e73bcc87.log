@@ -1,0 +1,25 @@
+[ AutoCAD - Wed Dec 23 11:38:02 2026  ]----------------------------------------
+
+**** System Variable Changed ****
+4 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: _ExtractBlockPreview
+
+Input block names [ Array of JSON string contains block preview information]:"[{"BlockName":"W-2-PP20-AR-4130-01-A_20260107-140045_FOR_COUNTING","width":128,"height":128}]"
+
+Input preview result folder:"C:\Users\tawan.t\AppData\Local\Temp\.das.local.jobsroot\BlockPreviews\15960"
+
+Generating thumbnail for block: W-2-PP20-AR-4130-01-A_20260107-140045_FOR_COUNTING
+Thumbnail generated: C:\Users\tawan.t\AppData\Local\Temp\.das.local.jobsroot\BlockPreviews\15960\D45A5673-423B-40F1-A09C-46113632F458.png
+JSON file created: C:\Users\tawan.t\AppData\Local\Temp\.das.local.jobsroot\BlockPreviews\15960\results\5157F960-F42E-4F43-B1CC-768BB0B7E78D.json!ACESAPI:onOutputReady(BlockPreviewPartialJsonStrResult,C:\Users\tawan.t\AppData\Local\Temp\.das.local.jobsroot\BlockPreviews\15960\results\5157F960-F42E-4F43-B1CC-768BB0B7E78D.json,True)
+
+Continued from serverContinue.
+
+Continue token:Continue.
+Count of block thumbnails generated: 1

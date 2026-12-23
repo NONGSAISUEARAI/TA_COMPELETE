@@ -1,0 +1,173 @@
+[ AutoCAD - Wed Dec 23 14:34:24 2026  ]----------------------------------------
+Regenerating model.
+Drawing created using acadiso.dwt from AutoCAD profile: <<Unnamed Profile>>
+
+AutoCAD menu utilities loaded.*Cancel*
+
+Command: 
+Command: 
+
+Command: 
+Command: 
+
+Command: 
+AutoGAD MCP: codex · 1 connected.
+
+AutoGAD MCP: get_context ok (23 ms)
+*Cancel*
+
+Command: *Cancel*
+
+Command: 
+_.ZOOM 
+Specify corner of window, enter a scale factor (nX or nXP), or 
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E Regenerating model.
+
+Command: 
+AutoGAD MCP: draw ok (6233 ms)
+
+Command: 
+AutoGAD MCP: query_entities ok (103 ms)
+
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\Drawing1_1_29790_35d94dcf.sv$ ...
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: _pasteclip Specify insertion point: 
+
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: 
+AutoGAD MCP: get_context ok (7 ms)
+
+AutoGAD MCP: query_entities ok (3 ms)
+
+AutoGAD MCP: query_entities ok (135 ms)
+
+AutoGAD MCP: codex-mcp-client · 3 connected.
+
+AutoGAD MCP: codex-mcp-client · 3 connected.
+
+AutoGAD MCP: codex-mcp-client · 4 connected.
+
+AutoGAD MCP: codex-mcp-client · 5 connected.
+
+AutoGAD MCP: codex-mcp-client · 4 connected.
+
+AutoGAD MCP: codex-mcp-client · 4 connected.
+
+AutoGAD MCP: codex-mcp-client · 4 connected.
+
+AutoGAD MCP: list_drawings ok (1 ms)
+
+AutoGAD MCP: get_context ok (2 ms)
+*Cancel*
+
+Command: *Cancel*
+
+Command: 
+Regenerating model.
+
+Command: 
+AutoGAD MCP: draw ok (4073 ms)
+*Cancel*
+
+Command: *Cancel*
+
+Command: 
+Regenerating model.
+
+Command: 
+AutoGAD MCP: draw ok (2771 ms)
+*Cancel*
+
+Command: *Cancel*
+
+Command: 
+
+Command: 
+AutoGAD MCP: create_text ok (24 ms)
+*Cancel*
+
+Command: *Cancel*
+
+Command: 
+
+Command: 
+AutoGAD MCP: create_text ok (22 ms)
+
+AutoGAD MCP: query_entities ok (101 ms)
+
+AutoGAD MCP: query_entities ok (212 ms)
+
+AutoGAD MCP: query_entities ok (322 ms)
+
+AutoGAD MCP: query_entities ok (433 ms)
+*Cancel*
+
+Command: *Cancel*
+
+Command: 
+_.ZOOM 
+Specify corner of window, enter a scale factor (nX or nXP), or 
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E 
+Command: 
+AutoGAD MCP: zoom ok (28 ms)
+
+AutoGAD MCP: list_drawings ok (6 ms)
+
+AutoGAD MCP: get_context ok (7 ms)
+_DIMSCALE
+
+Enter new value for DIMSCALE <1.00000000>: 20
+
+Command: 
+AutoGAD MCP: run_command ok (446 ms)
+*Cancel*
+
+Command: *Cancel*
+
+Command: 
+Regenerating model.
+
+Command: 
+AutoGAD MCP: draw ok (182 ms)
+*Cancel*
+
+Command: *Cancel*
+
+Command: 
+Regenerating model.
+
+Command: 
+AutoGAD MCP: draw ok (174 ms)
+*Cancel*
+
+Command: *Cancel*
+
+Command: 
+Regenerating model.
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command:  
+AutoGAD: settings unchanged.
+Command: 
+AutoGAD MCP: draw ok (144357 ms)
+*Cancel*
+
+Command: *Cancel*
+
+Command:  
+Command: 

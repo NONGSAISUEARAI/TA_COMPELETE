@@ -70957,3 +70957,126 @@
       ;
       (command "pselect"  ss_pre_filter_set_xx_ "" )
     )
+
+  (defun c:ee1_FILTER_DIM_LENGTH
+  ( / min_length_ max_length_ ss_pre_filter_set_xx_
+      filter_list_
+    )
+
+  (setq min_length_ (getreal "\nSpecify minimum dimension length: "))
+  (setq max_length_ (getreal "\nSpecify maximum dimension length: "))
+
+  (if
+    (and
+      min_length_
+      max_length_
+      (<= min_length_ max_length_)
+    )
+    (progn
+      (setq filter_list_
+        (list
+          (cons 0 "DIMENSION") ;type of object
+          (cons -4 ">=")
+          (cons 42 min_length_) ;actual measurement
+          (cons -4 "<=")
+          (cons 42 max_length_)
+        )
+      )
+
+      ;selection_set_for_filter_dim_length
+      (if
+        (=
+          (setq ss_pre_filter_set_xx_
+            (ssget "i" filter_list_)
+          )
+          nil
+        )
+        (setq ss_pre_filter_set_xx_
+          (ssget filter_list_)
+        )
+        (sslength ss_pre_filter_set_xx_)
+      )
+      ;
+
+      (if ss_pre_filter_set_xx_
+        (progn
+          (sssetfirst nil ss_pre_filter_set_xx_)
+          (princ
+            (strcat
+              "\nFound "
+              (itoa (sslength ss_pre_filter_set_xx_))
+              " dimensions in range."
+            )
+          )
+        )
+        (princ "\nNo dimensions found in range.")
+      )
+    )
+    (princ "\nCancelled or minimum length is greater than maximum length.")
+  )
+
+  (princ)
+)
+
+
+(defun c:EE2_FILTER_DIM_LENGTH_5
+  ( / input_length_ min_length_ max_length_
+      filter_list_ ss_pre_filter_set_xx_
+    )
+
+  
+  (setq input_length_x (cond ( (getreal (strcat "\nSpecify dimension length<" (rtos (setq input_length_x (cond (input_length_x) (1.2) ) ) ) "> : " ) ) ) (input_length_x) ) )
+  (setq input_length_ input_length_x )
+  (if input_length_
+    (progn
+      (setq min_length_ (- input_length_ 5.0))
+      (setq max_length_ (+ input_length_ 5.0))
+
+      (setq filter_list_
+        (list
+          (cons 0 "DIMENSION") ;type of object
+          (cons -4 ">=")
+          (cons 42 min_length_) ;actual measurement
+          (cons -4 "<=")
+          (cons 42 max_length_)
+        )
+      )
+
+      ;selection_set_for_filter_dim_length
+      (if
+        (=
+          (setq ss_pre_filter_set_xx_
+            (ssget "i" filter_list_)
+          )
+          nil
+        )
+        (setq ss_pre_filter_set_xx_
+          (ssget filter_list_)
+        )
+        (sslength ss_pre_filter_set_xx_)
+      )
+      ;
+
+      (if ss_pre_filter_set_xx_
+        (progn
+          (sssetfirst nil ss_pre_filter_set_xx_)
+          (princ
+            (strcat
+              "\nFound "
+              (itoa (sslength ss_pre_filter_set_xx_))
+              " dimensions from "
+              (rtos min_length_ 2 2)
+              " to "
+              (rtos max_length_ 2 2)
+              "."
+            )
+          )
+        )
+        (princ "\nNo dimensions found in range.")
+      )
+    )
+    (princ "\nCancelled.")
+  )
+
+  (princ)
+)

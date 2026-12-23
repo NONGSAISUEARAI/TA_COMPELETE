@@ -1,0 +1,834 @@
+[ AutoCAD - Wed Dec 23 16:12:58 2026  ]----------------------------------------
+
+Opening an AutoCAD 2018 format file.
+Substituting [simplex.shx] for [cordia.shx].
+Substituting [simplex.shx] for [OpenSans-Regular.ttf].
+Substituting [simplex.shx] for [OpenSansCondensed-Light.ttf].
+Regenerating model.
+
+Substituting some hatch patterns with solid hatches.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+
+Autodesk DWG.  This file is a TrustedDWG last saved by an Autodesk application or Autodesk licensed application.
+
+Command: 
+
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: SAVE_SELECTION_SAVESS_
+a = slot 1 (empty)
+b = slot 2 (empty)
+c = slot 3 (empty)
+d = slot 4 (empty)
+e = slot 5 (empty)
+f = slot 6 (empty)
+g = slot 7 (empty)
+h = slot 8 (empty)
+i = slot 9 (empty)
+j = slot 10 (empty)
+<1.00000000> : 3
+_case_3"_case_3"
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: SAVE_SELECTION_SAVESS_
+_case_3a = slot 1 (empty)
+b = slot 2 (empty)
+c = slot 3 (full)
+d = slot 4 (empty)
+e = slot 5 (empty)
+f = slot 6 (empty)
+g = slot 7 (empty)
+h = slot 8 (empty)
+i = slot 9 (empty)
+j = slot 10 (empty)
+<3.00000000> : 2
+_case_2"_case_2"
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: SAVE_SELECTION_SAVESS_
+_case_2_case_3a = slot 1 (empty)
+b = slot 2 (full)
+c = slot 3 (full)
+d = slot 4 (empty)
+e = slot 5 (empty)
+f = slot 6 (empty)
+g = slot 7 (empty)
+h = slot 8 (empty)
+i = slot 9 (empty)
+j = slot 10 (empty)
+<2.00000000> : 3
+_case_3"_case_3"
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: SAVE_SELECTION_SAVESS_
+_case_2_case_3a = slot 1 (empty)
+b = slot 2 (full)
+c = slot 3 (full)
+d = slot 4 (empty)
+e = slot 5 (empty)
+f = slot 6 (empty)
+g = slot 7 (empty)
+h = slot 8 (empty)
+i = slot 9 (empty)
+j = slot 10 (empty)
+<3.00000000> : 1
+_case_1"_case_1"
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:   <Switching to: Layout4>
+Regenerating layout.
+Regenerating model - caching viewports.
+
+Command: Regenerating model.
+*Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: LOAD_SELECTION_LOADSS_
+no pre object in old selection set_case_1_case_2_case_3a = slot 1 (full)
+b = slot 2 (full)
+c = slot 3 (full)
+d = slot 4
+e = slot 5
+f = slot 6
+g = slot 7
+h = slot 8
+i = slot 9
+j = slot 10
+<1.00000000> : 1
+pselect 
+Select objects:   34 found
+
+Select objects: 
+Command: _case_1pselect 
+Select objects:   34 found
+
+Select objects: 
+Command: nil
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: LOAD_SELECTION_LOADSS_
+no pre object in old selection set_case_1_case_2_case_3a = slot 1 (full)
+b = slot 2 (full)
+c = slot 3 (full)
+d = slot 4
+e = slot 5
+f = slot 6
+g = slot 7
+h = slot 8
+i = slot 9
+j = slot 10
+<1.00000000> : 2
+pselect 
+Select objects:   20 found
+
+Select objects: 
+Command: _case_2pselect 
+Select objects:   20 found
+
+Select objects: 
+Command: nil
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: LOAD_SELECTION_LOADSS_
+no pre object in old selection set_case_1_case_2_case_3a = slot 1 (full)
+b = slot 2 (full)
+c = slot 3 (full)
+d = slot 4
+e = slot 5
+f = slot 6
+g = slot 7
+h = slot 8
+i = slot 9
+j = slot 10
+<2.00000000> : 3
+pselect 
+Select objects:   21 found
+
+Select objects: 
+Command: _case_3pselect 
+Select objects:   21 found
+
+Select objects: 
+Command: nil
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: _.PSPACE 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: LOAD_SELECTION_LOADSS_
+no pre object in old selection set_case_1_case_2_case_3a = slot 1 (full)
+b = slot 2 (full)
+c = slot 3 (full)
+d = slot 4
+e = slot 5
+f = slot 6
+g = slot 7
+h = slot 8
+i = slot 9
+j = slot 10
+<3.00000000> : 1
+pselect 
+Select objects:   34 found
+
+Select objects: 
+Command: _case_1pselect 
+Select objects:   34 found
+
+Select objects: 
+Command: nil
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: LOAD_SELECTION_LOADSS_
+no pre object in old selection set_case_1_case_2_case_3a = slot 1 (full)
+b = slot 2 (full)
+c = slot 3 (full)
+d = slot 4
+e = slot 5
+f = slot 6
+g = slot 7
+h = slot 8
+i = slot 9
+j = slot 10
+<1.00000000> : 2
+pselect 
+Select objects:   20 found
+
+Select objects: 
+Command: _case_2pselect 
+Select objects:   20 found
+
+Select objects: 
+Command: nil
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: 
+LOAD_SELECTION_LOADSS_
+no pre object in old selection set_case_1_case_2_case_3a = slot 1 (full)
+b = slot 2 (full)
+c = slot 3 (full)
+d = slot 4
+e = slot 5
+f = slot 6
+g = slot 7
+h = slot 8
+i = slot 9
+j = slot 10
+<2.00000000> : 3
+pselect 
+Select objects:   21 found
+
+Select objects: 
+Command: _case_3pselect 
+Select objects:   21 found
+
+Select objects: 
+Command: nil
+
+Command: *Cancel*
+
+Command: _.PSPACE 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:   <Switching to: Model>
+Restoring cached viewports.
+Regenerating 4 modified entities.
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: CC
+COPY 2 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+
+Pick a point in the drawing:
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: MAKE_SELECTION_SET_BOUDARY_LINE_OVLBOL
+1 found
+rectangle 
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: 
+Specify other corner point or [Area/Dimensions/Rotation]: 
+Command: nil
+
+Command: *Cancel*
+
+Command: DIM
+
+Select objects or specify first extension line origin or [Angular/Baseline/Continue/Ordinate/aliGn/Distribute/Layer/Undo]:
+Specify first extension line origin or [Angular/Baseline/Continue/Ordinate/aliGn/Distribute/Layer/Undo]:
+Specify second extension line origin or [Undo]:
+Specify dimension line location or second line for angle [Mtext/Text/text aNgle/Undo]:
+Select objects or specify first extension line origin or [Angular/Baseline/Continue/Ordinate/aliGn/Distribute/Layer/Undo]:
+Specify first extension line origin or [Angular/Baseline/Continue/Ordinate/aliGn/Distribute/Layer/Undo]:
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: dimlsc
+Unknown command "DIMLSC".  Press F1 for help.
+
+Command: *Cancel*
+
+Command: dimlsc
+Unknown command "DIMLSC".  Press F1 for help.
+
+Command: *Cancel*
+
+Command: DIMLFAC
+
+Enter new value for DIMLFAC <15.0000>: 1
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: _.erase 1 found
+
+Command: DIMSCALE
+
+Enter new value for DIMSCALE <10.00000000>: 500
+
+Command: *Cancel*
+
+Command: DIMLIN
+DIMLINEAR 
+Specify first extension line origin or <select object>: 
+Specify second extension line origin: 
+Specify dimension line location or 
+[Mtext/Text/Angle/Horizontal/Vertical/Rotated]: 
+Dimension text = 351.32
+Command:  DIMLINEAR
+
+Specify first extension line origin or <select object>: 
+Specify second extension line origin: 
+Specify dimension line location or 
+[Mtext/Text/Angle/Horizontal/Vertical/Rotated]: *Cancel*
+
+Command: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:   <Switching to: Layout4>
+Regenerating layout.
+Regenerating model - caching viewports.
+
+Command: *Cancel*
+
+Command: Regenerating model.
+Regenerating model.
+Regenerating model.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: S
+STRETCH 
+Stretching selected objects by last window...13 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: M
+MOVE 1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: S
+STRETCH 
+Stretching selected objects by last window...1 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Regenerating model.
+*Cancel*
+
+Command: *Cancel*
+
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\1-PP00-AR-[2430-2433]-01_MCK_1_18662_35708ec9.sv$ ...
+
+Command: 
+Command: Regenerating model.
+Regen terminated
+Regenerating model.
+Regen terminated
+*Cancel*
+
+Command: Regenerating model.
+Regenerating model.
+Regenerating model.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\1-PP00-AR-[2430-2433]-01_MCK_1_18662_35708ec9.sv$ ...
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: S
+STRETCH 
+Stretching selected objects by last window...3 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: Regenerating model.
+*Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: S
+STRETCH 
+Stretching selected objects by last window...4 found
+
+Specify base point or [Displacement] <Displacement>: 
+Specify second point or <use first point as displacement>: 
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: 
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: 
+Command: *Cancel*
+
+Command: _u MSPACE 
+Command: _u INTELLIZOOM INTELLIZOOM INTELLIPAN INTELLIPAN INTELLIZOOM INTELLIPAN INTELLIPAN INTELLIZOOM INTELLIPAN INTELLIZOOM INTELLIPAN INTELLIZOOM INTELLIPAN INTELLIZOOM INTELLIPAN INTELLIPAN INTELLIZOOM 
+Command: _u 
+Command: _u Modify Property 
+Command: _u MATCHPROP 
+Command: _u Modify Property 
+Command: _u MATCHPROP 
+Command: _u INTELLIPAN INTELLIZOOM 
+Command: _u STRETCH 
+Command: _u INTELLIPAN INTELLIZOOM INTELLIPAN INTELLIZOOM INTELLIPAN INTELLIPAN INTELLIZOOM INTELLIPAN INTELLIZOOM INTELLIPAN INTELLIZOOM 
+Command: _u STRETCH 
+Command: _u INTELLIPAN INTELLIZOOM INTELLIPAN INTELLIZOOM INTELLIZOOM INTELLIZOOM INTELLIPAN INTELLIZOOM INTELLIZOOM 
+Command: _u 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: Regenerating model.
+
+Command: Regenerating model.
+*Cancel*
+
+Command: Regenerating model.
+Regenerating model.
+Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: MAXACTVP
+
+Enter new value for MAXACTVP <50>: 64
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: Regenerating model.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: FAMELINEPLOT_1
+
+Select objects: 1 found
+
+Select objects:  Effective plotting area:  297.00 wide by 208.51 high
+Effective plotting area:  242.05 wide by 191.48 high
+
+Plotting viewport 24.
+Effective plotting area:  29.54 wide by 29.53 high
+
+Plotting viewport 29.
+Effective plotting area:  29.54 wide by 29.53 high
+
+Plotting viewport 30.
+
+Plotting viewport 1.
+1
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:   <Switching to: Layout5>
+Regenerating layout.
+Regenerating model - caching viewports.
+
+Command: *Cancel*
+
+Command: Regenerating model.
+*Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: QUICK_MIRROR_QMI
+enter for  continue
+enter for  continue
+enter for  continue
+enter for  continue
+enter for  continue*Cancel*
+(nil)
+
+Command: 
+Command: 
+Command: X
+EXPLODE 1 found
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: *Cancel*
+; error: Function cancelled
+
+Command: FAMELINEPLOT_1
+
+Select objects: 1 found
+
+Select objects:  Effective plotting area:  297.00 wide by 208.51 high
+Effective plotting area:  291.90 wide by 191.48 high
+
+Plotting viewport 14.
+
+Plotting viewport 1.
+1
+
+Command: 
+Command: *Cancel*
+
+Command: Regenerating model.
+Regenerating model.
+Regenerating model.
+
+Command: QUICK_MIRROR_QMI
+enter for  continue
+enter for  continue
+enter for  continue
+enter for  continue
+enter for  continue*Cancel*
+(nil)
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: X
+EXPLODE 1 found
+
+Command: FAMELINEPLOT_1
+
+Select objects: 1 found
+
+Select objects:  Effective plotting area:  297.00 wide by 208.51 high
+Effective plotting area:  291.90 wide by 191.48 high
+
+Plotting viewport 13.
+
+Plotting viewport 1.
+1
+
+Command: 
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\1-PP00-AR-[2430-2433]-01_MCK_1_18662_35708ec9.sv$ ...
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:  
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: _quit 
+Command: 
