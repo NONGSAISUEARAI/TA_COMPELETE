@@ -118,6 +118,149 @@
 
     (princ)
   )
+  (defun C:TA:generate_filter_FL-SYMBOL (/ components:FL-APSG TA:layer-settings-preset)
+    (setq components:FL-SYMBOL
+      '(
+        "SECTION-SYM"
+        "SLOPE-SYM"
+        "GRIDLINE"
+        "GRID-BUBBLE"
+        "BUBBLE-DETAIL"
+        "HIDDENlINE"
+        "DIMS"
+        "LEVEL"
+        "INDICATOR"
+        "BREAKER"
+        "GROUND"
+        "TITTLE-BLOCK"
+      )
+    )
+
+    (setq TA:layer-settings-preset
+      (list
+        ;     Suffix           ACI   Linetype        VP ACI  VP Linetype
+        (list "CUT_COLOR_1"     1     "Continuous"   1       "Continuous")
+        (list "CUT_COLOR_2"     2     "Continuous"   2       "Continuous")
+        (list "CUT_COLOR_3"     3     "Continuous"   3       "Continuous")
+        (list "CUT_COLOR_4"     4     "Continuous"   4       "Continuous")
+        (list "CUT_COLOR_5"     5     "Continuous"   5       "Continuous")
+        (list "CUT_COLOR_6"     6     "Continuous"   6       "Continuous")
+        (list "CUT_COLOR_7"     7     "Continuous"   7       "Continuous")
+        (list "CUT_COLOR_8"     8     "Continuous"   8       "Continuous")
+        (list "CUT_COLOR_9"     9     "Continuous"   9       "Continuous")
+        (list "CUT_COLOR_251"   251   "Continuous"   251     "Continuous")
+
+        (list "MAIN_COLOR_1"    1     "Continuous"   1       "Continuous")
+        (list "MAIN_COLOR_2"    2     "Continuous"   2       "Continuous")
+        (list "MAIN_COLOR_3"    3     "Continuous"   nil     nil)
+        (list "MAIN_COLOR_4"    4     "Continuous"   nil     nil)
+        (list "MAIN_COLOR_5"    5     "Continuous"   nil     nil)
+        (list "MAIN_COLOR_6"    6     "Continuous"   nil     nil)
+        (list "MAIN_COLOR_7"    7     "Continuous"   nil     nil)
+        (list "MAIN_COLOR_8"    8     "Continuous"   nil     nil)
+        (list "MAIN_COLOR_9"    9     "Continuous"   nil     nil)
+        (list "MAIN_COLOR_251"  251   "Continuous"   nil     nil)
+
+        (list "SUB_COLOR_1"     1     "Continuous"   nil     nil)
+        (list "SUB_COLOR_2"     2     "Continuous"   nil     nil)
+        (list "SUB_COLOR_3"     3     "Continuous"   nil     nil)
+        (list "SUB_COLOR_4"     4     "Continuous"   nil     nil)
+        (list "SUB_COLOR_5"     5     "Continuous"   nil     nil)
+        (list "SUB_COLOR_6"     6     "Continuous"   nil     nil)
+        (list "SUB_COLOR_7"     7     "Continuous"   nil     nil)
+        (list "SUB_COLOR_8"     8     "Continuous"   nil     nil)
+        (list "SUB_COLOR_9"     9     "Continuous"   nil     nil)
+        (list "SUB_COLOR_251"   251   "Continuous"   nil     nil)
+
+        (list "HATCH_"         251   "Continuous"   nil     nil)
+        (list "WIPEOUT_"       250   "Continuous"   nil     nil)
+        (list "HIDDEN_"        251   "HIDDEN"       251     "HIDDEN")
+        (list "SYMBOL_"        251   "Continuous"   nil     nil)
+        (list "DEF_SUB"        250   "Continuous"   nil     nil)
+        (list "TEXT"           3     "Continuous"   3       "Continuous")
+      )
+    )
+
+    (TA:generate_filter_list
+      "PPLINE-FAMELINE"
+      "FL-OBJECT-SYMBOL"
+      components:FL-SYMBOL
+      TA:layer-settings-preset
+      T
+    )
+    
+
+    (princ)
+  )
+  (defun C:TA:generate_filter_FL-ASPG (/ components:FL-APSG TA:layer-settings-preset)
+    (setq components:FL-APSG
+      '(
+        "FRAME"
+        "FASTERN"
+        "ACESSORIES"
+        "BRACE"
+        "OUTTER-BLADE"
+        "INNER-BLADE"
+        "TRIM"
+      )
+    )
+
+    (setq TA:layer-settings-preset
+      (list
+        ;     Suffix           ACI   Linetype        VP ACI  VP Linetype
+        (list "CUT_COLOR_1"     1     "Continuous"   1       "Continuous")
+        (list "CUT_COLOR_2"     2     "Continuous"   2       "Continuous")
+        (list "CUT_COLOR_3"     3     "Continuous"   3       "Continuous")
+        (list "CUT_COLOR_4"     4     "Continuous"   4       "Continuous")
+        (list "CUT_COLOR_5"     5     "Continuous"   5       "Continuous")
+        (list "CUT_COLOR_6"     6     "Continuous"   6       "Continuous")
+        (list "CUT_COLOR_7"     7     "Continuous"   7       "Continuous")
+        (list "CUT_COLOR_8"     8     "Continuous"   8       "Continuous")
+        (list "CUT_COLOR_9"     9     "Continuous"   9       "Continuous")
+        (list "CUT_COLOR_251"   251   "Continuous"   251     "Continuous")
+
+        (list "MAIN_COLOR_1"    1     "Continuous"   1       "Continuous")
+        (list "MAIN_COLOR_2"    2     "Continuous"   2       "Continuous")
+        (list "MAIN_COLOR_3"    3     "Continuous"   nil     nil)
+        (list "MAIN_COLOR_4"    4     "Continuous"   nil     nil)
+        (list "MAIN_COLOR_5"    5     "Continuous"   nil     nil)
+        (list "MAIN_COLOR_6"    6     "Continuous"   nil     nil)
+        (list "MAIN_COLOR_7"    7     "Continuous"   nil     nil)
+        (list "MAIN_COLOR_8"    8     "Continuous"   nil     nil)
+        (list "MAIN_COLOR_9"    9     "Continuous"   nil     nil)
+        (list "MAIN_COLOR_251"  251   "Continuous"   nil     nil)
+
+        (list "SUB_COLOR_1"     1     "Continuous"   nil     nil)
+        (list "SUB_COLOR_2"     2     "Continuous"   nil     nil)
+        (list "SUB_COLOR_3"     3     "Continuous"   nil     nil)
+        (list "SUB_COLOR_4"     4     "Continuous"   nil     nil)
+        (list "SUB_COLOR_5"     5     "Continuous"   nil     nil)
+        (list "SUB_COLOR_6"     6     "Continuous"   nil     nil)
+        (list "SUB_COLOR_7"     7     "Continuous"   nil     nil)
+        (list "SUB_COLOR_8"     8     "Continuous"   nil     nil)
+        (list "SUB_COLOR_9"     9     "Continuous"   nil     nil)
+        (list "SUB_COLOR_251"   251   "Continuous"   nil     nil)
+
+        (list "HATCH_"         251   "Continuous"   nil     nil)
+        (list "WIPEOUT_"       250   "Continuous"   nil     nil)
+        (list "HIDDEN_"        251   "HIDDEN"       251     "HIDDEN")
+        (list "SYMBOL_"        251   "Continuous"   nil     nil)
+        (list "DEF_SUB"        250   "Continuous"   nil     nil)
+        (list "TEXT"           3     "Continuous"   3       "Continuous")
+      )
+    )
+
+    (TA:generate_filter_list
+      "PPLINE-FAMELINE"
+      "FL-OBJECT-APSG-LV"
+      components:FL-APSG
+      TA:layer-settings-preset
+      T
+    )
+    
+
+    (princ)
+  )
 
 ;
 
@@ -176,7 +319,10 @@
     )
   )
   (load (LM:multifindfile "TA_LAYER_FILTER_TREE.lsp" 
-         (list "C:\\Users\\tawan.t\\Documents\\GitHub\\TA_COMPELETE\\GPT CODE")
+         (list 
+           "C:\\Users\\tawan.t\\Documents\\GitHub\\TA_COMPELETE\\GPT CODE"
+           "C:\\TA\\TA_COMPELETE\\GPT CODE\\AUTOLISP LAYER IMPORT EXPORT CREATE FILTER TREE"
+         )
         )
   )
 ;
