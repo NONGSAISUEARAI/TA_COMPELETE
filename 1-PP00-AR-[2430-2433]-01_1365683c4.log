@@ -1,0 +1,253 @@
+[ AutoCAD - Fri Dec 25 13:48:08 2026  ]----------------------------------------
+
+Opening an AutoCAD 2018 format file.
+Substituting [simplex.shx] for [cordia.shx].
+Regenerating layout.
+Regenerating model.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+
+Autodesk DWG.  This file is a TrustedDWG last saved by an Autodesk application or Autodesk licensed application.
+
+Command: 
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:   <Switching to: Layout2>
+Regenerating layout.
+Regenerating model - caching viewports.
+
+Command: *Cancel*
+
+Command: DIMLIN
+DIMLINEAR 
+Specify first extension line origin or <select object>: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: XL
+XLINE 
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: v
+
+Specify through point: 
+Specify through point: *Cancel*
+
+Command: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: 
+ 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]: 
+Command: *Cancel*
+
+Command: DIMLIN
+DIMLINEAR 
+Specify first extension line origin or <select object>: 
+Specify second extension line origin: 
+Specify dimension line location or 
+[Mtext/Text/Angle/Horizontal/Vertical/Rotated]: 
+Dimension text = 173.06
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: DIMLIN
+DIMLINEAR 
+Specify first extension line origin or <select object>: 
+Specify second extension line origin: 
+Specify dimension line location or 
+[Mtext/Text/Angle/Horizontal/Vertical/Rotated]: 
+Dimension text = 753.76
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: _.erase 1 found
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: 
+Command: 
+** STRETCH **
+Specify stretch point or [Base point/Copy/Undo/eXit]:
+Dimension disassociated.
+Command: 
+Command: 
+Dimension extension disassociated.
+Command: 
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: MA
+MATCHPROP 
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command:  MATCHPROP
+
+Select source object: 
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object 
+
+Select destination object(s) or [Settings]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: PLOTTER_CKST_CSDFRAMEPLOT
+ucs 
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: world 
+Command: 
+Select objects: 1 found
+
+Select objects:  target_val_ has been duplicate in 1
+<Selection set: 1ce>-plot Detailed plot configuration? [Yes/No] <No>: Yes 
+Enter a layout name or [?] <Layout2>: Layout2 Enter an output device name or [?] <AutoCAD PDF (High Quality Print).pc3>: DWG To PDF.pc3 Enter paper size or [?] <ISO full bleed A3 (420.00 x 297.00 MM)>: ISO_full_bleed_A1_(841.00_x_594.00_MM) Enter paper units [Inches/Millimeters] <Millimeters>: m Enter drawing orientation [Portrait/Landscape] <Portrait>: Landscape Plot upside down? [Yes/No] <No>: No Enter plot area [Display/Extents/Layout/View/Window] <Extents>: window Enter lower left corner of window <46.457422,1075.060409>: Enter upper right corner of window <887.457422,1669.060409>: Enter plot scale (Plotted Millimeters=Drawing Units) or [Fit] <Fit>: Fit Enter plot offset (x,y) or [Center] <Center>: Center Plot with plot styles? [Yes/No] <Yes>: yes Enter plot style table name or [?] (enter . for none) <A3_Standard (MRT-AGATE) - purple line.ctb>: A3_Standard (MRT-AGATE) - purple line.ctb Plot with lineweights? [Yes/No] <Yes>: Yes Scale lineweights with plot scale? [Yes/No] <Yes>: Y Plot paper space first? [Yes/No] <No>: N Hide paperspace objects? [Yes/No] <No>: N 
+Enter file name <C:\TA\PPLINE CKST\C1-C2_Finishes-Reflected Ceiling Plan\Generic\NEW SUM C1\C1 C10\CAD\1-PP00-AR-[2430-2433]-01-Layout2.pdf>: C:\TA\PPLINE CKST\C1-C2_Finishes-Reflected Ceiling Plan\Generic\NEW SUM C1\C1 C10\CAD\W-1-PP00-AR-2432-10-A.pdf Save changes to page setup [Yes/No]? <N> Y Proceed with plot [Yes/No] <Y>: Y Effective plotting area:  841.00 wide by 594.00 high
+Effective plotting area:  145.46 wide by 185.17 high
+
+Plotting viewport 16.
+Effective plotting area:  145.80 wide by 185.17 high
+
+Plotting viewport 6.
+Effective plotting area:  150.33 wide by 185.17 high
+
+Plotting viewport 7.
+Effective plotting area:  130.77 wide by 209.08 high
+
+Plotting viewport 8.
+Effective plotting area:  130.77 wide by 209.08 high
+
+Plotting viewport 9.
+Effective plotting area:  99.95 wide by 59.94 high
+
+Plotting viewport 10.
+Effective plotting area:  99.95 wide by 59.94 high
+
+Plotting viewport 11.
+Effective plotting area:  99.95 wide by 59.94 high
+
+Plotting viewport 12.
+Effective plotting area:  99.95 wide by 59.94 high
+
+Plotting viewport 14.
+Effective plotting area:  99.95 wide by 59.99 high
+
+Plotting viewport 15.
+Effective plotting area:  54.95 wide by 209.08 high
+
+Plotting viewport 17.
+
+Plotting viewport 1.
+
+Command: 1
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _copyclip 1 found
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\1-PP00-AR-[2430-2433]-01_1_30188_2820b80e.sv$ ...
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: _quit 
+Command: 

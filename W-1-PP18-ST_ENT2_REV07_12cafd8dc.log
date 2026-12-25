@@ -1,0 +1,921 @@
+[ AutoCAD - Fri Dec 25 14:49:35 2026  ]----------------------------------------
+Substituting [simplex.shx] for [angsana.shx].
+Regenerating model.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+
+Non Autodesk DWG.  This DWG file was saved by a software application that was not developed or licensed by Autodesk.  Autodesk cannot guarantee the application compatibility or integrity of this file.
+
+Command: 
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:   <Switching to: Layout1 (2)>
+Regenerating layout.
+Regenerating model - caching viewports.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command:   <Switching to: Layout1>
+Regenerating layout.
+Regenerating model - caching viewports.
+
+Command: Regenerating model.
+Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: '_.quickproperties 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: 
+Command: _refedit 
+Use REFCLOSE or the Refedit toolbar to end reference editing session.
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: SFBX1_FINDING_SPECFILY_NAME_BLOCK
+
+Select Block Name to find
+1 = User Input
+2 = All BLOCK
+<1> : 1
+specify LM:effectivename
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 67%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 72%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 78%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 83%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 89%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 94%
+<Selection set: 17d>pselect 
+Select objects:   12 found
+
+Select objects: 
+Command: nil
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: SAVE_SELECTION_SAVESS_
+a = slot 1 (empty)
+b = slot 2 (empty)
+c = slot 3 (empty)
+d = slot 4 (empty)
+e = slot 5 (empty)
+f = slot 6 (empty)
+g = slot 7 (empty)
+h = slot 8 (empty)
+i = slot 9 (empty)
+j = slot 10 (empty)
+<1.00000000> : 1
+_case_1"_case_1"
+
+Command: 
+Command: COPY_SAME_PLACE_COPS
+pselect 
+Select objects:   12 found
+
+Select objects: 
+Command: nil
+
+Command: 
+Command: 
+Command: _refset 
+Transfer objects between the RefEdit working set and host drawing...
+Enter an option [Add/Remove] <Add>: _rem
+
+12 Removed from working set
+
+Command: 
+Command: 
+Command: _refclose 
+Enter option [Save/Discard reference changes] <Save>: _sav 
+Regenerating layout.
+Regenerating model.
+4 block instances updated
+
+W-1-PP18-ST_ENT2_20260409-210831_PP18_ENT2_ASPG_ELE2 redefined.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: LOAD_SELECTION_LOADSS_
+no pre object in old selection set_case_1a = slot 1 (full)
+b = slot 2
+c = slot 3
+d = slot 4
+e = slot 5
+f = slot 6
+g = slot 7
+h = slot 8
+i = slot 9
+j = slot 10
+<1.00000000> : 1
+pselect 
+Select objects:   0 found
+Select objects: 
+Command: _case_1pselect 
+Select objects:   0 found
+Select objects: 
+Command: nil
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: _.PSPACE 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: _.MSPACE 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: LOAD_SELECTION_LOADSS_
+no pre object in old selection set_case_1a = slot 1 (full)
+b = slot 2
+c = slot 3
+d = slot 4
+e = slot 5
+f = slot 6
+g = slot 7
+h = slot 8
+i = slot 9
+j = slot 10
+<1.00000000> : 1
+pselect 
+Select objects:   0 found
+Select objects: 
+Command: _case_1pselect 
+Select objects:   0 found
+Select objects: 
+Command: nil
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: LOAD_SELECTION_LOADSS_
+no pre object in old selection set_case_1a = slot 1 (full)
+b = slot 2
+c = slot 3
+d = slot 4
+e = slot 5
+f = slot 6
+g = slot 7
+h = slot 8
+i = slot 9
+j = slot 10
+<1.00000000> : *Cancel*
+; error: Function cancelled
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: SFBX1_FINDING_SPECFILY_NAME_BLOCK
+
+Select Block Name to find
+1 = User Input
+2 = All BLOCK
+<1> : 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+specify LM:effectivenamedo not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 75%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 81%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 88%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 94%
+<Selection set: 23d>pselect 
+Select objects:   12 found
+
+Select objects: 
+Command: nil
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: *Cancel*
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: sfdbx1
+Unknown command "SFDBX1".  Press F1 for help.
+
+Command: 1
+Unknown command "1".  Press F1 for help.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: SFBX1_FINDING_SPECFILY_NAME_BLOCK
+
+Select Block Name to find
+1 = User Input
+2 = All BLOCK
+<1> : 1
+specify LM:effectivename
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 71%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 76%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 82%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 88%
+do not found duplicate targetlist 
+
+filter_selection_set_and_sorting is processing 94%
+<Selection set: 30f>pselect 
+Select objects:   12 found
+
+Select objects: 
+Command: nil
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Viewport is view-locked. Switching to Paper space.
+
+Switching back to Model space.
+
+Command: 
+Command: 
+Command: _copybase 
+Specify base point: 12 found
+

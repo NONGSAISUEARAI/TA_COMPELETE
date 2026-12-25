@@ -1,0 +1,88 @@
+[ AutoCAD - Fri Dec 25 14:56:22 2026  ]----------------------------------------
+Regenerating model.
+Drawing created using acadiso.dwt from AutoCAD profile: <<Unnamed Profile>>
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: 
+Command: 
+Command: _pasteclip Specify insertion point: 
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command:  PASTECLIP
+Duplicate definition of block CEN1  ignored.
+Duplicate definition of block END  ignored.
+Duplicate definition of block PZG35-25  ignored.
+Duplicate definition of block PZG35-22  ignored.
+Duplicate definition of block PZG35-19  ignored.
+Duplicate definition of block PZG35-16  ignored.
+Duplicate definition of block PZG35-13  ignored.
+Duplicate definition of block PZG35-9D5  ignored.
+Duplicate definition of block PZG35  ignored.
+Duplicate definition of block _Oblique  ignored.
+Duplicate definition of block A$C57452C2B  ignored.
+Duplicate definition of block _Origin  ignored.
+Duplicate definition of block 000_ASPG_TYP_FILES_20260218-010703_FRAME_EXTR_HONLIZONTAL  ignored.
+Duplicate definition of block 000_ASPG_TYP_FILES_LOUVER_WITH_C-C_FRAME_DYN_VIEW  ignored.
+Duplicate definition of block A$Cb3d6a647  ignored.
+Duplicate definition of block 000_ASPG_TYP_FILES_BK_FOR_ASPG_LOUVERS_SIDE_VIEW  ignored.
+Duplicate definition of block A$C6d2a724f  ignored.
+Specify insertion point: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: _copybase 
+Specify base point: 12 found
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: W1
+specify Object
+; IAcadLWPolyline: AutoCAD Lightweight Polyline Interface
+; Property values:
+;   Application (RO) = #<VLA-OBJECT IAcadApplication 00007ff6cbd32d80>
+;   Area (RO) = 37950.0
+;   Closed = -1
+;   ConstantWidth = 0.0
+;   Coordinate = ...Indexed contents not shown...
+;   Coordinates = (25.0 30.0 1265.0 30.0 1290.0 2.56752e-09 ... )
+;   Document (RO) = #<VLA-OBJECT IAcadDocument 0000023064fe7c08>
+;   Elevation = 0.0
+;   EntityTransparency = "ByLayer"
+;   Handle (RO) = "649"
+;   HasExtensionDictionary (RO) = 0
+;   Hyperlinks (RO) = #<VLA-OBJECT IAcadHyperlinks 00000238ab2549e8>
+;   Layer = "010 - ASPG_FRAMING_SUB_COLOR_3"
+;   Length (RO) = 2608.1
+;   Linetype = "ByBlock"
+;   LinetypeGeneration = 0
+;   LinetypeScale = 1.0
+;   Lineweight = -1
+;   Material = "ByLayer"
+;   Normal = (0.0 0.0 1.0)
+;   ObjectID (RO) = 75
+;   ObjectName (RO) = "AcDbPolyline"
+;   OwnerID (RO) = 76
+;   PlotStyleName = "ByLayer"
+;   Thickness = 0.0
+;   TrueColor = #<VLA-OBJECT IAcadAcCmColor 0000023831746f60>
+;   Visible = -1
+
+"AcDbPolyline" 
+"010 - ASPG_FRAMING_SUB_COLOR_3" 
+256 #<%catch-all-apply-error%>
+
+Command: 
+Command: *Cancel*
+
