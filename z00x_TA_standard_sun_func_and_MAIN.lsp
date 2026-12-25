@@ -3591,6 +3591,13 @@
     )
   ;
   ;convert_FUNC
+    (defun TA:offset-point (pt x y z)
+      (list
+          (+ (car pt) x)
+          (+ (cadr pt) y)
+          (+ (caddr pt) z)
+      )
+    )
     (defun deg-to-rad (angle)
       (* angle (/ pi 180.0))
     )
@@ -5225,6 +5232,31 @@
                     (vlax-3d-point insertion_point) 
                     blockName 
                     scale scale scale
+                    rotation
+                  )
+      )  ; แทรกบล็อก
+    )
+    (defun TA:vla-insertblock_rev01 (blockName insertion_point scale_X scale_Y scale_Z rotation)
+      (setq acadApp (vlax-get-acad-object))  ; เข้าถึง AutoCAD application
+      (setq doc (vla-get-ActiveDocument acadApp))
+      (if (and 
+            ; (= (getvar "ctab" ) "Model")
+            (>= (getvar "cvport") 2)
+          )
+        (progn
+          (setq ms (vla-get-ModelSpace doc))
+        )
+        (setq ms (vla-get-paperspace doc))
+      )
+        ; เข้าถึง Active Document
+      
+        ; เข้าถึง ModelSpace
+      
+      (setq block (vla-InsertBlock 
+                    ms 
+                    (vlax-3d-point insertion_point) 
+                    blockName 
+                     scale_X  scale_Y  scale_Z
                     rotation
                   )
       )  ; แทรกบล็อก
@@ -71079,4 +71111,289 @@
   )
 
   (princ)
+)
+
+;create_block
+  (defun c:creframeT(/  )
+    (setq create-point_1 (getpoint "specify point") )
+    ; (setq create-point_2 (getpoint "specify point") )
+    ; (setq frame-w_ (cond ( (getint (strcat "\nspecify get color \n<" (rtos (setq frame-w_ (cond (frame-w_) (1.0) ) ) ) "> : " ) ) ) (frame-w_) ) )
+    (initget "Point Width")
+    (setq frame-w_ (cond (frame-w_) (1.0)))
+    (initget "Point Distance")
+    (setq opt_ (getkword "\nSpecify option [Point/Distance] <Point>: ") )
+    (cond
+        ((or (null opt_) (= opt_ "Point"))
+            (cond
+                ((setq create-point_2
+                    (getpoint create-point_1 "\nSpecify point: ")
+                )
+                    (setq create-point_2
+                        (list
+                            (car create-point_2)
+                            (cadr create-point_1)
+                            (caddr create-point_1)
+                        )
+                    )
+                    (setq frame-w_
+                        (distance create-point_1 create-point_2)
+                    )
+                    (setq create-point_2
+                        (polar create-point_1 0 (fix frame-w_) )
+                    )
+                )
+                (frame-w_)
+                (setq create-point_3 (list (car create-point_1) (cadr create-point_2) (caddr create-point_1) ) )
+            )
+        )
+        ((= opt_ "Distance")
+            (setq frame-w_
+                (cond
+                    ((getreal
+                        (strcat "\nSpecify distance <"
+                            (rtos frame-w_ 2 2)
+                            ">: "
+                        )
+                    ))
+                    (frame-w_)
+                )
+            )
+            (setq create-point_2 (polar create-point_1 0 (fix frame-w_)))
+        )
+    )
+    (setq frame-w_ (fix frame-w_))
+    ;create P-03
+      (TA:vla-insertblock "(FL-OBJECT-APSG-LV)_(FRAME)P-03 BOTTOM(TOP-VIEW)" (if (= (getvar "worlducs") 0)(progn (trans create-point_1 1 0)) create-point_1 ) 1 0 )
+      (LM:setdynpropvalue (vlax-ename->vla-object (entlast)) "distance1" frame-w_)
+    ;
+    ;create P-04 SIDE JAMB - CUT VIEW
+      (TA:vla-insertblock_REV01 "(FL-OBJECT-APSG-LV)_(FRAME)P-04 SIDE JAMB(CUT-VIEW)" 
+        (if (= (getvar "worlducs") 0)(progn (trans create-point_1 1 0)) create-point_1 ) 
+        1 1 1
+        0 
+      )
+      (TA:vla-insertblock_REV01 "(FL-OBJECT-APSG-LV)_(FRAME)P-04 SIDE JAMB(CUT-VIEW)" 
+        (if (= (getvar "worlducs") 0)(progn (trans create-point_2 1 0)) create-point_2 ) 
+        -1 1 1
+        0 
+      )
+    ;
+    ;create (FL-OBJECT-APSG-LV)ARRAY-1
+      (TA:vla-insertblock_REV01 "(FL-OBJECT-APSG-LV)ARRAY-1(CUT-VIEW)" 
+        (if (= (getvar "worlducs") 0)(progn (trans create-point_1 1 0)) create-point_1 ) 
+        1 1 1
+        0 
+      )
+      (LM:setdynpropvalue (vlax-ename->vla-object (entlast)) "ARRAY1" (* (fix (/ frame-w_ 65)) 65) )
+      (LM:setdynpropvalue (vlax-ename->vla-object (entlast)) "distance1" 50 )
+    ;
+    ;create (FL-OBJECT-APSG-LV)_(FASTERN)SET1
+      (TA:vla-insertblock_REV01 "(FL-OBJECT-APSG-LV)_(FASTERN)SET1" 
+        (if (= (getvar "worlducs") 0)(progn (trans create-point_1 1 0)) create-point_1 ) 
+        1 1 1
+        0 
+      )
+      (TA:vla-insertblock_REV01 "(FL-OBJECT-APSG-LV)_(FASTERN)SET1" 
+        (if (= (getvar "worlducs") 0)(progn (trans create-point_2 1 0)) create-point_2 ) 
+        -1 1 1
+        0 
+      )
+    ;
+    ;create (FL-OBJECT-APSG-LV)_(TRIM)AL-TRIM-01(CUT-VIEW)
+      (TA:vla-insertblock_REV01 "(FL-OBJECT-APSG-LV)_(TRIM)AL-TRIM-01(CUT-VIEW)" 
+        (if (= (getvar "worlducs") 0)(progn (trans create-point_1 1 0)) create-point_1 ) 
+       -1 1 1
+        (deg-to-rad 180)
+      )
+      (TA:vla-insertblock_REV01 "(FL-OBJECT-APSG-LV)_(TRIM)AL-TRIM-01(CUT-VIEW)" 
+        (if (= (getvar "worlducs") 0)(progn (trans create-point_2 1 0)) create-point_2 ) 
+        1 1 1
+        (deg-to-rad 180) 
+      )
+    ;
+    ;create (FL-OBJECT-APSG-LV)ARRAY-1
+      (TA:vla-insertblock_REV01 "(FL-OBJECT-SYMBOL)_(DIMS)DIMS-SET1" 
+        (if (= (getvar "worlducs") 0)(progn (trans create-point_1 1 0)) create-point_1 ) 
+        1 1 1
+        0 
+      )
+      (LM:setdynpropvalue (vlax-ename->vla-object (entlast)) "distance3" frame-w_ )
+      (LM:setdynpropvalue (vlax-ename->vla-object (entlast)) "distance1" 50 )
+      (LM:setdynpropvalue (vlax-ename->vla-object (entlast)) "distance2" (+ (- frame-w_ (* (fix (/ frame-w_ 65)) 65)) 15) )
+    ;
+  )
+  (defun c:creframeH(/  )
+    (setq create-point_1 (getpoint "specify point") )
+    ; (setq create-point_2 (getpoint "specify point") )
+    ; (setq frame-w_ (cond ( (getint (strcat "\nspecify get color \n<" (rtos (setq frame-w_ (cond (frame-w_) (1.0) ) ) ) "> : " ) ) ) (frame-w_) ) )
+    (initget "Point Width")
+    (setq frame-w_ (cond (frame-w_) (1.0)))
+    (initget "Point Distance")
+    (setq opt_ (getkword "\nSpecify option [Point/Distance] <Point>: ") )
+    (cond
+      ((or (null opt_) (= opt_ "Point"))
+          (cond
+              ((setq create-point_2
+                  (getpoint create-point_1 "\nSpecify horizontal point: ")
+              )
+                  (setq create-point_2
+                      (list
+                          (car create-point_2)
+                          (cadr create-point_1)
+                          (caddr create-point_1)
+                      )
+                  )
+                  (setq frame-w_
+                      (distance create-point_1 create-point_2)
+                  )
+                  (setq create-point_2
+                      (polar create-point_1 0 (fix frame-w_))
+                  )
+              )
+              (frame-w_)
+          )
+          (cond
+              ((setq create-point_3
+                  (getpoint create-point_1 "\nSpecify vertical point: ")
+              )
+                  (setq create-point_3
+                      (list
+                          (car create-point_1)
+                          (cadr create-point_3)
+                          (caddr create-point_1)
+                      )
+                  )
+                  (setq frame-h_
+                      (distance create-point_1 create-point_3)
+                  )
+                  (setq create-point_3
+                      (polar create-point_1 (/ pi 2) (fix frame-h_))
+                  )
+              )
+              (frame-h_)
+          )
+      )
+      ((= opt_ "Distance")
+          (setq frame-w_
+              (cond
+                  ((getreal
+                      (strcat "\nSpecify distance <"
+                          (rtos frame-w_ 2 2)
+                          ">: "
+                      )
+                  ))
+                  (frame-w_)
+              )
+          )
+          (setq create-point_2 (polar create-point_1 0 (fix frame-w_)))
+          (setq frame-h_
+              (cond
+                  ((getreal
+                      (strcat "\nSpecify distance <"
+                          (rtos frame-h_ 2 2)
+                          ">: "
+                      )
+                  ))
+                  (frame-h_)
+              )
+          )
+          (setq create-point_3 (polar create-point_1 (/ pi 2) (fix frame-h_)))
+      )
+    )
+    (setq frame-w_ (fix frame-w_))
+    (setq frame-h_ (fix frame-h_))
+    ;create (FL-OBJECT-APSG-LV)_(FRAME)FRAME-SET1(FRONT-VIEW)
+      (TA:vla-insertblock 
+        "(FL-OBJECT-APSG-LV)_(FRAME)FRAME-SET1(FRONT-VIEW)" 
+        (if (= (getvar "worlducs") 0)(progn (trans create-point_1 1 0)) create-point_1 ) 1 0 )
+      (LM:setdynpropvalue (vlax-ename->vla-object (entlast)) "W1" frame-w_)
+      (LM:setdynpropvalue (vlax-ename->vla-object (entlast)) "H1" frame-h_)
+    ;
+    ;create (FL-OBJECT-APSG-LV)_(TRIM)AL-TRIM-01(FRONT-VIEW)
+      (TA:vla-insertblock_REV01 "(FL-OBJECT-APSG-LV)_(TRIM)AL-TRIM-01(FRONT-VIEW)" 
+        (if (= (getvar "worlducs") 0)(progn (trans create-point_1 1 0)) create-point_1 ) 
+       1 1 1
+        (deg-to-rad 0)
+      )
+      (LM:setdynpropvalue (vlax-ename->vla-object (entlast)) "H1" frame-H_ )
+      (TA:vla-insertblock_REV01 "(FL-OBJECT-APSG-LV)_(TRIM)AL-TRIM-01(FRONT-VIEW)" 
+        (if (= (getvar "worlducs") 0)(progn (trans create-point_2 1 0)) create-point_2 ) 
+        -1 1 1
+        (deg-to-rad 0) 
+      )
+      (LM:setdynpropvalue (vlax-ename->vla-object (entlast)) "H1" frame-H_ )
+    ;
+    ;create (FL-OBJECT-APSG-LV)ARRAY-1(FRONT-VIEW)
+      (TA:vla-insertblock_REV01 "(FL-OBJECT-APSG-LV)ARRAY-1(FRONT-VIEW)" 
+        (if (= (getvar "worlducs") 0)(progn (trans create-point_1 1 0)) create-point_1 ) 
+        1 1 1
+        0 
+      )
+      (LM:setdynpropvalue (vlax-ename->vla-object (entlast)) "ARRAY1start" (* (fix (/ frame-w_ 65)) 65) )
+      (LM:setdynpropvalue (vlax-ename->vla-object (entlast)) "ARRAY1" (* (fix (/ frame-w_ 65)) 65) )
+      (LM:setdynpropvalue (vlax-ename->vla-object (entlast)) "distance1" 50 )
+      (LM:setdynpropvalue (vlax-ename->vla-object (entlast)) "H1" frame-H_ )
+    ;
+    ;create "A$C6bd6a676"
+      (TA:vla-insertblock_REV01 "A$C6bd6a676" 
+        (if (= (getvar "worlducs") 0)(progn (trans create-point_1 1 0)) create-point_1 ) 
+        1 1 1
+        0 
+      )
+      (LM:setdynpropvalue (vlax-ename->vla-object (entlast)) "H1" frame-H_ )
+      (LM:setdynpropvalue (vlax-ename->vla-object (entlast)) "W1" frame-w_ )
+    ;
+    
+    
+  )
+;
+
+
+
+
+
+(defun c:multi_viewportclip_mulvpc26 ()
+  ;selection_set_for_fillter_blk_name
+    (if  ;pre_select_ssget_or_post_select_ssget
+      (=
+        (setq ss_pre_filter_set_xx_ (ssget "i"
+                                          (list
+                                            (cons 0 "circle") ;type of object
+                                            ; (cons 8 "000 - GRID")   ;kind of layer
+                                            ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                            ; (cons 62 1)           ;kind of color call sign with color code index
+                                          )
+                                    )
+        )
+        nil
+      )
+      (progn
+        (setq ss_pre_filter_set_xx_ (ssget
+                                          (list
+                                            (cons 0 "circle") ;type of object
+                                            ; (cons 8 "000 - GRID")   ;kind of layer
+                                            ; (cons 2 "000-GRID_LINE_DYN")       ;kind of nameblock
+                                            ; (cons 62 1)           ;kind of color call sign with color code index
+                                          )
+                                    )
+        )
+      )
+      (sslength ss_pre_filter_set_xx_)
+    )
+  ;
+  (setq viewport_ss_ (ssget  (list (cons 0 "viewport") ) ))
+  (setq viewport_obj_ (vlax-ename->vla-object (ssname viewport_ss_ 0)))
+  ;preloop_and_while
+    (setq ss_pre_filter_set_xx_i 0)
+    (while (< ss_pre_filter_set_xx_i (sslength ss_pre_filter_set_xx_))
+      (setq ss_pre_filter_set_xx_ename_ (ssname ss_pre_filter_set_xx_ ss_pre_filter_set_xx_i))
+      (setq ss_pre_filter_set_xx_obj_ (vlax-ename->vla-object  ss_pre_filter_set_xx_ename_))
+      (vla-copy ss_pre_filter_set_xx_obj_)
+      (vla-copy viewport_obj_)
+      (command "_.VPCLIP" (entlast) ss_pre_filter_set_xx_ename_)
+      (setq ss_pre_filter_set_xx_i (+ ss_pre_filter_set_xx_i 1))
+    )
+  ;
+  (setq cicle_obj_ (vlax-ename->vla-object (ssname viewport_ss_ 0)))
+  
 )
