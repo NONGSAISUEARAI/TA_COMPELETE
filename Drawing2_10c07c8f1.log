@@ -1,0 +1,298 @@
+[ AutoCAD - Fri Dec 25 18:54:35 2026  ]----------------------------------------
+Regenerating model.
+Drawing created using acadiso.dwt from AutoCAD profile: <<Unnamed Profile>>
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: 
+Command: 
+Command: _pasteclip Specify insertion point: 
+
+Command: '_.zoom 
+Specify corner of window, enter a scale factor (nX or nXP), or 
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _e 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: RESETBLOCK
+1 block reset.
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Command: 
+Command: _-bedit Regenerating model.
+Regenerating model.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: _bactionset 
+Specify selection set for action object [New/Modify] <New>: _m
+
+Specify first corner of stretch frame or [CPolygon]: 
+
+Specify objects to stretch
+
+Select object to add to action set or [Remove]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: _bactionset 
+Specify selection set for action object [New/Modify] <New>: _m
+
+Specify first corner of stretch frame or [CPolygon]: *Cancel*
+
+Command: *Cancel*
+
+Command: _bactionset 
+Specify selection set for action object [New/Modify] <New>: _m
+
+Specify first corner of stretch frame or [CPolygon]: 
+
+Specify objects to stretch
+
+Select object to add to action set or [Remove]: 
+
+
+Select object to add to action set or [Remove]: 
+
+
+Select object to add to action set or [Remove]:  
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _BCLOSE Regenerating model.
+
+Command: 
+Command: RESETBLOCK
+1 block reset.
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: 
+Command: _-bedit Regenerating model.
+Regenerating model.
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: _bactionset 
+Specify selection set for action object [New/Modify] <New>: _m
+
+
+Select object to add to action set or [Remove]: 
+
+
+Select object to add to action set or [Remove]:  
+Command: *Cancel*
+
+Command: _bactionset 
+Specify selection set for action object [New/Modify] <New>: _m
+
+
+Select object to add to action set or [Remove]: 
+
+
+Select object to add to action set or [Remove]: 
+
+
+Select object to add to action set or [Remove]:  
+Command: _bactionset 
+Specify selection set for action object [New/Modify] <New>: _m
+
+
+Select object to add to action set or [Remove]: 
+
+
+Select object to add to action set or [Remove]:  
+Command: _bactionset 
+Specify selection set for action object [New/Modify] <New>: _m
+
+Specify first corner of stretch frame or [CPolygon]: 
+
+Specify objects to stretch
+
+Select object to add to action set or [Remove]: 
+
+
+Select object to add to action set or [Remove]:  
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _BCLOSE Regenerating model.
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: RESETBLOCK
+1 block reset.
+
+Command: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: 
+Specify point location or [Base point/Undo/eXit]: 30
+
+Command: 
+Specify point location or [Base point/Undo/eXit]: 
+Command: *Cancel*
+
+Command: 
+Command: COPYNAMEBLOCKTOCLIPBOARD_BLKN2CL
+specify Objectspecify point#<VLA-OBJECT IAcadText 000002387726c178>
+
+Command: 
+Command: *Cancel*
+
+Command: Regenerating model.
+*Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _textedit 
+Current settings: Edit mode = Multiple
+
+Select an annotation object or [Undo/Mode]: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command:  TEXTEDIT
+
+Current settings: Edit mode = Multiple
+
+Select an annotation object or [Undo/Mode]: 
+Select an annotation object or [Undo/Mode]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: COPYNAMEBLOCKTOCLIPBOARD_BLKN2CL
+specify Objectspecify point#<VLA-OBJECT IAcadText 00000230a420c3e8>
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _textedit 
+Current settings: Edit mode = Multiple
+
+Select an annotation object or [Undo/Mode]: 
+Select an annotation object or [Undo/Mode]: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _textedit 
+Current settings: Edit mode = Multiple
+
+Select an annotation object or [Undo/Mode]: *Cancel*
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: RENAME_BLOCK_RENBLKV2_RENB3
+specify Old Objectspecify New Objectrename Enter object type to rename 
+[Block/dEtailviewstyle/Dimstyle/LAyer/LType/Material/multileadeRstyle/seCtionviewstyle/Style/Tablestyle/Ucs/VIew/VPort]: b 
+Enter old block name: 000_FAMELINE_SYMBOL_REV_NAME 
+Enter new block name: 000_FAMELINE_SYMBOL_REV_NAME_REV01 
+Command: nil
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _copyclip 1 found
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: _quit 
+Command: 

@@ -27694,6 +27694,9 @@
       (princ)
     )
   ;
+  ;COMMENT_FUNC
+    
+  ;
 ;                                   
   (defun c:expl-p () 
     (vl-load-com)

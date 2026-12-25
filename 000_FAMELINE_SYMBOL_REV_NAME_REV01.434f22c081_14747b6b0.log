@@ -1,0 +1,18 @@
+[ AutoCAD - Fri Dec 25 18:58:24 2026  ]----------------------------------------
+
+**** System Variable Changed ****
+4 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: _.ExtractFileMetaData 
+Input a DWG file:"C:\Users\tawan.t\AppData\Roaming\Autodesk\AutoCAD 2026\R25.1\enu\RecentBlocks\000_FAMELINE_SYMBOL_REV_NAME_REV01.434f22c081.dwg"
+
+Metadata parameters:{"DPI":96,"Width":64,"Height":64,"Theme":0,"ForFileSnapshot":1}
+
+Output dir:"C:\Users\tawan.t\AppData\Roaming\Autodesk\AutoCAD 2026\R25.1\enu\RecentBlocks\.blocksMetadata\"
+

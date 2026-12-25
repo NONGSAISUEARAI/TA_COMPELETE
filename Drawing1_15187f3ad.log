@@ -1,0 +1,156 @@
+[ AutoCAD - Fri Dec 25 17:42:39 2026  ]----------------------------------------
+Regenerating model.
+Drawing created using acadiso.dwt from AutoCAD profile: <<Unnamed Profile>>
+**** System Variable Changed ****
+2 of the monitored system variables have changed from the preferred value. Use SYSVARMONITOR command to view changes.
+
+
+AutoCAD menu utilities loaded.
+Command: 
+Command: 
+
+Command: 
+Command: (setvar "SECURELOAD" 0)
+0
+
+Command: _.UNDO
+Current settings: Auto = On, Control = All, Combine = Yes, Layer = Yes
+Enter the number of operations to undo or [Auto/Control/BEgin/End/Mark/Back] <1>: _AUTO
+Enter UNDO Auto mode [ON/OFF] <On>: _OFF
+
+Command: (setq TA:layer-project-directory "C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/GPT CODE/AUTOLISP LAYER IMPORT EXPORT CREATE FILTER TREE/")
+"C:/Users/tawan.t/Documents/GitHub/TA_COMPELETE/GPT CODE/AUTOLISP LAYER IMPORT EXPORT CREATE FILTER TREE/"
+
+Command: (load (strcat TA:layer-project-directory "tests/generate_filter_list_test.lsp"))
+
+TAFILTERTREE: no saved Layer Filter hierarchy was found.
+TA_LAYER_FILTER_TREE loaded. Type TAFILTERTREE to inspect the hierarchy.
+TA:generate_filter_list loaded.
+TA layers: created 6, existing 0, skipped 0, new filters 8.
+TA-TEST-PASS: only six requested layers created
+TA-TEST-PASS: eight requested filters created
+TA-TEST-PASS: parenthesized layer naming
+TA-TEST-PASS: MAIN colors share one role filter
+TA-TEST-PASS: root includes requested layers only
+TA layers: created 0, existing 6, skipped 0, new filters 0.
+TA-TEST-PASS: rerun reuses layers and filters
+TA layers: created 2, existing 0, skipped 0, new filters 1.
+TA-TEST-PASS: different input case reuses parents and creates only the missing role
+TA-TEST-PASS: different input case adds member to existing role
+TA layers: created 1, existing 0, skipped 0, new filters 4.
+TA layers: created 0, existing 0, skipped 1, new filters 0.
+TA-TEST-PASS: all-existing skip makes no drawing or UNDO group changes
+TA-TEST-PASS: skip ignores case, missing linetypes and conflicting filter destination
+TA layers: created 1, existing 0, skipped 1, new filters 1.
+TA-TEST-PASS: mixed skip preserves existing layer and creates only missing layer
+TA layers: created 0, existing 1, skipped 0, new filters 0.
+TA-TEST-PASS: nil argument keeps existing-layer update behavior
+
+TA layers: created 2, existing 0, skipped 0, new filters 4.
+TA-TEST-PASS: mixed ACI/RGB settings
+TA-TEST-PASS: global linetype applied
+TA-TEST-PASS: exact RGB packed into DXF 420
+TA layers: created 0, existing 1, skipped 0, new filters 0.
+TA-TEST-PASS: ACI clears truecolor and preserves layer OFF
+TA-TEST-PASS: lineweight stays unchanged
+TA layers: created 0, existing 1, skipped 0, new filters 0.
+TA-TEST-PASS: nil leaves color unchanged
+TA layers: created 0, existing 1, skipped 0, new filters 0.
+TA-TEST-PASS: millimeter lineweight applied to existing layer
+TA layers: created 0, existing 1, skipped 0, new filters 0.
+TA-TEST-PASS: zero lineweight is applied
+TA layers: created 0, existing 0, skipped 1, new filters 0.
+TA-TEST-PASS: skip-existing preserves lineweight
+TA layers: Invalid lineweight in MAIN_COLOR_1. Use a standard value in millimeters.
+TA-TEST-PASS: invalid VP lineweight rejected before global lineweight changes
+TA layers: created 1, existing 0, skipped 0, new filters 4.
+TA layers: VP overrides skipped for 1 layers (no active Layout viewport). Run again inside the target viewport to apply VP overrides.
+TA-TEST-PASS: new layer gets global lineweight and model skips VP-only weight
+TA layers: Invalid ACI/RGB color in TEXT
+TA-TEST-PASS: bad RGB rejected before mutation
+TA layers: Duplicate component/layer setting: (DUP-MAIN)_(comp)_TEXT
+TA-TEST-PASS: case-insensitive duplicate rejected
+TA layers: Filter already exists under another parent: (RGB-MAIN)
+TA-TEST-PASS: same filter name under different parent rejected
+
+No matching linetypes found in file C:\Users\tawan.t\AppData\Roaming\Autodesk\AutoCAD 2026\R25.1\enu\support\acadiso.lin.
+
+
+No matching linetypes found in file C:\Users\tawan.t\AppData\Roaming\Autodesk\AutoCAD 2026\R25.1\enu\support\acad.lin.
+
+TA layers: Cannot load linetype: TA_MISSING_LINETYPE_9481. Check TA:linetype-files.
+TA-TEST-PASS: missing linetype rolls back
+TA-TEST-PASS: rollback preserves earlier successful calls
+TA-TEST-PASS: empty failed operation preserves previous user edit
+TA layers: Injected filter failure
+TA-TEST-PASS: runtime failure removes already-created layer
+TA-TEST-PASS: runtime rollback preserves previous user edit
+TA layers: Injected filter failure | Rollback failed: quit / exit abort. Changes may remain.
+TA-TEST-PASS: rollback failure still restores CMDECHO
+TA-TEST-PASS: rollback failure reports both original and cleanup errors_.UNDO Current settings: Auto = Off, Control = All, Combine = Yes, Layer = Yes
+Enter the number of operations to undo or [Auto/Control/BEgin/End/Mark/Back] <1>: _End _.U GROUP 
+TA-TEST-PASS: cleanup failure recovery preserves previous user edit
+Saved Layer Filter hierarchy:
+- (PPLINE-FAMELINE)  [8 layers]
+  - (000 - PART-SYMBOL)  [8 layers]
+    - (000 - PART-SYMBOL)_(DIMS)  [3 layers]
+      - (000 - PART-SYMBOL)_(DIMS)_MAIN_COLOR_1  [2 layers]
+      - (000 - PART-SYMBOL)_(DIMS)_TEXT  [1 layers]
+    - (000 - PART-SYMBOL)_(SECTION-SYM)  [5 layers]
+      - (000 - PART-SYMBOL)_(SECTION-SYM)_MAIN_COLOR_1  [3 layers]
+      - (000 - part-symbol)_(section-sym)_NEW_ROLE  [1 layers]
+      - (000 - PART-SYMBOL)_(SECTION-SYM)_TEXT  [1 layers]
+- (RGB-ROOT)  [2 layers]
+  - (RGB-MAIN)  [2 layers]
+    - (RGB-MAIN)_(COMP)  [2 layers]
+      - (RGB-MAIN)_(COMP)_MAIN_COLOR_1  [2 layers]
+- (SKIP-ROOT)  [2 layers]
+  - (SKIP-MAIN)  [2 layers]
+    - (SKIP-MAIN)_(COMP)  [2 layers]
+      - (SKIP-MAIN)_(COMP)_HATCH_  [1 layers]
+      - (SKIP-MAIN)_(COMP)_TEXT  [1 layers]
+- (WEIGHT-ROOT)  [1 layers]
+  - (WEIGHT-MAIN)  [1 layers]
+    - (WEIGHT-MAIN)_(COMP)  [1 layers]
+      - (WEIGHT-MAIN)_(COMP)_TEXT  [1 layers]
+TA_LAYER_FILTER_TREE loaded. Type TAFILTERTREE to inspect the hierarchy.
+TA:generate_filter_list loaded.
+TA layers: created 1, existing 0, skipped 0, new filters 4.
+TA layers: VP overrides skipped for 1 layers (no active Layout viewport). Run again inside the target viewport to apply VP overrides.
+TA-TEST-PASS: model applies global settings and reports skipped VP overrides
+TA-TEST-PASS: model creates filters despite VP settings
+TA layers: created 0, existing 1, skipped 0, new filters 0.
+TA layers: VP overrides skipped for 1 layers (no active Layout viewport). Run again inside the target viewport to apply VP overrides.
+TA-TEST-PASS: model skips loading a VP-only linetypeRegenerating layout.
+Regenerating layout.
+Regenerating model - caching viewports.
+
+TA layers: created 1, existing 0, skipped 0, new filters 4.
+TA layers: VP overrides skipped for 1 layers (no active Layout viewport). Run again inside the target viewport to apply VP overrides.
+TA-TEST-PASS: paper space without active viewport skips VP overrides
+TA-TEST-PASS: active layout viewport available
+TA layers: created 2, existing 0, skipped 0, new filters 5.
+TA-TEST-PASS: VP RGB/ACI and linetype commands completed without skips
+TA-TEST-PASS: VP override preserves global RGB
+TA-TEST-PASS: exact VP RGB targets active viewport
+TA-TEST-PASS: VP ACI targets active viewport
+TA-TEST-PASS: VP linetype targets active viewport
+TA-TEST-PASS: one U reverses last call
+TA layers: created 1, existing 0, skipped 0, new filters 4.
+TA-TEST-PASS: VP weight preserves global weight and restores inch display units
+TA-TEST-PASS: exact VP lineweight targets active viewport
+TA layers: created 1, existing 0, skipped 0, new filters 4.
+TA layers: created 0, existing 0, skipped 1, new filters 0.
+TA-TEST-PASS: skip preserves both global color and active VP override
+TA-TEST-ALL-PASSED
+
+Command: _.QUIT
+_Y
+Really want to discard all changes to drawing? <N> _Y
+
+Command: 
+.QUIT
+
+Command: 
+**** System Variable Changed ****
+1 of the monitored system variables has changed from the preferred value. Use SYSVARMONITOR command to view changes.

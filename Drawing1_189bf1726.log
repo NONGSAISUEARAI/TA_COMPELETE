@@ -86,3 +86,2177 @@ specify Object
 Command: 
 Command: *Cancel*
 
+Command: VLISP
+Installing the AutoCAD AutoLISP extension. This might take a moment.
+Command: 
+Command: AutoCAD AutoLISP extension has been installed and Visual Studio Code is starting.
+
+AutoGAD MCP: codex-mcp-client � 1 connected.
+
+AutoGAD MCP: codex-mcp-client � 2 connected.
+
+AutoGAD MCP: codex-mcp-client � 2 connected.
+
+AutoGAD MCP: codex-mcp-client � 3 connected.
+
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\Drawing1_1_21763_66a85df8.sv$ ...
+
+Command: 
+Command: 
+AutoGAD MCP: codex-mcp-client � 4 connected.
+Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: _copybase 
+Specify base point: 12 found
+
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\Drawing1_1_21763_66a85df8.sv$ ...
+
+Command: 
+Command: 
+AutoGAD MCP: codex-mcp-client � 4 connected.
+*Cancel*
+
+Command: *Cancel*
+
+Command:  
+Command: 
+Command:  
+TAFILTERTREE: no saved Layer Filter hierarchy was found.
+TA_LAYER_FILTER_TREE loaded. Type TAFILTERTREE to inspect the hierarchy.
+TA:generate_filter_list loaded.
+
+Command: 
+Command:  
+TA layers: Components and settings must be nonempty lists.
+
+Command: 
+Command:  
+
+TA layers: created 252, existing 0, skipped 0, new filters 72.
+TA layers: VP overrides skipped for 98 layers (no active Layout viewport). Run again inside the target viewport to apply VP overrides.
+
+Command: 
+Command: 
+
+
+
+
+
+Command: 
+
+
+
+
+
+Command: 
+
+
+
+
+
+Command: 
+
+
+
+
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: DYEING_LAYER_OBJECT_DYELIST
+
+select block
+1 = USER INPUT LAYER
+2 = 000 - 0_HIDE_OBJ_FRAMING_DEF_SUB
+3 = 000 - 0_HIDE_OBJ_FRAMING_DEF_SUB_1
+4 = 000 - CONCRETE_PRECAST_MAIN_COLOR_1
+5 = 010 - ASPG_FLASHING_MAIN_COLOR_1
+6 = 010 - C10_PANEL_ACCESSORIES_MAIN_COLOR_2
+<1> : *Cancel*
+nil
+
+Command: 
+Command:  
+DYING_OBJECT_LAYER_dyeobjlayer_ loaded. Type DYING_OBJECT_LAYER_dyeobjlayer_; choose Objects, Blocks or Both when selecting.
+
+Command: 
+Command: DYEING_LAYER_OBJECT_DYELIST
+
+select block
+1 = USER INPUT LAYER
+2 = 000 - 0_HIDE_OBJ_FRAMING_DEF_SUB
+3 = 000 - 0_HIDE_OBJ_FRAMING_DEF_SUB_1
+4 = 000 - CONCRETE_PRECAST_MAIN_COLOR_1
+5 = 010 - ASPG_FLASHING_MAIN_COLOR_1
+6 = 010 - C10_PANEL_ACCESSORIES_MAIN_COLOR_2
+<1> : *Cancel*
+nil
+
+Command: 
+Command: DYING_OBJECT_LAYER_DYEOBJLAYER_OBJ2LAYER_
+; User warning: assignment to protected symbol: PROMPT <- "\nChoose number: "
+; User warning: assignment to protected symbol: PROMPT <- "\nRoot filter:\n  1 = (PPLINE-FAMELINE)  (252 layers)\nChoose number: "
+
+Root filter:
+  1 = (PPLINE-FAMELINE)  (252 layers)
+Choose number: 
+
+Command: 
+Command: 
+DYING_OBJECT_LAYER_DYEOBJLAYER_OBJ2LAYER_
+; User warning: assignment to protected symbol: PROMPT <- "\nChoose number: "
+; User warning: assignment to protected symbol: PROMPT <- "\nRoot filter:\n  1 = (PPLINE-FAMELINE)  (252 layers)\nChoose number: "
+
+Root filter:
+  1 = (PPLINE-FAMELINE)  (252 layers)
+Choose number: 1
+; User warning: assignment to protected symbol: PROMPT <- "\nChoose number: "
+; User warning: assignment to protected symbol: PROMPT <- "\nMain group:\n  1 = (FL-OBJECT-SYMBOL)  (252 layers)\nChoose number: "
+
+Main group:
+  1 = (FL-OBJECT-SYMBOL)  (252 layers)
+Choose number: 1
+; User warning: assignment to protected symbol: PROMPT <- "\nChoose number: "
+; User warning: assignment to protected symbol: PROMPT <- "\nComponent:\n  1 = (FL-OBJECT-SYMBOL)_(CALLOUT)  (36 layers)\n  2 = (FL-OBJECT-SYMBOL)_(COULD)  (36 layers)\n  3 = (FL-OBJECT-SYMBOL)_(DIMS)  (36 layers)\n  4 = (FL-OBJECT-SYMBOL)_(GRIDLINE)  (36 layers)\n  5 = (FL-OBJECT-SYMBOL)_(REF-LEVEL)  (36 layers)\n  6 = (FL-OBJECT-SYMBOL)_(STARTPOINT)  (36 layers)\n  7 = (FL-OBJECT-SYMBOL)_(TEXT)  (36 layers)\nChoose number: "
+
+Component:
+  1 = (FL-OBJECT-SYMBOL)_(CALLOUT)  (36 layers)
+  2 = (FL-OBJECT-SYMBOL)_(COULD)  (36 layers)
+  3 = (FL-OBJECT-SYMBOL)_(DIMS)  (36 layers)
+  4 = (FL-OBJECT-SYMBOL)_(GRIDLINE)  (36 layers)
+  5 = (FL-OBJECT-SYMBOL)_(REF-LEVEL)  (36 layers)
+  6 = (FL-OBJECT-SYMBOL)_(STARTPOINT)  (36 layers)
+  7 = (FL-OBJECT-SYMBOL)_(TEXT)  (36 layers)
+Choose number: *Cancel*
+
+TA layers: created 36, existing 0, skipped 252, new filters 10.
+TA layers: VP overrides skipped for 14 layers (no active Layout viewport). Run again inside the target viewport to apply VP overrides.
+Command: 
+Command: 
+
+
+
+
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+
+
+
+
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: DYING_OBJECT_LAYER_DYEOBJLAYER_OBJ2LAYER_
+
+; User warning: assignment to protected symbol: PROMPT <- "\nChoose number <1>: "
+; User warning: assignment to protected symbol: PROMPT <- "\nRoot filter:\n  1 = (PPLINE-FAMELINE)  (288 layers)\nChoose number <1>: "
+
+Root filter:
+  1 = (PPLINE-FAMELINE)  (288 layers)
+Choose number <1>: 
+; User warning: assignment to protected symbol: PROMPT <- "\nChoose number <1>: "
+; User warning: assignment to protected symbol: PROMPT <- "\nMain group:\n  1 = (FL-OBJECT-SYMBOL)  (288 layers)\nChoose number <1>: "
+
+Main group:
+  1 = (FL-OBJECT-SYMBOL)  (288 layers)
+Choose number <1>: 
+; User warning: assignment to protected symbol: PROMPT <- "\nChoose number: "
+; User warning: assignment to protected symbol: PROMPT <- "\nComponent:\n  1 = (FL-OBJECT-SYMBOL)_(CALLOUT)  (36 layers)\n  2 = (FL-OBJECT-SYMBOL)_(COULD)  (36 layers)\n  3 = (FL-OBJECT-SYMBOL)_(DIMS)  (36 layers)\n  4 = (FL-OBJECT-SYMBOL)_(GRIDLINE)  (36 layers)\n  5 = (FL-OBJECT-SYMBOL)_(OBJECT)  (36 layers)\n  6 = (FL-OBJECT-SYMBOL)_(REF-LEVEL)  (36 layers)\n  7 = (FL-OBJECT-SYMBOL)_(STARTPOINT)  (36 layers)\n  8 = (FL-OBJECT-SYMBOL)_(TEXT)  (36 layers)\nChoose number: "
+
+Component:
+  1 = (FL-OBJECT-SYMBOL)_(CALLOUT)  (36 layers)
+  2 = (FL-OBJECT-SYMBOL)_(COULD)  (36 layers)
+  3 = (FL-OBJECT-SYMBOL)_(DIMS)  (36 layers)
+  4 = (FL-OBJECT-SYMBOL)_(GRIDLINE)  (36 layers)
+  5 = (FL-OBJECT-SYMBOL)_(OBJECT)  (36 layers)
+  6 = (FL-OBJECT-SYMBOL)_(REF-LEVEL)  (36 layers)
+  7 = (FL-OBJECT-SYMBOL)_(STARTPOINT)  (36 layers)
+  8 = (FL-OBJECT-SYMBOL)_(TEXT)  (36 layers)
+Choose number: 5
+
+Selected filter: (PPLINE-FAMELINE) > (FL-OBJECT-SYMBOL) > (FL-OBJECT-SYMBOL)_(OBJECT)
+Member layers:
+       L1 = (FL-OBJECT-SYMBOL)_(OBJECT)_CUT_COLOR_1
+       L2 = (FL-OBJECT-SYMBOL)_(OBJECT)_CUT_COLOR_2
+       L3 = (FL-OBJECT-SYMBOL)_(OBJECT)_CUT_COLOR_251
+       L4 = (FL-OBJECT-SYMBOL)_(OBJECT)_CUT_COLOR_3
+       L5 = (FL-OBJECT-SYMBOL)_(OBJECT)_CUT_COLOR_4
+       L6 = (FL-OBJECT-SYMBOL)_(OBJECT)_CUT_COLOR_5
+       L7 = (FL-OBJECT-SYMBOL)_(OBJECT)_CUT_COLOR_6
+       L8 = (FL-OBJECT-SYMBOL)_(OBJECT)_CUT_COLOR_7
+       L9 = (FL-OBJECT-SYMBOL)_(OBJECT)_CUT_COLOR_8
+       L10 = (FL-OBJECT-SYMBOL)_(OBJECT)_CUT_COLOR_9
+       L11 = (FL-OBJECT-SYMBOL)_(OBJECT)_DEF_SUB
+       L12 = (FL-OBJECT-SYMBOL)_(OBJECT)_HATCH_
+       L13 = (FL-OBJECT-SYMBOL)_(OBJECT)_HIDDEN_
+       L14 = (FL-OBJECT-SYMBOL)_(OBJECT)_MAIN_COLOR_1
+       L15 = (FL-OBJECT-SYMBOL)_(OBJECT)_MAIN_COLOR_2
+       L16 = (FL-OBJECT-SYMBOL)_(OBJECT)_MAIN_COLOR_251
+       L17 = (FL-OBJECT-SYMBOL)_(OBJECT)_MAIN_COLOR_3
+       L18 = (FL-OBJECT-SYMBOL)_(OBJECT)_MAIN_COLOR_4
+       L19 = (FL-OBJECT-SYMBOL)_(OBJECT)_MAIN_COLOR_5
+       L20 = (FL-OBJECT-SYMBOL)_(OBJECT)_MAIN_COLOR_6
+       L21 = (FL-OBJECT-SYMBOL)_(OBJECT)_MAIN_COLOR_7
+       L22 = (FL-OBJECT-SYMBOL)_(OBJECT)_MAIN_COLOR_8
+       L23 = (FL-OBJECT-SYMBOL)_(OBJECT)_MAIN_COLOR_9
+       L24 = (FL-OBJECT-SYMBOL)_(OBJECT)_SUB_COLOR_1
+       L25 = (FL-OBJECT-SYMBOL)_(OBJECT)_SUB_COLOR_2
+       L26 = (FL-OBJECT-SYMBOL)_(OBJECT)_SUB_COLOR_251
+       L27 = (FL-OBJECT-SYMBOL)_(OBJECT)_SUB_COLOR_3
+       L28 = (FL-OBJECT-SYMBOL)_(OBJECT)_SUB_COLOR_4
+       L29 = (FL-OBJECT-SYMBOL)_(OBJECT)_SUB_COLOR_5
+       L30 = (FL-OBJECT-SYMBOL)_(OBJECT)_SUB_COLOR_6
+       L31 = (FL-OBJECT-SYMBOL)_(OBJECT)_SUB_COLOR_7
+       L32 = (FL-OBJECT-SYMBOL)_(OBJECT)_SUB_COLOR_8
+       L33 = (FL-OBJECT-SYMBOL)_(OBJECT)_SUB_COLOR_9
+       L34 = (FL-OBJECT-SYMBOL)_(OBJECT)_SYMBOL_
+       L35 = (FL-OBJECT-SYMBOL)_(OBJECT)_TEXT
+       L36 = (FL-OBJECT-SYMBOL)_(OBJECT)_WIPEOUT_
+Role [Auto/Main/Sub/Cut/Text/Hidden/Symbol/DefSub] <Auto>: 
+
+Selection [Objects/Blocks/Both] <Both>: 
+
+Select objects or block references to dye: 12 found
+
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "HATCH"
+; User warning: assignment to protected symbol: TYPE <- "HATCH"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "ARC"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "LINE"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "HATCH"
+; User warning: assignment to protected symbol: TYPE <- "HATCH"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "CIRCLE"
+; User warning: assignment to protected symbol: TYPE <- "CIRCLE"
+; User warning: assignment to protected symbol: TYPE <- "CIRCLE"
+; User warning: assignment to protected symbol: TYPE <- "CIRCLE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "POINT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "WIPEOUT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+; User warning: assignment to protected symbol: TYPE <- "INSERT"
+Regenerating model.
+
+Command: 
+TADYE2: changed 746, skipped 17.
+  no AUTO role for POINT
+Block definitions are shared by all references. UNDO reverses this command.
+
+Command: 
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: _SelectSimilar 
+Command: *Cancel*
+
+Command: 
+Command: C
+CIRCLE 
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: 
+Specify radius of circle or [Diameter]: *Cancel*
+
+Command: 
+Command: CC
+COPY 1 found
+
+Current settings:  Copy mode = Multiple
+Specify base point or [Displacement/mOde] <Displacement>: 
+Specify second point or [Array] <use first point as displacement>: 
+Specify second point or [Array/Exit/Undo] <Exit>: *Cancel*
+
+Command: 
+Command: RESETBLOCK
+1 block reset.
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: X
+EXPLODE 12 found
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: DYING_OBJECT_LAYER_DYEOBJLAYER_OBJ2LAYER_
+; User warning: assignment to protected symbol: PROMPT <- "\nChoose number <1>: "
+; User warning: assignment to protected symbol: PROMPT <- "\nRoot filter:\n  1 = (PPLINE-FAMELINE)  (288 layers)\nChoose number <1>: "
+
+Root filter:
+  1 = (PPLINE-FAMELINE)  (288 layers)
+Choose number <1>: 
+; User warning: assignment to protected symbol: PROMPT <- "\nChoose number <1>: "
+; User warning: assignment to protected symbol: PROMPT <- "\nMain group:\n  1 = (FL-OBJECT-SYMBOL)  (288 layers)\nChoose number <1>: "
+
+Main group:
+  1 = (FL-OBJECT-SYMBOL)  (288 layers)
+Choose number <1>: 
+; User warning: assignment to protected symbol: PROMPT <- "\nChoose number <5>: "
+; User warning: assignment to protected symbol: PROMPT <- "\nComponent:\n  1 = (FL-OBJECT-SYMBOL)_(CALLOUT)  (36 layers)\n  2 = (FL-OBJECT-SYMBOL)_(COULD)  (36 layers)\n  3 = (FL-OBJECT-SYMBOL)_(DIMS)  (36 layers)\n  4 = (FL-OBJECT-SYMBOL)_(GRIDLINE)  (36 layers)\n  5 = (FL-OBJECT-SYMBOL)_(OBJECT)  (36 layers)\n  6 = (FL-OBJECT-SYMBOL)_(REF-LEVEL)  (36 layers)\n  7 = (FL-OBJECT-SYMBOL)_(STARTPOINT)  (36 layers)\n  8 = (FL-OBJECT-SYMBOL)_(TEXT)  (36 layers)\nChoose number <5>: "
+
+Component:
+  1 = (FL-OBJECT-SYMBOL)_(CALLOUT)  (36 layers)
+  2 = (FL-OBJECT-SYMBOL)_(COULD)  (36 layers)
+  3 = (FL-OBJECT-SYMBOL)_(DIMS)  (36 layers)
+  4 = (FL-OBJECT-SYMBOL)_(GRIDLINE)  (36 layers)
+  5 = (FL-OBJECT-SYMBOL)_(OBJECT)  (36 layers)
+  6 = (FL-OBJECT-SYMBOL)_(REF-LEVEL)  (36 layers)
+  7 = (FL-OBJECT-SYMBOL)_(STARTPOINT)  (36 layers)
+  8 = (FL-OBJECT-SYMBOL)_(TEXT)  (36 layers)
+Choose number <5>: 
+
+Selected filter: (PPLINE-FAMELINE) > (FL-OBJECT-SYMBOL) > (FL-OBJECT-SYMBOL)_(OBJECT)
+Member layers:
+       L1 = (FL-OBJECT-SYMBOL)_(OBJECT)_CUT_COLOR_1
+       L2 = (FL-OBJECT-SYMBOL)_(OBJECT)_CUT_COLOR_2
+       L3 = (FL-OBJECT-SYMBOL)_(OBJECT)_CUT_COLOR_251
+       L4 = (FL-OBJECT-SYMBOL)_(OBJECT)_CUT_COLOR_3
+       L5 = (FL-OBJECT-SYMBOL)_(OBJECT)_CUT_COLOR_4
+       L6 = (FL-OBJECT-SYMBOL)_(OBJECT)_CUT_COLOR_5
+       L7 = (FL-OBJECT-SYMBOL)_(OBJECT)_CUT_COLOR_6
+       L8 = (FL-OBJECT-SYMBOL)_(OBJECT)_CUT_COLOR_7
+       L9 = (FL-OBJECT-SYMBOL)_(OBJECT)_CUT_COLOR_8
+       L10 = (FL-OBJECT-SYMBOL)_(OBJECT)_CUT_COLOR_9
+       L11 = (FL-OBJECT-SYMBOL)_(OBJECT)_DEF_SUB
+       L12 = (FL-OBJECT-SYMBOL)_(OBJECT)_HATCH_
+       L13 = (FL-OBJECT-SYMBOL)_(OBJECT)_HIDDEN_
+       L14 = (FL-OBJECT-SYMBOL)_(OBJECT)_MAIN_COLOR_1
+       L15 = (FL-OBJECT-SYMBOL)_(OBJECT)_MAIN_COLOR_2
+       L16 = (FL-OBJECT-SYMBOL)_(OBJECT)_MAIN_COLOR_251
+       L17 = (FL-OBJECT-SYMBOL)_(OBJECT)_MAIN_COLOR_3
+       L18 = (FL-OBJECT-SYMBOL)_(OBJECT)_MAIN_COLOR_4
+       L19 = (FL-OBJECT-SYMBOL)_(OBJECT)_MAIN_COLOR_5
+       L20 = (FL-OBJECT-SYMBOL)_(OBJECT)_MAIN_COLOR_6
+       L21 = (FL-OBJECT-SYMBOL)_(OBJECT)_MAIN_COLOR_7
+       L22 = (FL-OBJECT-SYMBOL)_(OBJECT)_MAIN_COLOR_8
+       L23 = (FL-OBJECT-SYMBOL)_(OBJECT)_MAIN_COLOR_9
+       L24 = (FL-OBJECT-SYMBOL)_(OBJECT)_SUB_COLOR_1
+       L25 = (FL-OBJECT-SYMBOL)_(OBJECT)_SUB_COLOR_2
+       L26 = (FL-OBJECT-SYMBOL)_(OBJECT)_SUB_COLOR_251
+       L27 = (FL-OBJECT-SYMBOL)_(OBJECT)_SUB_COLOR_3
+       L28 = (FL-OBJECT-SYMBOL)_(OBJECT)_SUB_COLOR_4
+       L29 = (FL-OBJECT-SYMBOL)_(OBJECT)_SUB_COLOR_5
+       L30 = (FL-OBJECT-SYMBOL)_(OBJECT)_SUB_COLOR_6
+       L31 = (FL-OBJECT-SYMBOL)_(OBJECT)_SUB_COLOR_7
+       L32 = (FL-OBJECT-SYMBOL)_(OBJECT)_SUB_COLOR_8
+       L33 = (FL-OBJECT-SYMBOL)_(OBJECT)_SUB_COLOR_9
+       L34 = (FL-OBJECT-SYMBOL)_(OBJECT)_SYMBOL_
+       L35 = (FL-OBJECT-SYMBOL)_(OBJECT)_TEXT
+       L36 = (FL-OBJECT-SYMBOL)_(OBJECT)_WIPEOUT_
+Role [Auto/Main/Sub/Cut/Text/Hidden/Symbol/DefSub] <Auto>: 
+
+Selection [Objects/Blocks/Both] <Both>: 
+
+Select objects or block references to dye: 48 found
+
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+; User warning: assignment to protected symbol: TYPE <- "LWPOLYLINE"
+Regenerating model.
+
+Command: 
+TADYE2: changed 48, skipped 0.
+Block definitions are shared by all references. UNDO reverses this command.
+
+Command: 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command:  <Selection Cycling on> 
+Command: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: _copybase 
+Specify base point: 48 found
+
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\Drawing1_1_21763_66a85df8.sv$ ...
+
+Command: 
+Command: 
+Command: 
+Command: 
+Command: _pasteblock Duplicate definition of block CEN1  ignored.
+Duplicate definition of block END  ignored.
+Duplicate definition of block PZG35-25  ignored.
+Duplicate definition of block PZG35-22  ignored.
+Duplicate definition of block PZG35-19  ignored.
+Duplicate definition of block PZG35-16  ignored.
+Duplicate definition of block PZG35-13  ignored.
+Duplicate definition of block PZG35-9D5  ignored.
+Duplicate definition of block PZG35  ignored.
+Duplicate definition of block _Oblique  ignored.
+Duplicate definition of block A$C57452C2B  ignored.
+Duplicate definition of block _Origin  ignored.
+Duplicate definition of block 000_ASPG_TYP_FILES_20260218-010703_FRAME_EXTR_HONLIZONTAL  ignored.
+Duplicate definition of block 000_ASPG_TYP_FILES_LOUVER_WITH_C-C_FRAME_DYN_VIEW  ignored.
+Duplicate definition of block A$Cb3d6a647  ignored.
+Duplicate definition of block 000_ASPG_TYP_FILES_BK_FOR_ASPG_LOUVERS_SIDE_VIEW  ignored.
+Duplicate definition of block A$C6d2a724f  ignored.
+Specify insertion point: 
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: 
+Command: _-bedit Regenerating model.
+
+Command: 
+Command: 
+Command: _ai_selall Selecting objects...done.
+
+Command: X
+EXPLODE 28 found
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _ai_selall Selecting objects...done.
+
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _BCLOSE 
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: *Cancel*
+
+Command: 
+Command: 
+Command: _BCLOSE Regenerating model.
+
+Command: 
+Command: 
+Command: X
+EXPLODE 1 found
+
+Command: Specify opposite corner or [Fence/WPolygon/CPolygon]: 
+Command: 
+Command: 
+Command: _copybase 
+Specify base point: 112 found
+
+Command:  COPYBASE
+
+Specify base point: *Cancel*
+
+Command: 
+Command: 
+Command: _copybase 
+Specify base point: 112 found
+
+Command: *Cancel*
+
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: 
+Automatic save to C:\Users\tawan.t\AppData\Local\Temp\Drawing1_1_21763_66a85df8.sv$ ...
+
+Command: 
+Command: 
+Command: 
+Command: *Cancel*
+
+Command: *Cancel*
+
+Command: _quit 
+Command: 

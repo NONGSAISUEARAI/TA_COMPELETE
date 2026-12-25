@@ -1,10 +1,11 @@
 ;;; TA_GENERATE_FILTER_LIST.lsp -- AutoCAD / AutoCAD Core Console
 ;;; (TA:generate_filter_list root main components settings skip-existing)
 ;;; skip-existing: T skips existing layers entirely; NIL updates them.
-;;; Row: (suffix color linetype vp-color vp-linetype)
+;;; Row: (suffix color linetype vp-color vp-linetype lineweight vp-lineweight)
 ;;; Color: ACI 1..255 or (R G B), each channel an integer 0..255.
+;;; Optional lineweights: standard AutoCAD values in millimeters, e.g. 0.25.
 ;;; NIL / omitted property leaves the existing property unchanged.
-;;; New layers start with ACI 7 and Continuous. No lineweight is assigned.
+;;; New layers start with ACI 7, Continuous and the default lineweight.
 ;;; Root is a filter only; layer names are (main)_(component)_suffix.
 ;;; CUT/MAIN/SUB_COLOR_n share the corresponding *_COLOR_1 role filter.
 ;;; VP overrides apply in the active floating layout viewport. Outside one,
@@ -60,46 +61,46 @@
 
     (setq TA:layer-settings-preset
       (list
-        ;     Suffix           ACI   Linetype        VP ACI  VP Linetype
-        (list "CUT_COLOR_1"     1     "Continuous"   1       "Continuous")
-        (list "CUT_COLOR_2"     2     "Continuous"   2       "Continuous")
-        (list "CUT_COLOR_3"     3     "Continuous"   3       "Continuous")
-        (list "CUT_COLOR_4"     4     "Continuous"   4       "Continuous")
-        (list "CUT_COLOR_5"     5     "Continuous"   5       "Continuous")
-        (list "CUT_COLOR_6"     6     "Continuous"   6       "Continuous")
-        (list "CUT_COLOR_7"     7     "Continuous"   7       "Continuous")
-        (list "CUT_COLOR_8"     8     "Continuous"   8       "Continuous")
-        (list "CUT_COLOR_9"     9     "Continuous"   9       "Continuous")
-        (list "CUT_COLOR_251"   251   "Continuous"   251     "Continuous")
+        ;     Suffix           ACI   Linetype        VP ACI  VP Linetype   LW (mm)  VP LW (mm)
+        (list "CUT_COLOR_1"     1     "Continuous"   1       "Continuous"  nil  nil)
+        (list "CUT_COLOR_2"     2     "Continuous"   2       "Continuous"  nil  nil)
+        (list "CUT_COLOR_3"     3     "Continuous"   3       "Continuous"  nil  nil)
+        (list "CUT_COLOR_4"     4     "Continuous"   4       "Continuous"  nil  nil)
+        (list "CUT_COLOR_5"     5     "Continuous"   5       "Continuous"  nil  nil)
+        (list "CUT_COLOR_6"     6     "Continuous"   6       "Continuous"  nil  nil)
+        (list "CUT_COLOR_7"     7     "Continuous"   7       "Continuous"  nil  nil)
+        (list "CUT_COLOR_8"     8     "Continuous"   8       "Continuous"  nil  nil)
+        (list "CUT_COLOR_9"     9     "Continuous"   9       "Continuous"  nil  nil)
+        (list "CUT_COLOR_251"   251   "Continuous"   251     "Continuous"  nil  nil)
 
-        (list "MAIN_COLOR_1"    1     "Continuous"   1       "Continuous")
-        (list "MAIN_COLOR_2"    2     "Continuous"   2       "Continuous")
-        (list "MAIN_COLOR_3"    3     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_4"    4     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_5"    5     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_6"    6     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_7"    7     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_8"    8     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_9"    9     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_251"  251   "Continuous"   nil     nil)
+        (list "MAIN_COLOR_1"    1     "Continuous"   1       "Continuous"  nil  nil)
+        (list "MAIN_COLOR_2"    2     "Continuous"   2       "Continuous"  nil  nil)
+        (list "MAIN_COLOR_3"    3     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_4"    4     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_5"    5     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_6"    6     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_7"    7     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_8"    8     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_9"    9     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_251"  251   "Continuous"   nil     nil  nil  nil)
 
-        (list "SUB_COLOR_1"     1     "Continuous"   nil     nil)
-        (list "SUB_COLOR_2"     2     "Continuous"   nil     nil)
-        (list "SUB_COLOR_3"     3     "Continuous"   nil     nil)
-        (list "SUB_COLOR_4"     4     "Continuous"   nil     nil)
-        (list "SUB_COLOR_5"     5     "Continuous"   nil     nil)
-        (list "SUB_COLOR_6"     6     "Continuous"   nil     nil)
-        (list "SUB_COLOR_7"     7     "Continuous"   nil     nil)
-        (list "SUB_COLOR_8"     8     "Continuous"   nil     nil)
-        (list "SUB_COLOR_9"     9     "Continuous"   nil     nil)
-        (list "SUB_COLOR_251"   251   "Continuous"   nil     nil)
+        (list "SUB_COLOR_1"     1     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_2"     2     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_3"     3     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_4"     4     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_5"     5     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_6"     6     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_7"     7     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_8"     8     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_9"     9     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_251"   251   "Continuous"   nil     nil  nil  nil)
 
-        (list "HATCH_"         251   "Continuous"   nil     nil)
-        (list "WIPEOUT_"       250   "Continuous"   nil     nil)
-        (list "HIDDEN_"        251   "HIDDEN"       251     "HIDDEN")
-        (list "SYMBOL_"        251   "Continuous"   nil     nil)
-        (list "DEF_SUB"        250   "Continuous"   nil     nil)
-        (list "TEXT"           3     "Continuous"   3       "Continuous")
+        (list "HATCH_"         251   "Continuous"   nil     nil  nil  nil)
+        (list "WIPEOUT_"       250   "Continuous"   nil     nil  nil  nil)
+        (list "HIDDEN_"        251   "HIDDEN"       251     "HIDDEN"  nil  nil)
+        (list "SYMBOL_"        251   "Continuous"   nil     nil  nil  nil)
+        (list "DEF_SUB"        250   "Continuous"   nil     nil  nil  nil)
+        (list "TEXT"           3     "Continuous"   3       "Continuous"  nil  nil)
       )
     )
 
@@ -118,6 +119,263 @@
 
     (princ)
   )
+  (defun C:TA:generate_filter_FL-COMMENT1
+    (/ components:FL-COMMENT TA:layer-settings-preset LW-model LW-vp)
+
+    (setq components:FL-COMMENT '("COULD"))
+
+    (setq LW-model 0.50)
+    (setq LW-vp nil)
+
+    (setq TA:layer-settings-preset
+      (list
+        ;     Suffix          RGB                 Linetype      VP RGB              VP Linetype   LW        VP LW
+        (list "CUT_COLOR_1"   (list 255 0 0)       "Continuous"  (list 255 0 0)       "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_2"   (list 255 255 0)     "Continuous"  (list 255 255 0)     "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_3"   (list 0 255 0)       "Continuous"  (list 0 255 0)       "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_4"   (list 0 255 255)     "Continuous"  (list 0 255 255)     "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_5"   (list 0 0 255)       "Continuous"  (list 0 0 255)       "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_6"   (list 255 0 255)     "Continuous"  (list 255 0 255)     "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_7"   (list 255 255 255)   "Continuous"  (list 255 255 255)   "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_8"   (list 128 128 128)   "Continuous"  (list 128 128 128)   "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_9"   (list 192 192 192)   "Continuous"  (list 192 192 192)   "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_251" (list 80 80 80)      "Continuous"  (list 80 80 80)      "Continuous"  LW-model  LW-vp)
+
+        (list "MAIN_COLOR_1"   (list 255 0 0)      "Continuous"  (list 255 0 0)      "Continuous"  LW-model  LW-vp)
+        (list "MAIN_COLOR_2"   (list 255 255 0)    "Continuous"  (list 255 255 0)    "Continuous"  LW-model  LW-vp)
+        (list "MAIN_COLOR_3"   (list 0 255 0)      "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_4"   (list 0 255 255)    "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_5"   (list 0 0 255)      "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_6"   (list 255 0 255)    "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_7"   (list 255 255 255)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_8"   (list 128 128 128)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_9"   (list 192 192 192)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_251" (list 80 80 80)     "Continuous"  nil                 nil           LW-model  LW-vp)
+
+        (list "SUB_COLOR_1"   (list 255 0 0)      "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_2"   (list 255 255 0)    "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_3"   (list 0 255 0)      "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_4"   (list 0 255 255)    "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_5"   (list 0 0 255)      "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_6"   (list 255 0 255)    "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_7"   (list 255 255 255)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_8"   (list 128 128 128)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_9"   (list 192 192 192)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_251" (list 80 80 80)     "Continuous"  nil                 nil           LW-model  LW-vp)
+
+        (list "HATCH_"       (list 80 80 80)     "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "WIPEOUT_"     (list 51 51 51)     "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "HIDDEN_"      (list 80 80 80)     "HIDDEN"      (list 80 80 80)     "HIDDEN"      LW-model  LW-vp)
+        (list "SYMBOL_"      (list 80 80 80)     "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "DEF_SUB"      (list 51 51 51)     "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "TEXT"         (list 0 255 0)      "Continuous"  (list 0 255 0)      "Continuous"  LW-model  LW-vp)
+      )
+    )
+
+    (TA:generate_filter_list
+      "PPLINE-FAMELINE"
+      "FL-OBJECT-SYMBOL"
+      components:FL-COMMENT
+      TA:layer-settings-preset
+      T
+    )
+
+    (princ)
+  )
+  (defun C:TA:generate_filter_FL-COMMENT2
+    (/ components:FL-COMMENT TA:layer-settings-preset LW-model LW-vp)
+
+    (setq components:FL-COMMENT
+      '( "DIMS" "STARTPOINT" )
+    ) 
+
+    (setq LW-model 0.20)
+    (setq LW-vp nil)
+
+    (setq TA:layer-settings-preset
+      (list
+        ;     Suffix          RGB                 Linetype      VP RGB              VP Linetype   LW        VP LW
+        (list "CUT_COLOR_1"   (list 255 0 0)       "Continuous"  (list 255 0 0)       "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_2"   (list 255 255 0)     "Continuous"  (list 255 255 0)     "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_3"   (list 0 255 0)       "Continuous"  (list 0 255 0)       "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_4"   (list 0 255 255)     "Continuous"  (list 0 255 255)     "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_5"   (list 0 0 255)       "Continuous"  (list 0 0 255)       "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_6"   (list 255 0 255)     "Continuous"  (list 255 0 255)     "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_7"   (list 255 255 255)   "Continuous"  (list 255 255 255)   "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_8"   (list 128 128 128)   "Continuous"  (list 128 128 128)   "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_9"   (list 192 192 192)   "Continuous"  (list 192 192 192)   "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_251" (list 80 80 80)      "Continuous"  (list 80 80 80)      "Continuous"  LW-model  LW-vp)
+
+        (list "MAIN_COLOR_1"   (list 255 0 0)      "Continuous"  (list 255 0 0)      "Continuous"  LW-model  LW-vp)
+        (list "MAIN_COLOR_2"   (list 255 255 0)    "Continuous"  (list 255 255 0)    "Continuous"  LW-model  LW-vp)
+        (list "MAIN_COLOR_3"   (list 0 255 0)      "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_4"   (list 0 255 255)    "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_5"   (list 0 0 255)      "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_6"   (list 255 0 255)    "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_7"   (list 255 255 255)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_8"   (list 128 128 128)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_9"   (list 192 192 192)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_251" (list 80 80 80)     "Continuous"  nil                 nil           LW-model  LW-vp)
+
+        (list "SUB_COLOR_1"   (list 255 0 0)      "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_2"   (list 255 255 0)    "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_3"   (list 0 255 0)      "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_4"   (list 0 255 255)    "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_5"   (list 0 0 255)      "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_6"   (list 255 0 255)    "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_7"   (list 255 255 255)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_8"   (list 128 128 128)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_9"   (list 192 192 192)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_251" (list 80 80 80)     "Continuous"  nil                 nil           LW-model  LW-vp)
+
+        (list "HATCH_"       (list 80 80 80)     "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "WIPEOUT_"     (list 51 51 51)     "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "HIDDEN_"      (list 80 80 80)     "HIDDEN"      (list 80 80 80)     "HIDDEN"      LW-model  LW-vp)
+        (list "SYMBOL_"      (list 80 80 80)     "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "DEF_SUB"      (list 51 51 51)     "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "TEXT"         (list 0 255 0)      "Continuous"  (list 0 255 0)      "Continuous"  LW-model  LW-vp)
+      )
+    )
+    
+    (TA:generate_filter_list
+      "PPLINE-FAMELINE"
+      "FL-OBJECT-SYMBOL"
+      components:FL-COMMENT
+      TA:layer-settings-preset
+      nil
+    )
+
+    (princ)
+  )
+  (defun C:TA:generate_filter_FL-COMMENT3
+    (/ components:FL-COMMENT TA:layer-settings-preset LW-model LW-vp)
+
+    (setq components:FL-COMMENT '("TEXT" "CALLOUT" "GRIDLINE" "REF-LEVEL" "STARTPOINT") ) 
+
+    (setq LW-model nil)
+    (setq LW-vp nil)
+
+    (setq TA:layer-settings-preset
+      (list
+        ;     Suffix          RGB                 Linetype      VP RGB              VP Linetype   LW        VP LW
+        (list "CUT_COLOR_1"   (list 255 0 0)       "Continuous"  (list 255 0 0)       "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_2"   (list 255 255 0)     "Continuous"  (list 255 255 0)     "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_3"   (list 0 255 0)       "Continuous"  (list 0 255 0)       "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_4"   (list 0 255 255)     "Continuous"  (list 0 255 255)     "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_5"   (list 0 0 255)       "Continuous"  (list 0 0 255)       "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_6"   (list 255 0 255)     "Continuous"  (list 255 0 255)     "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_7"   (list 255 255 255)   "Continuous"  (list 255 255 255)   "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_8"   (list 128 128 128)   "Continuous"  (list 128 128 128)   "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_9"   (list 192 192 192)   "Continuous"  (list 192 192 192)   "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_251" (list 80 80 80)      "Continuous"  (list 80 80 80)      "Continuous"  LW-model  LW-vp)
+
+        (list "MAIN_COLOR_1"   (list 255 0 0)      "Continuous"  (list 255 0 0)      "Continuous"  LW-model  LW-vp)
+        (list "MAIN_COLOR_2"   (list 255 255 0)    "Continuous"  (list 255 255 0)    "Continuous"  LW-model  LW-vp)
+        (list "MAIN_COLOR_3"   (list 0 255 0)      "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_4"   (list 0 255 255)    "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_5"   (list 0 0 255)      "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_6"   (list 255 0 255)    "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_7"   (list 255 255 255)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_8"   (list 128 128 128)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_9"   (list 192 192 192)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_251" (list 80 80 80)     "Continuous"  nil                 nil           LW-model  LW-vp)
+
+        (list "SUB_COLOR_1"   (list 255 0 0)      "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_2"   (list 255 255 0)    "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_3"   (list 0 255 0)      "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_4"   (list 0 255 255)    "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_5"   (list 0 0 255)      "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_6"   (list 255 0 255)    "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_7"   (list 255 255 255)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_8"   (list 128 128 128)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_9"   (list 192 192 192)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_251" (list 80 80 80)     "Continuous"  nil                 nil           LW-model  LW-vp)
+
+        (list "HATCH_"       (list 80 80 80)     "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "WIPEOUT_"     (list 51 51 51)     "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "HIDDEN_"      (list 80 80 80)     "HIDDEN"      (list 80 80 80)     "HIDDEN"      LW-model  LW-vp)
+        (list "SYMBOL_"      (list 80 80 80)     "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "DEF_SUB"      (list 51 51 51)     "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "TEXT"         (list 0 255 0)      "Continuous"  (list 0 255 0)      "Continuous"  LW-model  LW-vp)
+      )
+    )
+
+    (TA:generate_filter_list
+      "PPLINE-FAMELINE"
+      "FL-OBJECT-SYMBOL"
+      components:FL-COMMENT
+      TA:layer-settings-preset
+      T
+    )
+
+    (princ)
+  )
+  (defun C:TA:generate_filter_FL-COMMENT4
+    (/ components:FL-COMMENT TA:layer-settings-preset LW-model LW-vp)
+
+    (setq components:FL-COMMENT
+      '( "OBJECT" )
+    ) 
+
+    (setq LW-model 0.40)
+    (setq LW-vp nil)
+
+    (setq TA:layer-settings-preset
+      (list
+        ;     Suffix          RGB                 Linetype      VP RGB              VP Linetype   LW        VP LW
+        (list "CUT_COLOR_1"   (list 255 0 0)       "Continuous"  (list 255 0 0)       "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_2"   (list 255 255 0)     "Continuous"  (list 255 255 0)     "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_3"   (list 0 255 0)       "Continuous"  (list 0 255 0)       "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_4"   (list 0 255 255)     "Continuous"  (list 0 255 255)     "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_5"   (list 0 0 255)       "Continuous"  (list 0 0 255)       "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_6"   (list 255 0 255)     "Continuous"  (list 255 0 255)     "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_7"   (list 255 255 255)   "Continuous"  (list 255 255 255)   "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_8"   (list 128 128 128)   "Continuous"  (list 128 128 128)   "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_9"   (list 192 192 192)   "Continuous"  (list 192 192 192)   "Continuous"  LW-model  LW-vp)
+        (list "CUT_COLOR_251" (list 80 80 80)      "Continuous"  (list 80 80 80)      "Continuous"  LW-model  LW-vp)
+
+        (list "MAIN_COLOR_1"   (list 255 0 0)      "Continuous"  (list 255 0 0)      "Continuous"  LW-model  LW-vp)
+        (list "MAIN_COLOR_2"   (list 255 255 0)    "Continuous"  (list 255 255 0)    "Continuous"  LW-model  LW-vp)
+        (list "MAIN_COLOR_3"   (list 0 255 0)      "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_4"   (list 0 255 255)    "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_5"   (list 0 0 255)      "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_6"   (list 255 0 255)    "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_7"   (list 255 255 255)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_8"   (list 128 128 128)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_9"   (list 192 192 192)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "MAIN_COLOR_251" (list 80 80 80)     "Continuous"  nil                 nil           LW-model  LW-vp)
+
+        (list "SUB_COLOR_1"   (list 255 0 0)      "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_2"   (list 255 255 0)    "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_3"   (list 0 255 0)      "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_4"   (list 0 255 255)    "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_5"   (list 0 0 255)      "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_6"   (list 255 0 255)    "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_7"   (list 255 255 255)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_8"   (list 128 128 128)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_9"   (list 192 192 192)  "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "SUB_COLOR_251" (list 80 80 80)     "Continuous"  nil                 nil           LW-model  LW-vp)
+
+        (list "HATCH_"       (list 80 80 80)     "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "WIPEOUT_"     (list 51 51 51)     "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "HIDDEN_"      (list 80 80 80)     "HIDDEN"      (list 80 80 80)     "HIDDEN"      LW-model  LW-vp)
+        (list "SYMBOL_"      (list 80 80 80)     "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "DEF_SUB"      (list 51 51 51)     "Continuous"  nil                 nil           LW-model  LW-vp)
+        (list "TEXT"         (list 0 255 0)      "Continuous"  (list 0 255 0)      "Continuous"  LW-model  LW-vp)
+      )
+    )
+
+    (TA:generate_filter_list
+      "PPLINE-FAMELINE"
+      "FL-OBJECT-SYMBOL"
+      components:FL-COMMENT
+      TA:layer-settings-preset
+      T
+    )
+
+    (princ)
+  )
+
   (defun C:TA:generate_filter_FL-SYMBOL (/ components:FL-APSG TA:layer-settings-preset)
     (setq components:FL-SYMBOL
       '(
@@ -138,46 +396,46 @@
 
     (setq TA:layer-settings-preset
       (list
-        ;     Suffix           ACI   Linetype        VP ACI  VP Linetype
-        (list "CUT_COLOR_1"     1     "Continuous"   1       "Continuous")
-        (list "CUT_COLOR_2"     2     "Continuous"   2       "Continuous")
-        (list "CUT_COLOR_3"     3     "Continuous"   3       "Continuous")
-        (list "CUT_COLOR_4"     4     "Continuous"   4       "Continuous")
-        (list "CUT_COLOR_5"     5     "Continuous"   5       "Continuous")
-        (list "CUT_COLOR_6"     6     "Continuous"   6       "Continuous")
-        (list "CUT_COLOR_7"     7     "Continuous"   7       "Continuous")
-        (list "CUT_COLOR_8"     8     "Continuous"   8       "Continuous")
-        (list "CUT_COLOR_9"     9     "Continuous"   9       "Continuous")
-        (list "CUT_COLOR_251"   251   "Continuous"   251     "Continuous")
+        ;     Suffix           ACI   Linetype        VP ACI  VP Linetype   LW (mm)  VP LW (mm)
+        (list "CUT_COLOR_1"     1     "Continuous"   1       "Continuous"  nil  nil)
+        (list "CUT_COLOR_2"     2     "Continuous"   2       "Continuous"  nil  nil)
+        (list "CUT_COLOR_3"     3     "Continuous"   3       "Continuous"  nil  nil)
+        (list "CUT_COLOR_4"     4     "Continuous"   4       "Continuous"  nil  nil)
+        (list "CUT_COLOR_5"     5     "Continuous"   5       "Continuous"  nil  nil)
+        (list "CUT_COLOR_6"     6     "Continuous"   6       "Continuous"  nil  nil)
+        (list "CUT_COLOR_7"     7     "Continuous"   7       "Continuous"  nil  nil)
+        (list "CUT_COLOR_8"     8     "Continuous"   8       "Continuous"  nil  nil)
+        (list "CUT_COLOR_9"     9     "Continuous"   9       "Continuous"  nil  nil)
+        (list "CUT_COLOR_251"   251   "Continuous"   251     "Continuous"  nil  nil)
 
-        (list "MAIN_COLOR_1"    1     "Continuous"   1       "Continuous")
-        (list "MAIN_COLOR_2"    2     "Continuous"   2       "Continuous")
-        (list "MAIN_COLOR_3"    3     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_4"    4     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_5"    5     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_6"    6     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_7"    7     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_8"    8     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_9"    9     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_251"  251   "Continuous"   nil     nil)
+        (list "MAIN_COLOR_1"    1     "Continuous"   1       "Continuous"  nil  nil)
+        (list "MAIN_COLOR_2"    2     "Continuous"   2       "Continuous"  nil  nil)
+        (list "MAIN_COLOR_3"    3     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_4"    4     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_5"    5     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_6"    6     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_7"    7     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_8"    8     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_9"    9     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_251"  251   "Continuous"   nil     nil  nil  nil)
 
-        (list "SUB_COLOR_1"     1     "Continuous"   nil     nil)
-        (list "SUB_COLOR_2"     2     "Continuous"   nil     nil)
-        (list "SUB_COLOR_3"     3     "Continuous"   nil     nil)
-        (list "SUB_COLOR_4"     4     "Continuous"   nil     nil)
-        (list "SUB_COLOR_5"     5     "Continuous"   nil     nil)
-        (list "SUB_COLOR_6"     6     "Continuous"   nil     nil)
-        (list "SUB_COLOR_7"     7     "Continuous"   nil     nil)
-        (list "SUB_COLOR_8"     8     "Continuous"   nil     nil)
-        (list "SUB_COLOR_9"     9     "Continuous"   nil     nil)
-        (list "SUB_COLOR_251"   251   "Continuous"   nil     nil)
+        (list "SUB_COLOR_1"     1     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_2"     2     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_3"     3     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_4"     4     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_5"     5     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_6"     6     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_7"     7     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_8"     8     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_9"     9     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_251"   251   "Continuous"   nil     nil  nil  nil)
 
-        (list "HATCH_"         251   "Continuous"   nil     nil)
-        (list "WIPEOUT_"       250   "Continuous"   nil     nil)
-        (list "HIDDEN_"        251   "HIDDEN"       251     "HIDDEN")
-        (list "SYMBOL_"        251   "Continuous"   nil     nil)
-        (list "DEF_SUB"        250   "Continuous"   nil     nil)
-        (list "TEXT"           3     "Continuous"   3       "Continuous")
+        (list "HATCH_"         251   "Continuous"   nil     nil  nil  nil)
+        (list "WIPEOUT_"       250   "Continuous"   nil     nil  nil  nil)
+        (list "HIDDEN_"        251   "HIDDEN"       251     "HIDDEN"  nil  nil)
+        (list "SYMBOL_"        251   "Continuous"   nil     nil  nil  nil)
+        (list "DEF_SUB"        250   "Continuous"   nil     nil  nil  nil)
+        (list "TEXT"           3     "Continuous"   3       "Continuous"  nil  nil)
       )
     )
 
@@ -207,46 +465,46 @@
 
     (setq TA:layer-settings-preset
       (list
-        ;     Suffix           ACI   Linetype        VP ACI  VP Linetype
-        (list "CUT_COLOR_1"     1     "Continuous"   1       "Continuous")
-        (list "CUT_COLOR_2"     2     "Continuous"   2       "Continuous")
-        (list "CUT_COLOR_3"     3     "Continuous"   3       "Continuous")
-        (list "CUT_COLOR_4"     4     "Continuous"   4       "Continuous")
-        (list "CUT_COLOR_5"     5     "Continuous"   5       "Continuous")
-        (list "CUT_COLOR_6"     6     "Continuous"   6       "Continuous")
-        (list "CUT_COLOR_7"     7     "Continuous"   7       "Continuous")
-        (list "CUT_COLOR_8"     8     "Continuous"   8       "Continuous")
-        (list "CUT_COLOR_9"     9     "Continuous"   9       "Continuous")
-        (list "CUT_COLOR_251"   251   "Continuous"   251     "Continuous")
+        ;     Suffix           ACI   Linetype        VP ACI  VP Linetype   LW (mm)  VP LW (mm)
+        (list "CUT_COLOR_1"     1     "Continuous"   1       "Continuous"  nil  nil)
+        (list "CUT_COLOR_2"     2     "Continuous"   2       "Continuous"  nil  nil)
+        (list "CUT_COLOR_3"     3     "Continuous"   3       "Continuous"  nil  nil)
+        (list "CUT_COLOR_4"     4     "Continuous"   4       "Continuous"  nil  nil)
+        (list "CUT_COLOR_5"     5     "Continuous"   5       "Continuous"  nil  nil)
+        (list "CUT_COLOR_6"     6     "Continuous"   6       "Continuous"  nil  nil)
+        (list "CUT_COLOR_7"     7     "Continuous"   7       "Continuous"  nil  nil)
+        (list "CUT_COLOR_8"     8     "Continuous"   8       "Continuous"  nil  nil)
+        (list "CUT_COLOR_9"     9     "Continuous"   9       "Continuous"  nil  nil)
+        (list "CUT_COLOR_251"   251   "Continuous"   251     "Continuous"  nil  nil)
 
-        (list "MAIN_COLOR_1"    1     "Continuous"   1       "Continuous")
-        (list "MAIN_COLOR_2"    2     "Continuous"   2       "Continuous")
-        (list "MAIN_COLOR_3"    3     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_4"    4     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_5"    5     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_6"    6     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_7"    7     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_8"    8     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_9"    9     "Continuous"   nil     nil)
-        (list "MAIN_COLOR_251"  251   "Continuous"   nil     nil)
+        (list "MAIN_COLOR_1"    1     "Continuous"   1       "Continuous"  nil  nil)
+        (list "MAIN_COLOR_2"    2     "Continuous"   2       "Continuous"  nil  nil)
+        (list "MAIN_COLOR_3"    3     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_4"    4     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_5"    5     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_6"    6     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_7"    7     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_8"    8     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_9"    9     "Continuous"   nil     nil  nil  nil)
+        (list "MAIN_COLOR_251"  251   "Continuous"   nil     nil  nil  nil)
 
-        (list "SUB_COLOR_1"     1     "Continuous"   nil     nil)
-        (list "SUB_COLOR_2"     2     "Continuous"   nil     nil)
-        (list "SUB_COLOR_3"     3     "Continuous"   nil     nil)
-        (list "SUB_COLOR_4"     4     "Continuous"   nil     nil)
-        (list "SUB_COLOR_5"     5     "Continuous"   nil     nil)
-        (list "SUB_COLOR_6"     6     "Continuous"   nil     nil)
-        (list "SUB_COLOR_7"     7     "Continuous"   nil     nil)
-        (list "SUB_COLOR_8"     8     "Continuous"   nil     nil)
-        (list "SUB_COLOR_9"     9     "Continuous"   nil     nil)
-        (list "SUB_COLOR_251"   251   "Continuous"   nil     nil)
+        (list "SUB_COLOR_1"     1     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_2"     2     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_3"     3     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_4"     4     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_5"     5     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_6"     6     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_7"     7     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_8"     8     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_9"     9     "Continuous"   nil     nil  nil  nil)
+        (list "SUB_COLOR_251"   251   "Continuous"   nil     nil  nil  nil)
 
-        (list "HATCH_"         251   "Continuous"   nil     nil)
-        (list "WIPEOUT_"       250   "Continuous"   nil     nil)
-        (list "HIDDEN_"        251   "HIDDEN"       251     "HIDDEN")
-        (list "SYMBOL_"        251   "Continuous"   nil     nil)
-        (list "DEF_SUB"        250   "Continuous"   nil     nil)
-        (list "TEXT"           3     "Continuous"   3       "Continuous")
+        (list "HATCH_"         251   "Continuous"   nil     nil  nil  nil)
+        (list "WIPEOUT_"       250   "Continuous"   nil     nil  nil  nil)
+        (list "HIDDEN_"        251   "HIDDEN"       251     "HIDDEN"  nil  nil)
+        (list "SYMBOL_"        251   "Continuous"   nil     nil  nil  nil)
+        (list "DEF_SUB"        250   "Continuous"   nil     nil  nil  nil)
+        (list "TEXT"           3     "Continuous"   3       "Continuous"  nil  nil)
       )
     )
 
@@ -263,7 +521,58 @@
   )
 
 ;
+;COMMENT_FUNC
+  (defun c:Comment_CMDIM ()
+    ;selection_set_for_fillter_blk_name
+      (if  ;pre_select_ssget_or_post_select_ssget
+        (=
+          (setq ss_pre_filter_set_xx_ (ssget "i"
+                                        (list 
+                                          (cons 0 "DIMENSION") ;type of object
+                                          ;(cons 1 "[1-9],[1-9]#,1##,200")    ;text value 1-200
+                                          ;(cons 8 "000-GRID_LINE_DYN_V3")     ;kind of layer
+                                          ;(cons 2 "000-GRID_LINE_DYN_V3")     ;kind of nameblock
+                                          ;(cons 62 1)                       ;kind of color call sign with color code index
+                                        )
+                                      )
+          )
+          nil
+        )
+        (progn
+          (setq ss_pre_filter_set_xx_ (ssget 
+                                        (list 
+                                          (cons 0 "DIMENSION") ;type of object
+                                          ;(cons 1 "[1-9],[1-9]#,1##,200")    ;text value 1-200
+                                          ;(cons 8 "000-GRID_LINE_DYN_V3")     ;kind of layer
+                                          ;(cons 2 "000-GRID_LINE_DYN_V3")     ;kind of nameblock
+                                          ;(cons 62 1)                       ;kind of color call sign with color code index
+                                        )
+                                      )
+          )
+        )
+        (sslength ss_pre_filter_set_xx_)
+      )
+      (setq ss_pre_filter_set_xx_grid_ (TA:EF_Filter_ss_set_v2_ ss_pre_filter_set_xx_ (list "000-GRID_LINE_DYN_V3")))
+      ;preloop_and_while
+        (setq ss_pre_filter_set_xx_i 0)
+        (while (< ss_pre_filter_set_xx_i (sslength ss_pre_filter_set_xx_))
+          (setq ss_pre_filter_set_xx_ename_ (ssname ss_pre_filter_set_xx_ ss_pre_filter_set_xx_i))
+          (setq ss_pre_filter_set_xx_obj_ (vlax-ename->vla-object  ss_pre_filter_set_xx_ename_))
+          (if (/= (vla-get-objectname ss_pre_filter_set_xx_obj_ ) "AcDbBlockReference")
+            (progn
+              (vla-put-layer ss_pre_filter_set_xx_obj_ "(FL-OBJECT-SYMBOL)_(DIMS)_MAIN_COLOR_1" )
+              (vla-put-dimensionlinecolor ss_pre_filter_set_xx_obj_ 256)
+              (vla-put-extensionlinecolor ss_pre_filter_set_xx_obj_ 256)
+              (vla-put-textcolor ss_pre_filter_set_xx_obj_ 256)
+            )
+          )
 
+          (setq ss_pre_filter_set_xx_i (+ ss_pre_filter_set_xx_i 1))
+        )
+      ;
+    ;
+  )
+;
 ;Lisp code preload
   ;; Findfile - Modified from Lee Mac
   ;; fnm - [str] File name
@@ -386,9 +695,16 @@
             (vl-every '(lambda (n) (and (= (type n) 'INT) (<= 0 n 255))) color)))
   )
 
+  (defun TA-LG:lineweight-p (weight)
+    (or (null weight)
+        (and (numberp weight)
+             (vl-some '(lambda (value) (equal weight value 0.000001))
+               '(0.0 0.05 0.09 0.13 0.15 0.18 0.20 0.25 0.30 0.35 0.40
+                 0.50 0.53 0.60 0.70 0.80 0.90 1.00 1.06 1.20 1.40 1.58 2.00 2.11)))))
+
   (defun TA-LG:check-row (row / suffix prop)
-    (if (not (and (listp row) (<= 1 (length row) 5)))
-      (TA-LG:fail "Each setting must be (suffix color linetype vp-color vp-linetype)."))
+    (if (not (and (listp row) (<= 1 (length row) 7)))
+      (TA-LG:fail "Each setting must be (suffix color linetype vp-color vp-linetype lineweight vp-lineweight)."))
     (setq suffix (car row))
     (if (not (and (TA-LG:valid-name-p suffix)
                   (not (vl-string-search "(" suffix))
@@ -400,6 +716,9 @@
       (if (and prop (not (TA-LG:valid-name-p prop)))
         (TA-LG:fail (strcat "Invalid linetype in " suffix)))
     )
+    (foreach prop (list (nth 5 row) (nth 6 row))
+      (if (not (TA-LG:lineweight-p prop))
+        (TA-LG:fail (strcat "Invalid lineweight in " suffix ". Use a standard value in millimeters."))))
     row
   )
 
@@ -448,7 +767,7 @@
         (if (member (strcase name) seen)
           (TA-LG:fail (strcat "Duplicate component/layer setting: " name)))
         (setq seen (cons (strcase name) seen)
-              definitions (cons (list name (nth 1 row) (nth 2 row) (nth 3 row) (nth 4 row)) definitions)
+              definitions (cons (cons name (cdr row)) definitions)
               filters (TA-LG:plan-member filters (list root) name)
               filters (TA-LG:plan-member filters (list root main) name)
               filters (TA-LG:plan-member filters path name)
@@ -539,8 +858,8 @@
       (append data (list (cons code value))))
   )
 
-  (defun TA-LG:set-properties (row / name entity data color line negative)
-    (setq name (car row) color (nth 1 row) line (nth 2 row))
+  (defun TA-LG:set-properties (row / name entity data color line weight negative)
+    (setq name (car row) color (nth 1 row) line (nth 2 row) weight (nth 5 row))
     (if (not (setq entity (tblobjname "LAYER" name)))
       (progn
         (if (not (entmake (list '(0 . "LAYER") '(100 . "AcDbSymbolTableRecord")
@@ -564,7 +883,8 @@
       )
     )
     (if line (setq data (TA-LG:put-dxf 6 (cdr (assoc 2 (tblsearch "LTYPE" line))) data)))
-    (if (and (or color line) (not (entmod data)))
+    (if weight (setq data (TA-LG:put-dxf 370 (fix (+ 0.5 (* 100 weight))) data)))
+    (if (and (or color line weight) (not (entmod data)))
       (TA-LG:fail (strcat "Cannot update layer properties: " name)))
   )
 
@@ -581,9 +901,10 @@
     (and (= (getvar "TILEMODE") 0) (> (getvar "CVPORT") 1))
   )
 
-  (defun TA-LG:set-vp (row / pattern color line)
-    (setq pattern (TA-LG:literal-pattern (car row)) color (nth 3 row) line (nth 4 row))
-    (if (or color line)
+  (defun TA-LG:set-vp (row / pattern color line weight)
+    (setq pattern (TA-LG:literal-pattern (car row))
+          color (nth 3 row) line (nth 4 row) weight (nth 6 row))
+    (if (or color line weight)
       (if (TA-LG:active-layout-viewport-p)
         (progn
     (if color
@@ -593,6 +914,11 @@
           (strcat (itoa (car color)) "," (itoa (cadr color)) "," (itoa (caddr color)))
           pattern "_Current" "")))
     (if line (command-s "_.VPLAYER" "_Ltype" line pattern "_Current" ""))
+    (if weight
+      (progn
+        ;; The public entry point restores LWUNITS on success and failure.
+        (setvar "LWUNITS" 1)
+        (command-s "_.VPLAYER" "_LWeight" (rtos weight 2 2) pattern "_Current" "")))
         )
         (setq TA-LG:vp-skipped (1+ TA-LG:vp-skipped))
       )
@@ -650,11 +976,11 @@
     (command-s "_.U")
   )
 
-  (defun TA:generate_filter_list (root main components settings skip-existing / plan caught echo undo-open row entry types line cleanup original-error)
+  (defun TA:generate_filter_list (root main components settings skip-existing / plan caught echo lwunits undo-open row entry types line cleanup original-error)
     (setq TA-LG:LastError nil TA-LG:LastResult nil
           TA-LG:skipped-layers nil
           TA-LG:created 0 TA-LG:existing 0 TA-LG:filters-created 0 TA-LG:vp-skipped 0
-          echo (getvar "CMDECHO"))
+          echo (getvar "CMDECHO") lwunits (getvar "LWUNITS"))
     (setq caught
       (vl-catch-all-apply
         '(lambda ()
@@ -715,6 +1041,7 @@
               (vl-catch-all-error-message cleanup) ". Changes may remain.")))
       )
     )
+    (setvar "LWUNITS" lwunits)
     (setvar "CMDECHO" echo)
     (if (vl-catch-all-error-p caught)
       (progn
